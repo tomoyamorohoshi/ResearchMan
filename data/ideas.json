@@ -30781,5 +30781,209 @@
         "desc": "ComfyUIを裏で動かし、タイムラインで選んだ区間をAI処理して編集レイヤーで戻す無料の動画編集ソフト。"
       }
     ]
+  },
+  {
+    "id": "2026-11-29-1",
+    "date": "2026-11-29",
+    "title": "植生に合わせる接近通報音",
+    "pattern": "文脈×技術",
+    "seed": "The Hy Projectの「植物を育てる接近通報音」を、Stratawrightで街路樹の種類ごとにAIエージェントへ言葉で作曲させれば、走る道によって鳴る音が変わる車ができるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "toyota-the-hy-project",
+        "title": "The Hy Project",
+        "desc": "電気自動車などが鳴らす接近通報音を、植物の生育を助ける周波数の音に作り替えた取り組み。"
+      },
+      {
+        "type": "tech",
+        "id": "stratawright",
+        "title": "Stratawright",
+        "desc": "AIのコーディングエージェントが言葉の指示だけで直接操作できる、音楽制作ソフト。"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-2",
+    "date": "2026-11-29",
+    "title": "選手名で追う自由視点中継",
+    "pattern": "文脈×技術",
+    "seed": "See My Nameが選手名を見えやすくした発想を広げ、ATGSで女子ホッケーの試合を丸ごと3D再構成すれば、観客が好きな選手の名前を選んでその背中から試合を見返せそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "molson-coors-see-my-name",
+        "title": "See My Name",
+        "desc": "女子プロホッケーのユニフォームで自社ロゴを襟元へ移し、選手名を見えやすくした施策。"
+      },
+      {
+        "type": "tech",
+        "id": "atgs",
+        "title": "ATGS（Anchored Temporal Gaussian Splatting）",
+        "desc": "長時間で動きの激しい多視点映像を、崩れずに3Dとして再構成し自由な視点で見られる手法。"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-3",
+    "date": "2026-11-29",
+    "title": "避けられた距離の実寸記録",
+    "pattern": "文脈×技術",
+    "seed": "Running In Fearのランナーに体内センサー付きのカメラを付け、Any4Dで走行を実寸の4Dに復元すれば、すれ違う人がどれだけ距離を取ったかを数字で突きつけられるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "alma-preta-running-in-fear",
+        "title": "Running In Fear",
+        "desc": "黒人ランナーが防弾チョッキを着てレースを走り、走るだけで疑われる恐怖を見せた施策。"
+      },
+      {
+        "type": "tech",
+        "id": "any4d",
+        "title": "Any4D",
+        "desc": "動画や深度・動きのセンサーなどから、実際の大きさで動く3D世界を一度に復元するAIモデル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-4",
+    "date": "2026-11-29",
+    "title": "消えゆく言語の口元教材",
+    "pattern": "文脈×技術",
+    "seed": "Sing To Rememberのグジャラート語の歌を、音と映像を同時に作るMAGI-2-previewで口の動きまでそろった歌唱映像にすれば、聴くだけでなく発音を真似して覚える教材になりそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "coca-cola-sing-to-remember",
+        "title": "Sing To Remember",
+        "desc": "消えゆく地域の言語に光を当てるため、多言語の楽曲を発信したコカ・コーラの施策。"
+      },
+      {
+        "type": "tech",
+        "id": "magi-2-preview",
+        "title": "MAGI-2-preview",
+        "desc": "音声と映像を一つのモデルで同時に生成する、オープンソースの動画生成AIの試作版。"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-5",
+    "date": "2026-11-29",
+    "title": "肌の色を検品する色管理",
+    "pattern": "文脈×技術",
+    "seed": "Real Toneが訴えた「肌の色を正しく写す」課題に、映画用の色管理であるComfyUI-OCIOを掛ければ、生成した広告映像の肌の色が実際からずれていないか検品する仕組みが作れるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "google-real-tone-product-innovation-global-campaign",
+        "title": "Real Tone — Product Innovation & Global Campaign",
+        "desc": "多様な肌の色を正確に写すPixel 6のカメラ技術を、製品と広告で打ち出したGoogleの施策。"
+      },
+      {
+        "type": "tech",
+        "id": "comfyui-ocio",
+        "title": "ComfyUI-OCIO",
+        "desc": "映画やVFXで標準の色の管理システムを、画像生成ツールComfyUIの中で使えるようにする拡張。"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-6",
+    "date": "2026-11-29",
+    "title": "空き店舗から試す出店計画",
+    "pattern": "文脈×技術",
+    "seed": "Room For Everyoneの出店支援に、Recursive Code World Modelsを掛け、空き店舗の写真1枚から編集できる3D店舗を作れば、難民の起業家が内装を何度も試してから借りられそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "mastercard-room-for-everyone",
+        "title": "Room For Everyone",
+        "desc": "ウクライナ難民の起業で、決済や人の流れのデータから出店場所選びを助けた無料ツールの施策。"
+      },
+      {
+        "type": "tech",
+        "id": "recursive-code-world-models",
+        "title": "Recursive Code World Models (RCWM)",
+        "desc": "1枚の絵から、部屋のパーツまで編集できる3D世界をAIがコードを書いて組み上げる研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-7",
+    "date": "2026-11-29",
+    "title": "距離を教える浮遊ガイド",
+    "pattern": "技術×技術",
+    "seed": "静かに浮かぶCuddle-FishにSpatialClawの空間推論を載せれば、美術館で作品と人の距離を測り、近づきすぎた鑑賞者の前にそっと漂って止まる、言葉を使わない監視員ができるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "cuddle-fish",
+        "title": "Cuddle-Fish（Floating Companion）",
+        "desc": "ヘリウムと柔らかいヒレで静かに浮いて動く、人に触れても安全なソフトロボット。"
+      },
+      {
+        "type": "tech",
+        "id": "spatialclaw",
+        "title": "SpatialClaw",
+        "desc": "画像や映像の中で物の位置や距離を、AIが自分でコードを書きながら考えて答える仕組み。"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-8",
+    "date": "2026-11-29",
+    "title": "手描き看板を立体で残す",
+    "pattern": "技術×技術",
+    "seed": "Solv3Rで閉店する商店の写真から店構えを3D復元し、HKTexでUV展開なしに職人の手描き看板の絵柄を貼り直せば、消える街並みを質感ごとデジタルに残せそう。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "solv3r",
+        "title": "Solv3R",
+        "desc": "複数の写真や映像から、まとめても順番にでも3D形状を復元できる研究。"
+      },
+      {
+        "type": "tech",
+        "id": "hktex",
+        "title": "HKTex (Heat Kernel Textures)",
+        "desc": "3Dモデルに絵柄を貼る前の面倒な下準備（UV展開）を不要にする新しい手法。"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-9",
+    "date": "2026-11-29",
+    "title": "言葉で呼ぶ名選手の癖",
+    "pattern": "技術×技術",
+    "seed": "AdaPTの「選手らしいフォームで打つロボット」にARDYのテキスト即時モーション生成を足せば、「試合終盤で疲れたナダル風」と言うだけで癖が変わる練習相手ロボができるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "adapt",
+        "title": "AdaPT",
+        "desc": "人型ロボットに、有名テニス選手らしいフォームのままサーブやラリーをさせる技術。"
+      },
+      {
+        "type": "tech",
+        "id": "ardy",
+        "title": "ARDY",
+        "desc": "文字の指示だけで、人の体の3Dの動きをリアルタイムに作り続けられるAIモデル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-29-10",
+    "date": "2026-11-29",
+    "title": "切り抜いた後の空白展示",
+    "pattern": "転用",
+    "seed": "VCARは3D空間から物を切り出す道具だが、撤去された銅像の広場を3D化して像だけ抜き、残った「穴」の方を見せれば、失われたものの大きさを体感させる展示に使えるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "vcar",
+        "title": "VCAR",
+        "desc": "完成した3Dの実写空間から、追加学習なしで狙った物だけをきれいに切り出す手法。"
+      }
+    ]
   }
 ]
