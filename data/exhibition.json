@@ -1,7 +1,142 @@
 {
   "version": 1,
-  "statusAsOf": "2026-11-28",
+  "statusAsOf": "2026-11-29",
   "items": [
+    {
+      "id": "2027-mot-hans-haacke-information-flow",
+      "slug": "2027-mot-hans-haacke-information-flow",
+      "title": "ハンス・ハーケ：インフォメーション・フロー",
+      "artists": [
+        "ハンス・ハーケ"
+      ],
+      "venue": "東京都現代美術館",
+      "venueType": "museum",
+      "prefecture": "東京都",
+      "city": "江東区",
+      "startDate": "2027-02-06",
+      "endDate": "2027-05-16",
+      "status": "upcoming",
+      "admission": "一般2,300円",
+      "tags": [
+        "installation",
+        "retrospective",
+        "kinetic",
+        "sculpture"
+      ],
+      "score": 62,
+      "matchReason": "アジアで初めてのハンス・ハーケの大規模回顧展。公式ページによると、初期の自然現象や生命システムをめぐる探究から始まり、蒸留水と館内の空調条件を使う《結露する立方体》（1963–65）や、首振り扇風機を使う《青い帆》（1964–65）を展示する。",
+      "sources": [
+        {
+          "name": "ハンス・ハーケ：インフォメーション・フロー",
+          "url": "https://www.mot-art-museum.jp/exhibitions/Haacke/",
+          "kind": "official"
+        },
+        {
+          "name": "インターネットミュージアム",
+          "url": "https://www.museum.or.jp/event/127447",
+          "kind": "listing"
+        }
+      ],
+      "link": "https://www.mot-art-museum.jp/exhibitions/Haacke/",
+      "thumbnail": "/thumbnails/exhibition/2027-mot-hans-haacke-information-flow.jpg",
+      "addedAt": "2026-11-29T01:41:35.073Z",
+      "origin": "auto",
+      "highlight": false
+    },
+    {
+      "id": "2027-sompo-museum-gateway-to-tech-art",
+      "slug": "2027-sompo-museum-gateway-to-tech-art",
+      "title": "テクノロジー×アートの扉",
+      "artists": [
+        "笠原俊一",
+        "Kezzardrix（神田竜）",
+        "比嘉了"
+      ],
+      "venue": "SOMPO美術館",
+      "venueType": "museum",
+      "prefecture": "東京都",
+      "city": "新宿区",
+      "startDate": "2027-07-17",
+      "endDate": "2027-08-29",
+      "status": "upcoming",
+      "admission": "UNKNOWN",
+      "tags": [
+        "media_art",
+        "light",
+        "kinetic",
+        "installation",
+        "retrospective"
+      ],
+      "score": 78,
+      "matchReason": "2000年代から現在の新進作家までの作品約14点を紹介する展覧会。光・動き・インタラクションを使う作品で構成され、メインビジュアルは笠原俊一・Kezzardrix・比嘉了による《Fragment Shadow》（2019）と公式ページに記載されている。",
+      "sources": [
+        {
+          "name": "テクノロジー×アートの扉",
+          "url": "https://www.sompo-museum.org/exhibitions/2026/gateway_to_tech_art/",
+          "kind": "official"
+        },
+        {
+          "name": "インターネットミュージアム",
+          "url": "https://www.museum.or.jp/event/127345",
+          "kind": "listing"
+        }
+      ],
+      "link": "https://www.sompo-museum.org/exhibitions/2026/gateway_to_tech_art/",
+      "thumbnail": "/thumbnails/exhibition/2027-sompo-museum-gateway-to-tech-art.jpg",
+      "addedAt": "2026-11-29T01:41:34.761Z",
+      "origin": "auto",
+      "highlight": false
+    },
+    {
+      "id": "2026-pola-museum-fresh-eyes-monet-and-21st-century-art",
+      "slug": "2026-pola-museum-fresh-eyes-monet-and-21st-century-art",
+      "title": "モネ没後100年・開館25周年記念　あたらしい目―モネと21世紀のアート",
+      "artists": [
+        "中谷芙二子",
+        "ピエール・ユイグ",
+        "フェリックス・ゴンザレス＝トレス",
+        "スーメイ・ツェ",
+        "アローラ＆カルサディーラ",
+        "ロニ・ホーン",
+        "ヴォルフガング・ティルマンス",
+        "三嶋りつ惠",
+        "ナイル・ケティング"
+      ],
+      "venue": "ポーラ美術館",
+      "venueType": "museum",
+      "prefecture": "神奈川県",
+      "city": "足柄下郡箱根町",
+      "startDate": "2026-06-17",
+      "endDate": "2027-04-07",
+      "status": "ongoing",
+      "admission": "UNKNOWN",
+      "tags": [
+        "installation",
+        "light",
+        "glass",
+        "video_art",
+        "sound"
+      ],
+      "score": 69,
+      "matchReason": "現代作家18組が参加する企画展。中谷芙二子の霧の彫刻、電球を使ったゴンザレス＝トレスの作品、ガラスのオーブを使ったスーメイ・ツェの映像作品があり、公式ページには霧の彫刻・大規模インスタレーション・ガラス・サウンドインスタレーションを展示すると書かれている。",
+      "sources": [
+        {
+          "name": "公式",
+          "url": "https://www.polamuseum.or.jp/exhibition/2026061701/",
+          "kind": "official"
+        },
+        {
+          "name": "ポーラ美術館 展覧会一覧",
+          "url": "https://www.polamuseum.or.jp/exhibition/",
+          "kind": "listing"
+        }
+      ],
+      "link": "https://www.polamuseum.or.jp/exhibition/2026061701/",
+      "thumbnail": "/thumbnails/exhibition/2026-pola-museum-fresh-eyes-monet-and-21st-century-art.jpg",
+      "addedAt": "2026-11-29T01:38:08.999Z",
+      "origin": "auto",
+      "highlight": false
+    },
     {
       "id": "2026-gallery-chidousetsu-yoshirotten-heliocentric-light",
       "slug": "2026-gallery-chidousetsu-yoshirotten-heliocentric-light",
@@ -660,7 +795,7 @@
       "city": "港区",
       "startDate": "2026-10-30",
       "endDate": "2026-11-28",
-      "status": "ongoing",
+      "status": "ended",
       "admission": "無料",
       "tags": [
         "installation",
@@ -1176,7 +1311,7 @@
       "city": "渋谷区",
       "startDate": "2026-11-01",
       "endDate": "2026-11-28",
-      "status": "ongoing",
+      "status": "ended",
       "admission": "無料",
       "tags": [
         "sculpture",
