@@ -1,5 +1,105 @@
 [
   {
+    "id": "arrange",
+    "title": "ARRANGE",
+    "org": "Henry Tan, Eidee Tan（個人研究者）",
+    "type": "Research",
+    "domains": [
+      "Audio/Music",
+      "AI/Agents"
+    ],
+    "date": "2026-11",
+    "year": "2026",
+    "summary": "自分で弾いたピアノ録音に、英語の指示・鍵盤で弾いたメロディ・短い声のサンプルから「歌」を重ねるAIエージェントの仕組み。作業を5つの工程に分け、工程ごとに作曲者が中身を確認・修正できる。",
+    "point": "すごいのは、AIに「歌を付けて」と丸投げするのではなく、作曲者が決めたいところを全部自分で決められる点です。元のピアノ録音には一切手を加えません。そのうえで、①録音の聞き取り、②メロディの鍵盤入力、③歌詞の割り付け、④歌唱、⑤ミックスの5工程に分け、各工程で人が読める中間成果物を出します。中心は楽譜画面「Score Canvas」で、音符ごとにどの音節をどう発音するかが表示され、音符に丸を付けて一言書くとその部分だけを直す指示になります。論文によると、この「部分修正」方式では依頼した変更の96%が他の箇所を壊さずに反映され、AIに全体を書き直させる方式（81%）を上回りました。キーの選び方も、LLMに任せると4〜7半音高すぎたのに対し、最高音を基準にする規則では作曲者の好みとの差が1.5半音以内でした。広告・体験づくりでは、生ピアノで作ったジングルに担当者やタレント本人の声質で仮歌を乗せて方向性を素早く確認したり、来場者が弾いたフレーズにその人の声で歌を付けて持ち帰ってもらう音楽体験を作ったりする使い方が考えられます。",
+    "detail": "仕組みは料理のレシピに似ています。作曲者は「2小節目の最後の音を半音下げて」といった普通の英語で頼みます。AIはそれを「どの音符を・何に変えるか」という決まった型の命令に翻訳し、型どおりかを小さなプログラムで検査してから実行します。作曲者は何が変わるかを事前に読んで承認できます。実際の音作りはオープンモデルの組み合わせです。ピアノの採譜にKongらの手法、歌声の生成にSoulX-Singer、声質の写し替えにSeed-VC、発音の割り当てにg2p_enとCMU発音辞書を使います。完成したらボーカルとピアノをDAW（音楽制作ソフト）用のステム（パート別の音声ファイル）として書き出せます。\n\n従来の歌声AIは「歌詞とメロディを入れたら全部生成」の一発勝負が多く、気に入らない部分だけを直すのが困難でした。ARRANGEは新しい歌声モデルではありません。既存のモデルを入れ替え可能な部品として扱い、人が判断を握り続けるための「作業の段取り」を設計した研究です。ブラインド評価ではSoulX-Singerの声が100点満点中95.9点でした。一方で、ベルティング（張り上げ発声）やビブラートなどの歌唱テクニックまでは写せないことも明記されています。\n\n使うには、GitHubからリポジトリを取得し、スキルのフォルダをClaude Codeの .claude/skills にコピーします。Claude以外にも、vLLMなどOpenAI互換のサーバで動くオープンなLLMを使えます。歌声合成・声質変換モデルを動かすにはGPU搭載PCがある方が現実的です。Python環境の構築に慣れた人向けで、論文の表はモデルを呼ばずにテストスイートだけで再現できます。現状は英語の歌詞が前提で、論文はIUI 2027のワークショップで査読中です。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "conditional",
+      "note": "コードはApache-2.0、ドキュメントと実験結果はCC BY 4.0。同梱の音声抜粋はどちらのライセンスにも含まれない。歌声合成のSoulX-Singer、声質変換のSeed-VCなど外部のオープンモデルを使うため、商用で使うにはそれぞれのライセンスを個別に確認する必要がある。Claudeを使う場合はClaude Codeの利用料がかかる"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/htansetiawan/arrange"
+      },
+      {
+        "kind": "project",
+        "url": "https://htansetiawan.github.io/arrange/"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2611.29283"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/arrange.jpg",
+    "relatedWorks": [
+      {
+        "title": "SoulX-Singer",
+        "description": "ARRANGEが歌唱に使うゼロショット歌声合成モデルの公式推論コード",
+        "url": "https://github.com/Soul-AILab/SoulX-Singer"
+      },
+      {
+        "title": "Seed-VC",
+        "description": "歌声にも対応したゼロショット声質変換。ARRANGEで声のコピーに使用（2025年11月にアーカイブ済み）",
+        "url": "https://github.com/Plachtaa/seed-vc"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "learning-kinematic-frequency-aware-disentanglement-for-motio",
+    "title": "Learning Kinematic Frequency-Aware Disentanglement for Motion Style Transfer and Editing",
+    "org": "中京大学（董然）・北陸先端科学技術大学院大学 JAIST（謝浩然）・吉林大学（楊溪）",
+    "type": "Research",
+    "domains": [
+      "Motion/Body",
+      "CreatorTools"
+    ],
+    "date": "2026-11",
+    "year": "2026",
+    "summary": "人の動きを「大きな動き」と「細かなクセ」に周波数で分けて、ある人の動作のクセだけを別の動作へ移したり誇張したりできる生成AI。中京大学とJAISTなどがSIGGRAPH Asia 2026で発表し、コードと学習済みモデルを公開した。",
+    "point": "すごいのは、動きの「中身」と「らしさ」を分けて扱える点です。たとえば普通の歩行に、別の人のよろけるような重心の揺れや、ボクサーの打撃の鋭さといった細かなクセだけを移せます。その際、歩くルートや足の運びといった元の動作は保たれます。従来のスタイル転移は「元気に」「怒って」のような大まかな雰囲気の切り替えが中心で、手先の震えや着地の衝撃のような細部は平均化されて消えがちでした。この研究は動きを高・中・低の周波数帯に分解し、細かい成分を独立した条件として生成AIに渡すことで、細部の再現度と強弱の調整を両立させました。強さはパラメータ1つで変えられ、ダンスでは細部の強調を大きくした設定例も示されています。広告・体験づくりでは、1本のモーションキャプチャ素材から「重厚」「軽快」「ぎこちない」などの演技違いのバリエーションを量産する用途が考えられます。ほかにも、振付のニュアンスをキャラクターに移す、来場者の歩き方のクセを3Dアバターに誇張して見せるといったインスタレーションにも応用できます。",
+    "detail": "仕組みは音楽のイコライザーに似ています。曲を低音・中音・高音に分けて別々に調整するように、この手法は人の関節の動きを周波数で3つの帯に分けます。ゆっくり大きく変化する低い帯は「全体の雰囲気」で、MotionCLIPという動作用のAIで1つの特徴量に要約します。速く細かく変化する中・高の帯は「細かなクセ」で、そのまま条件として使います。元にしたい動作（内容）は別の圧縮器（VAE）で潜在表現にし、歩行ルートや足の接地タイミングも条件として加えます。そのうえで拡散モデル（ノイズから少しずつ形を整えて生成するAI）が、内容とスタイルを組み合わせた新しい動きを作ります。\n\n従来との違いは、細部のスタイルを周波数という物理的な手がかりで切り出している点です。研究チームは細かなスタイルを評価するベンチマーク「FineMotion-Style」（衝撃・打撃・バランス・揺れの4分類）も作り、比較実験でスタイルの判別性・制御性・動きの品質が向上したと報告しています。\n\n使うには、GitHubからコードを取得し、Hugging Faceの学習済み重み5点（約2.3GB）をダウンロードして、付属のスクリプトでデモを実行します。ColabノートブックとHugging Face Spaceも用意されているので、手元にGPUが無くても試せます。入力は研究用の標準形式（HumanML3D形式・20fps）なので、手持ちのBVHやモーキャプデータを使うには変換と再ターゲットが必要です。3D人体での描画にはBlenderとSMPLモデルを使います。研究用の環境構築に慣れた技術者がいると導入しやすいでしょう。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "conditional",
+      "note": "コードと学習済み重み（Hugging Face: randong/kinematic-frequency-motion-weights）はMIT。ただし体型メッシュの描画に使うSMPLモデルは別途ダウンロードが必要で、SMPLのライセンスは非商用条件付き。商用利用の可否はSMPLを使うかどうかで変わる"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/dongran/kinematic-frequency-motion"
+      },
+      {
+        "kind": "project",
+        "url": "https://www.dr-lab.org/projects/kinematic-frequency-motion/"
+      },
+      {
+        "kind": "post",
+        "url": "https://prtimes.jp/main/html/rd/p/000000019.000107572.html"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/learning-kinematic-frequency-aware-disentanglement-for-motio.jpg",
+    "relatedWorks": [
+      {
+        "title": "MotionCLIP",
+        "description": "動作をCLIP空間に結び付ける研究。本手法が大まかなスタイルの要約に利用",
+        "url": "https://github.com/GuyTevet/MotionCLIP"
+      },
+      {
+        "title": "Motion Latent Diffusion (MLD)",
+        "description": "潜在空間で動作を生成する拡散モデル（CVPR 2023）。本手法の土台となる方式",
+        "url": "https://github.com/ChenFengYe/motion-latent-diffusion"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "codecopsd",
     "title": "CodecOPSD (On-Policy Codec Distillation)",
     "org": "Adobe Research / University of Virginia（Boyang Wang, Kevin Blackburn-Matzen, Oindrila Saha, Matheus Gadelha, Zezhou Cheng）",
