@@ -22728,7 +22728,10 @@
       "Tech/Projection",
       "Form/Exhibition",
       "Theme/Art"
-    ]
+    ],
+    "quarantined": true,
+    "quarantineReason": "link-dead(二重確認済): 到達不能（Jina救済も失敗）: https://www.hakuichi.co.jp/news/release/detail.php?id=790",
+    "quarantineTs": "2026-11-29T09:40:43.622Z"
   },
   {
     "id": "overture-2009",
@@ -121213,7 +121216,10 @@
       "Theme/Food",
       "Tech/Data"
     ],
-    "thumbnail": "/thumbnails/mcdonald-s-happy-ramadan.jpg"
+    "thumbnail": "/thumbnails/mcdonald-s-happy-ramadan.jpg",
+    "quarantined": true,
+    "quarantineReason": "link-dead(二重確認済): 404: https://www.s-f.family/case-mcdonalds-happy-ramadan/",
+    "quarantineTs": "2026-11-29T09:40:43.622Z"
   },
   {
     "year": "2023",
@@ -121550,7 +121556,10 @@
       "Theme/SocialGood",
       "Theme/Sports"
     ],
-    "thumbnail": "/thumbnails/women-s-aid-he-s-coming-home.jpg"
+    "thumbnail": "/thumbnails/women-s-aid-he-s-coming-home.jpg",
+    "quarantined": true,
+    "quarantineReason": "link-dead(二重確認済): 404: https://www.creativemoment.co/hes-coming-home-womens-aid-and-house-337-show-the-",
+    "quarantineTs": "2026-11-29T09:40:43.622Z"
   },
   {
     "year": "2023",
@@ -136858,7 +136867,10 @@
       "Form/Film",
       "Form/SNS"
     ],
-    "thumbnail": "/thumbnails/buick-seehergreatness.jpg"
+    "thumbnail": "/thumbnails/buick-seehergreatness.jpg",
+    "quarantined": true,
+    "quarantineReason": "link-dead(二重確認済): 404: https://leoburnett.com/work/see-her-greatness",
+    "quarantineTs": "2026-11-29T09:40:43.622Z"
   },
   {
     "year": "2022",
@@ -143219,7 +143231,10 @@
       "Form/Film",
       "Theme/Education"
     ],
-    "thumbnail": "/thumbnails/ccwd-the-commitment.jpg"
+    "thumbnail": "/thumbnails/ccwd-the-commitment.jpg",
+    "quarantined": true,
+    "quarantineReason": "link-dead(二重確認済): 404: https://www.ccwd.uzh.ch/news/2021_08_16-cannes_lion_interantional_festival.html",
+    "quarantineTs": "2026-11-29T09:40:43.622Z"
   },
   {
     "year": "2021",
