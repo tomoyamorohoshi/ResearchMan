@@ -1,5 +1,238 @@
 [
   {
+    "id": "the-smell-forecast-2026",
+    "title": "The Smell Forecast",
+    "summary": "町の汚名だった悪臭を、住民が毎日伝える「臭い予報」に変え、片付けの進み具合を見せて観光客を呼び戻す地域観光施策",
+    "client": "St. Mary's (Newfoundland, Canada)",
+    "agency": "Publicis Toronto / The Community",
+    "categories": [
+      "コンテンツ革新",
+      "カルチャーインサイト"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "北米"
+    ],
+    "link": "https://www.adsoftheworld.com/campaigns/the-smell-forecast",
+    "thumbnail": "/thumbnails/the-smell-forecast-2026.jpg",
+    "videoId": "",
+    "overview": "カナダ・ニューファンドランド州の小さな町St. Mary'sが2026年11月に始めた観光施策。住民が「Smell Forecaster」になり、町の空気の状態を天気予報のように毎日InstagramとTikTokで伝える。25年間「臭い町」として知られてきた評判を逆手に取り、悪臭が消えていく様子と滝・史跡・自然の景色をあわせて発信し、旅行者を呼び戻す。制作はPublicis TorontoとThe Community。",
+    "background": "町には1990年に開業した魚醤工場があったが、法的な争いの末に約10年後に放棄され、発酵した魚醤が残されたまま悪臭を放ち続けた。2026年1月には強風で建物の前面の壁が剥がれ、臭いはさらに悪化。州の支援を受けて約174万カナダドルの撤去事業が決まり、同年7月末から約100万リットルの廃液の搬出が始まった。片付けが進んでも、「臭い町」というイメージは残っていた。",
+    "execution": "住民が「Smell Forecaster」として町の公式InstagramとTikTokに毎日「空気の状態の報告」を投稿する、住民参加型の観光施策。天気予報の形を借りて「今日の臭い」を伝え、撤去が進んで空気が良くなっていく経過を見せる。あわせて滝・史跡・自然の景色を紹介し、「臭い町」から「訪れたい町」へ見方を変えてもらう。Stephen Ryan町長は「町の特別さを自分の目で体験してほしい」とコメントしている。",
+    "evaluationImpact": "町の弱みである悪臭を隠さず、毎日伝える定番コンテンツにした点が新しい。天気予報という誰でも分かる形を使うことで、目に見えない「臭いの改善」を日々の数値や報告として見せられる。発信するのは広告ではなく住民なので信頼されやすく、少ない予算でも続けられる。悪評や不祥事を抱える土地のイメージ回復に応用できる型であり、AP通信などが報じた撤去ニュースへの関心を観光につなげた。",
+    "relatedWorks": [
+      {
+        "title": "St. Mary's Newfoundland Welcomes Visitors Back（LBB）",
+        "description": "Smell Forecasterの取り組みを紹介する業界誌の記事。",
+        "url": "https://lbbonline.com/news/st-mary-s-newfoundland-smell-forecasters"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/SNS",
+      "Theme/SocialGood"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "adsoftheworld",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "skin-machine-2026",
+    "title": "Skin Machine",
+    "summary": "バクテリアセルロース膜が乾くときに縮む力で柔らかい骨組みを曲げ、材料の収縮そのものを成形の道具にした研究",
+    "client": "AAスクール デザイン・リサーチ・ラボ（AA DRL、テオドール・スピロプロス・スタジオ）／ヘマント・ジンダル、アーリヤ・グプタ、ムナ・アッバース、ザイナブ・ムネアム",
+    "agency": "",
+    "categories": [
+      "テクノロジー×アイデア"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://materialdistrict.com/article/bacterial-cellulose-skins-that-shrink-into-shape/",
+    "thumbnail": "/thumbnails/skin-machine-2026.jpg",
+    "videoId": "",
+    "overview": "Skin Machineは、ロンドンのAAスクールのデザイン・リサーチ・ラボ（AA DRL）で行われた研究プロジェクト。ヘマント・ジンダル、アーリヤ・グプタ、ムナ・アッバース、ザイナブ・ムネアムが手がけた。バクテリアセルロースの膜を柔らかい骨組みに張り、乾いて縮む力で骨組みを曲げて形を作る。本人たちは製品ではなく研究と位置づけている。",
+    "background": "バクテリアセルロースは、液体の培地の表面に膜として育つ素材。チームは、育てる容器や表面、収穫のタイミングまで設計の一部として扱った。7日間の培養では暗い場所で育ちが早く、酸性の培地が必要だった。糖を15gから30gに増やしても、12日間の比較で育ちはよくならなかった。ただし、これらは観察結果であって、どこでも通用するレシピではないとしている。",
+    "execution": "トレイの上に格子を置き、そこから吊った糸を膜に付ける。糸で膜を持ち上げると、下に新しい層が育って上の層と一体になる。この方法で20日間に、間に空洞のある3層の膜ができた。膜を柔らかい骨組みに付けると、乾燥で縮むにつれて骨組みが曲がる。実験は骨組み1つから、複数をつないだ構成へ進んだ。並行して、固定点やヒンジの位置をコンピュータで検討した。縫い目で輪郭を決めて空気で膨らませる実験や、スモッキング（布をつまんで縫いひだを作る技法）で小さな膜をつなぐ実験も行った。",
+    "evaluationImpact": "ふつうは欠点とされる「乾くと縮む」性質を、形を作る力として使った点が新しい。型や機械で形を押し付けず、素材が自分で縮む動きと骨組みの柔らかさの組み合わせで形が決まる。この考え方は、ほかの生物由来の素材や建築の外壁にも応用できる。ただし、外壁の画像は設計提案にとどまり、実際に建てて性能を試したものではないと明記されている。研究の全体と記録は『Field Assembly』第1号に掲載されている。",
+    "relatedWorks": [
+      {
+        "title": "Skin（Sammy Jobbins Wells）",
+        "description": "バクテリアセルロースを3Dプリントした骨組みにかぶせ、乾くときに素材が自分にくっつく性質で形を固定した身に着けるオブジェ",
+        "url": "https://www.dezeen.com/2014/08/12/skin-sammy-jobbins-wells-wearable-objects-bacteria-cellulose/amp/"
+      },
+      {
+        "title": "Living Layers（ザールラント大学）",
+        "description": "濡れると接着剤なしでくっつくバクテリアセルロースの層を重ねて作る、組み替え可能な電子皮膚の研究",
+        "url": "https://hci.cs.uni-saarland.de/wp-content/uploads/projects/digital_fabrication_technologies/living_layers/paper.pdf"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/3D",
+      "Form/Product",
+      "Theme/Sustainability",
+      "Theme/Art"
+    ],
+    "gateCriterion": "C",
+    "sourceId": "materialdistrict",
+    "gateTier": "accept",
+    "discoveryLens": 3
+  },
+  {
+    "id": "ex-situ-2026",
+    "title": "Ex Situ",
+    "summary": "博物館に収蔵されなかった南ホラント州の出土品を、9組のデザイナー/アーティストが新作の素材にした展覧会",
+    "client": "展覧会「Ex Situ」",
+    "agency": "",
+    "categories": [
+      "カルチャーインサイト",
+      "コンテンツ革新"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://www.dezeen.com/2026/11/23/archaeology-design-ex-situ-exhibition/",
+    "thumbnail": "/thumbnails/ex-situ-2026.jpg",
+    "videoId": "",
+    "overview": "「EX SITU – Matter in Translation」は、オランダ・南ホラント州で発掘された考古学的出土品のうち、博物館コレクションに選ばれなかった（deselected）ものを素材にして、9組のデザイナー/アーティストが新しい作品をつくるプロジェクト。素材は陶器、ガラス、革、木、金属、天然石、マンモスの骨、フリントなど。制作途中の作品をDDW26で先行公開し、2027年2月5日〜3月7日にハーグのSee Labで一般公開の展覧会を予定している。",
+    "background": "発掘調査では多くの出土品が見つかるが、博物館コレクションに収蔵されるのはその一部で、残りは収蔵対象から外れる。本プロジェクトは、キュレーター兼デザイナーのMarisa Klasterと考古学アドバイザーのRené Isarin（Crevasse Advies）が立ち上げ、Boskalis Nederlandがメインスポンサーを務める。Klasterには、紀元125年頃にローマのリメス街道の建設に使われたオーク材の基礎杭から花器をつくった作品もある。",
+    "execution": "収蔵から外れた出土品の断片や物品を、デザイナー/アーティスト9組にそのまま「原材料」として渡し、新しい作品に変えてもらう。陶片・ガラス・革・木・金属・石・マンモスの骨・フリントといった、時代も材質もばらばらな出土品の素材を使い、DDW26（2026年）で制作途中の作品を見せ、2027年にハーグで完成作を展示する二段階の構成をとる。個々の作品の内容は、確認できた範囲では公表されていない。",
+    "evaluationImpact": "評価の中心は「価値がないとして収蔵から外れた出土品」に、デザインの素材としての新しい役割を与えた点にある。素材そのものが何千年分の来歴を持っているため、作品の形をつくる前から素材が歴史を語る構造になっている。保存か廃棄かの二択だった考古学資料の扱いに、第三の道として「再解釈して使う」という選択肢を示し、文化財の扱い方やアップサイクルの考え方にも応用できるアプローチになっている。",
+    "relatedWorks": [
+      {
+        "title": "Treasures Rescued from Gaza（AAU Anastas）",
+        "description": "パレスチナの考古資料展で、収蔵庫・保管空間の美学を展示デザインに取り入れた事例",
+        "url": "https://www.dezeen.com/2025/06/25/aau-anastas-treasures-rescued-from-gaza-exhibition-design/"
+      },
+      {
+        "title": "Oltre Terra（Formafantasma）",
+        "description": "ノルウェー国立美術館で開催された、羊毛の歴史と生態をたどる展覧会",
+        "url": "https://www.dezeen.com/2023/06/13/oltre-terra-exhibition-formafantasma/amp/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Exhibition",
+      "Theme/Art",
+      "Theme/Sustainability"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "dezeen",
+    "gateTier": "accept",
+    "discoveryLens": 3
+  },
+  {
+    "id": "tjeerd-veenhoven-turns-field-crops-into-road-binder-and-tern",
+    "title": "Tjeerd Veenhoven Turns Field Crops Into Road Binder and Tern Nests",
+    "summary": "ミスカンサスやヘンプなどの繊維作物から菌類の力でリグニンを取り出し、道路アスファルトの結合材に転用するオランダ人デザイナーの素材研究",
+    "client": "ティアード・フェーンホーフェン",
+    "agency": "",
+    "categories": [
+      "テクノロジー×アイデア"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://materialdistrict.com/article/tjeerd-veenhoven-turns-field-crops-into-road-binder-and-tern-nests/",
+    "thumbnail": "/thumbnails/tjeerd-veenhoven-turns-field-crops-into-road-binder-and-tern.jpg",
+    "videoId": "",
+    "overview": "オランダのデザイナー、ティアード・フェーンホーフェンによる素材研究。ミスカンサス、ツルギキョウ（zonnekroon）、繊維用ヘンプといった畑の繊維作物から、菌類を使ってリグニンを取り出す。取り出したリグニンを、道路のアスファルトで石油由来のビチューメンの代わりとなる結合材（バイオアスファルト）に使う方法を探っている。2026年11月にMaterialDistrictで紹介された。記事見出しにあるアジサシの巣への転用は、今回の検索では確認できなかった。",
+    "background": "アスファルトの結合材であるビチューメンは石油から作られる。リグニンは植物の細胞壁に含まれる成分で、これをビチューメンの代わりにする研究がオランダで進んでいる。2015年にはゼーラント州で、ビチューメンの半分をリグニンに置き換えた全長70mの実証道路が敷かれた。フェーンホーフェンは以前から、パーム葉の「Palmleather」やガマ（Typha）の断熱材、菌糸体で植物繊維を固める素材など、身近な植物を素材にする仕事を続けてきた。",
+    "execution": "2025年2月、農業団体Nieuw Zwanenburgがフェーンホーフェンに依頼し、ミスカンサス・ツルギキョウ・繊維用ヘンプの収穫物から繊維とリグニンを活かす方法の研究が始まった。北ブラバント州の繊維協同組合（Vezelcoöperatie Noord-Brabant）と共同で進めている。Dutch Design Week 2025の企画展「Oogsten2025」ではゲストキュレーターを務め、菌類で繊維作物からリグニンを取り出し、バイオアスファルトに使うというテーマを示した。",
+    "evaluationImpact": "道路の結合材を石油ではなく畑の作物から作るという発想で、農業と土木という離れた分野を素材でつないでいる。リグニンを取り出す工程に化学処理ではなく菌類を使う点が、手法として新しい。プロダクトデザイナーが農家と協同組合を巻き込み、収穫物を新しい用途に振り向けるやり方は、地域で採れる作物を活かす他の素材開発にも応用できる。いまは研究段階で、実用化や性能の数値は確認できていない。",
+    "relatedWorks": [
+      {
+        "title": "Oogsten2025（Dutch Design Week 2025）",
+        "description": "フェーンホーフェンがゲストキュレーターを務めた企画展。菌類で繊維作物からリグニンを取り出し、バイオアスファルトに使うテーマを掲げた（プレスリリース）",
+        "url": "https://static1.squarespace.com/static/660ffaff53235a7dbbee5bf6/t/68dcf542a1cad104037833dd/1759311170907/NL_DDW-Persbericht+gastcurator+Tjeerd+Veenhoven+-+Oogsten2025.pdf"
+      },
+      {
+        "title": "Harvest of dreams: fibers of innovation",
+        "description": "フェーンホーフェンが2025年に取り組んだ繊維作物とリグニンの研究を紹介するDutch Design Dailyの記事",
+        "url": "https://dutchdesigndaily.com/stories/harvest-of-dreams-fibers-of-innovation/"
+      },
+      {
+        "title": "Mycelium Building（Studio Tjeerd Veenhoven）",
+        "description": "ガマの繊維を菌糸体で接着してブロックにする試作。農業や建設での用途を想定している",
+        "url": "https://www.tjeerdveenhoven.com/portfolio_page/mycelium-building/"
+      },
+      {
+        "title": "Typha insulation",
+        "description": "湿地の植物ガマから作った断熱材",
+        "url": "https://materialdistrict.com/material/typha-insulation/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Product",
+      "Form/Exhibition",
+      "Theme/Sustainability"
+    ],
+    "gateCriterion": "C",
+    "sourceId": "materialdistrict",
+    "gateTier": "accept",
+    "discoveryLens": 3
+  },
+  {
+    "id": "photophore-2-2026",
+    "title": "Photophore 2",
+    "summary": "100個のオシレーターを3D空間を飛ぶ鳥の群れとして動かし、第2版では捕食者が群れを乱して音の揺らぎを生むiOSシンセ",
+    "client": "Taika Systems",
+    "agency": "",
+    "categories": [
+      "テクノロジー×アイデア",
+      "コンテンツ革新"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://cdm.link/photophore-2-auv3/",
+    "thumbnail": "/thumbnails/photophore-2-2026.jpg",
+    "videoId": "",
+    "overview": "Photophore 2は、Taika SystemsがiPadとiPhone向けに出したシンセサイザーで、2026年11月に公開された。音源は最大100個のオシレーター（音を出す発振器）で、それぞれが仮想の3D空間を群れとして飛び回る。群れがどう動くかがそのまま音の変化になる。第2版ではAUv3プラグインに対応し、GarageBand、Logic Pro for iPad、Cubasis、AUM、Loopy Proなどの音楽アプリの中で使えるようになった。",
+    "background": "初代Photophoreは2014年に、群れの動きで音を作る「フロック・シンセシス」を打ち出した。一般的なシンセサイザーはアナログ回路の再現を目指して作られるが、Photophoreは動物の群れの振る舞いを再現の対象にした点が異なる。第2版はその考え方を引き継ぎ、12年ぶりの大型更新として、プラグイン化とiPhone対応で今の制作環境に合わせた。",
+    "execution": "群れの動きは、まとまる強さ（cohesion）、互いに離れる強さ（separation）、速度（speed）、乱れ（turbulence）の4つの値で調整する。第2版では「捕食者」が加わった。捕食者は群れを追い回して予測できない変調（音の揺らぎ）を起こし、奏者は「空腹（hunger）」と「恐怖（fear）」の2つの値で、どれだけ群れを乱すかを決める。波形は12種類から選べる。",
+    "evaluationImpact": "音を変えるための操作を、つまみの数値から「生き物どうしの関係」に置き換えた点が新しい。捕食者と被食者という関係をそのまま変調の仕組みとして使っており、完全にランダムでも固定でもない、生き物らしい揺らぎを奏者が制御できる。CDM、KVR Audio、Synth Anatomyなどの音楽テック系メディアが取り上げた。群れのシミュレーションを音作りに転用する手法は、ほかの生成的な表現にも応用できる。",
+    "relatedWorks": [
+      {
+        "title": "Photophore（初代）",
+        "description": "2014年に公開された初代版。オシレーターの群れの動きで音を作る「フロック・シンセシス」を打ち出した。",
+        "url": "https://www.taikasystems.com/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/Audio",
+      "Form/App",
+      "Theme/Music"
+    ],
+    "gateCriterion": "C",
+    "sourceId": "",
+    "gateTier": "accept",
+    "discoveryLens": 4
+  },
+  {
     "id": "opentoequalpay-2026",
     "title": "#OpenToEqualPay",
     "summary": "LinkedInの「#OpenToWork」枠を同一賃金の要求に読み替え、プロフィール写真を雇用主への訴えの場に変えた",
@@ -141974,7 +142207,7 @@
       "Tech/Device",
       "Form/Film"
     ],
-    "thumbnail": "/thumbnails/samsung-now-words-aren-t-just-heard-but-felt-kv2.jpg"
+    "thumbnail": "/thumbnails/samsung-now-words-aren-t-just-heard-but-felt.jpg"
   },
   {
     "year": "2021",
@@ -142098,7 +142331,7 @@
       "Tech/Data",
       "Form/Exhibition"
     ],
-    "thumbnail": "/thumbnails/united-way-greater-toronto-the-unignorable-tower-kv2.jpg"
+    "thumbnail": "/thumbnails/united-way-greater-toronto-the-unignorable-tower.jpg"
   },
   {
     "year": "2021",
@@ -142227,7 +142460,7 @@
       "Form/Website",
       "Theme/Retail"
     ],
-    "thumbnail": "/thumbnails/abinbev-tienda-cerca-kv2.jpg"
+    "thumbnail": "/thumbnails/abinbev-tienda-cerca.jpg"
   },
   {
     "year": "2021",
@@ -142351,7 +142584,7 @@
       "Theme/Retail",
       "Theme/Mobility"
     ],
-    "thumbnail": "/thumbnails/mastercard-roadside-market-kv2.jpg"
+    "thumbnail": "/thumbnails/mastercard-roadside-market.jpg"
   },
   {
     "year": "2021",
@@ -142655,7 +142888,7 @@
       "Tech/Data",
       "Form/Website"
     ],
-    "thumbnail": "/thumbnails/doconomy-the-2030-calculator-kv2.jpg"
+    "thumbnail": "/thumbnails/doconomy-the-2030-calculator.jpg"
   },
   {
     "year": "2021",
@@ -142739,7 +142972,7 @@
       "Theme/Food",
       "Theme/Education"
     ],
-    "thumbnail": "/thumbnails/chobani-stop-lunch-shaming-kv2.jpg"
+    "thumbnail": "/thumbnails/chobani-stop-lunch-shaming.jpg"
   },
   {
     "year": "2021",
@@ -144103,7 +144336,7 @@
       "Theme/Music",
       "Form/Website"
     ],
-    "thumbnail": "/thumbnails/spotify-in-house-alone-with-me-kv2.jpg"
+    "thumbnail": "/thumbnails/spotify-in-house-alone-with-me.jpg"
   },
   {
     "year": "2021",
@@ -144491,7 +144724,7 @@
       "北米"
     ],
     "link": "https://www.metmuseum.org/press-releases/the-met-unframed-2021-news",
-    "videoId": "",
+    "videoId": "zH4k6o6ye5M",
     "overview": "メトロポリタン美術館とVerizonが2021年1月に公開した、無料のウェブ体験。アプリのダウンロードなしにスマホのブラウザで遊べる。制作はUnit9が担当した（同館プレスリリース、The Art Newspaper）。",
     "background": "コロナ禍で来館が難しかった時期に、同館のコレクションを家庭に届ける試みとして実施された。Verizonにとっては、5G Ultra Widebandネットワークの体験価値を示す機会でもあった。",
     "execution": "「Power」「Home」「Nature」「Journey」といったテーマごとに、デジタルで描き起こした十数室の展示室を用意し、所蔵作品約50点を展示した。クイズや謎解き、作品の細部を探すゲームに加え、赤外線などの調査画像で下描きを見せるゲームもあり、クリアすると作品を自宅の床や壁にARで一定時間飾れる。4作品には、5G利用者向けに作品が動き出す追加の演出があった。4Gと5Gのどちらでも利用でき、公開期間は5週間に限った。",
@@ -144503,7 +144736,7 @@
       "Tech/Game",
       "Form/Exhibition"
     ],
-    "thumbnail": "/thumbnails/verizon-the-met-unframed-kv2.jpg"
+    "thumbnail": "/thumbnails/verizon-the-met-unframed.jpg"
   },
   {
     "year": "2021",
@@ -145892,7 +146125,7 @@
       "グローバル"
     ],
     "link": "https://lbbonline.com/news/wwf-reveals-our-plastic-ingestion-could-be-equating-to-a-credit-card-a-week",
-    "videoId": "",
+    "videoId": "ujjdrB6dJBI",
     "overview": "WWFとGrey Malaysiaが2019年6月に始めたキャンペーン。見えないマイクロプラスチックの摂取量を、クレジットカードやハンガーなど身近なプラスチック製品の重さで示した。",
     "background": "WWFの依頼で豪ニューカッスル大学が既存研究を分析し、人は平均で週に約2,000個の微小プラスチック（約5g）、月に約21gを摂取している可能性があると推計した（The Drum、LBB）。WWFはこの結果を、プラスチック汚染に関する法的拘束力のある国際条約を求める運動につなげることを狙った。",
     "execution": "週5gをクレジットカード1枚、月21gをハンガー1本というように、摂取量を日用品の重さに置き換えた映像とビジュアルを制作した。特設サイトyourplasticdiet.orgでは生活習慣から自分の「プラスチック摂取量」を調べ、そのまま誓約に署名できるようにした。WWFシンガポールはクレジットカード型のダイレクトメールをインフルエンサー、記者、企業や政府の要人に送った（Marketing-Interactive）。2020年には料理人が料理に細かく刻んだプラスチックを加えるレシピ動画も展開した（The Drum）。",
@@ -145904,7 +146137,7 @@
       "Form/Website",
       "Form/Film"
     ],
-    "thumbnail": "/thumbnails/wwf-your-plastic-diet-kv2.jpg"
+    "thumbnail": "/thumbnails/wwf-your-plastic-diet.jpg"
   },
   {
     "year": "2021",
@@ -146029,7 +146262,7 @@
       "Form/Print",
       "Form/Film"
     ],
-    "thumbnail": "/thumbnails/p-g-pantene-hairwego-kv2.jpg"
+    "thumbnail": "/thumbnails/p-g-pantene-hairwego.jpg"
   },
   {
     "year": "2021",
@@ -146388,7 +146621,7 @@
       "Theme/Mobility",
       "Theme/Entertainment"
     ],
-    "thumbnail": "/thumbnails/air-new-zealand-bring-on-winter-kv2.jpg"
+    "thumbnail": "/thumbnails/air-new-zealand-bring-on-winter.jpg"
   },
   {
     "year": "2021",
@@ -146908,7 +147141,7 @@
       "Form/SNS",
       "Form/Website"
     ],
-    "thumbnail": "/thumbnails/annovera-vagina-appreciation-day-kv2.jpg"
+    "thumbnail": "/thumbnails/annovera-vagina-appreciation-day.jpg"
   },
   {
     "year": "2021",
@@ -147808,7 +148041,7 @@
       "Tech/Audio",
       "Theme/Food"
     ],
-    "thumbnail": "/thumbnails/burger-king-the-king-of-stream-kv2.jpg"
+    "thumbnail": "/thumbnails/burger-king-the-king-of-stream.jpg"
   },
   {
     "year": "2021",
@@ -149526,7 +149759,7 @@
       "Theme/SocialGood",
       "Form/Film"
     ],
-    "thumbnail": "/thumbnails/the-aspen-institute-don-t-retire-kid-kv2.jpg"
+    "thumbnail": "/thumbnails/the-aspen-institute-don-t-retire-kid.jpg"
   },
   {
     "year": "2021",
@@ -152151,7 +152384,7 @@
       "Form/Print",
       "Form/SNS"
     ],
-    "thumbnail": "/thumbnails/hype-magazine-blame-no-more-kv2.jpg"
+    "thumbnail": "/thumbnails/hype-magazine-blame-no-more.jpg"
   },
   {
     "year": "2021",
@@ -153248,7 +153481,7 @@
       "Form/OOH",
       "Theme/Food"
     ],
-    "thumbnail": "/thumbnails/abinbev-cold-tracker-kv2.jpg"
+    "thumbnail": "/thumbnails/abinbev-cold-tracker.jpg"
   },
   {
     "year": "2021",
@@ -153288,7 +153521,7 @@
       "Theme/Retail",
       "Theme/Sustainability"
     ],
-    "thumbnail": "/thumbnails/s-group-your-data-is-your-data-kv2.jpg"
+    "thumbnail": "/thumbnails/s-group-your-data-is-your-data.jpg"
   },
   {
     "year": "2021",
@@ -154242,7 +154475,7 @@
       "欧州"
     ],
     "link": "https://www.transformmagazine.net/articles/2021/superunion-and-sustainable-packaging-brand-notpla-are-awarded-cannes-lions-grand-prix-in-design/",
-    "videoId": "",
+    "videoId": "XgOMc7qQvGQ",
     "overview": "ロンドンの包装材スタートアップNotpla（旧Skipping Rock Lab）のブランド刷新で、Superunionが名前、ブランド戦略、ビジュアルアイデンティティを手がけた。海藻と植物からできた素材で、使い捨てプラスチック包装を置き換えることを目指す。",
     "background": "Notplaは2014年、Rodrigo Garcia GonzalezとPierre Paslierが在学中に創業した（Dezeen）。素材は数週間で自然に分解されるが、類似の「バイオプラスチック」が多い市場の中で、本当に自然由来であることを分かりやすく伝える必要があった。",
     "execution": "Superunionは「not plastic」を縮めた社名「Notpla」を考案し、何であるかではなく何でないかで自らを定義するブランドにした（Transform magazine）。ロゴは液体を入れる容器をかたどった動くデザインで、中身が空になると外形が消え、「包装を消す」という使命を表す。素材はスポーツイベントの飲料カプセル、調味料の小袋、テイクアウト容器の内側コーティングなどに使われ、2019年にはJust Eatがロンドンの飲食店で海藻製ソース小袋を試験導入した（ITV）。",
@@ -154252,7 +154485,7 @@
       "Form/Product",
       "Theme/Food"
     ],
-    "thumbnail": "/thumbnails/notpla-kv2.jpg"
+    "thumbnail": "/thumbnails/notpla.jpg"
   },
   {
     "year": "2021",
@@ -155135,7 +155368,7 @@
       "グローバル"
     ],
     "link": "https://techcrunch.com/2019/12/05/spotify-wrapped-expands-to-include-your-favorite-music-from-the-decade-plus-podcaster-metrics",
-    "videoId": "",
+    "videoId": "PUPcbIa0gnY",
     "overview": "Spotifyの社内クリエイティブチームが2019年12月に展開した。通常の2019年版Wrappedに加え、「Your Decade Wrapped」として過去10年によく聴いたアーティストや曲を表示し、SNSで共有できるカードとして提供した。",
     "background": "Wrappedは年末に1年分の再生データをまとめて返す恒例企画で、TechCrunchによれば2019年には体験をウェブからアプリ内へ移した。2010年代の終わりという節目に合わせ、対象を1年から10年に広げた。",
     "execution": "アプリ内で自動再生のアニメーションカードを順に見せるストーリー形式を採用し、トップソング、アーティスト、ジャンル、再生時間などを表示した。結果はInstagramストーリーズなどへ共有できる。Marketing Diveによれば、ニューヨークのペン駅、ロンドンのWestfield、サンパウロの交通機関などに、リスナーデータの意外な傾向を使ったポスターや看板を掲出した。屋外・デジタル・ソーシャルの施策は21か国で行われた。",
@@ -155146,7 +155379,7 @@
       "Form/App",
       "Form/OOH"
     ],
-    "thumbnail": "/thumbnails/spotify-your-decade-wrapped-kv2.jpg"
+    "thumbnail": "/thumbnails/spotify-your-decade-wrapped.jpg"
   },
   {
     "year": "2021",
@@ -155648,7 +155881,7 @@
       "Form/Stunt",
       "Tech/Projection"
     ],
-    "thumbnail": "/thumbnails/uae-government-media-office-double-moon-kv2.jpg"
+    "thumbnail": "/thumbnails/uae-government-media-office-double-moon.jpg"
   },
   {
     "year": "2021",
@@ -158465,7 +158698,7 @@
       "Theme/Health",
       "Tech/Data"
     ],
-    "thumbnail": "/thumbnails/thai-airways-stay-home-miles-exchange-kv2.jpg"
+    "thumbnail": "/thumbnails/thai-airways-stay-home-miles-exchange.jpg"
   },
   {
     "year": "2021",
@@ -158540,7 +158773,7 @@
       "オセアニア"
     ],
     "link": "https://www.bandt.com.au/rexona-clinicals-unique-pitvertising-won-the-summer-via-clemenger-bbdo-sydney/",
-    "videoId": "",
+    "videoId": "_Ox3SyW1Ul8",
     "overview": "Unileverのデオドラント、Rexona ClinicalとClemenger BBDO Sydneyによる施策。Cricket Australiaとの契約で、2020-21年シーズンのビッグ・バッシュ・リーグ（BBL）の審判のユニフォームの脇の下にロゴを入れた。",
     "background": "クリケットの審判はアウトや6点（シックス）の判定時に腕を高く上げる。デオドラントが最も必要とされる緊張の場面と、ロゴが見える瞬間が重なる点に着目し、業界初とされるスポンサー枠を作った（B&T、AdNews）。",
     "execution": "Rexona Clinicalのロゴとチェックマークを審判の脇の下に配置し、ウィケットやシックス、パワーサージなどの判定で腕が上がった時だけロゴが見えるようにした。あわせて、オフィスのクリケット試合で同僚の審判が上司をアウトにするTVCM（30秒・15秒、「プレッシャーのかかる瞬間に3倍の防臭力」）、Channel 7とFox Sportsのウィケット・リプレイとの連動、スタジアムでの活動、店頭プロモーションを展開した（B&T）。",
@@ -158550,7 +158783,7 @@
       "Form/Stunt",
       "Theme/Fashion"
     ],
-    "thumbnail": "/thumbnails/rexona-pitvertising-kv2.jpg"
+    "thumbnail": "/thumbnails/rexona-pitvertising.jpg"
   },
   {
     "year": "2021",
@@ -158688,7 +158921,7 @@
       "Form/Stunt",
       "Form/SNS"
     ],
-    "thumbnail": "/thumbnails/kfc-michelin-impossible-kv2.jpg"
+    "thumbnail": "/thumbnails/kfc-michelin-impossible.jpg"
   },
   {
     "year": "2021",
@@ -159193,7 +159426,7 @@
       "Theme/Fashion",
       "Theme/SocialGood"
     ],
-    "thumbnail": "/thumbnails/diesel-francesca-kv2.jpg"
+    "thumbnail": "/thumbnails/diesel-francesca.jpg"
   },
   {
     "year": "2021",
@@ -159670,7 +159903,7 @@
       "Form/Film",
       "Form/SNS"
     ],
-    "thumbnail": "/thumbnails/wieden-kennedy-a-word-kv2.jpg"
+    "thumbnail": "/thumbnails/wieden-kennedy-a-word.jpg"
   },
   {
     "year": "2021",
@@ -159709,7 +159942,7 @@
       "Form/Film",
       "Form/SNS"
     ],
-    "thumbnail": "/thumbnails/brand-nike-don-t-do-it-kv2.jpg"
+    "thumbnail": "/thumbnails/brand-nike-don-t-do-it.jpg"
   },
   {
     "year": "2021",
@@ -160526,7 +160759,7 @@
       "北米"
     ],
     "link": "https://www.cnbc.com/2019/06/27/pgs-latest-ad-takes-on-racial-bias-of-black-men-in-america.html",
-    "videoId": "",
+    "videoId": "UAZvsp9l1Zo",
     "overview": "P&Gが広告業界人のクリエイティブ集団Saturday Morningと制作した約1分45秒の作品。2019年6月のカンヌライオンズとBETのMETA Convenedで先行上映され、P&Gの特設サイト「Talk About Bias」で公開された。監督はアンソニー・マンドラー、撮影はマリク・サイード。",
     "background": "P&Gは黒人の母親がわが子に人種差別への備えを語る2017年の『The Talk』でエミー賞を受けており、本作はその流れを継ぐ作品とされる（CNBC、Marketing Dive）。P&Gは#LikeAGirlなどに続く反偏見の取り組みの一つと位置づけている。",
     "execution": "主人公の黒人男性が1日のうちに、車の窓を閉められる、エレベーターの扉を閉められる、店で店員に後をつけられるといった「視線」にさらされる様子を描く。最後に彼が法廷の裁判官であることが明かされ、「その視線について話そう。その先が見えるように」という言葉で終わる（CNBC報道）。特設サイトでは対話ガイドなどの教材も公開し、教育機関でも使われた。",
@@ -160535,7 +160768,7 @@
       "Form/Film",
       "Theme/SocialGood"
     ],
-    "thumbnail": "/thumbnails/procter-gamble-corporate-the-look-kv2.jpg"
+    "thumbnail": "/thumbnails/procter-gamble-corporate-the-look.jpg"
   },
   {
     "year": "2021",
@@ -160613,7 +160846,7 @@
       "Tech/Game",
       "Form/Website"
     ],
-    "thumbnail": "/thumbnails/lotto-new-zealand-lotto-lo5t-kv2.jpg"
+    "thumbnail": "/thumbnails/lotto-new-zealand-lotto-lo5t.jpg"
   },
   {
     "year": "2021",
@@ -160877,7 +161110,7 @@
       "Form/Film",
       "Theme/Food"
     ],
-    "thumbnail": "/thumbnails/burger-king-late-night-stores-kv2.jpg"
+    "thumbnail": "/thumbnails/burger-king-late-night-stores.jpg"
   },
   {
     "year": "2021",
