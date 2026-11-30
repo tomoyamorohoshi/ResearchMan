@@ -1,5 +1,166 @@
 [
   {
+    "id": "romo-hands",
+    "title": "RoMo Hands",
+    "org": "Roblox Research（Australian National University・Rutgers Universityとの共同研究）",
+    "type": "Research",
+    "domains": [
+      "Motion/Body",
+      "AI/Agents"
+    ],
+    "date": "2026-11",
+    "year": "2026",
+    "summary": "公開動画から復元した「両手の動き」約54万本（合計884時間）に、詳しさの異なる5段階の説明文を付けた、文章から手の動きを生成するAI向けの大規模データセット。NeurIPS 2026採択。データとPython製の処理ツールが公開されている。",
+    "point": "「文章を入れると人の動きを作るAI」はこれまで全身の大きな動きが中心で、指先の細かい動きはほぼ手つかずでした。理由は学習に使える手の動きのデータが少なかったからです。RoMo Handsは、ネット上の動画から両手の動きを3Dデータとして取り出し、54万本・884時間分を集めました。指が複雑に動くもの・両手を使うものだけを残すフィルターを通し、1本ごとに「手を振る」のような短い説明から、指1本ずつの動きまで書いた詳しい説明まで、5段階の文章が付いています。手の動きを扱うデータとしては桁違いの規模です。広告や体験づくりでは、たとえば「手話や手遊び、楽器を弾く手つきを文章で指定してCGキャラクターに演じさせる」「商品を手に取って回す・開ける・見せるといった手元の演技をAIで量産し、ECの3D商品紹介に使う」「来場者が話した言葉に合わせてアバターが身ぶり手ぶりを返すインスタレーション」などが考えられます。どれも、手の演技の付け方がアニメーターの手作業頼みだった部分を自動化する土台になります。",
+    "detail": "仕組みを身近にたとえると、YouTubeのような公開動画を大量に「手の動きの教科書」に変える作業です。動画に映った両手の関節の位置を3Dで推定し、1秒30コマの骨格データにします。そこから、指を複雑に動かす・両手を同時に使うといった難しい動きだけを選びます。さらに各クリップに、ざっくりした説明から細かい説明まで5段階の文章を付け、「つかむ」「たたく」のような動作の分類表（タクソノミー）で整理しています。両手の指の関節の状態は393個の数値でまとめて表し、AIが扱いやすい形にしています。\n\n従来の動作データセット（全身の動きと文章を対にしたHumanML3Dなど）では、手は「握る/開く」程度にしか扱われず、指の細かい演技を文章から作ることはほぼできませんでした。この論文では、全身の動きを作る代表的な生成AI（MoMask、NVIDIAのKimodo、MDMなど）をこのデータで学習し直して比較しています。その結果、「文章の意味に合わせること」と「関節として自然に見えること」が両立しにくい、という課題も示しています。リーダーボードも用意され、他の研究者が結果を投稿して比べられるようになっています。\n\n使うには、Hugging Faceで利用条件に同意してデータ（約151GB）をダウンロードし、GitHubのMotion Toolbox（Python）で読み込み・可視化・評価をします。自分で生成モデルを学習させるにはNVIDIA製GPUと、Pythonや機械学習の経験が必要です。ライセンスは非営利の研究用途に限られるため、広告案件にそのまま使うことはできません。社内での表現検証や、ライセンスを個別に相談する際の材料として扱うのが現実的です。",
+    "license": {
+      "spdx": "CC-BY-NC-4.0",
+      "commercial": "research-only",
+      "note": "データセットとMotion Toolboxはどちらも CC BY-NC 4.0（非営利の研究用途のみ）。Hugging Face上の配布は利用条件への同意が必要なゲート付き。手のメッシュに使うMANOモデルには別のライセンスがかかる"
+    },
+    "links": [
+      {
+        "kind": "project",
+        "url": "https://romodataset.github.io/romo-hands/"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2611.31766"
+      },
+      {
+        "kind": "github",
+        "url": "https://github.com/RoMoDataset/motion-toolbox"
+      },
+      {
+        "kind": "product",
+        "url": "https://huggingface.co/datasets/RoMoDataset/RoMo-Hands"
+      },
+      {
+        "kind": "video",
+        "url": "https://youtu.be/LtXHFw5_8nI"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/romo-hands.jpg",
+    "relatedWorks": [
+      {
+        "title": "RoMo motion ecosystem",
+        "description": "RoMo Handsを含む、Roblox Researchの動作データセット群のまとめページ",
+        "url": "https://romodataset.github.io/"
+      },
+      {
+        "title": "Kimodo: Scaling Controllable Human Motion Generation",
+        "description": "NVIDIAの文章→全身モーション生成モデル。RoMo Handsの比較実験にも使われている",
+        "url": "https://arxiv.org/abs/2603.15546"
+      },
+      {
+        "title": "MoMask",
+        "description": "マスク予測型の文章→モーション生成の代表的な手法。比較実験の基準のひとつ",
+        "url": "https://github.com/EricGuo5513/momask-codes"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "blinkmimic",
+    "title": "BlinkMimic",
+    "org": "Fuyi Chen（個人研究者・ETH ZurichのSuperMimic/InstantTrackのコードを発展させたもの）",
+    "type": "Research",
+    "domains": [
+      "Motion/Body"
+    ],
+    "date": "2026-11",
+    "year": "2026",
+    "summary": "人型ロボット（Unitree G1）に人間のモーションキャプチャ40本分の全身の動きをまねさせる制御AIを、GPU1枚・約3分で学習できるようにした手法。コードが公開されている。",
+    "point": "人型ロボットに「人間のダンスや起き上がり方をそのまままねさせる」には、モーションキャプチャの動きをなぞる制御AIを、物理シミュレーションの中で何時間もかけて学習させるのが普通でした。BlinkMimicは、2.45時間分・40本の全身モーションを1つのAIでなぞれるようになるまでの学習を、市販のゲーミングGPU（RTX 4090）1枚で約3.4分に縮めました。従来の高速な手法と比べても、必要な学習の繰り返し回数はおよそ半分です。広告や体験づくりで考えると、「振付師やタレントの動きをモーションキャプチャで取り、その日のうちにロボットが踊れるか試す」「イベントごとに違う振付をロボットに覚えさせる」といった、ロボットを使ったライブ演出の試行錯誤を速く回せます。待ち時間が数時間から数分になれば、振付を直しては試す作業を何度も繰り返せます。ロボットと人の共演ステージや、展示会でのロボットのデモ演技づくりに効いてくる技術です。",
+    "detail": "仕組みは、ロボットの練習を「頭の中のシミュレーション」で済ませるようなものです。まず、物理シミュレーター（MuJoCo Warp）の中でロボットが動いたときの結果を予測できる、微分可能な「世界モデル」を学習します。次に、その予測の中で何度も試行し、「どこをどう直せばうまくなぞれるか」を誤差から直接計算して、制御AIを更新します。さらに3つの工夫を加えています。学習が進むほど1回に直す幅を小さくする調整、実際に動かしている版のAIが転んだときだけやり直す仕組み、学習の1サイクル全体をGPU上で丸ごとまとめて実行する高速化です。\n\n先行するSuperMimicやInstantTrackも「数分で学習」を目指していましたが、BlinkMimicは1回あたりの計算を約6%軽くし、学習の繰り返し回数を約半分に減らしています。論文では、3つの工夫を1つずつ外して効果を確かめる比較実験も行っています。ただし、成果はシミュレーション上のUnitree G1での数値で、実機で踊らせる映像は今回は公開されていない点に注意が必要です。\n\n使うには、Linux（x86_64）のPC、CUDA 12.8に対応したNVIDIA製GPU（論文ではRTX 4090）、Pythonの環境管理ツールuvが必要です。LAFAN1データはツールで別途ダウンロードし、付属のスクリプトで学習・評価・動画の書き出し・ONNX形式への変換ができます。実機のロボットで動かすには、Unitree G1本体と、ロボット制御のエンジニアリングの知識が別途必要です。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "conditional",
+      "note": "コードはMITライセンス。学習に使うLAFAN1モーションデータと、それで学習したチェックポイントはCC BY-NC-ND 4.0の制約を受け非営利の研究用途のみ（データはリポジトリに同梱されていない）。商用で使うなら自前のモーションデータで学習し直す必要がある"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/fuyichen0725/blinkmimic"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2611.16422"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/blinkmimic.jpg",
+    "relatedWorks": [
+      {
+        "title": "mjlab",
+        "description": "BlinkMimicの土台になった、MuJoCo Warpベースのロボット学習フレームワーク",
+        "url": "https://github.com/mujocolab/mjlab"
+      },
+      {
+        "title": "Ubisoft LaFAN1 Animation Dataset",
+        "description": "学習に使われているUbisoft製の全身モーションキャプチャデータ",
+        "url": "https://github.com/ubisoft/ubisoft-laforge-animation-dataset"
+      },
+      {
+        "title": "ViT-H",
+        "description": "人の動画から人型ロボットの全身の動きを作る研究（別アプローチ）",
+        "url": "https://github.com/mileret/ViT-H-release"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "charai",
+    "title": "CharAI",
+    "org": "riponcm（個人開発・GitHub）",
+    "type": "Tool",
+    "domains": [
+      "Motion/Body",
+      "AI/Agents",
+      "CreatorTools"
+    ],
+    "date": "2026-11",
+    "year": "2026",
+    "summary": "AIエージェントが人物キャラクターを小さなデータファイルとして描き、台本のような短いテキスト（.char）で動かす、オープンソースの2Dキャラクターアニメ用エンジン兼エージェントスキル。歩く・話す（口パク付き）・抱き合うといった動作をテキストで指示できる。",
+    "point": "すごいのは「動かしたいキャラを言葉で頼むだけ」で、骨格・服・髪の形まで含めた人物がAIエージェントの手で1〜2KBほどのデータとして作られ、そのまま動き出す点です。動かし方は映画の台本に近く、「0秒に太郎が右へ歩く」「3秒で『こんにちは』と言う」「5秒で花子と抱き合う」のように時刻・役名・動作を1行ずつ書きます。足の運び、髪や服の揺れ（ばねのような物理演算）、気分による表情、セリフに合わせた口パクはエンジンが自動で補います。2人の接触（ハグなど）にも対応しています。広告や体験づくりでは、ブランドのキャラクターやモチーフ人物が話す短尺の解説アニメ、SNS向けの縦長ショート、Webページに埋め込んで閲覧者の操作に反応して動く案内役などを、アニメーターなしで大量に試作する用途が考えられます。背景を透過したWebMやProResで書き出せるため、実写や既存のモーショングラフィックスの上に重ねる素材としても使えます。",
+    "detail": "仕組みは2層に分かれています。1つ目はキャラクターの「スキン」で、関節の位置と体のパーツの輪郭（SVGパス）を数値で並べたデータです。紙人形の部品と、それを留める割りピンの位置を書いた設計図のようなもので、一度作れば何本の作品でも使い回せます。2つ目は「.char」という台本ファイルで、冒頭に作品名と長さ、登場人物を宣言し、その後に時刻付きの動作指示を並べます。各コマは「時刻tのときの姿勢」を計算する純粋な関数で描かれるので、Remotion のように時計を持つツールから任意の瞬間を呼び出して描画できます。\n\n従来の生成AIによるアニメは、動画モデルが毎回絵を描き直すため、キャラの顔や服がコマごとに微妙に変わりがちでした。CharAIは絵を生成せず「決まった部品をプログラムで動かす」方式なので、同じキャラが何本の作品でも同じ姿で登場し、台本の1行を直せばそこだけ修正できます。READMEの比較では、30秒の作品2本を作るのに使ったトークン数が、通常の作り方より約36%少なかったと報告されています（作者による1回だけの計測）。\n\n使うにはNode.js 18以上、画像と動画の書き出しにはChromeかEdge、MP4にはffmpegが必要です。Claude Codeであれば `.claude/skills/charai` に clone して `npm install` し、「こういうキャラを作って」と頼むだけで使えます（動作確認はClaudeモデルのみ）。費用はエージェントの利用料だけです。制約として、横向きの視点のみ・3D非対応・フラットな画風・背景は描かない・手の表現が簡素、という点がREADMEに明記されています。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "ok",
+      "note": "Apache 2.0（LICENSE/NOTICE同梱）。実行時の依存ライブラリはなし。READMEによると、コードはすべてエージェントが書いたもので、人間による1行ずつのレビューはまだ行われていない"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/riponcm/CharAI"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/charai.jpg",
+    "relatedWorks": [
+      {
+        "title": "AnimatedDrawings (Meta)",
+        "description": "子どもが描いた人物画を骨格付きで動かすMetaのOSS。手描き入力のアプローチ",
+        "url": "https://github.com/facebookresearch/AnimatedDrawings"
+      },
+      {
+        "title": "HyperFrames (HeyGen)",
+        "description": "HTML/CSS/JSのシーンをエージェント経由でMP4にするOSSフレームワーク。CharAIの組み込み先候補",
+        "url": "https://github.com/heygen-com/hyperframes"
+      },
+      {
+        "title": "Remotion",
+        "description": "Reactで動画を組み立てるフレームワーク。CharAIの時刻→姿勢関数をそのまま呼び出せる",
+        "url": "https://www.remotion.dev"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "arrange",
     "title": "ARRANGE",
     "org": "Henry Tan, Eidee Tan（個人研究者）",
