@@ -30985,5 +30985,203 @@
         "desc": "完成した3Dの実写空間から、追加学習なしで狙った物だけをきれいに切り出す手法。"
       }
     ]
+  },
+  {
+    "id": "2026-11-30-1",
+    "date": "2026-11-30",
+    "title": "人だけ消えた未来の漁港映像",
+    "pattern": "文脈×技術",
+    "seed": "Carrefoursa - Ghost Townは一夜で町を廃墟に見せた。同じように、LTX-2.3 Clean Plate IC-LoRAで今の漁港の実写映像から漁師と船だけを影ごと消せば、『衰退が進んだ10年後の港』を住民に見せられるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "carrefours-a-carrefoursa-ghost-town",
+        "title": "Carrefoursa - Ghost Town",
+        "desc": "海から回収した漁網で漁師町を覆い、一夜で廃墟のように見せて漁業の衰退を訴えた施策。"
+      },
+      {
+        "type": "tech",
+        "id": "ltx-2-3-clean-plate-ic-lora",
+        "title": "LTX-2.3 Clean Plate IC-LoRA",
+        "desc": "動画から人や車など動くものを消し、影や反射も含めて背景を自動で作り直すAI用の追加モデル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-2",
+    "date": "2026-11-30",
+    "title": "商品名の由来地を歩ける3Dに",
+    "pattern": "文脈×技術",
+    "seed": "Discover The Originalsが紹介したIKEA商品名の由来の地名を、Lyra 2.0で写真1枚から歩き回れる3D空間にすれば、商品ページから『本家』の村へそのまま入り込める仕掛けになるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "visit-sweden-discover-the-originals",
+        "title": "Discover The Originals",
+        "desc": "IKEAの商品名の由来になったスウェーデンの実在の地名21か所を、観光地として紹介した施策。"
+      },
+      {
+        "type": "tech",
+        "id": "lyra-2-0",
+        "title": "Lyra 2.0",
+        "desc": "1枚の画像や短い動画から、歩き回って見られる3D空間を自動で作るNVIDIAの技術。"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-3",
+    "date": "2026-11-30",
+    "title": "英雄像を3Dデータで世界配布",
+    "pattern": "文脈×技術",
+    "seed": "The Cost Of Goldのヤノマミの英雄像を、RecGen3Dで数枚の写真から欠けのない3Dモデルにして配れば、金を使わず誰でも自分の街で像を出力できて、抗議の輪が世界に広がるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "urihi-yanomami-associacao-the-cost-of-gold",
+        "title": "The Cost Of Gold",
+        "desc": "違法な金採掘に抗議し、金のオスカー像の代わりにヤノマミの英雄像を贈ろうと呼びかけた施策。"
+      },
+      {
+        "type": "tech",
+        "id": "recgen3d",
+        "title": "RecGen3D",
+        "desc": "撮影位置がわからない数枚の写真からでも、形の欠けない完全な3Dモデルを作れる手法。"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-4",
+    "date": "2026-11-30",
+    "title": "背中の写真だけで踊るダンス",
+    "pattern": "文脈×技術",
+    "seed": "#Turnyourbackの『カメラに背を向けた写真』をWan-Dancer-14Bに入れたら、顔を一度も見せずに1分踊り切る動画ができそう。美肌フィルター抜きで自分を表現する新しい投稿の形になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "dove-turnyourback",
+        "title": "#Turnyourback",
+        "desc": "TikTokの美肌フィルターへの対抗として、カメラに背を向けて投稿するよう呼びかけたDoveの施策。"
+      },
+      {
+        "type": "tech",
+        "id": "wan-dancer-14b",
+        "title": "Wan-Dancer-14B",
+        "desc": "人物写真1枚と音楽から、曲の構成に合わせて1分以上のダンス動画を作る公開AIモデル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-5",
+    "date": "2026-11-30",
+    "title": "熟成年数で変わる楽譜ラベル",
+    "pattern": "文脈×技術",
+    "seed": "Team Upが描いたコニャックと音楽の100年の関係を、YuE2 Studioで熟成年数ごとにテンポや調を書き換えた曲にすれば、楽譜をそのままボトルのラベルに刷った『聴ける熟成』ができるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "remy-martin-team-up",
+        "title": "Team Up",
+        "desc": "コニャックとアメリカ音楽が約100年互いを高め合った歴史を、Usherの語りでたどる短編映画。"
+      },
+      {
+        "type": "tech",
+        "id": "yue2-studio",
+        "title": "YuE2 Studio",
+        "desc": "歌付きの曲を手元のPCで作れるアプリで、結果が楽譜で見えて音符やテンポを直して作り直せる。"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-6",
+    "date": "2026-11-30",
+    "title": "立ち位置を選べる路上ライブ盤",
+    "pattern": "技術×技術",
+    "seed": "観客のGoPro数台で撮った路上ライブをOpen4DGSで動く3Dにし、空間音声と一緒に4DGS形式の1ファイルで配れば、聴く人が『どこに立って聴くか』を毎回選び直せるライブ盤になるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "open4dgs",
+        "title": "Open4DGS",
+        "desc": "同期装置のない普通の複数カメラ映像から、動く3Dシーンを作れる公開の処理手順一式。"
+      },
+      {
+        "type": "tech",
+        "id": "4dgs",
+        "title": "4DGS",
+        "desc": "動く3D映像と立体音響を1本のファイルにまとめ、途中から再生もできる新しいファイル形式。"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-7",
+    "date": "2026-11-30",
+    "title": "音で水滴が踊る紙の楽譜",
+    "pattern": "技術×技術",
+    "seed": "AIエージェントが編集を指示できるAudionautの音声トラックの波形で、MorphDropsの紙の上の水滴を動かせば、曲に合わせて水滴が形を変える『濡れた楽譜』を1枚の紙で配れそう。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "morphdrops",
+        "title": "MorphDrops",
+        "desc": "導電インクを印刷した紙に電気を流し、上に置いた水滴の形を自由に変えるディスプレイ。"
+      },
+      {
+        "type": "tech",
+        "id": "audionaut",
+        "title": "Audionaut",
+        "desc": "AIエージェントから編集を指示できる、無料で公開されている複数トラックの音声編集ソフト。"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-8",
+    "date": "2026-11-30",
+    "title": "吹き出しから声と身振りを生成",
+    "pattern": "技術×技術",
+    "seed": "Manga2Animateが漫画から作る台本と絵コンテを、DuoFlowの声と全身の動きを同時に作る仕組みに流せば、吹き出しの形や太字から声の強さと身振りの大きさまで決まるアニメ化ができるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "manga2animate",
+        "title": "Manga2Animate",
+        "desc": "漫画数ページと設定画から台本、絵コンテ、動画の順に作る、複数AIが分担する漫画アニメ化の仕組み。"
+      },
+      {
+        "type": "tech",
+        "id": "duoflow",
+        "title": "DuoFlow",
+        "desc": "セリフと声の指示文から、話す声と全身の動きをタイミングを合わせて同時に作るAI。"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-9",
+    "date": "2026-11-30",
+    "title": "掃除で消えた都市の幽霊集め",
+    "pattern": "転用",
+    "seed": "Gaussian Splat Cleanup HDAはスキャンのゴミを消す道具だが、あえて『消された浮遊物』だけを集めれば、通行人や鳩の残像でできた『都市の幽霊』アーカイブを作れるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "gaussian-splat-cleanup-hda",
+        "title": "Gaussian Splat Cleanup HDA",
+        "desc": "3Dソフトで、3Dスキャンデータの重複点やノイズ、浮遊物を自動で掃除してくれる無料ツール。"
+      }
+    ]
+  },
+  {
+    "id": "2026-11-30-10",
+    "date": "2026-11-30",
+    "title": "家具を消して想う遺品整理",
+    "pattern": "転用",
+    "seed": "ComfyUI-SpEdEの『クリックで物を消す』機能を、実家をスキャンした3Dで家具を一つずつ消していく遺品整理の話し合いに使えば、何が無くなると寂しいかを家族で事前に確かめられるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "comfyui-spede",
+        "title": "ComfyUI-SpEdE (Splat Edit Engine)",
+        "desc": "3Dスキャンした空間の中で物をクリックし、消す・差し替える・切り出すができる手元PC用ツール。"
+      }
+    ]
   }
 ]
