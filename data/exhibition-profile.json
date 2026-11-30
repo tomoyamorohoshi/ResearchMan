@@ -1,7 +1,7 @@
 {
   "_description": "Exhibitionタブ日次ジョブ(scripts/auto-research-exhibition.mjs)がプロンプトに読み込む機械可読プロファイル。根拠は docs/EXHIBITION_RESEARCH.md。重みやしきい値の更新は隔週チューンアップ(お気に入り/ごみ箱/intake)経由。sources.urlは2026-10-04に取得確認済みのもののみ",
   "version": 1,
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-30",
   "scope": {
     "region": "日本全国（地域で差をつけない）",
     "includeStatuses": [
@@ -226,7 +226,12 @@
       "NEXTLIGHT (purini B2B Mi7s3)",
       "Plan2+",
       "so1anew",
-      "夜間同好会"
+      "夜間同好会",
+      "名和晃平",
+      "invisi",
+      "ソニーグループ クリエイティブセンター",
+      "ジェームズ・タレル",
+      "塩田千春"
     ],
     "venues": [
       "NEORT++",
@@ -258,7 +263,8 @@
       "札幌文化芸術交流センター SCARTS",
       "金沢21世紀美術館",
       "Art Center NEW",
-      "MoN Takanawa: The Museum of Narratives（Box1500）"
+      "MoN Takanawa: The Museum of Narratives（Box1500）",
+      "PARCEL"
     ],
     "discoveryQueries": [
       "メディアアート 展覧会 {月}",
