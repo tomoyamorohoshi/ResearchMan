@@ -1,5 +1,124 @@
 [
   {
+    "id": "teddy-bread-2026",
+    "title": "Teddy Bread",
+    "summary": "捨てられる硬くなったパンを、子どもと作るクマ形のパンキットに変え、パンの廃棄削減を家族の遊びにした",
+    "client": "Bennet × Too Good To Go",
+    "agency": "BBDO Italy",
+    "categories": [
+      "ブランドエクスペリエンス",
+      "カルチャーインサイト"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://www.adsoftheworld.com/campaigns/teddy-bread",
+    "thumbnail": "/thumbnails/teddy-bread-2026.jpg",
+    "videoId": "",
+    "overview": "イタリアの小売チェーンBennetがBBDO ItalyとToo Good To Goと組み、2026年11月27日のGreen Fridayに始めた食品ロス削減キャンペーン。硬くなった余りのパンを、小さな子どもと一緒にクマ形のやわらかいパンに作り替えるベーキングキット「Teddy Bread」を、店内で在庫限り無料で配った。",
+    "background": "食品ロス調査機関Osservatorio Waste Watcherの推計では、イタリアでは毎年約6,000万kgのパンが捨てられている。家庭でパンを捨てる理由は「硬くなったから」が多く、硬くなったパンを使い切る習慣をどう家庭に根づかせるかが課題になっていた。",
+    "execution": "キットには型・レシピ・飾り付けのアイデアが入り、Bennetの店舗内パン売り場で在庫限り無料で配った。余った食品を安く売るToo Good To Goアプリの「Surprise Bag」にも同梱した。各キットからBennetのWebサイトにある、硬いパンなどを使う廃棄ゼロレシピのページに誘導する。さらに小学生とその家族向けのワークショップを試験的に行う教育プログラムも予定している。",
+    "evaluationImpact": "「食べ物を無駄にしないで」と呼びかけるのではなく、硬くなったパンを子どもが喜ぶ工作の材料に変えた点が新しい。廃棄削減を家庭で実際にやる体験に落とし込み、店頭・アプリ・Webレシピ・学校と接点を広げた。小売の売り場をそのまま行動を変える場所にした事例として、ほかの食品ロス施策にも応用しやすい。",
+    "relatedWorks": [
+      {
+        "title": "Hungry For Culture（Bennet）",
+        "description": "Bennetが本の売り場を生鮮食品の通路に移し、読書を食べ物と同じ日常の買い物にした施策",
+        "url": "https://goldendrum.com/showcase/2501007GD23-hungry-for-culture"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Product",
+      "Theme/Food",
+      "Theme/Sustainability",
+      "Form/Website"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "adsoftheworld",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "times-new-woman-2026",
+    "title": "Times New Woman",
+    "summary": "スペインの年ごとの女性殺害頻度を可変フォントの軸につなぎ、打った文字が規則的に空白へ消える書体にした",
+    "client": "MUY",
+    "agency": "MUY / Pablo Gámez",
+    "categories": [
+      "データクリエイティブ",
+      "社会包摂"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://dircomfidencial.com/marketing/times-new-woman-la-tipografia-experimental-que-visibiliza-los-asesinatos-machistas-20261123-1559/",
+    "thumbnail": "/thumbnails/times-new-woman-2026.jpg",
+    "videoId": "",
+    "overview": "Times New Womanは、スペインの独立系エージェンシーMUYが企画し、書体デザイナーのPablo Gámezがフォントの技術開発（Font Engineering）を担当した実験的な可変フォント。2003年以降のパートナーや元パートナーによる女性殺害の公式件数を年ごとのスタイルに対応させ、入力した文字のうち一定の割合を空白に置き換える。文章の欠けが、その年の殺害の多さを表す。2026年11月25日の女性に対する暴力撤廃の国際デーに合わせて発表され、無料で配布されている。",
+    "background": "スペインでは、政府の平等省に属する「ジェンダー暴力対策政府代表部」が、2003年1月1日からパートナーや元パートナーに殺された女性の数を公式に記録している。公式サイトによると、累計は1,390人で、平均すると6日に1人にあたる。2003年は71人、2025年は48人で、件数がほとんど減っていない。MUYは「新しい時代、同じ悲劇（Nuevos tiempos, mismo drama）」というコピーを掲げ、見慣れた統計の数字を、読む人が自分で体験する形に置き換えることを狙った。",
+    "execution": "ベースは、Times New Romanの無料代替書体として知られるTeX Gyre Termes。可変フォントの軸に、太さや傾きではなく「年」と公式データを割り当て、年ごとにスタイルを用意した。文字を打つと、その年の殺害頻度に応じて一定の間隔で空白が入る。たとえば2023年のスタイルでは、6文字ごとに1文字が消える。配布ライセンスは元書体と同じGUST Font Licenseで、公式サイトからZIPで入手できる。報道機関、デザイン事務所、学校、文化・社会団体などが自由に使える。",
+    "evaluationImpact": "評価のポイントは、可変フォントの軸を造形の調整ではなく外部データの入れ物として使ったことにある。統計は、読むときに文字が欠ける体験として伝わる。Gámezは読みやすさよりもデータの正確さを優先したと述べており、空白は見た目の演出ではなく「メッセージの一部」と位置づけられている。この書体で組めば、どの文章もデータの媒体になるため、媒体や学校で繰り返し使ってもらえる。発表時にはスペインの広告・デザイン系メディアが広く取り上げた。",
+    "relatedWorks": [
+      {
+        "title": "The Birdsong of Sorrow above Ukraine",
+        "description": "民間人の犠牲を鳥の歌の図像に置き換え、数字だけでは伝わらない悲しみを見える形にしたデータ表現",
+        "url": "https://www.informationisbeautifulawards.com/showcase/7590-the-birdsong-of-sorrow-above-ukraine"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/Data",
+      "Form/Product",
+      "Theme/SocialGood"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "",
+    "gateTier": "accept",
+    "discoveryLens": 2
+  },
+  {
+    "id": "elenor-kopka-animated-ceramic-sculptures-2026",
+    "title": "Elenor Kopka – animated ceramic sculptures",
+    "summary": "手描きアニメーションの中で移り変わる奇妙な形を、施釉ストーンウェアの彫刻として固定し、画面の中の動きを手で触れる立体に置き換えた個人制作。",
+    "client": "Elenor Kopka",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://www.creativeboom.com/inspiration/elenor-kopka-on-turning-her-strange-squiggly-animations-into-ceramic-sculptures/",
+    "thumbnail": "/thumbnails/elenor-kopka-animated-ceramic-sculptures-2026.jpg",
+    "videoId": "",
+    "overview": "フランス・リヨンを拠点とするドイツ人アーティスト、Elenor Kopka（エレノア・コプカ）は、自分で描いたアニメーションに出てくる、くねくねと形を変えるモチーフを施釉ストーンウェア（高温で焼き締める陶器）の彫刻にしている。Creative Boomは、風変わりな形、思いがけない変形、ユーモアを作品の特徴に挙げている。掲載作の一つは、ベージュの節に分かれたアーチが、ピンクの靴の形をした器の上に架かる作品である。",
+    "background": "Kopkaはイラストレーションと版画を学び、アニメーションは独学で身につけた。本人はインタビューで、アニメーションは画面の中で動き、彫刻は物として存在するが動かない、この対照的な二つを組み合わせることに惹かれると語っている。2Dの描画、時間の中で動く映像、焼き物という3つの表現を一人で行き来しているのが、作品が生まれる前提になっている。",
+    "execution": "アニメーションはストーリーボード（絵コンテ）を描かずに、ゆるく進める方法で作っている。その中で生まれた形の変化を、陶土で立体に起こし、釉薬をかけて焼き上げる。なお、依頼メモにある「3Dで作ったアニメーションから1コマを選ぶ」という手順は確認できなかった。確認できた範囲では、元にしているのは手描きのアニメーションである。",
+    "evaluationImpact": "映像の中では一瞬で過ぎていく形の変化を、焼き物という変わらない素材に置き換え、「動き」と「固定された物」の間をつなごうとしている点が特徴である。アニメーターや映像作家が自作のモチーフを立体やグッズに展開するときの参考になる。ただし、映像のどの瞬間をどう選び、どう立体に変換しているかの具体は確認できず、新しい手法として言い切るには情報が足りない。",
+    "relatedWorks": [],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Product",
+      "Theme/Art"
+    ],
+    "gateCriterion": "D",
+    "sourceId": "creativeboom",
+    "gateTier": "borderline",
+    "discoveryLens": 4
+  },
+  {
     "id": "the-smell-forecast-2026",
     "title": "The Smell Forecast",
     "summary": "町の汚名だった悪臭を、住民が毎日伝える「臭い予報」に変え、片付けの進み具合を見せて観光客を呼び戻す地域観光施策",
@@ -136655,7 +136774,7 @@
       "アジア"
     ],
     "link": "https://www.warc.com/en/article/adidas-china:-neo-dance-%E2%80%93-a-modern-twist-on-a-71-year-old-school-sport-aa296492cbc548f3874ead0d2f77e905",
-    "videoId": "",
+    "videoId": "v9ChhsNehyA",
     "overview": "adidas neoがTBWA\\BOLT Shanghaiと、約70年の歴史を持つ学校体操を『Just Dance』（舞力无限）の曲「Youth is Calling（青春在召唤）」に仕立てた。ゲーム内の楽曲に、SNSチャレンジと店頭体験を組み合わせた。",
     "background": "WARCの事例要約によれば、adidas neoは新疆綿ボイコット以降と中国ブランドのZ世代人気の高まりで、学生との距離が開いていた。中国の学生なら誰もが毎日行う体操を、ゲームの文化に置き換えることを狙った。",
     "execution": "楽曲は2021年8月27日に『舞力无限』で配信された。adidas neoのウェアを着た3人組のダンサーが踊り、新しい動きと改編した音楽、学校風の舞台が使われた（Just Dance中国版wiki）。新学期シーズンにDouyin（抖音）でダンスチャレンジを展開し、店舗でも踊って参加できる体験を用意した（WARC要約）。",
@@ -136666,7 +136785,7 @@
       "Theme/Sports",
       "Form/SNS"
     ],
-    "thumbnail": "/thumbnails/adidas-neo-gymastics-x-just-dance-kv2.jpg"
+    "thumbnail": "/thumbnails/adidas-neo-gymastics-x-just-dance.jpg"
   },
   {
     "year": "2022",
@@ -150188,7 +150307,7 @@
       "グローバル"
     ],
     "link": "https://news.adidas.com/football/the-worlds-of-sports--gaming-and-technology-collide-with-all-new-adidas-gmr/s/541d525a-1530-47f5-b05f-f12543185a4b",
-    "videoId": "",
+    "videoId": "O8rp60nR_sw",
     "overview": "adidas、Google（Jacquard）、EA SPORTS FIFA Mobileの3社による製品「GMR」（「ゲーマー」と読む）。スパイクに入れるインソールでキックやシュートの強さ、走行距離、スピードを記録し、ゲーム内の報酬やチーム評価に反映させる。DDB/adam&eveDDB Londonがローンチ戦略とコンテンツ、パッケージやブランディングを手がけた。",
     "background": "adidasは、サッカーをする人とFIFAをプレイする人が大きく重なるという自社調査をきっかけにした（Campaign Asiaなどの報道）。現実のピッチとゲームを別々の趣味ではなく、ひとつにつながった体験にすることを狙った。",
     "execution": "adidasの公式リリース（2020年3月10日）によれば、Jacquard Tagを付けたインソールが機械学習でキック、シュートの強さ、距離、スピードを認識する。FIFA Mobile内では週ごとのチャレンジやマイルストーンを達成するとUltimate Teamの総合評価が上がり、ゲーム内報酬の獲得やグローバルランキングへの参加ができる。価格は£29.95／€34.99／$35。ローンチ映像「Play Connected」は、2人の友人がリアルの挑戦を通じてFIFA Mobileのチーム評価を競う内容で、パウロ・ディバラが登場する。製品デモ映像やスキル解説動画も続けて公開された。",
@@ -150199,7 +150318,7 @@
       "Theme/Sports",
       "Form/Product"
     ],
-    "thumbnail": "/thumbnails/adidas-x-fifa-gmr-play-connected-kv2.jpg"
+    "thumbnail": "/thumbnails/adidas-x-fifa-gmr-play-connected.jpg"
   },
   {
     "year": "2021",
@@ -158525,7 +158644,7 @@
       "欧州"
     ],
     "link": "https://forbesbulgaria.com/2021/07/12/mccann-sofia-cannes-lion/",
-    "videoId": "",
+    "videoId": "Hp81IU6pG74",
     "overview": "MastercardとMcCann Sofiaがブルガリアで実施した施策。「本を通じて旅ができる」という考えを文字どおりの形にし、旅行予約サイトの体験で本を探して買えるようにした。",
     "background": "Capital.bgなどの報道によれば、着想は2020年3月のブルガリア初のロックダウン後に生まれた。旅行が制限され、読書の機会も減るなかで、旅好きのカード利用者の気持ちを本に向け、出版社や書店の売上も支えることが狙いとされる。",
     "execution": "既存のオンライン書店を旅行予約サイト風に作り替えたBooktrips.bgを開設した。利用者が行き先・旅行期間・旅の目的を選んで検索すると、航空券ではなくその条件に合う本が表示される。マイレージの代わりに読んだページ数を貯める「Frequent Flyer Club」も設け、貯めたページは後に実際の旅行に交換できるとされた（manager.bg、infotourism.net）。",
@@ -158534,7 +158653,7 @@
       "Form/Website",
       "Theme/Retail"
     ],
-    "thumbnail": "/thumbnails/mastercard-fly-with-a-book-kv2.jpg"
+    "thumbnail": "/thumbnails/mastercard-fly-with-a-book.jpg"
   },
   {
     "year": "2021",
@@ -161231,7 +161350,7 @@
       "北米"
     ],
     "link": "https://musebyclios.com/advertising/bob-ross-paints-mtn-dew-bottle-in-lost-episode-of-the-joy-of-painting/",
-    "videoId": "",
+    "videoId": "5BiQiTWzGPY",
     "overview": "Mtn DewとTBWA\\Chiat\\Day New Yorkが2021年3月に公開した、絵画番組『The Joy of Painting』の「Lost Episode」。ボブ・ロスが冬景色を描き、最後の3分の1でMtn Dewのボトルを描き加える約40分の番組を、Mtn DewのYouTubeチャンネルで公開した。",
     "background": "1995年に亡くなったボブ・ロスの番組は、若い世代にも癒やしのコンテンツとして人気が続いている（The Takeout）。Mtn Dewはパロディではなく本人らしさを再現する形で、創造性を楽しむきっかけを届けることを狙った。",
     "execution": "Muse by Cliosによれば、義肢メイクとかつらを付けた代役が演じ、CGと顔のマッピング技術でディープフェイクのボブ・ロスを作った。The Drumによれば、再現した顔は本人が実際に撮影した冬景色の回の映像にも重ねられた。ボブ・ロス社が承認・協力し、描かれた絵はチャリティーオークションに出された。公開前には15秒・30秒のティザーをテレビやSNSで流した。",
@@ -161242,7 +161361,7 @@
       "Theme/Art",
       "Theme/Food"
     ],
-    "thumbnail": "/thumbnails/mtn-dew-bob-ross-kv2.jpg"
+    "thumbnail": "/thumbnails/mtn-dew-bob-ross.jpg"
   },
   {
     "year": "2021",
