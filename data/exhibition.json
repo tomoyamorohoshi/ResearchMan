@@ -1,7 +1,59 @@
 {
   "version": 1,
-  "statusAsOf": "2026-11-30",
+  "statusAsOf": "2026-12-01",
   "items": [
+    {
+      "id": "2027-top-museum-yebizo-2027-rules-of-play",
+      "slug": "2027-top-museum-yebizo-2027-rules-of-play",
+      "title": "恵比寿映像祭2027「あそびのルール｜Rules of Play」",
+      "artists": [
+        "木原共",
+        "越田乃梨子",
+        "繁殖する庭プロジェクト（小宮りさ麻吏奈＋鈴木千尋）",
+        "折笠良",
+        "東京大学アルスノーヴァ",
+        "セマーン・ペトラ",
+        "中井悠",
+        "岩根愛"
+      ],
+      "venue": "東京都写真美術館",
+      "venueType": "museum",
+      "prefecture": "東京都",
+      "city": "目黒区",
+      "startDate": "2027-02-05",
+      "endDate": "2027-02-21",
+      "status": "upcoming",
+      "admission": "展示は無料（上映など一部プログラムは有料）",
+      "tags": [
+        "media_art",
+        "video_art",
+        "installation"
+      ],
+      "score": 70,
+      "matchReason": "映像とアートの国際フェスティバル。19世紀の光学装置から現代の映像やゲーム作品までを取り上げ、それぞれのルールと遊びを探る。来場者が実際に遊ぶ参加型プログラムもある。会場は東京都写真美術館と恵比寿ガーデンプレイス各所。",
+      "sources": [
+        {
+          "name": "恵比寿映像祭2027（Yebisu International Festival for Art & Alternative Visions 2027）",
+          "url": "https://www.yebizo.com/",
+          "kind": "official"
+        },
+        {
+          "name": "美術手帖 展覧会",
+          "url": "https://bijutsutecho.com/exhibitions/19146",
+          "kind": "listing"
+        },
+        {
+          "name": "東京都 報道発表",
+          "url": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026111808",
+          "kind": "news"
+        }
+      ],
+      "link": "https://www.yebizo.com/",
+      "thumbnail": "/thumbnails/exhibition/2027-top-museum-yebizo-2027-rules-of-play.jpg",
+      "addedAt": "2026-12-01T01:50:45.256Z",
+      "origin": "auto",
+      "highlight": false
+    },
     {
       "id": "2027-mot-hans-haacke-information-flow",
       "slug": "2027-mot-hans-haacke-information-flow",
@@ -1755,7 +1807,7 @@
       "city": "中央区",
       "startDate": "2026-10-30",
       "endDate": "2026-11-30",
-      "status": "ongoing",
+      "status": "ended",
       "admission": "無料",
       "tags": [
         "graphic_design",
