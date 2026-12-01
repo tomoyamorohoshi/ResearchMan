@@ -31183,5 +31183,209 @@
         "desc": "3Dスキャンした空間の中で物をクリックし、消す・差し替える・切り出すができる手元PC用ツール。"
       }
     ]
+  },
+  {
+    "id": "2026-12-01-1",
+    "date": "2026-12-01",
+    "title": "診察室で笑わせる手型ロボ",
+    "pattern": "文脈×技術",
+    "seed": "Finger Puppetsの指人形が直腸診の恐怖を和らげたように、顔のそばで動かせる手型ロボットEmoMimeを医師が装着し、表情やしぐさを大げさに増幅して患者の緊張をほぐす「笑わせる手」にできるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "lalcec-finger-puppets",
+        "title": "Finger Puppets",
+        "desc": "歌って踊る指人形で直腸診への恐怖をやわらげ、前立腺がん検診を促したアルゼンチンのがん団体のフィルム。"
+      },
+      {
+        "type": "tech",
+        "id": "emomime",
+        "title": "EmoMime",
+        "desc": "顔のすぐそばでも安全に動かせる人の手の形をした装着型ロボットアームで、表情やしぐさを増幅して伝える。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-2",
+    "date": "2026-12-01",
+    "title": "見えない労働の姿勢展示",
+    "pattern": "文脈×技術",
+    "seed": "Unknown Labelが描いたAIを支えるクリックワーカーの不可視労働を、CapAuraで金属の机や椅子から姿勢を推定し、カメラなしで「働く身体の痕跡」だけを展示室に浮かび上がらせられそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "unknown-label-2023",
+        "title": "Unknown Label",
+        "desc": "自動運転AIの学習データを作る途上国のクリックワーカーの日常を追い、見えない労働を映したドキュメンタリー。"
+      },
+      {
+        "type": "tech",
+        "id": "capaura",
+        "title": "CapAura",
+        "desc": "金属の机や椅子などをセンサー代わりに使い、カメラも装着機器も無しで部屋の人の姿勢や動きを推定する研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-3",
+    "date": "2026-12-01",
+    "title": "広告史を音で聴く年表",
+    "pattern": "文脈×技術",
+    "seed": "175 Years of Advertisingのように過去の広告を再構成する際、Music Circuitでジャンルを担う部品を直接押し、同じ歌詞を時代ごとの音楽ジャンルで歌い分ければ、広告史を「音で聴く年表」にできるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "175-years-of-advertising-2026",
+        "title": "175 Years of Advertising",
+        "desc": "NYTが自紙の広告アーカイブから7点を選び、175年分の広告の歴史をキャンペーンとして再構成したもの。"
+      },
+      {
+        "type": "tech",
+        "id": "music-circuit",
+        "title": "Music Circuit",
+        "desc": "歌を作るAI内部でジャンルらしさを担う部品を突き止め、文字指示なしで同じ歌詞を別ジャンルに変える研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-4",
+    "date": "2026-12-01",
+    "title": "石の服を画面越しに触る",
+    "pattern": "文脈×技術",
+    "seed": "Vollebak Rock Jacketの「硬い石がしなる服になる」驚きを、HapticLensで商品動画の細かな動きから振動を自動生成し、振動子1個で画面越しにスレートの曲がる感触を触らせる広告にできそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "vollebak-rock-jacket-2026",
+        "title": "Vollebak Rock Jacket（フレキシブル・スレートタイル）",
+        "desc": "厚さ0.5mmのスレートを5mm角に切って布に貼り、硬い石を曲がる服の素材に変えたジャケット。"
+      },
+      {
+        "type": "tech",
+        "id": "hapticlens",
+        "title": "HapticLens",
+        "desc": "動画の好きな部分を選ぶと、映像の細かな動きから振動を自動で作り、1個の振動子で触感を付けられるツール。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-5",
+    "date": "2026-12-01",
+    "title": "祖父の口笛が鳥の声に",
+    "pattern": "文脈×技術",
+    "seed": "Axa – Birdersの祖父と孫娘が鳥を観る時間に、smorphで祖父の口笛の強弱や音程の動きを保ったまま音色だけ本物の鳥の声へ滑らかに変えれば、世代をつなぐ「鳴き真似」体験になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "axa-birders",
+        "title": "Axa – Birders",
+        "desc": "祖父と孫娘が鳥の観察で心を通わせる約4分の映画で、Axaの自動車保険の考え方を伝えた広告。"
+      },
+      {
+        "type": "tech",
+        "id": "smorph",
+        "title": "smorph (Playable Sound Morphing with Diffusion Models)",
+        "desc": "音の強弱や音程の動きを保ったまま、音色だけを別の音へ滑らかに変える拡散モデルの手法。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-6",
+    "date": "2026-12-01",
+    "title": "枯れないポップアップ農場",
+    "pattern": "文脈×技術",
+    "seed": "GENTLE MONSTER \"Veggiemon\"の巨大トマト農場を、Mobile-4DGSで動く4Dシーンとして記録すれば、会期が終わってもスマホのブラウザで農場を歩き回れる「枯れないポップアップ」にできそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "gentle-monster-veggiemon-2026",
+        "title": "GENTLE MONSTER \"Veggiemon\" ポップアップ（原宿駅前）",
+        "desc": "原宿駅前に巨大トマトの野菜農場を出現させ、擬人化キャラでアイウェア新作を見せたポップアップ。"
+      },
+      {
+        "type": "tech",
+        "id": "mobile-4dgs",
+        "title": "Mobile-4DGS",
+        "desc": "止まった3Dも動く4Dのシーンも、スマホのブラウザでリアルタイム表示できるよう軽くした3D表現の手法。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-7",
+    "date": "2026-12-01",
+    "title": "投稿写真で街の鏡像再現",
+    "pattern": "技術×技術",
+    "seed": "Any3Rで観光客の魚眼・360度・普通の写真を混ぜて街を3D復元し、GRayで反射や屈折、影までレイトレーシング描画すれば、水たまりやショーウィンドウの映り込みまで再現した「みんなで作る街の鏡像」ができそう。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "any3r",
+        "title": "Any3R",
+        "desc": "魚眼や360度など種類の違うカメラ画像を混ぜても、1回でカメラ位置・深度・3D点群を出す復元モデル。"
+      },
+      {
+        "type": "tech",
+        "id": "gray",
+        "title": "GRay",
+        "desc": "実写から作った3Dを、反射・屈折・影まで正確にレイトレーシングで描ける新しい描画手法。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-8",
+    "date": "2026-12-01",
+    "title": "極端な体型でも話す身振り",
+    "pattern": "技術×技術",
+    "seed": "Hannah Motion Modelで台詞テキストから生まれた身振りを、Skinned Motion Retargetingでめり込みなく極端な体型へ移せば、頭の大きなゆるキャラでも自然に語る広報アバターが作れるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "hannah-motion-model",
+        "title": "Hannah Motion Model (motionlab)",
+        "desc": "話す文章のテキストから、その場で3Dの身振り手振りを直接生成する研究用モデル。"
+      },
+      {
+        "type": "tech",
+        "id": "skinned-motion-retargeting-via-artifact-driven-kinematic-pri",
+        "title": "Skinned Motion Retargeting via Artifact-driven Kinematic Prior Refinement",
+        "desc": "動きを体型の違うキャラへ移すときに起きる体のめり込みを、AIが自動で見つけて直す技術。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-9",
+    "date": "2026-12-01",
+    "title": "指先の軌道を旋律にする",
+    "pattern": "技術×技術",
+    "seed": "UniQuery4Rでダンス映像の指先1点を指定して将来位置や奥行きを予測し、その軌道をResonantに言葉で渡して作曲させれば、踊りの軌跡がそのまま旋律になる「動きの楽譜化」ができそう。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "uniquery4r",
+        "title": "UniQuery4R",
+        "desc": "動画の中の点を指定するだけで、その点の将来位置・3D座標・動きの向き・奥行きをまとめて予測する技術。"
+      },
+      {
+        "type": "tech",
+        "id": "resonant",
+        "title": "Resonant",
+        "desc": "作詞から作曲、声の変換、編集までをWindowsのPC1台で行え、AIに言葉で操作させられる音楽制作ソフト。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-01-10",
+    "date": "2026-12-01",
+    "title": "ドラレコで街の変化日記",
+    "pattern": "転用",
+    "seed": "本来は3D地図作り向けのLingBot-Mapを、ドライブレコーダー映像に転用し、1万フレーム超の走行を毎月3D再構成して比べれば、閉店や工事など「街の変化の差分」だけを綴る都市日記にできるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "lingbot-map",
+        "title": "LingBot-Map",
+        "desc": "LiDAR無しで普通のカメラ映像1本から、シーンの3D形状を約20FPSでリアルタイムに作り直すモデル。"
+      }
+    ]
   }
 ]
