@@ -1,5 +1,162 @@
 [
   {
+    "id": "spark-shadow",
+    "title": "spark-shadow",
+    "org": "hh-hang（個人開発者）",
+    "type": "Tool",
+    "domains": [
+      "Spatial/3D",
+      "CreatorTools"
+    ],
+    "date": "2026-11",
+    "year": "2026",
+    "summary": "Webブラウザ上の実写3D（Gaussian Splatting）に、three.jsのライトからリアルタイムで影を落とせるオープンソースの拡張ライブラリ。スプラット同士やCGモデルとの間で、互いに影を落とし合えます。",
+    "point": "Gaussian Splatting は、写真や動画から「色のついた半透明の粒」を何百万個も並べて、実在の場所を3Dで再現する技術です。見た目は写真並みにリアルですが、これまでブラウザで表示する場合、後から足したライトに反応して影を落とすことがほぼできませんでした。そのため、スキャンした部屋にCGの商品を置いても影がなく、宙に浮いたように見えるという問題がありました。spark-shadow は、World Labs が公開している人気のWeb向け描画エンジン「Spark」に後付けする形でこれを解決します。太陽光のような平行光、スポットライト、電球のような点光源の3種類に対応し、粒一つひとつから影を計算します。そのため、影の計算用に形を単純化したモデル（プロキシメッシュ）を別に作る必要がありません。スキャンした人物の影が床のCGに落ち、CGの看板の影がスキャンした街並みに落ちる、という双方向の影も描けます。広告や体験づくりでは、実写スキャンした店舗や観光地にCGの新商品を置き、時刻に合わせて影が動くWebの特設ページを作れます。ほかにも、ユーザーがライトを動かして商品の見え方を試すインタラクティブなバナーや、展示会のバーチャルブースの「置いてある感」を高める用途が考えられます。",
+    "detail": "仕組みはこうです。ライトの位置から見た「どの粒がどこまで光を遮るか」の奥行きの地図（シャドウマップ）を、粒の中心点と不透明度をもとに毎フレーム作り直し、画面上の各点がその陰に入っているかを判定します。CGの物体には元の材質をそのまま残し、影だけを透明なレイヤーとして重ねます。そのため、既存のシーンの見た目やライティングを壊さずに影を足せます。使い方は、ライトとレンダラーを渡して SparkShadow を作り、影に関わる物体を shadow.add(mesh) で登録し、描画のたびに update を呼ぶだけです。three.js 標準の影機能（renderer.shadowMap）をオンにする必要もありません。\n\nこれまでのWeb向けスプラット表示は「撮ったときの光をそのまま見せる」ものがほとんどで、ライトを足しても粒は反応せず、CGとの合成は浮いて見えがちでした。spark-shadow は、粒そのものを影を落とす物体として扱うため、実写3DとCGの合成が一段自然になります。ただし作者自身が限界も明記しています。透明度でしきい値を切る方式と中心点だけで判定する方式は近似なので、大きな粒や半透明の部分では影にノイズが出ることがあります。撮影時に写り込んだ元の光や影は消えません。粒を動かしたり拡大縮小したりする変形エフェクトも、影の計算にはまだ反映されません。\n\n使うには、three.js と Spark で作るWeb制作の基本スキル（JavaScript／npm）が必要です。npm からインストールでき、ライブラリ自体は無料です。動作の目安は公式デモページ（ブラウザで開くだけで試せます）で確認できます。素材のスプラットは、Polycam や Postshot、Brush などで撮影データから作れます。現在 v0.1.0 の初期版で、GitHub のスター数もまだ少ない段階なので、本番案件では事前に対象端末で表示を検証するのが安全です。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "ok",
+      "note": "MITライセンスで商用利用可。対象は @sparkjsdev/spark 2.4 と three.js r180〜r186。読み込むスプラット素材のライセンスは素材ごとに確認が必要"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/hh-hang/spark-shadow"
+      },
+      {
+        "kind": "project",
+        "url": "https://hh-hang.github.io/spark-shadow/"
+      },
+      {
+        "kind": "post",
+        "url": "https://radiancefields.com/spark-shadow-adds-real-time-gaussian-splat-shadows-to-spark"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/spark-shadow.jpg",
+    "relatedWorks": [
+      {
+        "title": "Spark（sparkjsdev/spark）",
+        "description": "three.js 向けの高機能な Gaussian Splatting レンダラー。spark-shadow の土台",
+        "url": "https://github.com/sparkjsdev/spark"
+      },
+      {
+        "title": "three.js",
+        "description": "Web 3D の定番ライブラリ。spark-shadow はこのライトの設定をそのまま使う",
+        "url": "https://github.com/mrdoob/three.js"
+      },
+      {
+        "title": "PlayCanvas Engine",
+        "description": "WebGPU/WebGL2 対応のオープンソース Web エンジン。スプラットのストリーミング表示にも対応",
+        "url": "https://github.com/playcanvas/engine"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "dashsplat",
+    "title": "dashsplat",
+    "org": "Ryan Vogel（個人・オープンソース。Tesla とは無関係）",
+    "type": "Prototype",
+    "domains": [
+      "Spatial/3D",
+      "AI/Agents"
+    ],
+    "date": "2026-11",
+    "year": "2026",
+    "summary": "Tesla 車の6台の車載カメラ映像だけから、走ったルートを周囲ごと3Dに再構成し、ブラウザで自由に回り込んで見られるシーンにするオープンソースのパイプライン。",
+    "point": "すごいのは、専用の測量機材や事前の調整をせず、市販車に付いている6台のドライブレコーダー映像だけで「走った道そのもの」を3D空間に戻せる点です。レンズのゆがみ、カメラの取り付け位置、6台の時計のずれ、映像の撮影タイミングのずれ（ローリングシャッター）まで、映像から自動で割り出します。この補正の誤差は1ピクセル未満に収まっています。路面は1テクセルあたり1〜2cmの細かさでテクスチャ化され、木や電柱、建物は Gaussian Splatting の粒で、周りの車は形の変わらない3Dモデルとして再現されます。完成したシーンは Mac の Chrome 上で 60fps で動き、車の後ろを追いかけるカメラの視点は画像生成AIが補います。広告や体験づくりでは、ユーザーが走ったドライブの思い出を「3Dで振り返る」自動車ブランドの企画が考えられます。ほかにも、実際の道路を素材にした試乗シミュレーターや、ロードムービー風のCMの下絵（プリビズ）、地域の道を3Dで残すアーカイブ企画に応用できそうです。",
+    "detail": "仕組みは工程ごとのリレーです。まず6台の映像と、映像に埋め込まれた車速などの走行データを取り込み、カメラごとのレンズ特性と位置関係を映像から推定します（calib）。次に、車が各瞬間にどこを向いて走っていたか（poses）、路面の形（road）、物の奥行き（depth）を順に求めます。道路や車、空などの領域を AI で塗り分け（masks）、路面は真上から見た大きな1枚の地図テクスチャに、周囲の物は粒の集まりに変換します。最後に、カメラが撮っていない後方からの景色を NVIDIA の拡散モデル Difix-ref で補い、three.js と Spark で作ったビューアに表示します。たとえるなら、6人の目撃者の証言を突き合わせて、現場の模型を1つ組み上げるような作業です。\n\n従来、街並みを3D化するには、ドローンや専用の多眼カメラリグで撮影し、カメラの位置関係を事前に正確に測っておく必要がありました。dashsplat は、量産車のドライブレコーダーという「誰でも持っている映像」だけで、この調整まで済ませてしまう点が違います。また、うまくいかなかった試みも報告書つきでリポジトリに残しており、開発の過程そのものが公開されています。一方で作者は限界も正直に書いています。処理はリアルタイムではありません。AI が補う後方視点では空や標識が作り話になります。距離のずれは目標の1%に対して2.14%残っており、試したのは1台の車の6分間の走行1本だけです。\n\n使うには、Tesla の HW4 世代の6カメラ映像（暗号化されていない H.264 で、走行データ入り）が必要です。動かす機材は、Apple Silicon 搭載の Mac か、48GB 級の NVIDIA GPU を積んだ Linux 機です。作業用の空き容量も、30秒の区間につき約15GB、モデルの重みで約12GB必要です。走行1分あたり数時間の計算がかかります。カメラ設定ファイルやサンプルデータは同梱されておらず、そのままでは動かないため、Python とコマンドライン操作に慣れた技術者向けの「研究用試作品」と考えるのが妥当です。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "conditional",
+      "note": "コードは Apache-2.0、作者の画像・動画は CC BY 4.0。既定で使う Difix-ref、MapAnything（CC BY-NC 4.0）、Cityscapes で学習した Mask2Former の重みは非商用限定なので、商用で使うにはこれらの差し替えが必要"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/R44VC0RP/dashsplat"
+      },
+      {
+        "kind": "post",
+        "url": "https://radiancefields.com/dashsplat-rebuilds-a-tesla-drive-in-gaussian-splats"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/dashsplat.jpg",
+    "relatedWorks": [
+      {
+        "title": "Difix3D+（NVIDIA）",
+        "description": "1回の拡散処理で3D再構成のノイズを取り除き、新しい視点を補う技術。dashsplat が後方視点の生成に使う",
+        "url": "https://github.com/nv-tlabs/Difix3D"
+      },
+      {
+        "title": "MapAnything（Meta）",
+        "description": "画像から実寸の3D形状を一発で推定する汎用モデル。dashsplat の既定モデルの1つ",
+        "url": "https://github.com/facebookresearch/map-anything"
+      },
+      {
+        "title": "Spark（sparkjsdev/spark）",
+        "description": "three.js 向けの Gaussian Splatting レンダラー。dashsplat のビューアの土台",
+        "url": "https://github.com/sparkjsdev/spark"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "aono-river",
+    "title": "Aono River（SplatStroll Moments）",
+    "org": "STUDIO DUCKBILL（スタジオダックビル合同会社）",
+    "type": "Prototype",
+    "domains": [
+      "Spatial/3D",
+      "HCI/MediaArt"
+    ],
+    "date": "2026-11",
+    "year": "2026",
+    "summary": "静岡県南伊豆町の青野川の河原を Gaussian Splatting でスキャンし、風に揺れる草木、1日の太陽の動き、粒で描かれた動物たちを加えて、ブラウザで歩き回れる「生きた実写3D空間」にした WebGPU 作品。",
+    "point": "これまでの Gaussian Splatting は「撮った瞬間を止めて保存する3D写真」でした。この作品は、その止まった風景に時間と生き物を戻した点が画期的です。約1万枚の写真から作った約800万個の粒の河原で、草や木の枝葉が風に揺れます。太陽は現地の実際の軌道どおりに動き、朝から夜まで1日が過ぎていきます。鹿や鳥、コウモリ、さらに来訪者自身のアバターまでもが同じ粒で描かれ、実写の風景になじんでいます。鳥の鳴き声は空間を伝わる波紋として目に見え、夜にはコウモリが超音波で周りを探る様子が輪の広がりで表されます。音を「見える化」する演出も特徴です。スマホやPCのブラウザで開くだけで体験でき、アプリのインストールは不要です。広告や体験づくりでは、観光地の「その日その時間の空気」を届ける自治体・観光PR、季節や時刻で変わる実写の特設サイト、商品を実在の自然の中に置くブランド体験などに応用できます。日本のスタジオが作っており、国内案件の参考事例として特に示唆があります。",
+    "detail": "仕組みは、実写スキャンの上に「動く層」を何枚も重ねる構成です。土台は Spirula Studio で学習した約800万個の粒です。SAM 3.1（画像の中の物を自動で塗り分けるAI）で、水・砂利・草・木の葉・橋・舗装を分類しておきます。こうすることで、草だけを風で揺らしたり、水面だけを別の扱いにしたりできます。位置合わせには、静岡県の点群データ「VIRTUAL SHIZUOKA」の航空レーザー測量を使い、ずれの中央値は約8cmです。描画は PlayCanvas Engine 2.24 の段階読み込み（遠くは粗く、近くは細かく読む5段階の仕組み・計269MB）で、動物の骨格アニメーションと粒の並べ替えは GPU で処理します。アバターは VRM 形式（骨110本・表情14種）で、動物の行動は JavaScript で作られています。\n\n従来のスプラット作品は、カメラを動かして見回すだけの静止した空間がほとんどでした。キャラクターを置く場合も、ポリゴンのCGを重ねるのが一般的で、実写との質感の差が目立ちました。この作品は、動物やアバターまで粒で描くことで質感をそろえています。さらに、風・時刻・音・生き物の行動というゲーム的な仕掛けを実写空間に持ち込んでいます。制作チームの同シリーズ「Waterside」は、XGRIDS World Backup Project でグランプリを受賞しています。\n\n見るだけなら、WebGPU に対応したブラウザ（最近の Chrome など）でサイトを開けば無料で体験できます。同じような作品を作るには、①数千〜1万枚規模の撮影と粒の学習（Spirula Studio・Postshot など）、②PlayCanvas や Spark を使った WebGPU 制作の技術、③必要に応じて地形データとの位置合わせ、が必要です。ソースコードは公開されていないため、技術の詳細は制作者が note で公開している日本語の解説記事で学ぶのが近道です。",
+    "license": {
+      "spdx": null,
+      "commercial": "none",
+      "note": "作品として無料公開（© 2026 STUDIO DUCKBILL LLC, All rights reserved）。コードやデータは公開されていない。使われている PlayCanvas Engine や Spark は各自の OSS ライセンス"
+    },
+    "links": [
+      {
+        "kind": "project",
+        "url": "https://moments.splatstroll.com/en/"
+      },
+      {
+        "kind": "post",
+        "url": "https://radiancefields.com/studio-duckbill-makes-the-aono-river-walkable-in-a-browser"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/aono-river.jpg",
+    "relatedWorks": [
+      {
+        "title": "PlayCanvas Engine",
+        "description": "この作品の描画に使われた、WebGPU 対応のオープンソース Web エンジン",
+        "url": "https://github.com/playcanvas/engine"
+      },
+      {
+        "title": "Spark（sparkjsdev/spark）",
+        "description": "World Labs による three.js 向けのスプラット描画エンジン。試作描画系 Spark Radix の系譜",
+        "url": "https://github.com/sparkjsdev/spark"
+      },
+      {
+        "title": "Chronosplat",
+        "description": "4D（時間方向に動く）スプラットの連番を静的ファイルだけでブラウザ再生する技術",
+        "url": "https://radiancefields.com/chronosplat-plays-4d-gaussian-splat-sequences-from-static-files-in-the-browser"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "romo-hands",
     "title": "RoMo Hands",
     "org": "Roblox Research（Australian National University・Rutgers Universityとの共同研究）",
