@@ -48,12 +48,18 @@ export function timingSafeEqualStr(a: string, b: string): boolean {
   return diff === 0;
 }
 
+/** env の合言葉の前後空白・改行を除く（入力側は trim 済み。env に末尾改行が混じっても締め出されないように）。 */
+export function normalizePassphrase(raw: string | null | undefined): string {
+  return (raw ?? "").trim();
+}
+
 export async function gateCookieValue(passphrase: string): Promise<string> {
-  return hmacHex(passphrase, GATE_LABEL);
+  return hmacHex(normalizePassphrase(passphrase), GATE_LABEL);
 }
 
 /** 入力された合言葉が正しいか（双方を HMAC してから定時間比較）。 */
-export async function passphraseMatches(input: string, passphrase: string): Promise<boolean> {
+export async function passphraseMatches(input: string, rawPassphrase: string): Promise<boolean> {
+  const passphrase = normalizePassphrase(rawPassphrase);
   const [a, b] = await Promise.all([hmacHex(passphrase, `cmp:${input}`), hmacHex(passphrase, `cmp:${passphrase}`)]);
   return timingSafeEqualStr(a, b);
 }
@@ -89,29 +95,78 @@ export type GateInput = {
   /** process.env.FAVORITES_SYNC_TOKEN */
   syncToken?: string | null;
   nodeEnv?: string | null;
+  /** 現在時刻（unix秒）。テスト用。省略時は Date.now() */
+  nowSec?: number;
+  /** リクエストの Accept ヘッダ */
+  accept?: string | null;
+  /** リクエストの Sec-Fetch-Mode ヘッダ */
+  secFetchMode?: string | null;
 };
 
 export type GateDecision =
-  | { action: "allow"; reason: "dev" | "exempt" | "bearer" | "cookie" }
+  | { action: "allow"; reason: "dev" | "exempt" | "bearer" | "cookie" | "signed-image" }
   | { action: "redirect"; to: string }
   | { action: "deny"; status: 401; error: string };
 
-function looksLikeNavigation(pathname: string, method: string): boolean {
+function looksLikeNavigation(pathname: string, method: string, accept?: string | null, secFetchMode?: string | null): boolean {
   if (method !== "GET" && method !== "HEAD") return false;
   if (pathname.startsWith("/api/")) return false;
+  // ブラウザのページ遷移なら /unlock へ。画像・JSON の取得（<img>・fetch）は 401 のまま。
+  if (secFetchMode) return secFetchMode === "navigate";
+  if (accept) return accept.toLowerCase().includes("text/html");
+  // ヘッダが無いクライアントだけ従来の拡張子判定（拡張子付きは 401）
   const last = pathname.split("/").pop() ?? "";
-  return !last.includes("."); // 拡張子付き（画像など）は 401、ページ遷移は /unlock へ
+  return !last.includes(".");
+}
+
+// ── 署名付き画像URL（LINE等の外部サーバが画像を取りに来るための抜け道） ─────────────
+// /thumbnails* だけ、?exp=<unix秒>&sig=<HMAC-SHA256(鍵=FAVORITES_SYNC_TOKEN, `${path}|${exp}`)> があれば通す。
+// 署名の発行側は scripts/lib/image-sign.mjs（Studio も同じものを使う）。
+export const SIGNED_IMAGE_PREFIXES = ["/thumbnails/", "/thumbnails-sm/", "/thumbnails-graph/"];
+export const SIGNED_IMAGE_MAX_AHEAD_SECONDS = 7 * 24 * 60 * 60;
+
+export async function signedImageOk(
+  pathname: string,
+  search: string | undefined,
+  method: string,
+  token: string,
+  nowSec: number,
+): Promise<boolean> {
+  if (!token || (method !== "GET" && method !== "HEAD")) return false;
+  if (!SIGNED_IMAGE_PREFIXES.some((p) => pathname.startsWith(p))) return false;
+  const q = new URLSearchParams(search ?? "");
+  const expRaw = q.get("exp");
+  const sig = q.get("sig");
+  if (!expRaw || !sig || !/^\d{1,12}$/.test(expRaw) || !/^[0-9a-f]{64}$/.test(sig)) return false;
+  const exp = Number(expRaw);
+  if (exp <= nowSec || exp > nowSec + SIGNED_IMAGE_MAX_AHEAD_SECONDS) return false;
+  // 発行側はURLのpathname（%エンコード済み）に署名する。ランタイムがデコード済みで渡す場合に備え両方試す。
+  let decoded = pathname;
+  try {
+    decoded = decodeURI(pathname);
+  } catch {}
+  const candidates = decoded === pathname ? [pathname] : [pathname, decoded];
+  let ok = false;
+  for (const p of candidates) {
+    if (timingSafeEqualStr(sig, await hmacHex(token, `${p}|${exp}`))) ok = true;
+  }
+  return ok;
 }
 
 export async function decideGate(input: GateInput): Promise<GateDecision> {
-  const passphrase = input.passphrase || "";
+  const passphrase = normalizePassphrase(input.passphrase);
   if (!passphrase && input.nodeEnv === "development") return { action: "allow", reason: "dev" };
 
   if (isExemptPath(input.pathname)) return { action: "allow", reason: "exempt" };
 
-  const token = input.syncToken || "";
+  const token = (input.syncToken || "").trim();
   if (token && input.authorization && timingSafeEqualStr(input.authorization, `Bearer ${token}`)) {
     return { action: "allow", reason: "bearer" };
+  }
+
+  const nowSec = input.nowSec ?? Math.floor(Date.now() / 1000);
+  if (await signedImageOk(input.pathname, input.search, input.method, token, nowSec)) {
+    return { action: "allow", reason: "signed-image" };
   }
 
   if (passphrase) {
@@ -121,7 +176,7 @@ export async function decideGate(input: GateInput): Promise<GateDecision> {
     }
   }
 
-  if (looksLikeNavigation(input.pathname, input.method)) {
+  if (looksLikeNavigation(input.pathname, input.method, input.accept, input.secFetchMode)) {
     const next = safeNextPath(input.pathname + (input.search ?? ""));
     return { action: "redirect", to: next === "/" ? "/unlock" : `/unlock?next=${encodeURIComponent(next)}` };
   }

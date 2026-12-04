@@ -1,12 +1,12 @@
 import type { NextRequest } from "next/server";
 import { NextResponse } from "next/server";
-import { GATE_COOKIE, GATE_MAX_AGE_SECONDS, gateCookieValue, passphraseMatches, safeNextPath } from "@/lib/siteGate";
+import { GATE_COOKIE, normalizePassphrase, GATE_MAX_AGE_SECONDS, gateCookieValue, passphraseMatches, safeNextPath } from "@/lib/siteGate";
 
 export async function POST(request: NextRequest) {
   const form = await request.formData().catch(() => null);
   const input = form?.get("passphrase");
   const next = safeNextPath(typeof form?.get("next") === "string" ? (form?.get("next") as string) : null);
-  const passphrase = process.env.SITE_PASSPHRASE;
+  const passphrase = normalizePassphrase(process.env.SITE_PASSPHRASE);
 
   const back = (error: string) => {
     const u = new URL("/unlock", request.url);

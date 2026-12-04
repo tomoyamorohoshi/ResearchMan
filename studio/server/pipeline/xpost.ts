@@ -27,6 +27,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { assertWithinBudget, BudgetExceededError } from "./budget.js";
 import { extractJsonObject } from "../line/structure.js";
+import { signImageUrl } from "../imageSign.js";
 import { runPlainQuery, type AgentRunResult } from "./sdkRunner.js";
 import {
   buildXPostBubbles,
@@ -227,9 +228,10 @@ function headOk(url: string, timeoutMs = 8000): Promise<boolean> {
 }
 
 /** thumbnailフィールドが空・空白のみならサムネイルURL自体を組み立てない（headOkのガードと二重化）。 */
-function resolveThumbnailUrl(thumbnailField: string | undefined): string | undefined {
+async function resolveThumbnailUrl(thumbnailField: string | undefined): Promise<string | undefined> {
   if (!thumbnailField || !thumbnailField.trim()) return undefined;
-  return `${SITE}${thumbnailField}`;
+  // 本番は合言葉ゲートで閉じているため、LINEサーバ・HEAD確認が取得できるよう署名付きURLにする
+  return signImageUrl(`${SITE}${thumbnailField}`);
 }
 
 // ── タイムアウト（structure.tsと同じパターン） ──────────────────────────
@@ -314,7 +316,7 @@ export async function generateXPost(entryKind: XPostEntryKind, entryId: string):
       const drafted = await generateDraftWithRetry(casePrompt, caseFields);
       if (!drafted.ok) return { ok: false, error: drafted.error };
 
-      const thumbnailUrl = resolveThumbnailUrl(entry.thumbnail);
+      const thumbnailUrl = await resolveThumbnailUrl(entry.thumbnail);
       const includeImage = thumbnailUrl ? await headOk(thumbnailUrl) : false;
       const sourceInfo: XPostSourceInfo = {
         rmUrl: `${SITE}/cases/${entryId}`,
@@ -332,7 +334,7 @@ export async function generateXPost(entryKind: XPostEntryKind, entryId: string):
     const drafted = await generateDraftWithRetry(techPrompt, techFields);
     if (!drafted.ok) return { ok: false, error: drafted.error };
 
-    const thumbnailUrl = resolveThumbnailUrl(entry.thumbnail);
+    const thumbnailUrl = await resolveThumbnailUrl(entry.thumbnail);
     const includeImage = thumbnailUrl ? await headOk(thumbnailUrl) : false;
     const sourceInfo: XPostSourceInfo = {
       rmUrl: `${SITE}/technology/${entryId}`,

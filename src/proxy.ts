@@ -14,6 +14,8 @@ export async function proxy(request: NextRequest) {
     passphrase: process.env.SITE_PASSPHRASE,
     syncToken: process.env.FAVORITES_SYNC_TOKEN,
     nodeEnv: process.env.NODE_ENV,
+    accept: request.headers.get("accept"),
+    secFetchMode: request.headers.get("sec-fetch-mode"),
   });
 
   let res: NextResponse;

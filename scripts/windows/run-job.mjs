@@ -37,6 +37,7 @@ import { isMainBranch, parseCurrentBranch } from "../lib/branch-guard.mjs";
 import { tryAcquire as tryAcquireGitLock, releaseOwnedLock, startLockHeartbeat } from "../lib/git-lock.mjs";
 import { decideExhibitionNotify, decideDeployTimeoutPriority } from "../lib/exhibition-notify.mjs";
 import { guardAudit, EXHIBITION_REVERT_GIT_ARGS } from "../lib/exhibition-guard.mjs";
+import { syncAndPush } from "../lib/git-sync.mjs";
 import { clearTouched, readTouched } from "../lib/tuneup-touched.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -186,6 +187,17 @@ function runNodeWithLockHeartbeat(relScriptPath, args = []) {
 function runGit(args) {
   return spawnSync(GIT_BIN, args, { cwd: ROOT, stdio: ["ignore", logFd, logFd] });
 }
+// push前に fetch→遅れていれば rebase origin/main（衝突は --abort して失敗扱い→各所の既存pushfail通知）。
+// 失敗してもコミットはローカル残存し、watchdog の checkUnpushedCommits が滞留として検知する。
+function pushSynced() {
+  const run = (args) => {
+    const r = spawnSync(GIT_BIN, args, { cwd: ROOT, encoding: "utf-8" });
+    if (r.stdout) fs.writeSync(logFd, r.stdout);
+    if (r.stderr) fs.writeSync(logFd, r.stderr);
+    return { status: r.status, stdout: r.stdout };
+  };
+  return syncAndPush(run, log);
+}
 // `git diff --cached --quiet` は判定専用（元の出力も無し）なのでログに書かない
 function gitDiffCachedIsEmpty() {
   const r = spawnSync(GIT_BIN, ["diff", "--cached", "--quiet"], { cwd: ROOT, stdio: "ignore" });
@@ -239,7 +251,7 @@ async function runAutoresearch() {
       runNode("scripts/notify-line.mjs", ["--kind", "share", "--priority", "routine"]);
     } else {
       runGit(["commit", "-m", `Auto research: ${todayYmd()}`]);
-      const push = runGit(["push"]);
+      const push = pushSynced();
       if (push.status === 0) {
         const verify = runNode("scripts/verify-deploy.mjs");
         if (verify.status === 0) {
@@ -292,7 +304,7 @@ async function runTechresearch() {
       runNode("scripts/notify-line.mjs", [...summaryArgs, "--kind", "share", "--priority", "routine"]);
     } else {
       runGit(["commit", "-m", `Tech radar: ${todayYmd()}`]);
-      const push = runGit(["push"]);
+      const push = pushSynced();
       if (push.status === 0) {
         // 元のzshは `verify-deploy --skip-pages && verify-tech-pages` の短絡評価。
         // verify-deployが失敗したらverify-tech-pagesは実行しない。
@@ -388,7 +400,7 @@ async function runExhibitionresearch() {
       notifyOk();
     } else {
       runGit(["commit", "-m", `Exhibition radar: ${todayYmd()}`]);
-      const push = runGit(["push"]);
+      const push = pushSynced();
       if (push.status === 0) {
         // verify-deployが失敗したらverify-exhibition-pagesは実行しない（Tech と同じ短絡評価）
         const verifyDeploy = runNode("scripts/verify-deploy.mjs", ["--skip-pages"]);
@@ -433,7 +445,7 @@ async function runIdeaseeds() {
         log(`ideas.json変更なし（追記対象なし）: ${unixDateString()}`);
       } else {
         runGit(["commit", "-m", `Idea seeds: ${todayYmd()}`]);
-        const push = runGit(["push"]);
+        const push = pushSynced();
         if (push.status === 0) {
           log(`ideas.json push成功: ${unixDateString()}`);
         } else {
@@ -484,7 +496,7 @@ async function runTuneup() {
         runNode("scripts/notify-line.mjs", [...reportArgs, "--priority", "routine"]);
       } else {
         runGit(["commit", "-m", `chore: biweekly research tuning ${todayYmd()}`]);
-        const push = runGit(["push"]);
+        const push = pushSynced();
         if (push.status === 0) {
           const verify = runNode("scripts/verify-deploy.mjs", ["--skip-pages"]);
           if (verify.status === 0) log(`反映まで確認OK: ${unixDateString()}`);
