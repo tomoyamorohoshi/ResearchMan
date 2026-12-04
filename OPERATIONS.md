@@ -565,7 +565,7 @@ Cookie認証・ローカルSQLite）でX検索を素材Cとして追加した。
 
 **Cannes 多年度監査と `data/cannes/years.json`（2026-11）**: `audit-cannes.mjs` は年ごとに監査し、年の状態を `data/cannes/years.json` で持つ。
 - `reference`＝参照一覧のみ（事例化していない）／`writing`＝事例化中／`complete`＝監査 FAIL の対象。`complete` の年だけ従来の FAIL 条件（未カバー・照合済み部門のレベル不一致）で exit 1、それ以外の年は同じ問題を WARN 表示するだけ（exit 0・pre-push を止めない）。2026 は現状維持で `complete`。2020 は中止年なので入れない。
-- 参照リスト: 2016〜2025 は `data/cannes/web/<year>-web.json`、2026 は `data/cannes2026-winners-v2.json`。事例に `awardEntries`（org=cannes）があればその年は award 文字列でなく awardEntries で判定する。
+- 参照リスト: 2016〜2025 は `data/cannes/web/<year>-web.json`、2026 も `data/cannes/web/2026-web.json`。事例に `awardEntries`（org=cannes）があればその年は award 文字列でなく awardEntries で判定する。
 - **年を `complete` にする条件**: その年の事例化が終わり、`node scripts/audit-cannes.mjs --year <年>` の FAIL が0件になること。`--strict` は余分な部門セグメントの WARN も FAIL 扱いにするので、使う場合は WARN の中身を確認したうえで判断する。2026 は `--strict` で余分セグメント39件の WARN が残る既知の例外（`complete` だが strict は通らない）。通る前に complete にすると push が止まる。`--strict` は指定年（無指定は全年）を状態に関わらず厳格に見る。未カバー一覧は reference/writing 年では部門別件数に畳まれる（`--verbose` で全件）。
 
 `npm run audit:cannes` / `audit:thumbnails` / `audit:tech` は**pre-push hook で自動実行**（既定モード）。
@@ -666,37 +666,17 @@ Digital Craft部門ページで公式と異なる受賞レベルが表示され�
   全体最高賞を表示する仕様（意図的な差異であり統一しない）
 - `.claude/agents/award-verifier` が受賞事実の一次照合の標準フロー。新アワード一括収集時や
   既存データの疑義確認時はこのエージェントに委任する（WebSearch/WebFetchで
-  lovethework等の公式DBを確認し、確認済み/未検証/誤りの3値で返す設計）
+  reasonwhy.esのPDF等の公開情報を確認し、確認済み/未検証/誤りの3値で返す設計）
 
-### cannes2026-winners-v2.json（参照リスト・2026-07-05刷新）の更新手順
+### 2026 参照リスト（data/cannes/web/2026-web.json）の更新手順
 
-`data/cannes2026-winners-v2.json` が現行の参照リスト（`audit-cannes.mjs`が参照）。
-award-verifierエージェント5体がlovethework.com公式を並列照合して構築した15部門
-（`VERIFIED_CATEGORIES`。Digital Craft, Creative B2B, Creative Business Transformation,
-Design, Entertainment, Entertainment for Gaming/Sport, Film, Film Craft,
-Grand Prix for Good, Industry Craft, Pharma, Outdoor, Health & Wellness, Audio & Radio）と、
-残り16部門（旧v1由来・未検証のまま引き継ぎ、`sourceUrl`に「旧v1由来・未検証」と明記）の
-混成データ。**公式照合済み15部門はレベル不一致がFAIL**（pre-pushをブロックする）。
-未検証16部門はWARNのまま（`--strict`でのみFAIL）。
+`data/cannes/web/2026-web.json` が現行の参照リスト（`audit-cannes.mjs`が全年共通で参照）。
+Cannes公式サイト（lovethework.com / canneslions.com）は robots.txt（ClaudeBot禁止）と
+利用規約（DB収録禁止）のため**アクセスしない**。出典は reasonwhy.es の部門別PDF
+（`sources`に各URL）。`officialCounts`もそのPDFの「Total Awards」由来で、独立した二重確認ではない。
 
-- 各winnerの`sourceUrl`が公式URL（`https://www.lovethework.com/...`）か
-  「旧v1由来・未検証」かで、そのエントリーの検証状況が分かる
-- Film・Film Craft・OutdoorはBronze区分がlovethework側のJS遅延レンダリング（無限スクロール）
-  のため静的取得できず一部/全部欠落している（既知の制約。`余分な部門セグメント`WARNの
-  大半はこれが原因）。完全なBronzeリストが必要な場合はブラウザ自動化（Playwright等）での
-  再取得が必要（未対応）
-- 公式照合で受賞確認済みだがcases.json未収録と判明した作品は`pendingNewCases`に分離
-  保持している（次回の通常収集フローでの追加候補。監査対象外）
-- 旧`cannes2026-winners.json`（v1）は当面残す。`scripts/build-cannes-reference.mjs`は
-  過去の特定ワークフロー実行のトランスクリプトIDがハードコードされた「一度きり生成」
-  スクリプトで再実行不可（v1の生成来歴の記録として残置）
-- 未検証16部門を含む**完全な再照合**をする場合は、award-verifierエージェントを部門ごとに
-  並列委任し（今回の5グループ分割と同じ要領）、結果をv2の`winners`にマージする
-- **数件程度の追加・修正**は以下の手順:
-  1. award-verifierエージェント（またはWebSearch/WebFetch）でlovethework公式を確認
-  2. `data/cannes2026-winners-v2.json`の`winners`配列に直接エントリを追加/修正し、
-     `sourceUrl`に確認したURLを記録
-  3. `npm run audit:cannes`で整合確認（公式照合済み部門はFAILしないこと）
+- 数件の追加・修正は `2026-web.json` の `winners` に直接追記し、`npm run audit:cannes` で整合確認
+- 旧 `cannes2026-winners*.json` と取得スクリプトは削除済み（退避: `ResearchMan_archive/cannes2026/`）
 
 ### 他アワードへの展開（2026-07-14・D&AD/One Show等の今後のリサーチ向け）
 
