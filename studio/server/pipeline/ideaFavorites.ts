@@ -37,8 +37,9 @@ export async function loadFavSyncConfig(configPath: string = FAVSYNC_CONFIG_PATH
   }
   try {
     const cfg = JSON.parse(raw) as Partial<FavSyncConfig>;
-    if (!cfg.endpoint || !cfg.token) return null;
-    return { endpoint: cfg.endpoint, token: cfg.token };
+    const token = (cfg.token ?? "").trim();
+    if (!cfg.endpoint || !token) return null;
+    return { endpoint: cfg.endpoint, token };
   } catch {
     return null;
   }

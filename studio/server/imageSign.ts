@@ -5,5 +5,5 @@ import { signImageUrlWithToken } from "../../scripts/lib/image-sign.mjs";
 
 export async function signImageUrl(url: string): Promise<string> {
   const cfg = await loadFavSyncConfig();
-  return cfg ? signImageUrlWithToken(url, cfg.token) : url;
+  return cfg ? signImageUrlWithToken(url, cfg.token.trim()) : url;
 }
