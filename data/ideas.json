@@ -31387,5 +31387,203 @@
         "desc": "LiDAR無しで普通のカメラ映像1本から、シーンの3D形状を約20FPSでリアルタイムに作り直すモデル。"
       }
     ]
+  },
+  {
+    "id": "2026-12-04-1",
+    "date": "2026-12-04",
+    "title": "染みの視線を3D軌跡で可視化",
+    "pattern": "文脈×技術",
+    "seed": "Kotex「The Stain」の生放送ハプニングを、ReLiftで全ピクセルの3D軌跡に解析したら、「染みに視線と空気が集まる瞬間」を可視化でき、タブーが動く過程を示す検証広告になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "kotex-the-stain",
+        "title": "The Stain",
+        "desc": "生放送で白いズボンに生理の染みを見せ、翌日Kotexの施策と明かした企画。"
+      },
+      {
+        "type": "tech",
+        "id": "relift",
+        "title": "ReLift (Dense 3D Tracking as Lifted Trajectory Repair)",
+        "desc": "普通の動画1本から、映る全ピクセルの3D空間での動きを追跡するモデル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-2",
+    "date": "2026-12-04",
+    "title": "1枚絵キャラで顔出しなし面接練習",
+    "pattern": "文脈×技術",
+    "seed": "Starbucks「I Am Working」の模擬面接を、ChibiRigKitで1枚絵のキャラに演じさせて配信すれば、顔出しの不安なく練習でき、見た目への偏見も一度外せるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "starbucks-i-am-working",
+        "title": "I Am Working",
+        "desc": "店舗を、トランスジェンダーの人の採用面接と研修の場にしたブラジルの取り組み。"
+      },
+      {
+        "type": "tech",
+        "id": "chibirigkit",
+        "title": "ChibiRigKit",
+        "desc": "1枚のイラストから、まばたきや首振りをするキャラを作れるツール。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-3",
+    "date": "2026-12-04",
+    "title": "支持者で一曲になる選挙歌",
+    "pattern": "文脈×技術",
+    "seed": "Giving A Voice To The Unheard の候補者のテーマ曲を、SimLlamaの似せ度ラベルで支持者ごとに変奏し、参加者が増えるほど旋律が重なって一曲になる選挙歌ができるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "islam-alijaj-giving-a-voice-to-the-unheard",
+        "title": "Giving A Voice To The Unheard",
+        "desc": "重度の言語障害を持つ候補者を、支持者参加型の選挙運動で当選させた事例。"
+      },
+      {
+        "type": "tech",
+        "id": "simllama",
+        "title": "SimLlama（Similarity-Label Conditioning for Game Music Generation）",
+        "desc": "テーマ曲にどれくらい似せるかを指定して、続きの曲をMIDIで作るAI。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-4",
+    "date": "2026-12-04",
+    "title": "光の線だけで歩く巨大建築",
+    "pattern": "文脈×技術",
+    "seed": "Permeable Spaceの「光ファイバーの線だけで空間の輪郭を描く」発想を、Gaussian Point Splattingの1億点描画に載せ替え、実在しない巨大建築を光の線だけで歩ける作品にできるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "permeable-space-2008",
+        "title": "Permeable Space",
+        "desc": "光ファイバーの線だけで建築空間を貫き、光で輪郭を描いた展示。"
+      },
+      {
+        "type": "tech",
+        "id": "gaussian-point-splatting",
+        "title": "Gaussian Point Splatting",
+        "desc": "1億個超の点を使った3D表現を、リアルタイムで描ける新手法。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-5",
+    "date": "2026-12-04",
+    "title": "偽の配達通知を実在ロボットで",
+    "pattern": "文脈×技術",
+    "seed": "PedidosYa「World Cup Delivery」の偽の配達追跡を、SONICで動く人型ロボットに本当に運ばせ、歩行や受け渡しの動きをそのままマップ上で中継したら、嘘の通知が現実になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "pedidosya-world-cup-delivery",
+        "title": "World Cup Delivery",
+        "desc": "優勝祝賀中に「配達中」と偽通知を送り、トロフィーの帰国を追跡マップで見せた施策。"
+      },
+      {
+        "type": "tech",
+        "id": "sonic",
+        "title": "SONIC（GR00T Whole-Body Control）",
+        "desc": "歩行や物の受け渡しなど人型ロボットの全身動作を担う動きのAI。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-6",
+    "date": "2026-12-04",
+    "title": "触れる前に柔らかくなる手",
+    "pattern": "技術×技術",
+    "seed": "Mirror Skinの「触れる場所を先に映す」表示と、MetaBeadsの硬さが切り替わるビーズ素材を重ねたら、触れる前に表示され、触れる瞬間だけ柔らかく変わる介護ロボットの手が作れるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "mirror-skin",
+        "title": "Mirror Skin",
+        "desc": "ロボットの皮膚に、これから触れる体の部位を映して知らせる表示手法。"
+      },
+      {
+        "type": "tech",
+        "id": "metabeads",
+        "title": "MetaBeads",
+        "desc": "ビーズと糸だけで、形や硬さを切り替えられる素材・装置をつくる手法。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-7",
+    "date": "2026-12-04",
+    "title": "盛り上がりで色も変わる映像",
+    "pattern": "技術×技術",
+    "seed": "FreeRockの「場面の熱量で曲のパートを混ぜ替える」仕組みを、AURORA Film Labのフィルムルック混合に接続したら、盛り上がりに合わせて画面の色調まで変わる映像体験ができるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "freerock",
+        "title": "FreeRock",
+        "desc": "遊んでいる状況を読み取り、録音済みパートを混ぜ替える反応型サウンドトラック。"
+      },
+      {
+        "type": "tech",
+        "id": "aurora-film-lab-v1-0",
+        "title": "AURORA Film Lab v1.0",
+        "desc": "実測した12種のフィルム調を混ぜ、独自の色調を作れるグレーディングツール。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-8",
+    "date": "2026-12-04",
+    "title": "名作の撮り方で撮られるアバター",
+    "pattern": "技術×技術",
+    "seed": "ComfyUI-ReaVideoBreakdownで名作映画のカメラワークを数値化し、LivLiv Playerの2.5Dキャラに適用すれば、Webカメラ前で話すだけで名作風に撮られるアバター配信ができるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "comfyui-reavideobreakdown",
+        "title": "ComfyUI-ReaVideoBreakdown",
+        "desc": "参照動画をショットに分解し、カメラワークの数値化までするComfyUIノード。"
+      },
+      {
+        "type": "tech",
+        "id": "livliv-player",
+        "title": "LivLiv Player",
+        "desc": "ブラウザ上で2.5Dキャラを動かし、口パクや顔の動きに対応するライブラリ。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-9",
+    "date": "2026-12-04",
+    "title": "消えゆく所作を覚えるロボット",
+    "pattern": "転用",
+    "seed": "BlinkMimicの「モーションキャプチャ40本をロボットに3分でまねさせる」学習を、郷土芸能の師匠の所作を覚えて残す「動く記録媒体」に転用できるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "blinkmimic",
+        "title": "BlinkMimic",
+        "desc": "人型ロボットに人の全身の動きをまねさせる制御AIを、短時間で学習する手法。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-04-10",
+    "date": "2026-12-04",
+    "title": "職人の道具を3D取扱説明書に",
+    "pattern": "転用",
+    "seed": "AgentSTARの「動画からはさみの可動構造を復元する」力を、工学用途から外して、職人が使う和鋏や道具の動きを3Dの取扱説明書として残す記録に転用できるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "agentstar",
+        "title": "AgentSTAR (Agentic Shape Tracking and Reconstruction)",
+        "desc": "動画を見たAIがBlenderで、はさみなど可動物体の3Dと動きを復元する仕組み。"
+      }
+    ]
   }
 ]
