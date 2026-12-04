@@ -15,6 +15,7 @@
  * ブラウザが解決するとおり、相対パスはoriginを前置するだけで、クエリ文字列を含め
  * 一切変更しない。
  */
+import { siteAuthHeaders } from "./site-auth.mjs";
 import fs from "fs";
 import https from "https";
 import http from "http";
@@ -66,7 +67,7 @@ export function checkImageUrl(url, { redirects = 4, timeoutMs = 15000 } = {}) {
       settled = true;
       resolve(v);
     };
-    const req = mod.get(url, { headers: { "User-Agent": UA } }, (res) => {
+    const req = mod.get(url, { headers: { "User-Agent": UA, ...siteAuthHeaders(url) } }, (res) => {
       if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location && redirects > 0) {
         res.resume();
         const next = new URL(res.headers.location, url).toString();

@@ -14,6 +14,7 @@
  * 使い方: node scripts/verify-deploy.mjs [thumbPath ...]
  *   例) node scripts/verify-deploy.mjs /thumbnails/foo.jpg /thumbnails/bar.jpg
  */
+import { siteAuthHeaders } from "./lib/site-auth.mjs";
 import fs from "fs";
 import os from "os";
 import path from "path";
@@ -55,7 +56,7 @@ function fetchBuf(url) {
   return new Promise((resolve) => {
     let settled = false;
     const settle = (v) => { if (settled) return; settled = true; resolve(v); };
-    const req = https.get(url, { headers: { "User-Agent": "verify-deploy" } }, (res) => {
+    const req = https.get(url, { headers: { "User-Agent": "verify-deploy", ...siteAuthHeaders(url) } }, (res) => {
       if (res.statusCode !== 200) { res.resume(); return settle({ status: res.statusCode, buf: null }); }
       const ch = [];
       const finish = () => settle({ status: 200, buf: Buffer.concat(ch) });

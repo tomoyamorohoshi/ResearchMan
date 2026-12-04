@@ -18,6 +18,8 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://research-man.vercel.app"),
   title: "ResearchMan — Creative Case Archive",
   description: "Cannes Lions / D&AD / Clio / ACC — 世界と国内のクリエイティブ事例アーカイブ",
+  // 合言葉で閉じた非公開サイト。検索エンジンには載せない
+  robots: { index: false, follow: false },
   icons: {
     icon: "/icon.svg",
     apple: "/apple-icon.svg",

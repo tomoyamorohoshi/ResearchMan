@@ -6,6 +6,7 @@
  * 事例タイトル/クライアント名との一致を確認してから採用すること。
  * auto-research-cc.mjs / self-heal-thumbnails.mjs / audit-integrity.mjs が共用する。
  */
+import { siteAuthHeaders } from "./lib/site-auth.mjs";
 import https from "https";
 import http from "http";
 import fs from "fs/promises";
@@ -33,7 +34,7 @@ export function httpGet(url, { maxBytes = 30000, redirects = 4, timeoutMs = 1000
     };
     const req = mod.get(
       url,
-      { headers: { "User-Agent": UA, Accept: "text/html,application/json,*/*" } },
+      { headers: { "User-Agent": UA, Accept: "text/html,application/json,*/*", ...siteAuthHeaders(url) } },
       (res) => {
         if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location && redirects > 0) {
           res.resume();

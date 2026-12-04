@@ -7,6 +7,9 @@ const nextConfig: NextConfig = {
   env: {
     NEXT_PUBLIC_DATA_FROM_BLOB: isBlobDataEnabled(process.env.BLOB_STORE_ID) ? "1" : "",
   },
+  async headers() {
+    return [{ source: "/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] }];
+  },
   images: {
     // 2026-07-08 画像402インシデント: Vercel Hobbyの画像変換クォータを使い切り、
     // /_next/image 経由の全サムネが HTTP 402 になった（キャッシュ済み変換も拒否される）。
