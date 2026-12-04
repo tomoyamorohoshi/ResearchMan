@@ -1,0 +1,1339 @@
+{
+ "year": 2026,
+ "note": "2026 reference rebuilt from public PDFs; winners below have no case in cases.json (audit-cannes uncovered). Ingest via: node scripts/cannes-reconcile.mjs 2026 -> data/cannes/work/2026-plan.json (new[] = works to case-ify, deduped by title+brand) -> cannes-batch-runner / cannes-ingest.",
+ "count": 121,
+ "planNewWorks": 48,
+ "winners": [
+  {
+   "category": "Brand Experience & Activation",
+   "level": "Silver",
+   "title": "The Filet-O-Fish Facebook Society Of 2012",
+   "brand": "McDonald's",
+   "agency": "LEO, London",
+   "country": "United Kingdom",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-brand-experience-activation-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Brand Experience & Activation",
+   "level": "Silver",
+   "title": "Tocayos",
+   "brand": "Heineken",
+   "agency": "LEPUB, Milan",
+   "country": "Italy",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-brand-experience-activation-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Brand Experience & Activation",
+   "level": "Bronze",
+   "title": "Chupa Chups Impossible",
+   "brand": "Perfetti",
+   "agency": "BBH, London",
+   "country": "United Kingdom",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-brand-experience-activation-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Brand Experience & Activation",
+   "level": "Bronze",
+   "title": "Firecatchers",
+   "brand": "Sapeurs Pompiers De France",
+   "agency": "HAVAS PLAY, Paris",
+   "country": "France",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-brand-experience-activation-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Brand Experience & Activation",
+   "level": "Bronze",
+   "title": "Ikea Preowned/Second- Hand Marketplace",
+   "brand": "Ikea",
+   "agency": "McCANN SPAIN, Madrid",
+   "country": "Spain",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-brand-experience-activation-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Brand Experience & Activation",
+   "level": "Bronze",
+   "title": "The Shakespeare Bic",
+   "brand": "Bic",
+   "agency": "VML, Sao Paulo",
+   "country": "Brazil",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-brand-experience-activation-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Brand Experience & Activation",
+   "level": "Bronze",
+   "title": "Lime Guides",
+   "brand": "Corona",
+   "agency": "GREY, New York",
+   "country": "United States",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-brand-experience-activation-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Brand Experience & Activation",
+   "level": "Bronze",
+   "title": "Sheep Happens",
+   "brand": "Penny",
+   "agency": "SAINT ELMOS, Munich / CHARLES & CHARLOTTE, Berlin",
+   "country": "Germany",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-brand-experience-activation-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Brand Experience & Activation",
+   "level": "Bronze",
+   "title": "Cancer Prevention Discounts",
+   "brand": "Broadfork Produce",
+   "agency": "TANK WORLDWIDE, Montreal",
+   "country": "Canada",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-brand-experience-activation-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Brand Experience & Activation",
+   "level": "Bronze",
+   "title": "The Big Redemption",
+   "brand": "Frontier Airlines",
+   "agency": "BARKLEYOKRP, Kansas City",
+   "country": "United States",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-brand-experience-activation-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Brand Experience & Activation",
+   "level": "Bronze",
+   "title": "Run Back The Miracle",
+   "brand": "Michelob Ultra",
+   "agency": "WIEDEN+KENNEDY, New York",
+   "country": "United States",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-brand-experience-activation-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Brand Experience & Activation",
+   "level": "Bronze",
+   "title": "Kitkat Security Detail",
+   "brand": "Kitkat",
+   "agency": "COURAGE, Toronto",
+   "country": "Canada",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-brand-experience-activation-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Brand Experience & Activation",
+   "level": "Bronze",
+   "title": "Chupa Chups Impossible",
+   "brand": "Perfetti",
+   "agency": "BBH, London",
+   "country": "United Kingdom",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-brand-experience-activation-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Brand Experience & Activation",
+   "level": "Bronze",
+   "title": "Pedigree Caramelo",
+   "brand": "Pedigree",
+   "agency": "ALMAPBBDO, Sao Paulo",
+   "country": "Brazil",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-brand-experience-activation-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Brand Experience & Activation",
+   "level": "Bronze",
+   "title": "Vaseline And The Real Nigerian Prince",
+   "brand": "Vaseline",
+   "agency": "LEO, Singapore",
+   "country": "Singapore",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-brand-experience-activation-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Brand Experience & Activation",
+   "level": "Bronze",
+   "title": "Vaseline Verified",
+   "brand": "Vaseline",
+   "agency": "OGILVY SINGAPORE",
+   "country": "Singapore",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-brand-experience-activation-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Brand Experience & Activation",
+   "level": "Bronze",
+   "title": "Hear In Hijab",
+   "brand": "Wardah",
+   "agency": "DENTSU CREATIVE, Jakarta",
+   "country": "Indonesia",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-brand-experience-activation-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Brand Experience & Activation",
+   "level": "Bronze",
+   "title": "The Period Uniform",
+   "brand": "Somos Martina",
+   "agency": "SERVICEPLAN GERMANY, Munich",
+   "country": "Germany",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-brand-experience-activation-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Creative Commerce",
+   "level": "Bronze",
+   "title": "The Period Uniform",
+   "brand": "Somos Martina",
+   "agency": "SERVICEPLAN GERMANY, Munich",
+   "country": "Germany",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-creative-commerce-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Creative Data",
+   "level": "Bronze",
+   "title": "Dying Reviews",
+   "brand": "Hospice Nz",
+   "agency": "McCANN, Wellington",
+   "country": "New Zealand",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-creative-data-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Creative Effectiveness",
+   "level": "Bronze",
+   "title": "Preserved Promos",
+   "brand": "Ziploc",
+   "agency": "VML, New York",
+   "country": "United States",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-creative-effectiveness-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Creative Effectiveness",
+   "level": "Bronze",
+   "title": "U Up?",
+   "brand": "Ikea",
+   "agency": "RETHINK, Toronto",
+   "country": "Canada",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-creative-effectiveness-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Creative Strategy",
+   "level": "Bronze",
+   "title": "Columbia",
+   "brand": "Columbia Sportswear",
+   "agency": "COLUMBIA, Portland / adam&eve\\TBWA, London",
+   "country": "United States / United Kingdom",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-creative-strategy-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Design",
+   "level": "Bronze",
+   "title": "Drawn To D&Ad",
+   "brand": "D&Ad",
+   "agency": "JONES KNOWLES RITCHIE, London",
+   "country": "United Kingdom",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-design-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Design",
+   "level": "Bronze",
+   "title": "The Undropped Kit",
+   "brand": "Asics",
+   "agency": "GOLIN KETCHUM, London / GUT, Toronto",
+   "country": "United Kingdom / Canada",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-design-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Direct",
+   "level": "Silver",
+   "title": "Field Barcode",
+   "brand": "Mercado Livre",
+   "agency": "GUT, Sao Paulo",
+   "country": "Brazil",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-direct-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Direct",
+   "level": "Silver",
+   "title": "One More Question",
+   "brand": "Lalcec",
+   "agency": "GREY ARGENTINA, Buenos Aires",
+   "country": "Argentina",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-direct-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Direct",
+   "level": "Silver",
+   "title": "Prime Time 0.7",
+   "brand": "Frecuencia Latina",
+   "agency": "FAHRENHEIT DDB, Lima",
+   "country": "Peru",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-direct-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Direct",
+   "level": "Silver",
+   "title": "The Golden Zone",
+   "brand": "McDonald's",
+   "agency": "TBWA\\COLOMBIA, Bogotá / DDB COLOMBIA, Bogota",
+   "country": "Colombia",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-direct-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Direct",
+   "level": "Silver",
+   "title": "Discount Chants",
+   "brand": "Mercado Libre",
+   "agency": "GUT, Buenos Aires",
+   "country": "Argentina",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-direct-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Direct",
+   "level": "Silver",
+   "title": "Copycats Welcome",
+   "brand": "Clash Royale",
+   "agency": "DAVID, New York",
+   "country": "United States",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-direct-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Direct",
+   "level": "Silver",
+   "title": "The Kitkat Heist",
+   "brand": "Kitkat",
+   "agency": "VML, London",
+   "country": "United Kingdom",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-direct-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Direct",
+   "level": "Bronze",
+   "title": "The Pub That Refused To Die",
+   "brand": "Heineken",
+   "agency": "LEPUB, Milan / PUBLICIS, Dublin",
+   "country": "Italy / Ireland",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-direct-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Direct",
+   "level": "Bronze",
+   "title": "Prime Time 0.7",
+   "brand": "Frecuencia Latina",
+   "agency": "FAHRENHEIT DDB, Lima",
+   "country": "Peru",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-direct-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Direct",
+   "level": "Bronze",
+   "title": "Santa Maria Pueblo Hotel",
+   "brand": "Senatur",
+   "agency": "ONIRIA\\TBWA, Asuncion",
+   "country": "Paraguay",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-direct-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Direct",
+   "level": "Bronze",
+   "title": "Scratch Your Data",
+   "brand": "Mercado Livre",
+   "agency": "GUT, Sao Paulo",
+   "country": "Brazil",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-direct-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Direct",
+   "level": "Bronze",
+   "title": "Resize The Price",
+   "brand": "Aguila",
+   "agency": "DAVID, Bogota / DAVID, Madrid",
+   "country": "Colombia / Spain",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-direct-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Direct",
+   "level": "Bronze",
+   "title": "Fantastic Keys",
+   "brand": "Marvel, The Walt Disney Company France",
+   "agency": "MARCEL, Paris",
+   "country": "France",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-direct-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Direct",
+   "level": "Bronze",
+   "title": "Let's End Fast Tech",
+   "brand": "Back Market",
+   "agency": "MARCEL, Paris",
+   "country": "France",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-direct-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Direct",
+   "level": "Bronze",
+   "title": "Lucky Fan Index",
+   "brand": "Wisła Kraków Football Club",
+   "agency": "VML, Warsaw",
+   "country": "Poland",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-direct-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Direct",
+   "level": "Bronze",
+   "title": "The Most Epic Watch Party Group",
+   "brand": "Lay's",
+   "agency": "SLAP GLOBAL, Buenos Aires / PEPSICO, Harrison",
+   "country": "Argentina / United States",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-direct-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Direct",
+   "level": "Bronze",
+   "title": "Bedtime Donations",
+   "brand": "Royal Society For Blind Children",
+   "agency": "INNOCEAN BERLIN",
+   "country": "Germany",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-direct-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Direct",
+   "level": "Bronze",
+   "title": "The Filet-O-Fish Facebook Society Of 2012",
+   "brand": "McDonald's",
+   "agency": "LEO, London",
+   "country": "United Kingdom",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-direct-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Direct",
+   "level": "Bronze",
+   "title": "Cheetos Flamin’ Hot Dill Pickle Relaunch",
+   "brand": "Cheetos",
+   "agency": "GUT, Miami",
+   "country": "United States",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-direct-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Direct",
+   "level": "Bronze",
+   "title": "Scratch Your Data",
+   "brand": "Mercado Livre",
+   "agency": "GUT, Sao Paulo",
+   "country": "Brazil",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-direct-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Direct",
+   "level": "Bronze",
+   "title": "Simply Nkd™ The Renaissance Of Snacking",
+   "brand": "Simply Nkd™",
+   "agency": "GUT, Miami",
+   "country": "United States",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-direct-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Direct",
+   "level": "Bronze",
+   "title": "Custom Billboards",
+   "brand": "Mercado Libre",
+   "agency": "GUT, Buenos Aires",
+   "country": "Argentina",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-direct-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Direct",
+   "level": "Bronze",
+   "title": "Protect The Peanut",
+   "brand": "Mars Snacking",
+   "agency": "BBDO, Chicago",
+   "country": "United States",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-direct-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Direct",
+   "level": "Bronze",
+   "title": "Sos Pos",
+   "brand": "Bcp",
+   "agency": "CIRCUS GREY, Lima",
+   "country": "Peru",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-direct-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Film",
+   "level": "Grand Prix",
+   "title": "Can I Get A Six Pack Quickly?",
+   "brand": "Claude",
+   "agency": "MOTHER, London",
+   "country": "United Kingdom",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-film-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Film",
+   "level": "Gold",
+   "title": "Hope",
+   "brand": "Ikea",
+   "agency": "TRY, Oslo",
+   "country": "Norway",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-film-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Film",
+   "level": "Silver",
+   "title": "First School Poo",
+   "brand": "Andrex",
+   "agency": "KIMBERLY-CLARK, Surrey",
+   "country": "United Kingdom",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-film-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Film",
+   "level": "Silver",
+   "title": "After Shit Happened Service",
+   "brand": "Shield Insurance",
+   "agency": "VML, Bangkok",
+   "country": "Thailand",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-film-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Film",
+   "level": "Silver",
+   "title": "Axa – Nothing Stops Women's Rugby",
+   "brand": "Axa France",
+   "agency": "PUBLICIS CONSEIL, Paris",
+   "country": "France",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-film-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Film",
+   "level": "Bronze",
+   "title": "Slide",
+   "brand": "Apple",
+   "agency": "APPLE, Cupertino",
+   "country": "United States",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-film-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Film",
+   "level": "Bronze",
+   "title": "Never Over",
+   "brand": "Eli Lilly",
+   "agency": "WIEDEN+KENNEDY, Portland",
+   "country": "United States",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-film-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Film",
+   "level": "Bronze",
+   "title": "Good Days",
+   "brand": "Lilly",
+   "agency": "WIEDEN+KENNEDY, Portland",
+   "country": "United States",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-film-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Film",
+   "level": "Bronze",
+   "title": "Unloved",
+   "brand": "Intermarché",
+   "agency": "ROMANCE, Paris",
+   "country": "France",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-film-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Film",
+   "level": "Bronze",
+   "title": "Bring A Book To Life",
+   "brand": "Amazon",
+   "agency": "DROGA5, PART OF ACCENTURE SONG, London",
+   "country": "United Kingdom",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-film-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Film",
+   "level": "Bronze",
+   "title": "Dish",
+   "brand": "Open Ai",
+   "agency": "ISLE OF ANY, New York",
+   "country": "United States",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-film-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Film",
+   "level": "Bronze",
+   "title": "In Good Time",
+   "brand": "Uber",
+   "agency": "MOTHER NEW YORK / MOTHER, London",
+   "country": "United States / United Kingdom",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-film-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Film",
+   "level": "Bronze",
+   "title": "Help!",
+   "brand": "Santalucía",
+   "agency": "ORIOL VILLAR, Barcelona",
+   "country": "Spain",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-film-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Film",
+   "level": "Bronze",
+   "title": "Mother Strike",
+   "brand": "Snack Jack",
+   "agency": "HANAMI FOOD, Bangkok / CHOOJAI AND FRIENDS, Bangkok",
+   "country": "Thailand",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-film-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Film",
+   "level": "Bronze",
+   "title": "Love Hurts",
+   "brand": "Vaseline",
+   "agency": "OGILVY SINGAPORE / VML SOUTH AFRICA, Johannesburg",
+   "country": "Singapore / South Africa",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-film-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Film",
+   "level": "Bronze",
+   "title": "Mafia",
+   "brand": "Purga Studio",
+   "agency": "GUT, Mexico City",
+   "country": "Mexico",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-film-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Film",
+   "level": "Bronze",
+   "title": "Original Forever",
+   "brand": "Adidas",
+   "agency": "JOHANNES LEONARDO, New York / ADIDAS, London",
+   "country": "United States / United Kingdom",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-film-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Film",
+   "level": "Bronze",
+   "title": "The Mexican Dream - The Work",
+   "brand": "Indio",
+   "agency": "OGILVY, Mexico City",
+   "country": "Mexico",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-film-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Film",
+   "level": "Bronze",
+   "title": "Who’s Waiting For You?",
+   "brand": "Cerveza Victoria",
+   "agency": "WIEDEN+KENNEDY, Mexico",
+   "country": "Mexico",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-film-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Film",
+   "level": "Bronze",
+   "title": "First School Poo",
+   "brand": "Andrex",
+   "agency": "KIMBERLY-CLARK, Surrey",
+   "country": "United Kingdom",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-film-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Film",
+   "level": "Bronze",
+   "title": "Love Hurts",
+   "brand": "Vaseline",
+   "agency": "OGILVY SINGAPORE / VML SOUTH AFRICA, Johannesburg",
+   "country": "Singapore / South Africa",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-film-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Film",
+   "level": "Bronze",
+   "title": "The Kaprao Criminals",
+   "brand": "Kfc Thailand",
+   "agency": "WOLF BKK, Bangkok",
+   "country": "Thailand",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-film-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Health & Wellness",
+   "level": "Bronze",
+   "title": "The Shooting",
+   "brand": "Newspaper La Union And Article 19",
+   "agency": "GREY, Mexico City",
+   "country": "Mexico",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-health-wellness-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Health & Wellness",
+   "level": "Bronze",
+   "title": "Renu Vs The City",
+   "brand": "St. Jude India Childcare Centres",
+   "agency": "OGILVY, Mumbai",
+   "country": "India",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-health-wellness-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Industry Craft",
+   "level": "Gold",
+   "title": "Hope",
+   "brand": "Ikea",
+   "agency": "TRY, Oslo",
+   "country": "Norway",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-industry-craft-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Industry Craft",
+   "level": "Bronze",
+   "title": "Hope",
+   "brand": "Ikea",
+   "agency": "TRY, Oslo",
+   "country": "Norway",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-industry-craft-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Industry Craft",
+   "level": "Bronze",
+   "title": "Pedro",
+   "brand": "Coca-Cola",
+   "agency": "VML, New York / VML, Sao Paulo / VML, Mexico City",
+   "country": "United States / Brazil / Mexico",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-industry-craft-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Industry Craft",
+   "level": "Bronze",
+   "title": "The Missing Word Dictionary",
+   "brand": "Visioning Beyond Violence, Youth Alive!",
+   "agency": "FCB HEALTH NEW YORK",
+   "country": "United States",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-industry-craft-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Luxury & Lifestyle",
+   "level": "Grand Prix",
+   "title": "Warmer Together",
+   "brand": "Moncler",
+   "agency": "WESAYHI, Sliema",
+   "country": "Malta",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-luxury-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Luxury & Lifestyle",
+   "level": "Gold",
+   "title": "Tiffany & Co. X Netflix's Frankenstein",
+   "brand": "Tiffany & Co. And Netflix Brand Creative Studio",
+   "agency": "TIFFANY & CO, New York / NETFLIX, Los Angeles / THE TIFFANY ARCHIVES, New York / TIFFANY GLOBAL MARKETING, New York / TIFFANY GLOBAL MEDIA, New York / TIFFANY BRAND CREATIVE, New York",
+   "country": "United States",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-luxury-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Luxury & Lifestyle",
+   "level": "Silver",
+   "title": "Code For The Protection And Inclusion Of Black Consumers",
+   "brand": "L'oréal Luxe",
+   "agency": "BETA COLLECTIVE, Sao Paulo",
+   "country": "Brazil",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-luxury-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Luxury & Lifestyle",
+   "level": "Bronze",
+   "title": "Born In Roma Rendez-Vous Ivory Collection / Studio 54 Experience",
+   "brand": "Valentino Beauty",
+   "agency": "MAISON BETC, Paris",
+   "country": "France",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-luxury-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Luxury & Lifestyle",
+   "level": "Bronze",
+   "title": "Owners Reunions",
+   "brand": "Porsche Latin American›",
+   "agency": "THE COMMUNITY, Miami",
+   "country": "United States",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-luxury-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Media",
+   "level": "Silver",
+   "title": "Field Barcode",
+   "brand": "Mercado Livre",
+   "agency": "GUT, Sao Paulo",
+   "country": "Brazil",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-media-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Media",
+   "level": "Silver",
+   "title": "Uva Uva Bombón",
+   "brand": "Uva App",
+   "agency": "DE LA CRUZ OGILVY, San Juan",
+   "country": "Puerto Rico",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-media-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Media",
+   "level": "Bronze",
+   "title": "Dove R/Eal Reviews",
+   "brand": "Dove Hair",
+   "agency": "DAVID, London / DAVID, Madrid",
+   "country": "United Kingdom / Spain",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-media-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Media",
+   "level": "Bronze",
+   "title": "Td Fractional Window Shopping",
+   "brand": "Td",
+   "agency": "OGILVY, Toronto",
+   "country": "Canada",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-media-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Media",
+   "level": "Bronze",
+   "title": "The Arepa That Unites",
+   "brand": "Warner Music Colombia",
+   "agency": "BUENTIPO, Bogota",
+   "country": "Colombia",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-media-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Media",
+   "level": "Bronze",
+   "title": "Uv Tattoo To Learn",
+   "brand": "Isdin",
+   "agency": "HAVAS PLAY, Barcelona",
+   "country": "Spain",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-media-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Media",
+   "level": "Bronze",
+   "title": "Crosses For Crisis",
+   "brand": "Red Cross Flanders",
+   "agency": "MUTANT, Antwerp",
+   "country": "Belgium",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-media-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Media",
+   "level": "Bronze",
+   "title": "Terms And Conditions Of Being A Girl",
+   "brand": "Ville De Paris",
+   "agency": "BETC, Paris",
+   "country": "France",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-media-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Media",
+   "level": "Bronze",
+   "title": "Price Packs",
+   "brand": "Penny",
+   "agency": "SERVICEPLAN GERMANY, Munich",
+   "country": "Germany",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-media-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Media",
+   "level": "Bronze",
+   "title": "Stella Locad Guides",
+   "brand": "Stella Artois",
+   "agency": "AB INBEV, Buenos Aires",
+   "country": "Argentina",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-media-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Media",
+   "level": "Bronze",
+   "title": "The Golden Zone",
+   "brand": "McDonald's",
+   "agency": "TBWA\\COLOMBIA, Bogotá / DDB COLOMBIA, Bogota",
+   "country": "Colombia",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-media-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Media",
+   "level": "Bronze",
+   "title": "Savings Index",
+   "brand": "Natwest",
+   "agency": "INITIATIVE MEDIA, London / NATWEST, london",
+   "country": "United Kingdom",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-media-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Outdoor",
+   "level": "Bronze",
+   "title": "Listening",
+   "brand": "Kitkat",
+   "agency": "VML, London",
+   "country": "United Kingdom",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-outdoor-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "PR",
+   "level": "Bronze",
+   "title": "Protest March Of The Penguins",
+   "brand": "Penguins Internationa L",
+   "agency": "RETHINK, Toronto",
+   "country": "Canada",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-pr-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "PR",
+   "level": "Bronze",
+   "title": "#Mainflavourenergy",
+   "brand": "Hellmann's",
+   "agency": "EDELMAN, Toronto",
+   "country": "Canada",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-pr-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "PR",
+   "level": "Bronze",
+   "title": "The Legacy Of Virginia Giuffre",
+   "brand": "Virginia Giuffre",
+   "agency": "DINI VON MUEFFLING COMMUNICATIONS, New York",
+   "country": "United States",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-pr-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "PR",
+   "level": "Bronze",
+   "title": "The Unburied Casket",
+   "brand": "Women For Change",
+   "agency": "EDELMAN SA, Johannesburg",
+   "country": "South Africa",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-pr-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "PR",
+   "level": "Bronze",
+   "title": "(Save A) Life Insurance",
+   "brand": "Generali",
+   "agency": "VML, Bucharest / VML, New York",
+   "country": "Romania / United States",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-pr-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "PR",
+   "level": "Bronze",
+   "title": "Viagra Blue Brands",
+   "brand": "Viatris",
+   "agency": "OGILVY, Shanghai",
+   "country": "Mainland China",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-pr-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "PR",
+   "level": "Bronze",
+   "title": "Missing Managers",
+   "brand": "Xbox",
+   "agency": "McCANN LONDON",
+   "country": "United Kingdom",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-pr-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "PR",
+   "level": "Bronze",
+   "title": "The Coolest Ihram",
+   "brand": "Saudia",
+   "agency": "LANDOR, Dubai",
+   "country": "United Arab Emirates",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-pr-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "PR",
+   "level": "Bronze",
+   "title": "The Pub That Refused To Die",
+   "brand": "Heineken",
+   "agency": "LEPUB, Milan / PUBLICIS, Dublin",
+   "country": "Italy / Ireland",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-pr-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "PR",
+   "level": "Bronze",
+   "title": "Missing Letters Of Worth",
+   "brand": "L’oréal Paris",
+   "agency": "FP7 McCANN DUBAI",
+   "country": "United Arab Emirates",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-pr-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "PR",
+   "level": "Bronze",
+   "title": "§Hoplefting",
+   "brand": "Laut Gegen Nazis E.v.",
+   "agency": "JUNG VON MATT, Hamburg",
+   "country": "Germany",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-pr-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Social & Creator",
+   "level": "Bronze",
+   "title": "Road Test Royale",
+   "brand": "The General Auto Insurance",
+   "agency": "BBDO, Chicago",
+   "country": "United States",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-social-creators-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Social & Creator",
+   "level": "Bronze",
+   "title": "The Filet-O-Fish Facebook Society Of 2012",
+   "brand": "McDonald's",
+   "agency": "LEO, London",
+   "country": "United Kingdom",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-social-creators-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Social & Creator",
+   "level": "Bronze",
+   "title": "The Fandom Comeback",
+   "brand": "Tecate",
+   "agency": "LEPUB, Mexico City",
+   "country": "Mexico",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-social-creators-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Social & Creator",
+   "level": "Bronze",
+   "title": "Cif Clean My Name",
+   "brand": "Cif",
+   "agency": "DROGA5, PART OF ACCENTURE SONG, Sao Paulo",
+   "country": "Brazil",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-social-creators-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Social & Creator",
+   "level": "Bronze",
+   "title": "Sheep Happens",
+   "brand": "Penny",
+   "agency": "SAINT ELMOS, Munich / CHARLES & CHARLOTTE, Berlin",
+   "country": "Germany",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-social-creators-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Social & Creator",
+   "level": "Bronze",
+   "title": "M&M's Ricktok",
+   "brand": "M&M's",
+   "agency": "BBDO, Chicago",
+   "country": "United States",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-social-creators-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Social & Creator",
+   "level": "Bronze",
+   "title": "The Least Most Interesting Man",
+   "brand": "Dos Equis",
+   "agency": "LEPUB, New York",
+   "country": "United States",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-social-creators-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Social & Creator",
+   "level": "Bronze",
+   "title": "Cover It",
+   "brand": "Unaids",
+   "agency": "AFRICA CREATIVE, Sao Paulo",
+   "country": "Brazil",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-social-creators-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Social & Creator",
+   "level": "Bronze",
+   "title": "Bad Bunny Halftime Show - Shot On Iphone",
+   "brand": "Apple",
+   "agency": "APPLE, Cupertino",
+   "country": "United States",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-social-creators-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Social & Creator",
+   "level": "Bronze",
+   "title": "Re-Commerce Atacama",
+   "brand": "Vtex & Desierto Vestido & Fashion Revolution",
+   "agency": "ARTPLAN, Sao Paulo",
+   "country": "Brazil",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-social-creators-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Social & Creator",
+   "level": "Bronze",
+   "title": "A Cry For Hydration",
+   "brand": "Studena",
+   "agency": "IMAGO, Zagreb",
+   "country": "Croatia",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-social-creators-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Social & Creator",
+   "level": "Bronze",
+   "title": "Let's End Fast Tech",
+   "brand": "Back Market",
+   "agency": "MARCEL, Paris",
+   "country": "France",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-social-creators-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Social & Creator",
+   "level": "Bronze",
+   "title": "The Bite",
+   "brand": "Burger King",
+   "agency": "MOJO SUPERMARKET, New York / BARKLEYOKRP, Chicago",
+   "country": "United States",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-social-creators-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Social & Creator",
+   "level": "Bronze",
+   "title": "¡Hola!",
+   "brand": "Colas Iceland",
+   "agency": "COLAS ICELAND, Hafnarfjorour / PIPAR\\TBWA, Reykjavik",
+   "country": "Iceland",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-social-creators-cannes-lions-2026.pdf"
+   ]
+  },
+  {
+   "category": "Social & Creator",
+   "level": "Bronze",
+   "title": "The Password Heist",
+   "brand": "Leroy Merlin",
+   "agency": "BETC, Paris / BETC FULLSIX, Paris",
+   "country": "France",
+   "sources": [
+    "https://www.reasonwhy.es/media/library/ganadores-social-creators-cannes-lions-2026.pdf"
+   ]
+  }
+ ]
+}
