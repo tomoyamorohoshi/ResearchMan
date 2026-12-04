@@ -5,7 +5,8 @@ import assert from "node:assert/strict";
 import fs from "fs/promises";
 import os from "os";
 import path from "path";
-import { csvRow, orderCandidates, processCase } from "./rehost-thumbnails.mjs";
+import sharp from "sharp";
+import { csvRow, orderCandidates, processCase, isFlatImage } from "./rehost-thumbnails.mjs";
 
 async function mkCtx(t, deps) {
   const dir = await fs.mkdtemp(path.join(os.tmpdir(), "rehost-"));
@@ -35,7 +36,11 @@ test("orderCandidates: 公式ページ→プレスリリース→YouTube の順�
 test("processCase: 公式ページ採用 → 旧ファイルをarchiveへ移動しthumbnail更新", async (t) => {
   const ctx = await mkCtx(t, {
     search: async () => ({ candidates: [{ kind: "official_page", url: "https://www.milkbone.com/lick" }], queries: ["q1"] }),
-    saveFromPage: async (id) => { await fs.writeFile(path.join(ctx.publicDir, "thumbnails", `${id}.jpg`), "new"); return `/thumbnails/${id}.jpg`; },
+    saveFromPage: async (id) => {
+      const raw = Buffer.alloc(64 * 64 * 3); for (let i = 0; i < raw.length; i++) raw[i] = (i * 97) % 256;
+      await sharp(raw, { raw: { width: 64, height: 64, channels: 3 } }).jpeg().toFile(path.join(ctx.publicDir, "thumbnails", `${id}.jpg`));
+      return `/thumbnails/${id}.jpg`;
+    },
     fetchYouTubeInfo: async () => null,
   });
   await touch(ctx, "thumbnails", "c1.jpg"); await touch(ctx, "thumbnails-sm", "c1.webp"); await touch(ctx, "thumbnails-graph", "c1.jpg");
@@ -44,7 +49,7 @@ test("processCase: 公式ページ採用 → 旧ファイルをarchiveへ移動�
   assert.equal(r.status, "done");
   assert.equal(r.kind, "brand");
   assert.equal(c.thumbnail, "/thumbnails/c1.jpg");
-  assert.equal(await fs.readFile(path.join(ctx.publicDir, "thumbnails/c1.jpg"), "utf8"), "new");
+  assert.notEqual(await fs.readFile(path.join(ctx.publicDir, "thumbnails/c1.jpg"), "utf8"), "x", "新ファイルに置換");
   assert.equal(await fs.readFile(path.join(ctx.archiveDir, "thumbnails/c1.jpg"), "utf8"), "x");
   assert.ok(await exists(path.join(ctx.archiveDir, "thumbnails-graph/c1.jpg")));
 });
@@ -96,4 +101,32 @@ test("processCase: 検索で見つけたYouTube候補は動画照合に通った
   const r = await processCase(c, ctx);
   assert.equal(r.status, "needs_manual");
   assert.ok(await exists(path.join(ctx.publicDir, "thumbnails/c4.jpg")));
+});
+
+test("processCase: 保存後の画像が単色なら不採用にして旧ファイルを復元", async (t) => {
+  const ctx = await mkCtx(t, {
+    search: async () => ({ candidates: [{ kind: "official_page", url: "https://www.milkbone.com/x" }], queries: ["q"] }),
+    saveFromPage: async (id) => {
+      const p = path.join(ctx.publicDir, "thumbnails", `${id}.jpg`);
+      await sharp({ create: { width: 64, height: 64, channels: 3, background: "#ffdd00" } }).jpeg().toFile(p);
+      return `/thumbnails/${id}.jpg`;
+    },
+    fetchYouTubeInfo: async () => null,
+  });
+  await touch(ctx, "thumbnails", "c5.jpg");
+  const c = { id: "c5", title: "T", client: "Milk-Bone", link: "https://x", thumbnail: "/thumbnails/c5.jpg" };
+  const r = await processCase(c, ctx);
+  assert.equal(r.status, "needs_manual");
+  assert.equal(await fs.readFile(path.join(ctx.publicDir, "thumbnails/c5.jpg"), "utf8"), "x", "旧ファイルが復元");
+});
+
+test("isFlatImage: 単色true / ノイズfalse", async (t) => {
+  const dir = await fs.mkdtemp(path.join(os.tmpdir(), "flat-"));
+  t.after(() => fs.rm(dir, { recursive: true, force: true }));
+  const flat = path.join(dir, "f.png"), noisy = path.join(dir, "n.png");
+  await sharp({ create: { width: 32, height: 32, channels: 3, background: "#ffdd00" } }).png().toFile(flat);
+  const raw = Buffer.alloc(32 * 32 * 3); for (let i = 0; i < raw.length; i++) raw[i] = (i * 97) % 256;
+  await sharp(raw, { raw: { width: 32, height: 32, channels: 3 } }).png().toFile(noisy);
+  assert.equal(await isFlatImage(flat), true);
+  assert.equal(await isFlatImage(noisy), false);
 });
