@@ -40,7 +40,7 @@ export function isBlockedLinkHost(url) {
   if (!url) return false;
   let host;
   try {
-    host = new URL(url).hostname.toLowerCase();
+    host = new URL(url).hostname.toLowerCase().replace(/\.+$/, ""); // 末尾ドットのFQDN（"lovethework.com."）も同一視
   } catch {
     return false;
   }

@@ -64,6 +64,16 @@ const AWARD_SCHEMA = {
   },
 }
 
+// リンク採用不可ホスト（scripts/lib/norm-link.mjs の BLOCKED_LINK_HOSTS と同じ。末尾ドット・サブドメイン対応）
+const isBlockedHost = (u) => {
+  try {
+    const h = new URL(u).hostname.toLowerCase().replace(/\.+$/, '')
+    return ['lovethework.com', 'canneslions.com'].some((b) => h === b || h.endsWith('.' + b))
+  } catch {
+    return false
+  }
+}
+
 phase('Collect')
 const collected = await parallel(
   angles.map((a) => () =>
@@ -81,6 +91,7 @@ const candidates = collected
   .filter((c) => {
     const k = (c.url || '').replace(/\/+$/, '').toLowerCase()
     if (!k || seen.has(k)) return false
+    if (isBlockedHost(c.url)) return false // lovethework/canneslions はリンク採用不可（robots.txt/規約）
     seen.add(k)
     return true
   })

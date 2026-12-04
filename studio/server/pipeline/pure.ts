@@ -4,7 +4,7 @@
  * ここに集約する（DESIGN.md §6・auto-research-cc.mjsのtoId/normTitle等を移植・TS化）。
  */
 import { clampCount } from "../jobs.js";
-import { normLink } from "../../../scripts/lib/norm-link.mjs";
+import { normLink, isBlockedLinkHost } from "../../../scripts/lib/norm-link.mjs";
 
 // ── リクエスト検証 ──────────────────────────────────────────────
 
@@ -154,6 +154,7 @@ export function dedupeCandidates(
 
   for (const c of candidates) {
     if (!c?.title?.trim() || !c?.year || !c?.link?.trim()) continue;
+    if (isBlockedLinkHost(c.link)) continue; // robots.txt/規約でリンク採用不可のホスト
     const id = toCaseId(c.title, c.year, c.client);
     const titleKey = normalizeTitleKey(c.title);
     const linkKey = normLink(c.link);

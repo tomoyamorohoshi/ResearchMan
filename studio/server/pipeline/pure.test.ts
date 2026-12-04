@@ -472,3 +472,16 @@ test("upsertOrderTagLine: 衝突回避名も既に別kindで使われていた�
 function escapeForRegex(s: string): string {
   return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
+
+test("dedupeCandidates: lovethework/canneslions のリンクの候補は除外される", () => {
+  const existing = buildExistingCaseIndex([]);
+  const kept = dedupeCandidates(
+    [
+      { title: "Blocked A", year: "2026", link: "https://www.lovethework.com/en/work/a" },
+      { title: "Blocked B", year: "2026", link: "https://canneslions.com./x" },
+      { title: "Fine C", year: "2026", link: "https://example.com/c" },
+    ],
+    existing,
+  );
+  assert.deepEqual(kept.map((k) => k.title), ["Fine C"]);
+});
