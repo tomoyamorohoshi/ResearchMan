@@ -35,3 +35,9 @@ test("pickThumbnailSrc: 縮小版が定義できないパスは常に元画像",
   assert.equal(pickThumbnailSrc("/thumbnails/tech/x.jpg", false), "/thumbnails/tech/x.jpg");
   assert.equal(pickThumbnailSrc("https://e.com/a.jpg", false), "https://e.com/a.jpg");
 });
+
+test("pickThumbnailSrc: YouTubeホットリンク(i.ytimg.com)はそのまま使う（縮小版なし）", () => {
+  const u = "https://i.ytimg.com/vi/abcdefghijk/hqdefault.jpg";
+  assert.equal(smThumbnailPath(u), null);
+  assert.equal(pickThumbnailSrc(u, false), u);
+});

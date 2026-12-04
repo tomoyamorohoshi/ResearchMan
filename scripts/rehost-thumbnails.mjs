@@ -13,6 +13,7 @@
 import fs from "fs/promises";
 import path from "path";
 import { fileURLToPath, pathToFileURL } from "url";
+import sharp from "sharp";
 import { classifySource, youtubeHotlinkUrl, isYouTubeHotlink } from "./lib/image-source-policy.mjs";
 import { saveThumbnailFromPage } from "./save-thumbnail.mjs";
 import { fetchYouTubeInfo, videoMatchesCase, isHumanVerifiedVideo } from "./verify-video.mjs";
@@ -60,6 +61,17 @@ export async function searchOfficial(c) {
     timeout: SEARCH_TIMEOUT_MS, marker: '"candidates"', model: "sonnet", allowedTools: "WebSearch,WebFetch",
   });
   return { candidates: Array.isArray(out?.candidates) ? out.candidates : [], queries: Array.isArray(out?.queries) ? out.queries : [] };
+}
+
+/** ほぼ単色（ロゴ無しのベタ塗り・プレースホルダ等）の画像か。各チャンネルの標準偏差の平均が閾値未満なら true。 */
+export async function isFlatImage(file, threshold = 12) {
+  try {
+    const { channels } = await sharp(file).stats();
+    const mean = channels.slice(0, 3).reduce((a, ch) => a + ch.stdev, 0) / Math.min(3, channels.length);
+    return mean < threshold;
+  } catch {
+    return true; // 読めない画像は不採用
+  }
 }
 
 const defaultDeps = { search: searchOfficial, saveFromPage: saveThumbnailFromPage, fetchYouTubeInfo };
@@ -129,6 +141,16 @@ export async function processCase(c, ctx) {
       if (ctx.dry) return { status: "done", kind: verdict.kind, sourceUrl: cand.url, oldFile };
       const saved = await deps.saveFromPage(c.id, cand.url, c, { verifiedPressRelease: cand.kind === "press_release" });
       if (!saved) { tried.push({ ...cand, result: "no-image" }); continue; }
+      if (saved.startsWith("/thumbnails/") && (await isFlatImage(path.join(ctx.publicDir, saved)))) {
+        // 単色プレースホルダ等は不採用。今保存した新ファイルだけ消す（旧ファイルは archive にある）
+        await Promise.all(["thumbnails", "thumbnails-sm"].map(async (d) => {
+          for (const n of await fs.readdir(path.join(ctx.publicDir, d)).catch(() => [])) {
+            if (path.parse(n).name === c.id) await fs.rm(path.join(ctx.publicDir, d, n), { force: true });
+          }
+        }));
+        tried.push({ ...cand, result: "flat-image" });
+        continue;
+      }
       c.thumbnail = saved;
       return { status: "done", kind: verdict.kind, sourceUrl: cand.url, oldFile };
     }
