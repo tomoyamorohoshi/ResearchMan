@@ -263,7 +263,7 @@ async function runAutoresearch() {
           runNode("scripts/notify-line.mjs", ["--kind", "share", "--result", "unverified"]);
         }
       } else {
-        log(`push失敗（pre-push監査で中止の可能性）。コミットはローカル残存。要手動対応: ${unixDateString()}`);
+        log(`push失敗（非main/rebase失敗/pre-push監査中止/pushエラーのいずれか。上の[git-sync]ログ参照）。コミットはローカル残存。要手動対応: ${unixDateString()}`);
         runNode("scripts/notify-line.mjs", ["--result", "pushfail"]);
       }
     }
@@ -318,7 +318,7 @@ async function runTechresearch() {
           runNode("scripts/notify-line.mjs", ["--kind", "share", "--result", "unverified", ...summaryArgs]);
         }
       } else {
-        log(`push失敗（pre-push監査で中止の可能性）。コミットはローカル残存。要手動対応: ${unixDateString()}`);
+        log(`push失敗（非main/rebase失敗/pre-push監査中止/pushエラーのいずれか。上の[git-sync]ログ参照）。コミットはローカル残存。要手動対応: ${unixDateString()}`);
         runNode("scripts/notify-line.mjs", ["--result", "pushfail", ...summaryArgs]);
       }
     }
@@ -414,7 +414,7 @@ async function runExhibitionresearch() {
           runNode("scripts/notify-line.mjs", ["--kind", "share", "--result", "unverified", ...summaryArgs, "--priority", decideDeployTimeoutPriority(summary)]);
         }
       } else {
-        log(`push失敗（pre-push監査で中止の可能性）。コミットはローカル残存。要手動対応: ${unixDateString()}`);
+        log(`push失敗（非main/rebase失敗/pre-push監査中止/pushエラーのいずれか。上の[git-sync]ログ参照）。コミットはローカル残存。要手動対応: ${unixDateString()}`);
         runNode("scripts/notify-line.mjs", ["--result", "pushfail", ...summaryArgs]);
       }
     }
@@ -449,7 +449,7 @@ async function runIdeaseeds() {
         if (push.status === 0) {
           log(`ideas.json push成功: ${unixDateString()}`);
         } else {
-          log(`push失敗（pre-push監査で中止の可能性）。コミットはローカル残存。要手動対応: ${unixDateString()}`);
+          log(`push失敗（非main/rebase失敗/pre-push監査中止/pushエラーのいずれか。上の[git-sync]ログ参照）。コミットはローカル残存。要手動対応: ${unixDateString()}`);
           runNode("scripts/notify-line.mjs", ["--result", "pushfail", "--label", "IdeaSeeds"]);
         }
       }
@@ -503,7 +503,7 @@ async function runTuneup() {
           else log(`push成功だが反映未確認（時間切れ）: ${unixDateString()}`);
           runNode("scripts/notify-line.mjs", [...reportArgs, "--priority", "routine"]);
         } else {
-          log(`push失敗（pre-push監査で中止の可能性）。コミットはローカル残存。要手動対応: ${unixDateString()}`);
+          log(`push失敗（非main/rebase失敗/pre-push監査中止/pushエラーのいずれか。上の[git-sync]ログ参照）。コミットはローカル残存。要手動対応: ${unixDateString()}`);
           runNode("scripts/notify-line.mjs", [...reportArgs, "--level", "error"]);
         }
       }
