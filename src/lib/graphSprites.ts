@@ -3,6 +3,7 @@
 // ドメイン非依存（NodeSpec={id,title,thumbSources}を受け取る。graphDomain.ts参照）。
 import * as THREE from "three";
 import type { NodeSpec } from "./graphDomain";
+import { needsCrossOrigin } from "./imageCors";
 
 // 画像カード寸法（canvas px）。テキスト帯は廃止し、画像のみの正方形にした
 export const CARD_W = 256;
@@ -62,6 +63,7 @@ function loadImage(src: string): Promise<HTMLImageElement> {
   return new Promise((resolve, reject) => {
     const img = new Image();
     img.decoding = "async";
+    if (needsCrossOrigin(src)) img.crossOrigin = "anonymous"; // YouTubeホットリンク等をWebGLで使うため
     img.onload = () => resolve(img);
     img.onerror = () => reject(new Error(`failed to load ${src}`));
     img.src = src;
