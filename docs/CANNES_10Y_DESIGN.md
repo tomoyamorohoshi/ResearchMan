@@ -30,10 +30,10 @@ scripts/audit-cannes.mjs（多年度化）→ pre-push → Vercel
   - `scripts/cannes-reconcile.mjs`＋test: §5-2 の照合・計画ファイル生成。
   - `scripts/lib/cannes-categories.mjs`＋test: 部門名の正規化表（§5-4）。audit・reconcile・awards.ts の判定で共有。
 - 変更
-  - `scripts/audit-cannes.mjs`: 年ループ化。参照リスト＝2016〜2025 は `data/cannes/web/<year>-web.json`、2026 は従来の `data/cannes2026-winners-v2.json`。`awardHasCategory` の switch を正規化表に置換。
+  - `scripts/audit-cannes.mjs`: 年ループ化。参照リスト＝全年 `data/cannes/web/<year>-web.json`（2026 も公開 PDF から再構築した `2026-web.json`・638件。旧 `data/cannes2026-winners-v2.json` は廃止）。`awardHasCategory` の switch を正規化表に置換。
   - `src/lib/awards.ts`: 事例に `awardEntries` があれば Cannes のコレクションはそこから作り、award 文字列の解析は使わない（無い事例は従来どおり）。
   - `docs/AWARD_RESEARCH_SOP.md`・`OPERATIONS.md` の Cannes 節。
-- 削除: `data/cannes/expected-categories.json`（lovethework 取得器の網羅確認用。今後は web JSON の officialCounts が担う）、`data/cannes/2025-winners.json`（lovethework 由来。git 履歴には残る）。`scripts/colab/scrape_lovethework.py`・`scripts/fetch-cannes-winners.mjs` は使わないが履歴として残す。
+- 削除: `data/cannes/expected-categories.json`（lovethework 取得器の網羅確認用。今後は web JSON の officialCounts が担う）、`data/cannes/2025-winners.json`（lovethework 由来。git 履歴には残る）。`scripts/colab/scrape_lovethework.py`・`scripts/fetch-cannes-winners.mjs` と、2026 の旧 lovethework 由来ファイル（winners-v2 等）も削除済み（git 履歴には残る。退避先は ResearchMan_archive/cannes2026/）。lovethework.com / canneslions.com は `link` に採用しない（`scripts/lib/norm-link.mjs` の `isBlockedLinkHost`）。
 
 ## 5. 設計判断
 1. **事例に構造化フィールド `awardEntries` を足す**: `[{org:"cannes", year:2023, category:"Outdoor", level:"Grand Prix"}]`。理由: 既存の award 文字列は自由記述（日本語・注記・「Finalist」・年が後ろ等。2016〜2025 の Cannes 記載104区間を実測）で、文字列のまま10年分を同じ監査に通すと誤判定が残る。award 文字列は表示と注記のために残し、書き換えない（4A＝既存は残す）。

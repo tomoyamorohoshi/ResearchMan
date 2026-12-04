@@ -3,6 +3,7 @@
  * 事例 id をキーにした scripts/oneoff/lovethework-replacements.json を読んで適用する（再実行しても結果は同じ＝冪等）。
  *   links:   { <id>: { link, kind } }   kind = brand|agency|press|trade（none は置換先なし）
  *   texts:   { <id>: { <field>: [[old,new], ...] } }  言及を取り除く文字列置換
+ *   awards:  { <id>: { award, awardEntries? } }  参照リスト(reasonwhy PDF)に合わせた受賞レベル修正。値で上書き（冪等・level_mismatches.csv 参照）
  * relatedWorks の blocked URL は置換先が無ければ url フィールドだけ削除（title は残す）。
  * ログ: ResearchMan_archive/cannes2026/link_replacements.csv（id,old,new,kind。既存行は残して追記）
  * 使い方: node scripts/oneoff/replace-lovethework-links.mjs [--dry-run]
@@ -49,6 +50,8 @@ export function applyReplacements(cases, map) {
         else { rows.push([`${c.id}#related${i}`, w.url, "", "none"]); delete w.url; }
       }
     });
+    const aw = map.awards?.[c.id];
+    if (aw) { c.award = aw.award; if (aw.awardEntries) c.awardEntries = aw.awardEntries; }
     for (const [field, pairs] of Object.entries(map.texts?.[c.id] || {})) {
       if (typeof c[field] !== "string") continue;
       for (const [a, b] of pairs) c[field] = c[field].split(a).join(b);

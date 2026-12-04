@@ -20,6 +20,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { extractJsonObject } from "./addCasePure.js";
+import { isBlockedLinkHost } from "../../../scripts/lib/norm-link.mjs";
 import { loadAgentDefinition } from "./agentLoader.js";
 import {
   gitAdd,
@@ -376,7 +377,8 @@ async function runP4(ctx: PipelineCtx): Promise<void> {
     await waitWhilePriorityJobsRunning(ctx);
     await persistCheckpoint(ctx, "P4", done, total, "執筆中");
 
-    const primarySourceUrl = work.records[0]?.sourceUrl || "";
+    // lovethework/canneslions は link に採用しない（robots.txt/規約）。ブロック外の最初のsourceUrlを使う
+    const primarySourceUrl = work.records.map((r) => r.sourceUrl).find((u) => !!u && !isBlockedLinkHost(u)) || "";
     const id = toCaseId(work.title, req.year, work.brand);
     const titleKeyNorm = normalizeTitleKey(work.title);
     const linkKeyNorm = primarySourceUrl.replace(/\/+$/, "");

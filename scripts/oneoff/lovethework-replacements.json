@@ -491,5 +491,114 @@
         ]
       ]
     }
+  },
+  "awards": {
+    "ships-craftman-ships": {
+      "award": "Cannes Lions 2026 Industry Craft Lions Silver / Cannes Lions 2026 Design Lions Silver"
+    },
+    "hawkstone-hard-to-make-easy-to-drink": {
+      "award": "Cannes Lions 2026 Entertainment Lions Silver"
+    },
+    "la-poste-delivered-by-tetris": {
+      "award": "Cannes Lions 2026 Entertainment Lions for Gaming Bronze / Cannes Lions 2026 Creative Strategy Lions Silver"
+    },
+    "tupharma-365-the-safe-pack": {
+      "award": "Cannes Lions 2026 Pharma Lions Silver"
+    },
+    "anthropic-claude-super-bowl": {
+      "award": "Cannes Lions 2026 Film Lions Gold / Cannes Lions 2026 Film Lions Silver / Cannes Lions 2026 Creative Strategy Lions Silver"
+    },
+    "suncorp-haven": {
+      "award": "Cannes Lions 2026 Titanium Lions Grand Prix / Cannes Lions 2026 Direct Lions Bronze / Cannes Lions 2026 Brand Experience & Activation Lions Silver / Cannes Lions 2026 Creative Data Lions Silver"
+    },
+    "npr-for-your-right-to-be-curious": {
+      "award": "Cannes Lions 2026 Design Lions Gold"
+    },
+    "coinbase-everybody-coinbase": {
+      "award": "Cannes Lions 2026 Direct Lions Gold / Cannes Lions 2026 Entertainment Lions Gold"
+    },
+    "vaseline-vaseline-verified": {
+      "award": "Cannes Lions 2026 Creative Strategy Lions Silver / Cannes Lions 2026 Creative Effectiveness Lions Silver / Cannes Lions 2026 Creative Business Transformation Lions Silver / Cannes Lions 2025 Direct Lions Silver / Cannes Lions 2025 Health & Wellness Lions Grand Prix / Cannes Lions 2025 Media Lions Gold / Cannes Lions 2025 Media Lions Silver / Cannes Lions 2025 PR Lions Silver / Cannes Lions 2025 PR Lions Bronze / Cannes Lions 2025 Social & Creator Lions Grand Prix / Cannes Lions 2025 Social & Creator Lions Silver / Cannes Lions 2025 Titanium",
+      "awardEntries": [
+        {
+          "org": "cannes",
+          "year": 2025,
+          "category": "Direct",
+          "level": "Silver"
+        },
+        {
+          "org": "cannes",
+          "year": 2025,
+          "category": "Health & Wellness",
+          "level": "Grand Prix"
+        },
+        {
+          "org": "cannes",
+          "year": 2025,
+          "category": "Media",
+          "level": "Gold"
+        },
+        {
+          "org": "cannes",
+          "year": 2025,
+          "category": "Media",
+          "level": "Silver"
+        },
+        {
+          "org": "cannes",
+          "year": 2025,
+          "category": "PR",
+          "level": "Silver"
+        },
+        {
+          "org": "cannes",
+          "year": 2025,
+          "category": "PR",
+          "level": "Bronze"
+        },
+        {
+          "org": "cannes",
+          "year": 2025,
+          "category": "Social & Creator",
+          "level": "Grand Prix"
+        },
+        {
+          "org": "cannes",
+          "year": 2025,
+          "category": "Social & Creator",
+          "level": "Silver"
+        },
+        {
+          "org": "cannes",
+          "year": 2025,
+          "category": "Titanium",
+          "level": "Titanium"
+        },
+        {
+          "org": "cannes",
+          "year": 2026,
+          "category": "Creative Strategy",
+          "level": "Silver"
+        },
+        {
+          "org": "cannes",
+          "year": 2026,
+          "category": "Creative Effectiveness",
+          "level": "Silver"
+        },
+        {
+          "org": "cannes",
+          "year": 2026,
+          "category": "Creative Business Transformation",
+          "level": "Silver"
+        }
+      ]
+    },
+    "vaseline-mntana-ka-gogo": {
+      "award": "Cannes Lions 2026 Social & Creator Lions Silver"
+    },
+    "farmacias-economicas-drugstore-in-your-pesebre": {
+      "award": "Cannes Lions 2026 Creative Commerce Lions Silver"
+    }
   }
 }
