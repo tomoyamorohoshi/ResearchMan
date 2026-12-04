@@ -10,8 +10,8 @@
  */
 import {
   fetchYouTubeInfo,
-  saveThumbnail,
   saveThumbnailFromPage,
+  youtubeHotlinkUrl,
   videoMatchesCase,
   resetThumbnailDuplicateGuardForTest,
 } from "./externalScripts.js";
@@ -30,6 +30,7 @@ export function resetThumbnailDuplicateGuardForJob(): void {
 export interface ThumbnailCandidate {
   title: string;
   client?: string;
+  agency?: string;
   link: string;
   youtubeId?: string;
 }
@@ -46,14 +47,13 @@ export async function acquireThumbnail(
   if (candidate.youtubeId) {
     const info = await fetchYouTubeInfo(candidate.youtubeId);
     if (info && videoMatchesCase(info, candidate.title, candidate.client || "")) {
-      const local =
-        (await saveThumbnail(id, `https://i.ytimg.com/vi/${candidate.youtubeId}/maxresdefault.jpg`)) ||
-        (await saveThumbnail(id, `https://i.ytimg.com/vi/${candidate.youtubeId}/hqdefault.jpg`));
+      // YouTube規約上サムネは保存しない。ホットリンクURLをそのままthumbnailにする（表示のみ）
+      const local = youtubeHotlinkUrl(candidate.youtubeId);
       if (local) return { thumbnail: local, videoId: candidate.youtubeId };
     }
   }
   if (candidate.link) {
-    const local = await saveThumbnailFromPage(id, candidate.link);
+    const local = await saveThumbnailFromPage(id, candidate.link, { id, client: candidate.client, agency: candidate.agency });
     if (local) return { thumbnail: local, videoId: "" };
   }
   return null;

@@ -39,7 +39,8 @@ import { spawnSync } from "child_process";
 import fs from "fs/promises";
 import os from "os";
 import path from "path";
-import { saveThumbnail, saveThumbnailFromPage } from "./save-thumbnail.mjs";
+import { saveThumbnailFromPage } from "./save-thumbnail.mjs";
+import { youtubeHotlinkUrl } from "./lib/image-source-policy.mjs";
 import { isUrlAlive, fetchYouTubeInfo, videoMatchesCase } from "./verify-video.mjs";
 import { resolveClaudeBin, runClaudeJson } from "./lib/claude-cli.mjs";
 import { localDayIndex } from "./lib/day-index.mjs";
@@ -489,9 +490,8 @@ export async function acquireVerifiedThumbnail(id, cand, claudeBin) {
     process.stdout.write(`  [1] YouTube ID検証: ${cand.youtube_id} ... `);
     const info = await fetchYouTubeInfo(cand.youtube_id);
     if (info && videoMatchesCase(info, cand.title, cand.client)) {
-      const local =
-        (await saveThumbnail(id, `https://i.ytimg.com/vi/${cand.youtube_id}/maxresdefault.jpg`)) ||
-        (await saveThumbnail(id, `https://i.ytimg.com/vi/${cand.youtube_id}/hqdefault.jpg`));
+      // YouTube規約上サムネは保存しない。ホットリンクURLをそのままthumbnailにする（表示のみ）
+      const local = youtubeHotlinkUrl(cand.youtube_id);
       if (local) {
         console.log(`✓ 一致（${info.title.slice(0, 40)}）`);
         return { thumbnail: local, videoId: cand.youtube_id };
@@ -507,7 +507,7 @@ export async function acquireVerifiedThumbnail(id, cand, claudeBin) {
   // Step 2: 記事URLの og:image（saveThumbnail 側で 5KB 未満の疑似画像は却下される）
   if (cand.link) {
     process.stdout.write(`  [2] 記事og:image: ${cand.link.slice(0, 50)}... `);
-    const local = await saveThumbnailFromPage(id, cand.link);
+    const local = await saveThumbnailFromPage(id, cand.link, { id, client: cand.client, agency: cand.agency });
     if (local) {
       console.log("✓");
       return { thumbnail: local, videoId: "" };
@@ -524,9 +524,7 @@ export async function acquireVerifiedThumbnail(id, cand, claudeBin) {
   if (foundId) {
     const info = await fetchYouTubeInfo(foundId);
     if (info && videoMatchesCase(info, cand.title, cand.client)) {
-      const local =
-        (await saveThumbnail(id, `https://i.ytimg.com/vi/${foundId}/maxresdefault.jpg`)) ||
-        (await saveThumbnail(id, `https://i.ytimg.com/vi/${foundId}/hqdefault.jpg`));
+      const local = youtubeHotlinkUrl(foundId);
       if (local) {
         console.log(`✓ (${foundId})`);
         return { thumbnail: local, videoId: foundId };

@@ -13,7 +13,8 @@ import https from "https";
 import path from "path";
 import { spawnSync } from "child_process";
 import { fileURLToPath } from "url";
-import { saveThumbnail, saveThumbnailFromPage } from "./save-thumbnail.mjs";
+import { saveThumbnailFromPage } from "./save-thumbnail.mjs";
+import { youtubeHotlinkUrl } from "./lib/image-source-policy.mjs";
 import { fetchYouTubeInfo, videoMatchesCase, isHumanVerifiedVideo } from "./verify-video.mjs";
 import { resolveClaudeBin } from "./lib/claude-cli.mjs";
 
@@ -122,16 +123,15 @@ async function main() {
       const info = await fetchYouTubeInfo(c.videoId);
       const ok = info && (videoMatchesCase(info, c.title, c.client) || (await isHumanVerifiedVideo(c.id, c.videoId)));
       if (ok) {
-        const local =
-          (await saveThumbnail(c.id, `https://i.ytimg.com/vi/${c.videoId}/maxresdefault.jpg`)) ||
-          (await saveThumbnail(c.id, `https://i.ytimg.com/vi/${c.videoId}/hqdefault.jpg`));
-        if (local) { c.thumbnail = local; fixed++; console.log(`✓ 既存videoIdから再保存`); continue; }
+        // YouTube規約上サムネは保存しない。ホットリンクURLへ切り替える（表示のみ）
+        const local = youtubeHotlinkUrl(c.videoId);
+        if (local) { c.thumbnail = local; fixed++; console.log(`✓ 既存videoIdのホットリンクへ切替`); continue; }
       }
     }
 
     // 2. 記事URLの og:image
     if (c.link) {
-      const local = await saveThumbnailFromPage(c.id, c.link);
+      const local = await saveThumbnailFromPage(c.id, c.link, c);
       if (local) { c.thumbnail = local; fixed++; console.log("✓ 記事og:imageから修復"); continue; }
     }
 
@@ -140,9 +140,7 @@ async function main() {
     if (ytId) {
       const info = await fetchYouTubeInfo(ytId);
       if (info && videoMatchesCase(info, c.title, c.client)) {
-        const local =
-          (await saveThumbnail(c.id, `https://i.ytimg.com/vi/${ytId}/maxresdefault.jpg`)) ||
-          (await saveThumbnail(c.id, `https://i.ytimg.com/vi/${ytId}/hqdefault.jpg`));
+        const local = youtubeHotlinkUrl(ytId);
         if (local) {
           c.thumbnail = local;
           c.videoId = ytId;

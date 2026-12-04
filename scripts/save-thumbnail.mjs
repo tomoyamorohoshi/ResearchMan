@@ -11,6 +11,7 @@ import { execFile } from "child_process";
 import { promisify } from "util";
 import sharp from "sharp";
 import { ensureSmThumb } from "./lib/thumb-sm.mjs";
+import { isFetchForbidden, isImageUseForbidden, classifySource } from "./lib/image-source-policy.mjs";
 import {
   MIN_THUMB_BYTES,
   normalizeAndEnforceMinBytes,
@@ -267,6 +268,11 @@ async function isDecodableImage(buf) {
  */
 export async function saveThumbnail(id, sourceUrl, minBytes = MIN_THUMB_BYTES, requireDecodable = false) {
   if (!sourceUrl || sourceUrl.includes("picsum")) return null;
+  // 画像ソースポリシー: 規約/robotsで禁止・未確認のホスト、およびYouTube(保存禁止=ホットリンク表示のみ)は保存しない
+  if (isImageUseForbidden(sourceUrl)) {
+    console.log(`[image-policy] REJECT ${id} <- ${sourceUrl}`);
+    return null;
+  }
 
   await fs.mkdir(THUMBNAILS_DIR, { recursive: true });
 
@@ -313,8 +319,22 @@ const IMG_FALLBACK_MIN_BYTES = 10 * 1024;
  * ページHTMLの取得は1回のみ（fetchPageHtmlAndOgImage）で、og:image判定とimgタグ
  * フォールバック抽出の両方に同じHTMLを再利用する（review指摘C: 重複フェッチ解消）。
  */
-export async function saveThumbnailFromPage(id, pageUrl) {
+export async function saveThumbnailFromPage(id, pageUrl, caseObj, policyOpts = {}) {
   if (!pageUrl || !pageUrl.startsWith("http")) return null;
+  // 画像ソースポリシー: BLOCKEDホストは取得（fetch）自体をしない。caseObj が渡された呼び出しでは
+  // 出典ページが「公式ソース」（クライアント/代理店のドメイン等）でなければ保存しない。
+  // 本番の全呼び出し元は caseObj を渡す。省略は旧来互換（ブロックリストのみ適用）で、テスト/ツール用。
+  if (isFetchForbidden(pageUrl)) {
+    console.log(`[image-policy] BLOCKED page ${pageUrl}`);
+    return null;
+  }
+  if (caseObj) {
+    const verdict = classifySource(pageUrl, { ...caseObj, id: caseObj.id ?? id }, policyOpts);
+    if (!verdict.ok) {
+      console.log(`[image-policy] NOT-OFFICIAL(${verdict.reason}) ${pageUrl}`);
+      return null;
+    }
+  }
 
   const { html, ogImage } = await fetchPageHtmlAndOgImage(pageUrl);
   if (ogImage) {
