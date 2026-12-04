@@ -48371,7 +48371,7 @@
       "Design",
       "Craft"
     ],
-    "award": "Cannes Lions 2026 Industry Craft Lions Bronze / Cannes Lions 2026 Design Lions Silver",
+    "award": "Cannes Lions 2026 Industry Craft Lions Silver / Cannes Lions 2026 Design Lions Silver",
     "year": "2026",
     "regions": [
       "国内"
@@ -49736,7 +49736,7 @@
       "Craft",
       "Brand Experience"
     ],
-    "award": "Cannes Lions 2026 Entertainment Lions Bronze",
+    "award": "Cannes Lions 2026 Entertainment Lions Silver",
     "year": "2026",
     "regions": [
       "欧州"
@@ -53145,7 +53145,7 @@
       "Brand Experience",
       "Innovation"
     ],
-    "award": "Cannes Lions 2026 Entertainment Lions for Gaming Bronze / Cannes Lions 2026 Creative Strategy Lions Bronze",
+    "award": "Cannes Lions 2026 Entertainment Lions for Gaming Bronze / Cannes Lions 2026 Creative Strategy Lions Silver",
     "year": "2026",
     "regions": [
       "欧州"
@@ -54299,7 +54299,7 @@
       "Design",
       "Health"
     ],
-    "award": "Cannes Lions 2026 Pharma Lions Bronze",
+    "award": "Cannes Lions 2026 Pharma Lions Silver",
     "year": "2026",
     "regions": [
       "欧州"
@@ -63832,7 +63832,7 @@
       "Film",
       "Entertainment"
     ],
-    "award": "Cannes Lions 2026 Film Lions Grand Prix / Cannes Lions 2026 Creative Strategy Lions Silver",
+    "award": "Cannes Lions 2026 Film Lions Gold / Cannes Lions 2026 Film Lions Silver / Cannes Lions 2026 Creative Strategy Lions Silver",
     "year": "2026",
     "regions": [
       "北米"
@@ -64229,7 +64229,7 @@
       "Digital",
       "Brand Experience"
     ],
-    "award": "Cannes Lions 2026 Titanium Lions Grand Prix / Cannes Lions 2026 Direct Lions Bronze / Cannes Lions 2026 Brand Experience & Activation Lions Silver / Cannes Lions 2026 Creative Data Lions Bronze",
+    "award": "Cannes Lions 2026 Titanium Lions Grand Prix / Cannes Lions 2026 Direct Lions Bronze / Cannes Lions 2026 Brand Experience & Activation Lions Silver / Cannes Lions 2026 Creative Data Lions Silver",
     "year": "2026",
     "regions": [
       "アジア"
@@ -64779,7 +64779,7 @@
       "Design",
       "Branding"
     ],
-    "award": "Cannes Lions 2026 Design Lions Silver",
+    "award": "Cannes Lions 2026 Design Lions Gold",
     "year": "2026",
     "regions": [
       "北米"
@@ -64812,7 +64812,7 @@
       "Entertainment",
       "Film"
     ],
-    "award": "Cannes Lions 2026 Direct Lions Gold / Cannes Lions 2026 Entertainment Lions Silver",
+    "award": "Cannes Lions 2026 Direct Lions Gold / Cannes Lions 2026 Entertainment Lions Gold",
     "year": "2026",
     "regions": [
       "北米"
@@ -66234,6 +66234,24 @@
         "year": 2025,
         "category": "Titanium",
         "level": "Titanium"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Strategy",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Effectiveness",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Business Transformation",
+        "level": "Silver"
       }
     ]
   },
@@ -67124,7 +67142,7 @@
       "Social & Creator",
       "Film"
     ],
-    "award": "Cannes Lions 2026 Social & Creator Lions Bronze",
+    "award": "Cannes Lions 2026 Social & Creator Lions Silver",
     "year": "2026",
     "regions": [
       "中東・アフリカ"
@@ -67247,7 +67265,7 @@
       "Creative Commerce",
       "Direct"
     ],
-    "award": "Cannes Lions 2026 Creative Commerce Lions Bronze",
+    "award": "Cannes Lions 2026 Creative Commerce Lions Silver",
     "year": "2026",
     "regions": [
       "中南米"
