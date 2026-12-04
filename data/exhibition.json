@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "statusAsOf": "2026-12-01",
+  "statusAsOf": "2026-12-04",
   "items": [
     {
       "id": "2027-top-museum-yebizo-2027-rules-of-play",
@@ -286,7 +286,7 @@
       "city": "渋谷区",
       "startDate": "2026-12-04",
       "endDate": "2026-12-27",
-      "status": "upcoming",
+      "status": "ongoing",
       "admission": "UNKNOWN",
       "tags": [
         "media_art",
@@ -1603,7 +1603,7 @@
       "city": "金沢市",
       "startDate": "2026-11-19",
       "endDate": "2026-12-01",
-      "status": "ongoing",
+      "status": "ended",
       "admission": "一般1,200円（展覧会「今日から明日へ 作品を継承すること」観覧料）",
       "tags": [
         "installation",
