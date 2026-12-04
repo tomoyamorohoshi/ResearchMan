@@ -1,5 +1,206 @@
 [
   {
+    "id": "motion-mamba-2-0",
+    "title": "Motion Mamba 2.0",
+    "org": "AIGeeksGroup（北京大学ほか。Dacheng Tao、Hao Tang ら）",
+    "type": "Research",
+    "domains": [
+      "Motion/Body",
+      "AI/Agents"
+    ],
+    "date": "2026-11",
+    "year": "2026",
+    "summary": "テキストの指示を打ち込むと、人型キャラクターやロボットの動きが途切れずに続きとして生成される、長時間向けのモーション生成モデル。指示を途中で変えても、同じ流れのままつないで動かせる。",
+    "point": "すごい点は、数十秒にわたる動きを「1本の連続した流れ」として作り続けられることです。従来のテキストからの動き生成は、数秒のクリップを1本ずつ出力する方式が多く、つなぎ目で動きが途切れたり、前の動作を忘れたりしました。Motion Mamba 2.0 は、直前までの動きを「記憶」として持ち、約2秒（52フレーム、25fps）ずつ次の動きを足していきます。そのため、歩く→立ち止まる→手を振るのように、指示をその場で切り替えても自然につながります。論文では最長約39.5秒のロールアウトで終点の位置も正確に制御できたと報告されています。広告・体験づくりでは、来場者の操作やキーボード入力に合わせて動くデジタルキャラクター、イベント会場のロボットや等身大ディスプレイ上のキャラのリアルタイム演出、ゲームやXRの群衆アニメーションの下書き作りなどが考えられます。生成した動きは物理シミュレーション（MuJoCo）で動かせ、実機の人型ロボット（Unitree G1）でも確認されています。映像では動きの質を見て選べるので、モーションキャプチャ撮影の前段のプレビズにも使えそうです。",
+    "detail": "仕組みは、動きを「少しずつ描き足していく絵」にたとえられます。モデルはまず、体全体がどこへ進むかという大まかな軌道（ルート）を決める役と、その軌道に合わせて関節の曲げ方を決める役（ボディ）の2段で動きをノイズから整えます（拡散モデル）。その際、直近の動きを覚えておくために、局所的に注目する仕組み（アテンション）と、系列を効率よく覚える Mamba という仕組みを組み合わせています。さらに、重要な過去の情報を圧縮して保持する「永続メモリ」を追加し、長くなっても前の動作を忘れにくくしています。速度面でも、RTX 4090 で処理時間の中央値を約6分の1にしたと論文に書かれています。\n\n従来との違いは、固定長のクリップを1本ずつ作るのではなく、途中で指示を変えながら生成を止めずに続けられる点です。テキスト、直前の動き、位置などの空間的な指定をまとめて条件にできます。\n\n使うには、PyTorch を動かせる NVIDIA GPU（論文の高速化は RTX 4090 で測定）と、Python の環境構築が必要です。リポジトリには学習・評価用スクリプト、設定ファイル、可視化ツール、pyproject.toml が入っています。重みとデータセットは Hugging Face で別配布です。ただし、モデルページにはモデルカードがなく、ファイルの中身は確認できていません。実際に使えるかは、取得して試す必要があります。また、ロボットでの実機動作は外部の SONIC というスタックが前提です。費用はローカルで動かす限り無料ですが、コードを読んで動かす技術者向けのリサーチ公開で、完成したツールではありません。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "ok",
+      "note": "コードは Apache-2.0。学習済み重みは Hugging Face（AIGeeksGroup/MotionMamba2.0）で配布とされているが、モデルカードがなくライセンス表記がない。重みと学習データ（BONES Seed など）の商用利用条件は別途確認が必要。SONIC を使うロボット連携は外部スタックに依存する。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/AIGeeksGroup/MotionMamba2.0"
+      },
+      {
+        "kind": "project",
+        "url": "https://aigeeksgroup.github.io/MotionMamba2.0/"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2611.29897"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/motion-mamba-2-0.jpg",
+    "relatedWorks": [
+      {
+        "title": "Kimodo",
+        "description": "NVIDIA の Spatial Intelligence Lab による、約700時間のモーキャプデータで学習した人・ロボット向けのモーション拡散モデル。",
+        "url": "https://research.nvidia.com/labs/sil/projects/kimodo"
+      },
+      {
+        "title": "MoMask",
+        "description": "テキストから3D人体モーションを生成する定番のオープンソース実装。BVH 出力に対応。",
+        "url": "https://github.com/EricGuo5513/momask-codes"
+      },
+      {
+        "title": "HY-Motion T2M 1.0",
+        "description": "Tencent Hunyuan のテキストからモーション生成モデル。Hugging Face のモデル集に収録。",
+        "url": "https://huggingface.co/ZeyuLing/Motius-HYMotion-T2M-1.0-Lite"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "unboundrun",
+    "title": "UnboundRun",
+    "org": "YeyingLab",
+    "type": "Research",
+    "domains": [
+      "GenVideo",
+      "AI/Agents",
+      "Motion/Body"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "ゲームエンジンが作った「白い箱だけの簡易映像」を、AI映像モデルが1枚のスタイル画像どおりの絵に変えながら、遊べる速さ（40FPS）で描き続けるパルクール体験の研究です。",
+    "point": "すごい点は、ゲームのように自由に動き回れる世界を、油絵や雪景色など好きな画風でその場で描けることです。エンジン側がコースと視点の動きを正確に決め、AIは見た目の描画だけを受け持ちます。そのため、いったん見えなくなった壁や屋根が戻ってきても、見た目が変わりにくくなっています。さらに「次はジャンプ台を増やして」といった文章の指示でコースを作り足せます。広告・体験づくりでは、ブランドの世界観（水彩、ネオン、冬景色など）をそのまま遊べる体験にしたい場面に向きます。たとえばブラウザで遊べるプロモーション用ゲームや、展示向けの没入映像、MVの背景を、3Dモデルを一つずつ作り込まずに作るための土台になりそうです。",
+    "detail": "仕組みは「設計図役」と「絵描き役」の分業です。ゲームエンジンが、道の形、キャラクターの動き、カメラ位置、落石や床の崩落などを、色のない簡易映像（ホワイトボックス）として毎フレーム出力します。それを、Wan2.2-TI2V-5Bをベースにした2ステップの高速映像モデルが、参照用スタイル画像に合わせて塗り上げます。ここで3D可視性ガイド付きメモリが働きます。過去に見えた面の位置をエンジンの形状情報で覚えておき、再び視界に入ったとき、その面の見た目を呼び戻します。例えるなら、部屋を出て戻っても同じ壁紙が貼ってあるようにする仕組みです。\n\n従来の映像生成は、長く動かすと同じ場所に戻ったときに見た目が変わりがちでした。論文は、戻ってくるルート70本の評価で、直近フレームだけを覚える方式（LPIPS 0.380）より、本手法（0.314）のほうが元の見た目を保てたと報告しています。数値が小さいほど良い指標です。832×480で40FPSという性能と、約40時間分の学習用データ（UnboundRun-Pairs）も公開予定として示されています。\n\n使うにはLinux、Python 3.11以上、FFmpeg、CUDA対応のNVIDIA GPUが必要です。論文の展開構成はGPUを複数枚に分ける形ですが、単一GPUの設定もドキュメントにあります。モデル重みはHugging Faceから別途ダウンロードします。READMEには推論・ブラウザデモ・学習のコード公開が書かれており、サンプルのデータも付いています。ただしリポジトリ説明欄には「Coming soon」の表記が残っているため、導入時は最新の状態を確認してください。GitHubのスターは8とまだ少なく、研究用の試作段階です。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "conditional",
+      "note": "コードはApache-2.0。モデル重み・データセット・サードパーティ部品は個別条件に従うため、商用利用前に各ライセンスの確認が必要。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/YeyingLab/UnboundRun"
+      },
+      {
+        "kind": "project",
+        "url": "https://yeyinglab.github.io/UnboundRun/"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/unboundrun.jpg",
+    "relatedWorks": [
+      {
+        "title": "GameNGen",
+        "description": "DOOMのプレイ記録で学習し、ゲームのフレームを拡散モデルでリアルタイム生成したGoogleの研究。",
+        "url": "https://gamengen.github.io/"
+      },
+      {
+        "title": "Matrix-Game",
+        "description": "低ポリゴンのゲーム映像を高精細な見た目に変える、Skyworkのオープンな世界モデルシリーズ。",
+        "url": "https://github.com/SkyworkAI/Matrix-Game"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "layered-director-notes-for-facial-motion-generation",
+    "title": "Layered Director Notes for Facial Motion Generation",
+    "org": "shurandaa（個人研究者）",
+    "type": "Research",
+    "domains": [
+      "Motion/Body",
+      "AI/Agents",
+      "CreatorTools"
+    ],
+    "date": "2026-11",
+    "year": "2026",
+    "summary": "「全体としては怒り気味、この数秒は疑い、このセリフの瞬間に眉を上げる」といった監督の演技指示を重ねて書くと、そのとおりの顔の動き（表情・視線・頭の動き）を作ってくれる研究です。",
+    "point": "すごい点は、顔の演技を「監督メモ」で細かく演出できることです。メモには3種類あり、クリップ全体の傾向（Tendencies）、数秒続く状態（States）、一瞬の出来事（Events）を重ねて書けます。同じメモを、リアル系・アニメ・カートゥーン・動物の顔など9種類のキャラクターに適用した映像例も公開されています。広告・体験づくりでは、キャラクターが話す場面を、声優の収録や手付けのアニメーションに頼らず台本から演出したいときに向きます。たとえばブランドキャラクターのセリフ動画を、怒り・悲しみ・疑いの違いでテイクを何パターンも作って比べる使い方が考えられます。LLMに台本からメモを書かせて演技させた例もあり、AIエージェントとの組み合わせも見込めます。",
+    "detail": "仕組みは、顔の動きを画像ではなく数値の組として出力する方式です。1フレームあたり、ARKit互換の52個のブレンドシェイプ（口や眉などのつまみ）、頭の向き、視線を合わせた63個の値を、30fpsで生成します。見た目の描画は、既存のアバター技術LAMがまとめて担当し、本研究は描画モデルを学習していません。音声は入力に使わず、口の動きは台本の単語タイミングから作ります。口まわりの14チャンネルだけを、NVIDIAのAudio2Face-3Dのような音声駆動の手法に差し替えることもできます。例えるなら、楽譜（監督メモ）から演奏（顔の動き）を作り、楽器（アバター）は別のものを使える分業型です。\n\n従来の音声駆動の手法は、口は合っても無表情になりがちで、演技の指示を細かく入れにくい点が課題でした。ページの比較動画では、Audio2Face-3Dの組み合わせは、指定のない区間で頭と視線が止まったままになり、検索で貼り合わせる方式は、メモと合わない動きが出ると説明されています。本研究は、指示した強度（3段階）にそって動きが変わる様子が示されています。なお、数値評価は描画後の映像でなく動きの値で行われており、ページには数値の指標は載っていません。\n\n使うにはPython 3.12、CUDA 12.8対応のPyTorch、NVIDIA GPUが必要で、論文の再現環境ではNVIDIA L4で1チェックポイントあたり約72分でした。学習データ・学習済みチェックポイント・生成結果（約2.1GB）は、GitHubではなくHugging Faceのデータセットから取得します。デモ動画は51本がGitHub Pagesで公開されています。スターは1とごく少数で、コード内には研究ログの内部IDが残る、公開直後の研究コードです。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "conditional",
+      "note": "コードはMIT。学習データはTalkVid・RAVDESS・CREMA-D由来で、それぞれのデータライセンスが適用されるため商用前に確認が必要。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/shurandaa/Layered-Director-Notes-for-Facial-Motion-Generation"
+      },
+      {
+        "kind": "project",
+        "url": "https://shurandaa.github.io/Layered-Director-Notes-for-Facial-Motion-Generation/"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/layered-director-notes-for-facial-motion-generation.jpg",
+    "relatedWorks": [
+      {
+        "title": "NVIDIA Audio2Face-3D",
+        "description": "音声から顔のアニメーションを生成するNVIDIAのツール群。本研究では口まわりの置き換え先として言及。",
+        "url": "https://github.com/NVIDIA/Audio2Face-3D"
+      },
+      {
+        "title": "LAM (Large Avatar Model)",
+        "description": "1枚の画像から動かせる3Dガウシアンの頭部アバターを作るAlibabaのOSS。本研究の描画に使用。",
+        "url": "https://github.com/aigc3d/LAM"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "vibevideoagent",
+    "title": "VibeVideoAgent",
+    "org": "Kling-Keye（Kuaishou/Kling 系の研究チーム）",
+    "type": "Research",
+    "domains": [
+      "AI/Agents",
+      "CreatorTools",
+      "GenVideo"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "Claude Code や Codex が「コードで作った動画」を、自分で見て・聴いて直せるようにする MCP ツール群。完成後ではなく制作の途中で、映像のズレや音のズレを AI 自身が点検します。",
+    "point": "最大の特徴は、動画を書くAIに「目と耳」を付けたことです。Remotion や ffmpeg のようにコードで動画を作らせると、AI は書いたコードは読めても、出来上がった映像や音を確認できません。そのため、音と映像のずれ、同じコマが繰り返される、無音が混じるといった失敗が気づかれないまま納品されがちでした。このツールは、AI が「このシーンで指定のセリフが入っているか」「前回の指摘は直ったか」を確かめ、結果を短い所見として返します。広告やSNS動画の量産、多言語版・サイズ違いの書き出し、キャンペーン動画のテンプレート化などで、人が1本ずつ目で確認していた工程を AI に任せる使い方が考えられます。論文では239課題の評価で、特に音と映像の同期が最大 +0.56 改善したと報告されています。まだ公開直後の小さなプロジェクトなので、試験導入向きです。",
+    "detail": "仕組みは、AI に動画を直接見せるのではなく、動画を調べる専用の係を別に用意するイメージです。コーディング AI（Claude Code など）が動画を作る間、MCP という標準の接続口を通じて11個のツールを呼び出せます。「describe_media」は素材の中身を説明し、「check_requirement」は依頼文から抜き出した条件（例: 3秒目にロゴが出る）を満たしているか判定し、「compare_media」は前の版や参考動画と見比べます。これらの確認は短い別の会話の中で行われ、AI 本体の作業が長い映像の説明で埋まらないよう、所見だけが返ります。まず小さなプレビューで一番危ない部分を試し、最後に書き出した動画を記録して、仕様を満たすか検査する流れです。\n\n従来は、完成した動画を最後にまとめて AI に評価させる方法が中心でした。この方式だと問題が見つかっても、どこをどう直すか分からず、修正のやり直しが重くなりがちです。本ツールは制作の途中で何度も点検し、直したかどうかを同じ基準で再確認します。\n\n使うには Python 3.11 以上と FFmpeg が必要です。pip install のあと vibevideo install claude（または codex）で組み込みます。映像や音の意味を判断するツールには Gemini の API キーと、動画・音声を受け取れるモデルの指定が必要です。Linux が対応済みで、macOS は条件付き、Windows は非対応のため WSL2 が推奨されています。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "ok",
+      "note": "コード自体は MIT。ただし映像・音の中身を見る6つのツールは Gemini などの外部マルチモーダルモデルの API キーが必要で、その利用料は別途かかります。ffprobe を使う probe_media など API を使わないツールは無料で動きます。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/Kling-Keye/VibeVideoAgent"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2611.34237"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/vibevideoagent.jpg",
+    "relatedWorks": [
+      {
+        "title": "OpenMontage",
+        "description": "AI コーディングアシスタントを動画制作スタジオにするオープンソースのエージェント型制作システム。",
+        "url": "https://github.com/OpenMontageInc/OpenMontage"
+      },
+      {
+        "title": "ViMax",
+        "description": "脚本・撮影指示・生成・編集までを担うエージェント型の動画生成フレームワーク。",
+        "url": "https://github.com/hkuds/vimax"
+      },
+      {
+        "title": "OpenFilm",
+        "description": "コーディングエージェントを動画エージェント化するオープンソースツール。",
+        "url": "https://github.com/openfilm/openfilm"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "spark-shadow",
     "title": "spark-shadow",
     "org": "hh-hang（個人開発者）",
