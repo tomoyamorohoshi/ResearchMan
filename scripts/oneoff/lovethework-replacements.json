@@ -1,187 +1,291 @@
 {
- "links": {
-  "novartis-relax-your-tight-end": {
-   "link": "https://www.novartis.com/us-en/news/media-releases/nfl-greats-and-novartis-tackle-prostate-cancer-myths-super-bowl-lx-relax-its-blood-test",
-   "kind": "press"
+  "links": {
+    "novartis-relax-your-tight-end": {
+      "link": "https://www.novartis.com/us-en/news/media-releases/nfl-greats-and-novartis-tackle-prostate-cancer-myths-super-bowl-lx-relax-its-blood-test",
+      "kind": "press"
+    },
+    "caritas-vehicle-of-hope": {
+      "link": "https://www.vehicleofhope.org/",
+      "kind": "brand"
+    },
+    "ab-inbev-creativity-at-scale": {
+      "link": "https://www.ab-inbev.com/sustainability",
+      "kind": "press"
+    },
+    "heineken-tocayos": {
+      "link": "https://www.le.pub/?campagna=excuses-bars",
+      "kind": "agency"
+    },
+    "grupo-pulsa-donate-to-play": {
+      "link": "https://publicis.com.br/cases/save-the-day",
+      "kind": "agency"
+    },
+    "simons-dress-yourself": {
+      "link": "https://roastbrief.us/cannes-lions-2026-unveils-the-film-craft-lions-shortlist-featuring-147-shortlisted-entries-that-celebrate-cinematic-excellence-production-direction-sound-editing-and-the-visual-power-of-brands/",
+      "kind": "trade"
+    },
+    "abradee-searching-for-birds-on-wires": {
+      "link": "https://www.birdsonthewires.com",
+      "kind": "agency"
+    },
+    "ships-craftman-ships": {
+      "link": "https://www.shipsltd.co.jp/pages/sp_50th_anniversary.aspx",
+      "kind": "brand"
+    },
+    "ville-de-paris-terms-and-conditions-of-being-a-girl": {
+      "link": "https://www.always.com/en-us/about-us/our-epic-battle-like-a-girl",
+      "kind": "brand"
+    },
+    "vale-sa-amazonia-alive-book": {
+      "link": "https://grandesnomesdapropaganda.com.br/anunciantes/artplan-assina-amazonia-live-hoje-e-sempre/",
+      "kind": "trade"
+    },
+    "sos-oceano-no-blue-no-green": {
+      "link": "https://www.b9.com.br/cannes-lions-2026-heinz-grand-prix-print/",
+      "kind": "trade"
+    },
+    "philipstown-wirecar-foundation-wirecar-grand-prix": {
+      "link": "https://karoospace.co.za/philipstowns-wire-car-grand-prix/",
+      "kind": "brand"
+    },
+    "apple-big-man-shot-on-iphone": {
+      "link": "https://www.adweek.com/creativity/apples-shot-on-iphone-scores-cannes-grand-prix-for-creative-effectiveness/",
+      "kind": "trade"
+    },
+    "apple-bad-bunny-halftime-show-campaign": {
+      "link": "https://variety.com/2026/music/news/bad-bunny-super-bowl-trailer-the-world-will-dance-1236633184/",
+      "kind": "trade"
+    },
+    "ea-sports-the-club-is-yours": {
+      "link": "https://www.ea.com/games/fifa/fifa-23",
+      "kind": "brand"
+    },
+    "cerave-the-new-face-of-legs": {
+      "link": "https://www.ogilvy.com/ideas/ogilvy-wins-grand-prix-ceraves-michael-cerave-jcdecauxs-meet-marina-prieto",
+      "kind": "agency"
+    },
+    "kotex-own-your-flow": {
+      "link": "https://www.marketingdive.com/news/kotex-displays-art-inspired-by-menstruation-to-confront-taboos/817008/",
+      "kind": "trade"
+    },
+    "sting-unofficial-official-sound-of-f1": {
+      "link": "https://www.pepsico.com/en/newsroom/press-releases/2026/from-the-roar-of-formula-1-to-a-global-anthem-alan-walker-sting-energy-bring-sound-of-f1-to-life",
+      "kind": "press"
+    },
+    "misterio-publico-df-fair-play": {
+      "link": "https://www.prnewswire.com/news-releases/introducing-fair-play-the-worlds-first-digital-prosecutor-powered-by-artificial-intelligence-302736156.html",
+      "kind": "press"
+    },
+    "mercado-libre-doorbell-ads": {
+      "link": "https://insiderlatam.com/mercado-libre-se-lleva-un-grand-prix-y-dos-leones-de-plata-el-primer-dia-de-cannes-lions/",
+      "kind": "trade"
+    },
+    "tilt-accessible-beauty-inclusive-design": {
+      "link": "https://tiltbeauty.com/pages/engineered-for-ease",
+      "kind": "brand"
+    },
+    "tigris-condensed-identity": {
+      "link": "https://anywhere.tokyo/",
+      "kind": "agency"
+    },
+    "ikea-wherever-life-goes": {
+      "link": "https://www.gosee.news/news/advertising/ikea-and-akestam-holst-tell-real-life-stories-with-when-life-happens-68229",
+      "kind": "trade"
+    },
+    "google-project-genie": {
+      "link": "https://deepmind.google/models/genie/",
+      "kind": "brand"
+    },
+    "sphere-studios-wizard-of-oz-at-sphere": {
+      "link": "https://www.thesphere.com/shows/u2",
+      "kind": "agency"
+    },
+    "jazz-is-dead-played-by-humans": {
+      "link": "https://www.prnewswire.com/news-releases/played-by-humans-movement-is-the-answer-to-transparency-in-music-302742918.html",
+      "kind": "press"
+    },
+    "jell-o-jell-ometer": {
+      "link": "https://www.gut.agency/",
+      "kind": "agency"
+    },
+    "clash-of-clans-two-way-deal": {
+      "link": "https://www.ogilvy.com/ideas/haaland-payback-time-for-supercell-clash-clans-wins-grand-prix-cannes-lions",
+      "kind": "agency"
+    },
+    "penguins-international-protest-march-of-the-penguins": {
+      "link": "https://www.warnerbros.com/movies/march-penguins",
+      "kind": "brand"
+    },
+    "pedigree-caramelo": {
+      "link": "https://abramark.com.br/destaques/pedigree-vira-lata-ronaldinho-almapbbdo-caramelo-2026/",
+      "kind": "agency"
+    },
+    "samsung-hearapy": {
+      "link": "https://www.mmm-online.com/news/the-periodic-fable-takes-home-cannes-lions-2026-health-and-wellness-grand-prix/",
+      "kind": "trade"
+    },
+    "visit-sweden-the-swedish-prescription": {
+      "link": "https://guldagget.se/bidrag/the-swedish-prescription/",
+      "kind": "brand"
+    },
+    "vaseline-real-nigerian-prince": {
+      "link": "https://www.adobomagazine.com/advertising-awards/ogilvy-singapore-leads-asias-charge-at-2026-cannes-lions-direct-shortlist-with-the-nipple-sponsorship-vaseline-originals/",
+      "kind": "trade"
+    },
+    "gilead-canada-descovy-animal-attraction": {
+      "link": "https://roastbrief.us/cannes-lions-2026-unveils-the-pharma-lions-shortlist-featuring-23-finalists-that-show-how-pharmaceutical-creativity-is-connecting-science-innovation-patients-and-healthcare-professionals/",
+      "kind": "trade"
+    },
+    "tata-1mg-sawaal-uthao": {
+      "link": "https://www.mmm-online.com/news/novartis-relax-your-tight-end-wins-pharma-grand-prix-at-cannes-lions/",
+      "kind": "trade"
+    },
+    "tupharma-365-the-safe-pack": {
+      "link": "https://www.mmm-online.com/news/novartis-relax-your-tight-end-wins-pharma-grand-prix-at-cannes-lions/",
+      "kind": "trade"
+    },
+    "hansa-pilsener-the-hustle": {
+      "link": "https://www.bizcommunity.com/article/hansa-pilseners-witty-radio-campaign-raises-a-beer-to-the-over-30s-956564a",
+      "kind": "trade"
+    },
+    "dunkin-at-home-iconic-home": {
+      "link": "https://www.thedrum.com/news/2025/09/16/dunkin-brews-up-minimalist-message-with-iconic-home",
+      "kind": "trade"
+    },
+    "iucn-fujifilm-the-trojan-fax": {
+      "link": "https://uicn.fr/fax-for-future/",
+      "kind": "brand"
+    },
+    "ikea-sleep-talk-reviews": {
+      "link": "https://lbbonline.com/news/IKEA-Lets-Sleep-Talkers",
+      "kind": "trade"
+    },
+    "hornbach-no-project-without-drama": {
+      "link": "https://lbbonline.com/work/143378",
+      "kind": "trade"
+    },
+    "squarespace-unavailable": {
+      "link": "https://www.squarespace.com/press-releases/2026/2/4/squarespace-and-emma-stone-confront-the-stakes-of-domain-ownership-in-super-bowl-lx-campaign",
+      "kind": "press"
+    },
+    "instacart-for-papa": {
+      "link": "https://shots.net/news/view/spike-jonze-ben-stiller-and-benson-boone-flip-on-the-super-bowl-for-instacart",
+      "kind": "trade"
+    },
+    "apple-a-critter-carol": {
+      "link": "https://lbbonline.com/news/Apple-christmas-ad-2025-critter-carol-puppets",
+      "kind": "trade"
+    },
+    "on-shape-of-dreams": {
+      "link": "https://press.on-running.com/zendaya-and-on-unveil-their-first-co-created-collection-through-a-film-by-spike-jonze",
+      "kind": "press"
+    },
+    "gucci-the-gucci-lido-campaign": {
+      "link": "https://smugglersite.com/europe/commercial/projects/gucci-the-gucci-lido-campaign/",
+      "kind": "agency"
+    },
+    "coinbase-your-way-out": {
+      "link": "https://www.campaignlive.com/article/ad-week-coinbase-your-out-isle/1951637",
+      "kind": "trade"
+    },
+    "axa-nothing-stops-womens-rugby": {
+      "link": "https://shots.net/news/view/axa-tackles-rugby-stereotypes",
+      "kind": "trade"
+    },
+    "the-ring-the-legacy-continues": {
+      "link": "https://shots.net/news/view/the-ring-magazines-knockout-animation",
+      "kind": "trade"
+    },
+    "jeep-silent-edition": {
+      "link": "https://lbbonline.com/work/172174",
+      "kind": "trade"
+    },
+    "tiffany-co-netflix-frankenstein": {
+      "link": "https://press.tiffany.com/tiffany-co-becomes-the-first-luxury-jeweler-to-partner-with-netflix-and-celebrates-its-jewelry-debut-in-guillermo-del-toros-frankenstein-with-window-displays-at-the-landmark-and-presen/",
+      "kind": "press"
+    },
+    "spoor-the-birdwatcher": {
+      "link": "https://lbbonline.com/news/The-Birdwatcher-Wind-Energy",
+      "kind": "trade"
+    },
+    "nycoplus-the-grey-swan": {
+      "link": "https://www.1111.no/en/greyswan",
+      "kind": "agency"
+    },
+    "corinthians-uncovering-racism": {
+      "link": "https://www.almapbbdo.com.br/pt/trabalhos/almap-corinthians-racismo-e-crime-denuncie+581",
+      "kind": "agency"
+    },
+    "czech-television-change-my-mind": {
+      "link": "https://www.mediaguru.cz/kampan-k-filmu-velky-vlastenecky-vylet-ziskala-stribro-na-cannes-lions",
+      "kind": "trade"
+    },
+    "reporters-without-borders-a-mothers-commentary": {
+      "link": "https://rsf.org/en/rsf-and-good-company-call-public-help-give-press-freedom-predators-hell",
+      "kind": "press"
+    },
+    "kfc-kyle-fking-connor": {
+      "link": "https://lbbonline.com/news/KFC-Kyle-Connor-Winnipeg-Jets-NHL-Campaign",
+      "kind": "trade"
+    },
+    "hawkstone-hard-to-make-easy-to-drink": {
+      "link": "https://lbbonline.com/news/hawkstone-jeremy-clarkson-beer-choir-britains-got-talent-t-and-p",
+      "kind": "trade"
+    },
+    "cancer-support-community-867-5309": {
+      "link": "https://www.mmm-online.com/news/creative-case-study-klick-healths-867-5309/",
+      "kind": "trade"
+    },
+    "mikkeller-ugly-half-beer-the-switch-hit": {
+      "link": "https://campaignbriefasia.com/2026/10/03/ogilvy-taipei-takes-bronze-in-inaugural-lia-sports-for-the-switch-hit/",
+      "kind": "trade"
+    },
+    "sea-cleaners-jcdecaux-reverse-media-schedule": {
+      "link": "https://www.dentsucreative.com/cases/reverse-media-schedules",
+      "kind": "agency"
+    },
+    "skittles-gaming-flute": {
+      "link": "https://www.mediapost.com/publications/article/413526/skittles-turns-to-twitch-with-flute-turned-control.html",
+      "kind": "trade"
+    },
+    "vaseline-vaseline-originals": {
+      "link": "https://www.wpp.com/en/case-studies/vaseline-originals-giving-credit-and-commercial-value-back-to-the-internets-true-innovators",
+      "kind": "agency"
+    }
   },
-  "caritas-vehicle-of-hope": {
-   "link": "https://www.vehicleofhope.org/",
-   "kind": "brand"
-  },
-  "ab-inbev-creativity-at-scale": {
-   "link": "https://www.ab-inbev.com/sustainability",
-   "kind": "press"
-  },
-  "heineken-tocayos": {
-   "link": "https://www.le.pub/?campagna=excuses-bars",
-   "kind": "agency"
-  },
-  "grupo-pulsa-donate-to-play": {
-   "link": "https://publicis.com.br/cases/save-the-day",
-   "kind": "agency"
-  },
-  "simons-dress-yourself": {
-   "link": "https://roastbrief.us/cannes-lions-2026-unveils-the-film-craft-lions-shortlist-featuring-147-shortlisted-entries-that-celebrate-cinematic-excellence-production-direction-sound-editing-and-the-visual-power-of-brands/",
-   "kind": "trade"
-  },
-  "abradee-searching-for-birds-on-wires": {
-   "link": "https://www.birdsonthewires.com",
-   "kind": "agency"
-  },
-  "ships-craftman-ships": {
-   "link": "https://www.shipsltd.co.jp/pages/sp_50th_anniversary.aspx",
-   "kind": "brand"
-  },
-  "ville-de-paris-terms-and-conditions-of-being-a-girl": {
-   "link": "https://www.always.com/en-us/about-us/our-epic-battle-like-a-girl",
-   "kind": "brand"
-  },
-  "vale-sa-amazonia-alive-book": {
-   "link": "https://grandesnomesdapropaganda.com.br/anunciantes/artplan-assina-amazonia-live-hoje-e-sempre/",
-   "kind": "trade"
-  },
-  "sos-oceano-no-blue-no-green": {
-   "link": "https://www.b9.com.br/cannes-lions-2026-heinz-grand-prix-print/",
-   "kind": "trade"
-  },
-  "philipstown-wirecar-foundation-wirecar-grand-prix": {
-   "link": "https://karoospace.co.za/philipstowns-wire-car-grand-prix/",
-   "kind": "brand"
-  },
-  "apple-big-man-shot-on-iphone": {
-   "link": "https://www.adweek.com/creativity/apples-shot-on-iphone-scores-cannes-grand-prix-for-creative-effectiveness/",
-   "kind": "trade"
-  },
-  "apple-bad-bunny-halftime-show-campaign": {
-   "link": "https://variety.com/2026/music/news/bad-bunny-super-bowl-trailer-the-world-will-dance-1236633184/",
-   "kind": "trade"
-  },
-  "ea-sports-the-club-is-yours": {
-   "link": "https://www.ea.com/games/fifa/fifa-23",
-   "kind": "brand"
-  },
-  "cerave-the-new-face-of-legs": {
-   "link": "https://www.ogilvy.com/ideas/ogilvy-wins-grand-prix-ceraves-michael-cerave-jcdecauxs-meet-marina-prieto",
-   "kind": "agency"
-  },
-  "kotex-own-your-flow": {
-   "link": "https://www.marketingdive.com/news/kotex-displays-art-inspired-by-menstruation-to-confront-taboos/817008/",
-   "kind": "trade"
-  },
-  "sting-unofficial-official-sound-of-f1": {
-   "link": "https://www.pepsico.com/en/newsroom/press-releases/2026/from-the-roar-of-formula-1-to-a-global-anthem-alan-walker-sting-energy-bring-sound-of-f1-to-life",
-   "kind": "press"
-  },
-  "misterio-publico-df-fair-play": {
-   "link": "https://www.prnewswire.com/news-releases/introducing-fair-play-the-worlds-first-digital-prosecutor-powered-by-artificial-intelligence-302736156.html",
-   "kind": "press"
-  },
-  "mercado-libre-doorbell-ads": {
-   "link": "https://insiderlatam.com/mercado-libre-se-lleva-un-grand-prix-y-dos-leones-de-plata-el-primer-dia-de-cannes-lions/",
-   "kind": "trade"
-  },
-  "tilt-accessible-beauty-inclusive-design": {
-   "link": "https://tiltbeauty.com/pages/engineered-for-ease",
-   "kind": "brand"
-  },
-  "tigris-condensed-identity": {
-   "link": "https://anywhere.tokyo/",
-   "kind": "agency"
-  },
-  "ikea-wherever-life-goes": {
-   "link": "https://www.gosee.news/news/advertising/ikea-and-akestam-holst-tell-real-life-stories-with-when-life-happens-68229",
-   "kind": "trade"
-  },
-  "google-project-genie": {
-   "link": "https://deepmind.google/models/genie/",
-   "kind": "brand"
-  },
-  "sphere-studios-wizard-of-oz-at-sphere": {
-   "link": "https://www.thesphere.com/shows/u2",
-   "kind": "agency"
-  },
-  "jazz-is-dead-played-by-humans": {
-   "link": "https://www.prnewswire.com/news-releases/played-by-humans-movement-is-the-answer-to-transparency-in-music-302742918.html",
-   "kind": "press"
-  },
-  "jell-o-jell-ometer": {
-   "link": "https://www.gut.agency/",
-   "kind": "agency"
-  },
-  "clash-of-clans-two-way-deal": {
-   "link": "https://www.ogilvy.com/ideas/haaland-payback-time-for-supercell-clash-clans-wins-grand-prix-cannes-lions",
-   "kind": "agency"
-  },
-  "penguins-international-protest-march-of-the-penguins": {
-   "link": "https://www.warnerbros.com/movies/march-penguins",
-   "kind": "brand"
-  },
-  "pedigree-caramelo": {
-   "link": "https://abramark.com.br/destaques/pedigree-vira-lata-ronaldinho-almapbbdo-caramelo-2026/",
-   "kind": "agency"
-  },
-  "samsung-hearapy": {
-   "link": "https://www.mmm-online.com/news/the-periodic-fable-takes-home-cannes-lions-2026-health-and-wellness-grand-prix/",
-   "kind": "trade"
-  },
-  "visit-sweden-the-swedish-prescription": {
-   "link": "https://guldagget.se/bidrag/the-swedish-prescription/",
-   "kind": "brand"
-  },
-  "vaseline-real-nigerian-prince": {
-   "link": "https://www.adobomagazine.com/advertising-awards/ogilvy-singapore-leads-asias-charge-at-2026-cannes-lions-direct-shortlist-with-the-nipple-sponsorship-vaseline-originals/",
-   "kind": "trade"
-  },
-  "gilead-canada-descovy-animal-attraction": {
-   "link": "https://roastbrief.us/cannes-lions-2026-unveils-the-pharma-lions-shortlist-featuring-23-finalists-that-show-how-pharmaceutical-creativity-is-connecting-science-innovation-patients-and-healthcare-professionals/",
-   "kind": "trade"
-  },
-  "tata-1mg-sawaal-uthao": {
-   "link": "https://www.mmm-online.com/news/novartis-relax-your-tight-end-wins-pharma-grand-prix-at-cannes-lions/",
-   "kind": "trade"
-  },
-  "tupharma-365-the-safe-pack": {
-   "link": "https://www.mmm-online.com/news/novartis-relax-your-tight-end-wins-pharma-grand-prix-at-cannes-lions/",
-   "kind": "trade"
-  },
-  "hansa-pilsener-the-hustle": {
-   "link": "https://www.bizcommunity.com/article/hansa-pilseners-witty-radio-campaign-raises-a-beer-to-the-over-30s-956564a",
-   "kind": "trade"
+  "related": {},
+  "texts": {
+    "shinya-okano-portfolio-2023": {
+      "evaluationImpact": [
+        [
+          "lovethework.com等の一次ソース",
+          "公開情報の一次ソース"
+        ]
+      ]
+    },
+    "heineken-backing-the-bars": {
+      "background": [
+        [
+          "（lovethework掲載分を報じた検索結果の引用）",
+          "（公開記事の引用）"
+        ]
+      ]
+    },
+    "amazon-megan-thee": {
+      "evaluationImpact": [
+        [
+          "、Lovethework一覧の部門はUse of Music",
+          ""
+        ]
+      ]
+    },
+    "oka-biotech-plastic-blood": {
+      "quarantineReason": [
+        [
+          " https://www.canneslions.com/news/cannes-lions-statement-dm9-entries-into-cannes-lions-2025",
+          ""
+        ]
+      ]
+    }
   }
- },
- "related": {},
- "texts": {
-  "shinya-okano-portfolio-2023": {
-   "evaluationImpact": [
-    [
-     "lovethework.com等の一次ソース",
-     "公開情報の一次ソース"
-    ]
-   ]
-  },
-  "heineken-backing-the-bars": {
-   "background": [
-    [
-     "（lovethework掲載分を報じた検索結果の引用）",
-     "（公開記事の引用）"
-    ]
-   ]
-  },
-  "amazon-megan-thee": {
-   "evaluationImpact": [
-    [
-     "、Lovethework一覧の部門はUse of Music",
-     ""
-    ]
-   ]
-  },
-  "oka-biotech-plastic-blood": {
-   "quarantineReason": [
-    [
-     " https://www.canneslions.com/news/cannes-lions-statement-dm9-entries-into-cannes-lions-2025",
-     ""
-    ]
-   ]
-  }
- }
 }
