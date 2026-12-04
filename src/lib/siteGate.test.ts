@@ -81,3 +81,62 @@ test("passphraseMatches", async () => {
   assert.equal(await passphraseMatches(PASS + "x", PASS), false);
   assert.equal(await passphraseMatches("", PASS), false);
 });
+
+// ── 署名付き画像URL ──
+import { signImageUrlWithToken } from "../../scripts/lib/image-sign.mjs";
+
+const NOW = 1_800_000_000;
+function signedSearch(path: string, ttl = 3600, token = TOKEN, now = NOW) {
+  const u = new URL(signImageUrlWithToken(`https://x.test${path}`, token, { nowSec: now, ttlSec: ttl }));
+  return u.search;
+}
+const img = (pathname: string, search: string) => decideGate({ ...base, pathname, search, nowSec: NOW });
+
+test("署名付き /thumbnails* は cookie なしで許可（3プレフィックス）", async () => {
+  for (const p of ["/thumbnails/a.jpg", "/thumbnails/tech/a.jpg", "/thumbnails-sm/a.webp", "/thumbnails-graph/a.jpg"]) {
+    assert.deepEqual(await img(p, signedSearch(p)), { action: "allow", reason: "signed-image" }, p);
+  }
+});
+
+test("署名付きURL: 期限切れ・7日超先・exp/sig欠落は拒否", async () => {
+  const p = "/thumbnails/a.jpg";
+  assert.equal((await img(p, signedSearch(p, -10))).action, "deny"); // 期限切れ
+  assert.equal((await decideGate({ ...base, pathname: p, search: signedSearch(p), nowSec: NOW + 7200 })).action, "deny");
+  const far = new URLSearchParams(signedSearch(p));
+  const exp = NOW + 8 * 24 * 3600;
+  far.set("exp", String(exp));
+  assert.equal((await img(p, `?${far}`)).action, "deny"); // expを延ばしただけ（署名不一致）
+  assert.equal((await img(p, "")).action, "deny");
+  assert.equal((await img(p, `?exp=${NOW + 100}`)).action, "deny");
+});
+
+test("署名付きURL: 別パスへの流用・改ざん・別鍵・非画像パス・POSTは拒否", async () => {
+  const s = signedSearch("/thumbnails/a.jpg");
+  assert.equal((await img("/thumbnails/b.jpg", s)).action, "deny"); // 別パス
+  assert.equal((await img("/thumbnails/a.jpg", s.replace(/sig=./, "sig=0"))).action, "deny"); // 改ざん
+  assert.equal((await img("/thumbnails/a.jpg", signedSearch("/thumbnails/a.jpg", 3600, "other-key"))).action, "deny");
+  assert.equal((await img("/cases/a", signedSearch("/cases/a"))).action, "redirect"); // 非画像は署名しても通らない
+  assert.equal((await decideGate({ ...base, method: "POST", pathname: "/thumbnails/a.jpg", search: s, nowSec: NOW })).action, "deny");
+  assert.equal((await decideGate({ ...base, syncToken: "", pathname: "/thumbnails/a.jpg", search: s, nowSec: NOW })).action, "deny");
+});
+
+// ── env合言葉のtrim / 遷移判定 ──
+test("env の合言葉に末尾改行があっても cookie が一致する", async () => {
+  const v = await gateCookieValue(PASS);
+  const d = await decideGate({ ...base, passphrase: `${PASS}\n`, pathname: "/api/trash", cookieHeader: `${GATE_COOKIE}=${v}` });
+  assert.deepEqual(d, { action: "allow", reason: "cookie" });
+  assert.equal(await gateCookieValue(`${PASS}\r\n`), v);
+  assert.equal(await passphraseMatches(PASS, ` ${PASS}\n`), true);
+});
+
+test("拡張子付きでも、ページ遷移（Sec-Fetch-Mode=navigate / Accept text/html）は /unlock へ", async () => {
+  const nav = await decideGate({ ...base, pathname: "/cases/foo.bar", secFetchMode: "navigate" });
+  assert.equal(nav.action, "redirect");
+  const html = await decideGate({ ...base, pathname: "/a.b", accept: "text/html,application/xhtml+xml,*/*;q=0.8" });
+  assert.equal(html.action, "redirect");
+});
+
+test("画像・JSON取得（<img>・fetch）は拡張子なしでも 401", async () => {
+  assert.equal((await decideGate({ ...base, pathname: "/thumbnails/a", accept: "image/avif,image/webp,*/*", secFetchMode: "no-cors" })).action, "deny");
+  assert.equal((await decideGate({ ...base, pathname: "/cases/foo", accept: "application/json", secFetchMode: "cors" })).action, "deny");
+});

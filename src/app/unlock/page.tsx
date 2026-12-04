@@ -10,7 +10,7 @@ export default async function UnlockPage({
   searchParams: Promise<{ error?: string; next?: string }>;
 }) {
   const { error, next } = await searchParams;
-  const configured = !!process.env.SITE_PASSPHRASE;
+  const configured = !!process.env.SITE_PASSPHRASE?.trim();
   return (
     <main className="mx-auto flex min-h-screen w-full max-w-sm flex-col justify-center gap-4 px-4">
       <h1 className="text-xl font-bold">ResearchMan</h1>
