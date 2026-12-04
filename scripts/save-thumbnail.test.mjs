@@ -529,3 +529,24 @@ test("saveThumbnail: requireDecodable未指定でもHTMLバッファは保存せ
     _deps.fetchImage = orig;
   }
 });
+
+// ── 画像ソースポリシーの結線（規約上コピー禁止のソースは保存しない） ──
+test("saveThumbnail: 禁止ホスト/YouTubeの画像URLはfetchせずnullを返す", async (t) => {
+  let fetched = 0;
+  stubDeps(t, { fetchImage: async () => { fetched++; return null; } });
+  for (const u of [
+    "https://www.adsoftheworld.com/x.jpg",
+    "https://cdn.canneslions.com/x.jpg",
+    "https://i.ytimg.com/vi/abc/hqdefault.jpg",
+  ]) {
+    assert.equal(await saveThumbnail("policy-test-id", u), null, u);
+  }
+  assert.equal(fetched, 0);
+});
+
+test("saveThumbnailFromPage: 禁止ホストのページはfetchせずnull", async (t) => {
+  let fetched = 0;
+  stubDeps(t, { fetchOgImagePage: async () => { fetched++; return null; }, curlFetchText: async () => { fetched++; return null; } });
+  assert.equal(await saveThumbnailFromPage("policy-test-id", "https://www.lovethework.com/x", { id: "policy-test-id", client: "A", agency: "B" }), null);
+  assert.equal(fetched, 0);
+});

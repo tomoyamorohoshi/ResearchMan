@@ -1,0 +1,5 @@
+{
+  "_comment": "image-source-policy.mjs の公式ドメイン判定の手動上書き。byCase: 事例id→許可ホスト、byName: クライアント/代理店の表記→許可ホスト。BLOCKED/UNCONFIRMED/YouTube は上書きできない。",
+  "byCase": {},
+  "byName": {}
+}

@@ -13,6 +13,7 @@
  */
 import fs from "fs/promises";
 import crypto from "crypto";
+import { isYouTubeHotlink } from "./lib/image-source-policy.mjs";
 import path from "path";
 import { fileURLToPath } from "url";
 import { httpGet, videoMatchScore, isHumanVerifiedVideo, fetchViaJina, jinaSaysAlive } from "./verify-video.mjs";
@@ -72,6 +73,7 @@ for (const c of cases) {
     issues.push({ id: c.id, kind: "thumbnail", detail: "picsumダミー画像" });
     continue;
   }
+  if (isYouTubeHotlink(t, c.videoId)) continue; // YouTubeホットリンク（規約上、保存せず表示のみ）は意図した外部URL
   if (t.startsWith("http")) {
     issues.push({ id: c.id, kind: "thumbnail-external", detail: `外部URL依存: ${t.slice(0, 80)}` });
     continue;

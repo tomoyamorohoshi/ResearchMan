@@ -9,6 +9,7 @@ export {
   saveThumbnailFromPage,
   resetThumbnailDuplicateGuardForTest,
 } from "../../../scripts/save-thumbnail.mjs";
+export { youtubeHotlinkUrl } from "../../../scripts/lib/image-source-policy.mjs";
 export {
   fetchYouTubeInfo,
   videoMatchesCase,
