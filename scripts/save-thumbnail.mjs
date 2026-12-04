@@ -54,18 +54,37 @@ const CURL_MAX_TIME_SEC = 15; // curl自体のタイムアウト
 const CURL_KILL_TIMEOUT_MS = 20000; // execFileプロセスのkill猶予（--max-timeより少し長め）
 const OG_HTML_TRUNCATE_BYTES = 60000; // 60KB超は打ち切る（Node直接経路と同じ方針）
 
-async function curlFetchText(url) {
-  try {
+const CURL_MAX_HOPS = 5;
+const CURL_MARK = "@@RM-CURL@@";
+/**
+ * curl を -L 無しで1ホップずつ実行し、各ホップの宛先を BLOCKED/UNCONFIRMED/YouTube と照合してから辿る
+ * （curl -L は禁止ホストへのリダイレクトを素通しするため）。初回URLも検査する。禁止なら null。
+ * 本文の後ろに -w で "<status> <redirect_url>" を付けさせ、末尾から分離する。
+ */
+export async function curlGuarded(url, encoding, maxBuffer) {
+  let cur = url;
+  for (let hop = 0; hop <= CURL_MAX_HOPS; hop++) {
+    if (isImageUseForbidden(cur)) { console.log(`[image-policy] CURL-REJECT ${cur}`); return null; }
     const { stdout } = await execFileAsync(
       "curl",
-      ["-sS", "-L", "--max-time", String(CURL_MAX_TIME_SEC), "-A", UA, url],
-      { encoding: "utf-8", maxBuffer: 1024 * 1024 * 5, timeout: CURL_KILL_TIMEOUT_MS }
+      ["-sS", "--max-time", String(CURL_MAX_TIME_SEC), "-A", UA, "-w", `
+${CURL_MARK}%{http_code} %{redirect_url}`, cur],
+      { encoding: "buffer", maxBuffer, timeout: CURL_KILL_TIMEOUT_MS }
     );
-    // Node直接経路の60KB打ち切りはストリーミングを早期に打ち切るための最適化だが、
-    // curlは既に本文全体を一括取得済み（打ち切っても通信コストは削減できない）。
-    // og:imageタグが60KBより後（adweek.comで実測: 約145KB地点）にあるページが実在するため
-    // ここでは打ち切らない（メモリ上限はmaxBufferの5MBで担保）。
-    return stdout || null;
+    const at = stdout.lastIndexOf(CURL_MARK);
+    if (at < 0) return null;
+    const body = stdout.subarray(0, Math.max(0, at - 1));
+    const [code, ...rest] = stdout.subarray(at + CURL_MARK.length).toString("utf-8").trim().split(" ");
+    const redirect = rest.join(" ").trim();
+    if (/^30[12378]$/.test(code) && redirect) { cur = new URL(redirect, cur).toString(); continue; }
+    return encoding === "buffer" ? body : body.toString("utf-8");
+  }
+  return null;
+}
+
+async function curlFetchText(url) {
+  try {
+    return (await curlGuarded(url, "utf-8", 1024 * 1024 * 5)) || null;
   } catch (e) {
     console.log(`[curl-fallback] curl失敗(html) ${url}: ${(e.message || "").slice(0, 150)}`);
     return null;
@@ -74,13 +93,8 @@ async function curlFetchText(url) {
 
 async function curlFetchBuffer(url) {
   try {
-    // バイナリ安全に取得（encoding:"buffer"。画像を文字列化して壊さない）
-    const { stdout } = await execFileAsync(
-      "curl",
-      ["-sS", "-L", "--max-time", String(CURL_MAX_TIME_SEC), "-A", UA, url],
-      { encoding: "buffer", maxBuffer: 1024 * 1024 * 20, timeout: CURL_KILL_TIMEOUT_MS }
-    );
-    return stdout && stdout.length > 0 ? stdout : null;
+    const buf = await curlGuarded(url, "buffer", 1024 * 1024 * 20);
+    return buf && buf.length > 0 ? buf : null;
   } catch (e) {
     console.log(`[curl-fallback] curl失敗(image) ${url}: ${(e.message || "").slice(0, 150)}`);
     return null;
@@ -201,6 +215,7 @@ function fetchImageNode(url, redirects = 4) {
         if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location && redirects > 0) {
           res.resume();
           const next = new URL(res.headers.location, url).toString();
+          if (isImageUseForbidden(next)) { console.log(`[image-policy] REDIRECT-REJECT ${next}`); settle(null); req.destroy(); return; }
           settle(fetchImageNode(next, redirects - 1));
           req.destroy();
           return;
@@ -381,6 +396,7 @@ function fetchOgImagePage(url, redirects = 3) {
         if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location && redirects > 0) {
           res.resume();
           const next = new URL(res.headers.location, url).toString();
+          if (isImageUseForbidden(next)) { console.log(`[image-policy] REDIRECT-REJECT ${next}`); settle(null); req.destroy(); return; }
           settle(fetchOgImagePage(next, redirects - 1));
           req.destroy();
           return;
