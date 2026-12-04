@@ -1,5 +1,451 @@
 [
   {
+    "id": "organic-growth-borrowed-matter-2026",
+    "title": "Organic Growth: Borrowed Matter",
+    "summary": "1年・12か国で撮った682個の物を時系列に積み上げ、41MBのGaussian splatでブラウザ上に載せたデジタル彫刻",
+    "client": "Danil Krivoruchko (Myshli)",
+    "agency": "",
+    "categories": [
+      "テクノロジー×アイデア",
+      "空間体験"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://radiancefields.com/turning-682-real-objects-into-a-41-mb-splat",
+    "thumbnail": "/thumbnails/organic-growth-borrowed-matter-2026.jpg",
+    "videoId": "",
+    "overview": "Danil Krivoruchko（Myshli）による『Borrowed Matter』は、1年かけて12か国を移動する間に撮影した682個の身近な物から作ったデジタル彫刻。Houdiniで物を整えて約3万インスタンスに増やし、珊瑚状の手続き型構造へ撮影日順に配置した。完成作はブラウザで見られる2つのGaussian splat（全体41MB、接写59MB）として公開されている。",
+    "background": "作者は1年間に12か国を移動しながら、身の回りの物を携帯の写真で記録し続けた。その682個の「借り物」の記録を一つの成長する彫刻にまとめることが出発点になっている。難所は、Redshiftでレンダリングした約3万インスタンスの重い3D表現を、通常のブラウザで閲覧できる容量まで落とし込むことだった。",
+    "execution": "物をHoudiniでクリーンアップし、約3万インスタンスを手続き型の珊瑚状構造に、写真の撮影日順に配置して彫刻を育てた。ブラウザ向けには2つのsplatを用意。接写版は当初624万splatあったが、少数の角度からしか見えないsplatを間引く自作ソルバーで405万splatに削減した。物をクリックできるようにする際には別の課題も生じたと記事は述べるが、詳細は未確認。",
+    "evaluationImpact": "個人の記録を時間軸で積み上げて彫刻化する着想と、重いレンダリング資産をsplat化して軽量にブラウザ配信する工程が、他の作品や展示へ転用できる点が評価できる。特に、見える角度が少ないsplatを間引く削減手法は実務的な知見になる。ただし受賞や外部評価は確認できていない。",
+    "relatedWorks": [],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/3D",
+      "Tech/Web",
+      "Form/Website",
+      "Theme/Art"
+    ],
+    "gateCriterion": "D",
+    "sourceId": "creativeapplications",
+    "gateTier": "accept",
+    "discoveryLens": 4
+  },
+  {
+    "id": "the-restored-collection-kintsugi-collection-2026",
+    "title": "The Restored Collection（Kintsugi Collection）",
+    "summary": "略奪で壊れた商品を金継ぎで修復してアート化し、競売益を地域ジム建設に充てた",
+    "client": "Decathlon Italia",
+    "agency": "TBWA\\Italia",
+    "categories": [
+      "カルチャーインサイト",
+      "ブランドエクスペリエンス"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://www.adsoftheworld.com/campaigns/the-restored-collection",
+    "thumbnail": "/thumbnails/the-restored-collection-kintsugi-collection-2026.jpg",
+    "videoId": "",
+    "overview": "Decathlon Italiaが、ミラノの店舗で略奪の被害を受けた商品のうち10点を、アーティストのAnita Cerratoが金継ぎにならった手法で修復し、アート作品にした企画。作品はミラノのCairoli店で1週間展示された後、地域のサッカークラブに寄贈され、チャリティオークションにかけられる。制作はTBWA\\Italia。",
+    "background": "2026年10月、ミラノ中心部の騒乱の中でDecathlonのCairoli店が窓を割られ、自転車やスポーツ用品が持ち去られた。複数の報道が確認できる。店は被害を隠したり単に補償を求めたりせず、壊れた商品そのものを素材にして、被害を地域スポーツへの還元に変える道を選んだ。",
+    "execution": "眼鏡、自転車用ヘルメット、バスケットボール、スケートボードなど10点を、割れ目を隠さず見せる金継ぎの考え方で修復し、「The Restored Collection」として展示した。10点はミラノのGorla地区の草の根クラブA.S.D. Gorlese Calcioに寄贈され、CharityStarsでオークションが行われる。収益はCameroniスポーツセンターに建てる180平米の屋内ジム(暖房・照明付き)の費用に充てる。",
+    "evaluationImpact": "壊れた商品を「傷を隠さず価値に変える」金継ぎの思想で読み替え、被害という負の出来事をブランドの前向きな物語に転換した点が評価できる。素材が実際に被害を受けた商品なので説得力があり、収益の使い道も特定のジム建設と具体的に示されている。なお本調査では、オークションの結果や落札額、公式な受賞は確認できなかった。",
+    "relatedWorks": [],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Exhibition",
+      "Theme/Art",
+      "Theme/Sports",
+      "Theme/SocialGood"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "creapills",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "huvudroll-the-edgeless-meatball-die-2026",
+    "title": "HUVUDROLL（The Edgeless Meatball Die）",
+    "summary": "IKEAがミートボール型の角なし球体ダイスを作り、卓上ゲームの出目論争を無くしつつ出た目の数だけミートボールを配った。",
+    "client": "IKEA",
+    "agency": "",
+    "categories": [
+      "ブランドエクスペリエンス",
+      "カルチャーインサイト"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://www.adsofbrands.net/en/ads/ikea-the-edgeless-meatball-die/17606",
+    "thumbnail": "/thumbnails/huvudroll-the-edgeless-meatball-die-2026.jpg",
+    "videoId": "aG_ZboL57eQ",
+    "overview": "IKEAとOgilvy Italyが、ミートボールの形をした球体のゲーム用ダイス「HUVUDROLL」を制作した。角（エッジ）がないため、出目が曖昧な状態では止まらない。2026年のMilan Games Week & Cartoomicsで、IKEAブースのゲームマスター付き冒険セッションに参加した来場者が、出目に応じて1〜6個のミートボールを受け取れた。限定ダイスも配布された。",
+    "background": "IKEAは前年に続きMilan Games Week & Cartoomicsに出展した。TRPGなどの卓上ゲームでは、ダイスが傾いて止まる「斜めダイス」の出目をめぐって揉めることがある。名称は、IKEAのミートボールのスウェーデン語名に由来する語に、「roll（振る）」の意味が含まれる言葉遊びになっている。ゲーム好きの来場者に向けた接点づくりが狙いと読み取れる。",
+    "execution": "ブースは「La Locanda di HUVUD il Troll（トロルHUVUDの宿屋）」と名付けられ、9番ホールに設置された。来場者はゲームマスターの進行する冒険に参加し、HUVUDROLLを振る。出た目の数だけミートボールを受け取れる仕組みだった。会期中は限定版ダイスも在庫のある限り配られた。12月2〜4日にはミラノ市内のIKEA3店舗でも、ゲームマスターのMabelle Sassoによるセッションでこのダイスが使われた。",
+    "evaluationImpact": "形（ミートボール）と機能（角なしで曖昧な出目が出ない）を一致させ、卓上ゲームの小さな不満をブランドの看板商品で解決している点が評価できる。Ads of the Worldによると、会場は13万人超が訪れ、用意した700個のダイスは全て配布された。別の情報源は1,000個としており、数字は一致していない。受賞は公式ソースで確認できていない。",
+    "relatedWorks": [],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Product",
+      "Form/Event",
+      "Tech/Game",
+      "Theme/Food",
+      "Theme/Entertainment"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "adsofbrands",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "prague-kindergarten-children-s-christmas-illuminations-2026",
+    "title": "Prague kindergarten children's Christmas illuminations（ジシコフ地区）",
+    "summary": "幼稚園児の絵をそのまま街灯のクリスマス装飾にし、既存の街灯を子どもの作品展示に変えた",
+    "client": "プラハ ジシコフ地区",
+    "agency": "",
+    "categories": [
+      "カルチャーインサイト",
+      "OOH革新"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://creapills.com/prague-illuminations-noel-dessins-enfants-20261202",
+    "thumbnail": "/thumbnails/prague-kindergarten-children-s-christmas-illuminations-2026.jpg",
+    "videoId": "",
+    "overview": "プラハ3区(ジシコフ地区)が地元の幼稚園に絵を募り、子どもたちの描いた作品をもとに光る装飾をつくった。装飾は街灯に取り付けられ、主にViktoria Žižkovバス停付近のSeifertová通りに現れた。天使や雪だるま、プレゼントなどの絵が題材とされる。(制作会社は確認できず)",
+    "background": "クリスマスの街路装飾は、既製のデザインを毎年並べるものになりがちだ。プラハ3区は幼稚園の子どもたちを装飾づくりに参加させ、住民にとって身近なものにした。チェコ語報道(blesk.cz)によれば、同区はタホフスケー広場、ジシコフ広場、フラボフカ橋からの道筋にも新しい照明を計画していた。親や市民の反応は好意的だったと伝えられている。",
+    "execution": "募った園児の絵を、街灯に取り付ける光の装飾として形にした。絵を一から作り直さず、天使・雪だるま・プレゼントといった子どもの絵のモチーフを生かした点が特徴だ。新しい設備を立てず、既存の街灯を土台にしている。光源の方式、制作体制、点灯期間などの詳細は、今回の検索では確認できなかった。",
+    "evaluationImpact": "「街灯という公共インフラを、子どもの作品の展示場に読み替えた」と一文で説明でき、他の自治体にも転用しやすい。参加した子どもと家族にとっては、自分の絵が街に灯る誇りや思い出になると報じられている。ただし技術や造形の細部は未確認で、受賞も確認できなかったため、評価の中心は企画の分かりやすさにある。",
+    "relatedWorks": [
+      {
+        "title": "Prague: children design Christmas illuminations",
+        "description": "プラハ3区の子ども発案によるクリスマスイルミネーションを紹介する記事。Seifertová通り付近の設置に言及している。",
+        "url": "https://www.whitemad.pl/en/prague-children-design-christmas-illuminations/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/OOH",
+      "Form/Installation",
+      "Theme/Art",
+      "Theme/Education"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "creapills",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "fabrikaat-300-c-2026",
+    "title": "Fabrikaat – 300°Cで焼成し水に戻せる川粘土セラミック",
+    "summary": "ナイメーヘンの川粘土を高圧成形し約300℃で焼成、使用後は水で粘土に戻せる循環型セラミックを提示した。",
+    "client": "Fabrikaat",
+    "agency": "",
+    "categories": [
+      "テクノロジー×アイデア",
+      "ブランドエクスペリエンス"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://materialdistrict.com/article/river-clay-ceramics-fired-at-300c-turn-back-into-clay/",
+    "thumbnail": "/thumbnails/fabrikaat-300-c-2026.jpg",
+    "videoId": "",
+    "overview": "オランダ・ナイメーヘンのデザイン団体Fabrikaatが、地元の川粘土を高圧でプレスし、一般的な陶器の1000〜1200℃より大幅に低い約300℃で焼成する食器等を開発した。使用後は水に浸すと再び可塑性のある粘土に戻り、新しい製品の原料になる。防水には植物由来のコーティングを使う。",
+    "background": "Fabrikaatは2013年から芸術とデザインでプレイスメイキングに取り組む非営利団体で、ワール川沿いの川粘土など地域の素材に着目している。ワールスプロング地区の開発で粘土質の土壌が厚い砂の下に埋もれつつあり、地域の素材を活かす動機になっている。",
+    "execution": "粘土を高圧でプレスして約300℃で焼成する。この温度は石英転移の閾値を下回るため、工程が可逆に保たれるとされる。多孔質になる弱点は、ワーヘニンゲン大学（WUR）との協働で開発した植物由来の防水コーティングで補う。タイルの着色には植物系の顔料と淡水イガイ殻由来の石灰が使われている。",
+    "evaluationImpact": "焼成温度を前提から見直し、焼き物を「戻せる素材」に変えた点が評価できる。高温焼成のエネルギーを大幅に減らせるうえ、廃棄ではなく原料への還元が可能になる。実用面では耐水性や強度の検証が今後の課題で、戻る性質は講演紹介文が根拠のため追加確認が望ましい。",
+    "relatedWorks": [
+      {
+        "title": "Clay Culture: Rethinking the Kiln（Ceramics Monthly）",
+        "description": "Fabrikaatの約300℃焼成と可逆性を紹介した記事",
+        "url": "https://ceramicartsnetwork.org/ceramics-monthly/ceramics-monthly-article/clay-culture--rethinking-the-kiln"
+      },
+      {
+        "title": "Lecture: Sustainable Ceramics #2 with Fabrikaat and Studio Lotte Douwes（Crafts Council Nederland）",
+        "description": "使用後に水で粘土へ戻る循環型セラミックの講演告知",
+        "url": "https://craftscouncil.nl/en/product/lecture-sustainable-ceramics-2-with-fabrikaat-and-studio-lotte-douwes/"
+      },
+      {
+        "title": "Meanderende Maas（Atelier NL）",
+        "description": "川の粘土を扱う別の取り組みとして、Dezeenが紹介した展覧会",
+        "url": "https://www.dezeen.com/2024/12/17/meanderende-maas-clay-atelier-nl/amp/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Product",
+      "Theme/Sustainability",
+      "Theme/Art"
+    ],
+    "gateCriterion": "C",
+    "sourceId": "materialdistrict",
+    "gateTier": "accept",
+    "discoveryLens": 3
+  },
+  {
+    "id": "vitriform3d-recycled-glass-powder-3d-printed-engineered-ston",
+    "title": "Vitriform3D – recycled glass powder 3D-printed engineered stone",
+    "summary": "廃瓶を粉砕したガラス粉をバインダージェットで積層し、ガラス含有90〜95%の人造石を3Dプリントする。",
+    "client": "Vitriform3D（テネシー大学ノックスビル校発のスタートアップ）",
+    "agency": "",
+    "categories": [
+      "テクノロジー×アイデア"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "北米"
+    ],
+    "link": "https://materialdistrict.com/article/recycled-glass-powder-becomes-3d-printed-engineered-stone/",
+    "thumbnail": "/thumbnails/vitriform3d-recycled-glass-powder-3d-printed-engineered-ston.jpg",
+    "videoId": "",
+    "overview": "Vitriform3Dは、廃ガラス瓶を粉砕した粉をロボットアームで薄く敷き、ノズルから接着剤と着色インクを噴射して積層する。最後にオーブンで硬化させ、エンジニアドストーン（人造石）に仕上げる。組成はリサイクルガラス約90〜95%、ポリマーバインダー約5〜10%。特許出願中のバインダージェット工程を用いる。",
+    "background": "テネシー大学ノックスビル校の学生プロジェクトが出発点。共同創業者のAlex StilesとDustin Gilmer（現UT教授）が、ORNL研究者のTomonori Saito氏やIACMIと協力して開発した。UT Research Foundationの支援で起業した。Stilesはガラス回収会社Fourth & Glassも運営している。",
+    "execution": "原料は粉砕した廃ガラスのみで、これを粉末床に薄層で敷く。ノズルが接着剤を噴射して粒子を結合し、同時にインクで色も付ける。積層後はオーブンで硬化させる。バインダー配合の最適化が開発の焦点だった。ORNLの建築技術研究拠点と、建物外装用のリサイクルガラス製クラッディングを共同で進めている。",
+    "evaluationImpact": "回収しても再利用が進みにくい廃ガラスを、建材として高付加価値化する道筋を示した。粉末とバインダーの積層なので、3Dプリントならではの形状自由度を建築用の石材に持ち込める。ORNLとの共同開発と、デトロイトのLawrence Technological Universityへのプリンター設置が進行中で、事業化段階にある。なお、型なしで表面レリーフを直接印刷できる点は今回の検索では確認できなかった。",
+    "relatedWorks": [],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/3D",
+      "Form/Product",
+      "Theme/Sustainability"
+    ],
+    "gateCriterion": "C",
+    "sourceId": "materialdistrict",
+    "gateTier": "accept",
+    "discoveryLens": 3
+  },
+  {
+    "id": "sans-ai-rmit-2026",
+    "title": "Sans AI（RMIT）",
+    "summary": "人には読めるがAIのスクレイピングには意味不明になる文字を使い、Web上の文章の無断収集を防ぐフォントを提供",
+    "client": "RMIT University",
+    "agency": "TBWA（creapills記載。RMIT公式ページでは未確認）",
+    "categories": [
+      "テクノロジー×アイデア",
+      "コンテンツ革新"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "オセアニア"
+    ],
+    "link": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai",
+    "thumbnail": "/thumbnails/sans-ai-rmit-2026.jpg",
+    "videoId": "",
+    "overview": "RMIT（メルボルン）が公開した「Sans AI」は、人間にはそのまま読めるが、機械には意味不明な文字列に見えるWebフォント。RMITの公式ページによれば、設計はEino KorkalaとDaniel Coull。文章を書いたあとChrome拡張で本文を変換し、サイトに貼ってSans AIのWebフォントで表示する。拡張機能はローカルで動作する。",
+    "background": "生成AIの学習用に、Web上の文章が無断でスクレイピングされることへの懸念が背景にある。RMIT公式ページは、目的を「受動的なスクレイピングボットを大規模に止めること」と説明している。同大学は過去にも、記憶に残りやすい書体「Sans Forgetica」を公開している。なお、制作会社がTBWAという記載はRMIT公式では確認できなかった。",
+    "execution": "本文のテキストを、Chrome拡張で内部的に別の文字列へ置き換える。それを専用のWebフォントで描画すると、見た目は元の文章に戻る。人間の目には普通に読めるが、HTMLを機械的に取得したボットには置換後の無意味な文字列しか渡らない。利用はRMITの職員・学生は無料。一般の利用条件は確認できなかった。",
+    "evaluationImpact": "フォントの仕組みを使い、「人間が読む見た目」と「機械が取る文字データ」を切り離した点が新しい。一方RMIT自身が限界も明記している。すでに収集・保存された内容は消せない。また、コピー、検索、自動翻訳といった文字データに頼る機能に影響しうる。万能の対策ではなく、受動的な大量収集への抑止という位置づけである。",
+    "relatedWorks": [
+      {
+        "title": "Sans Forgetica（RMIT）",
+        "description": "RMITが2018年に公開した、記憶に残りやすくするための書体。",
+        "url": "https://www.rmit.edu.au/news/media-releases-and-expert-comments/2018/oct/sans-forgetica-media-release"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/AI",
+      "Tech/Web",
+      "Form/Product",
+      "Theme/Education"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "creapills",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "cavanheinz-heinz-brazil-2026",
+    "title": "Cavanheinz（Heinz Brazil）",
+    "summary": "Heinzのロゴ枠の形に髭を整え、バーガーを食べても口元が汚れない髭スタイル「Cavanheinz」を発明した。",
+    "client": "Heinz",
+    "agency": "",
+    "categories": [
+      "ブランドエクスペリエンス",
+      "カルチャーインサイト"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "中南米"
+    ],
+    "link": "https://creapills.com/heinz-cavanheinz-barbe-burger-ketchup-20261204",
+    "thumbnail": "/thumbnails/cavanheinz-heinz-brazil-2026.jpg",
+    "videoId": "",
+    "overview": "Heinz Brazilが、ロゴの枠（キーストーン）の形に髭を整える「Cavanheinz」を発表した。口まわりとあごを空けて口ひげと頬ひげをつなぐ形で、ケチャップたっぷりのバーガーを食べても髭が汚れない、という誇張した発明として見せる。名前は髭の「cavanhaque」とHeinzをかけたもの。",
+    "background": "バーガーを食べると髭にソースが付くのは、髭を生やす人にとって身近な悩み。Heinzはブラジルでバーガー文脈の施策を続けてきた。今回はケチャップの使用場面に潜む小さな不便を、ブランドのロゴ形状で解決する髭型に変えた。",
+    "execution": "インフルエンサーのLucas Guedezが、ケチャップバーガーを食べながら髭を清潔に保つ難しさを語る動画でSNS展開を始めた。理容師Arielがカット手順のチュートリアルを投稿。実施の際はHeinz Zeroの割引クーポンやソースのキット、提携店のバーガーが提供される。12月5日にはサンパウロの理容室で、枠数を限った無料カットも実施する。制作はAfrica Creativeと報じられている。",
+    "evaluationImpact": "ロゴの形を身体に着せる発想で、広告物ではなく髭型というスタイルをブランドの媒体にした。理容室での無料カットとチュートリアルにより、見て終わる話題でなく参加できる体験になっている。受賞は公式ソースで確認できていない。",
+    "relatedWorks": [
+      {
+        "title": "Heinz Tomato Ketchup Burger（Heinz Brazil）",
+        "description": "全ての材料にHeinzケチャップを使った限定バーガー。国際ハンバーガーの日に発表。",
+        "url": "https://marcaspelomundo.com.br/destaques/heinz-lanca-o-tomato-ketchup-burger-para-comemorar-o-dia-internacional-do-hamburguer/"
+      },
+      {
+        "title": "Other MC's（Heinz Brazil）",
+        "description": "店名が「Mc」で始まる小規模バーガー店にケチャップや支援を提供した施策。",
+        "url": "https://lbbonline.com/awards/immortals/entry/10233"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Stunt",
+      "Form/SNS",
+      "Theme/Food",
+      "Theme/Fashion"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "creapills",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "helsinki-airport-emotional-baggage-drop-2026",
+    "title": "Helsinki Airport emotional baggage drop（悩みをシュレッダーにかける手荷物預かり）",
+    "summary": "空港の到着口に「感情の手荷物預かり」を設け、悩みを書いた紙をシュレッダーにかけて手放させる体験施策",
+    "client": "ヘルシンキ空港",
+    "agency": "",
+    "categories": [
+      "ブランドエクスペリエンス",
+      "空間体験"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://creapills.com/helsinki-aeroport-bagage-emotionnel-dechiqueteuse-20261204",
+    "thumbnail": "/thumbnails/helsinki-airport-emotional-baggage-drop-2026.jpg",
+    "videoId": "",
+    "overview": "ヘルシンキ空港が、到着した旅行者向けに「Emotional Baggage Desk」を設置した。専任の「感情手荷物ハンドラー」Lauriが渡す用紙に悩みを書き、「Emotional Baggage Drop」と呼ぶシュレッダーに投入する。物理的な手荷物預かりの形式を、気持ちの荷物を手放す儀式に読み替えた。2026年11月末に「世界初」として発表された。",
+    "background": "運営はヘルシンキ市のマーケティング機関Helsinki Partnersで、空港運営のFinavia が協力した。着想は、悩みを書き出して捨てると手放しやすくなるとする2024年の研究(Scientific Reports、Kanaya & Kawai)。フィンランドが世界幸福度ランキングで9年連続1位であることも打ち出し、滞在を存分に楽しんでもらう狙いがある。",
+    "execution": "到着エリアに専用デスクを置き、手荷物預かりのやり取りを模した流れで進む。①ハンドラーが「感情手荷物フォーム」を渡す。②旅行者が悩みを記入する。③フォームをシュレッダー(Emotional Baggage Drop)に投入し、悩みを預けて滞在に入る。道具は紙とシュレッダーだけで、空港という場所の文脈をそのまま体験に使っている。",
+    "evaluationImpact": "空港の「荷物を預ける」行為を心の荷物に置き換えた、一文で言える企画で、研究の裏付けも添えている。一方で複数メディアが、シュレッダー設置を宣伝目的のスタント、あるいは巧みなデスティネーション・マーケティングと評している。受賞や成果数値は確認できていない。制作会社も確認できなかった。",
+    "relatedWorks": [],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Stunt",
+      "Form/Installation",
+      "Theme/Health"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "creapills",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "giant-messaging-bubbles-carved-into-desolate-landscapes-2026",
+    "title": "Giant messaging bubbles carved into desolate landscapes（デジタル孤独のランドアート）",
+    "summary": "スマホのチャット吹き出しを雪原や黒土、砂浜に巨大な地上絵として刻み、画面の中の孤独を風景に置き換えたランドアート。",
+    "client": "不明（中国）",
+    "agency": "",
+    "categories": [
+      "カルチャーインサイト",
+      "空間体験"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "アジア"
+    ],
+    "link": "https://creapills.com/bulles-messagerie-geantes-land-art-chine-20261203",
+    "thumbnail": "/thumbnails/giant-messaging-bubbles-carved-into-desolate-landscapes-2026.jpg",
+    "videoId": "",
+    "overview": "「The Lonely Screen-Dweller」は、アーティストの Lin Weijun が発案したランドアートとドキュメンタリー映画のプロジェクトです。メッセージアプリの吹き出しのシルエットを、中国の人里離れた土地に巨大に描きます。確認できた場所は、内モンゴル・呼倫貝爾の嫩江（ネン川）の雪氷面、黒竜江省の黒土の畑、海南省三亜の浜辺です。砂漠での制作は確認できませんでした。",
+    "background": "スマホを通じて常時つながる一方で、画面の前で孤立する感覚は現代共通のテーマです。本作はこの「つながっているのに孤独」という状態を、アプリ画面の中ではなく広大で無人の風景の中に置いて見せます。Lin Weijun が、上海のクリエイティブエージェンシー Shanghai Siliang Yu Qianjin、デザイナーの Xie Lina と組んで進めています。公開時期や発注元は確認できませんでした。",
+    "execution": "吹き出しというUIアイコンを、一時的な大地の造形（アースワーク）に変換しています。制作は人力と機械による掘削・整地を組み合わせて行います。地面を削って線を引き、雪原、黒土、砂浜といった土地ごとの素材で形を描き出します。制作の過程はドキュメンタリー映画としても記録され、現在も進行中のプロジェクトとされています。個々の吹き出しの寸法や文面は確認できませんでした。",
+    "evaluationImpact": "誰もが毎日見ている吹き出しを、人のいない風景に巨大に置くだけで、孤独の感覚を一目で伝えています。デジタルのアイコンを物質的な大地の造形に読み替える発想は、他のUIモチーフにも応用できます。Designboom に取り上げられました。受賞は公式ソースで確認できていません。",
+    "relatedWorks": [
+      {
+        "title": "The Lonely Screen-Dweller（Designboom）",
+        "description": "Lin Weijun による、中国の僻地に吹き出しのシルエットを刻むランドアートとドキュメンタリーのプロジェクト紹介記事",
+        "url": "https://www.designboom.com/?p=1218224"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Installation",
+      "Theme/Art",
+      "Tech/Device"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "creapills",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "grain-voyages-as-a-network-30daymapchallenge-2026",
+    "title": "Grain voyages as a network（#30DayMapChallenge）",
+    "summary": "ウクライナ発の穀物船1,004航海を「ケーブル」に見立て、待機期間を色で示すネットワーク図",
+    "client": "Oğuzhan Köse",
+    "agency": "",
+    "categories": [
+      "データクリエイティブ"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://www.linkedin.com/posts/koseoguzhan_30daymapchallenge-datavisualization-cartography-share-7531431039664185344-ocyu/",
+    "thumbnail": "/thumbnails/grain-voyages-as-a-network-30daymapchallenge-2026.jpg",
+    "videoId": "",
+    "overview": "#30DayMapChallengeへの投稿作品。Oğuzhan Köseが、ウクライナ発の穀物船1,004航海を「ケーブル」として描き、待機期間を色で表したとされる。この内容は依頼メモに基づく。LinkedIn投稿そのものはWeb検索で確認できていない。",
+    "background": "黒海穀物イニシアチブでは、国連が航海データを公開していた。2023年7月中旬までに1,000回超の航海がウクライナの港を出たとの報道もある。ただし、本作が使ったデータの出所は確認できていない。",
+    "execution": "メモによれば、船の航跡を地図上の線ではなくネットワーク図として読み替え、各航海をケーブル状に描いた。待機期間は色で区別し、滞留が目に見えるようにしている。使用ツールや制作工程は確認できていない。",
+    "evaluationImpact": "航跡を地理的な軌跡からネットワークへ読み替え、滞留という見えにくい量を色で示す点は、他の物流データにも転用できる手法である。ただし作品本体と反響を確認できておらず、評価は限定的。",
+    "relatedWorks": [],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/Data",
+      "Form/Website",
+      "Theme/SocialGood"
+    ],
+    "gateCriterion": "D",
+    "sourceId": "",
+    "gateTier": "borderline",
+    "discoveryLens": 2
+  },
+  {
     "id": "lick-to-review-2026",
     "title": "Lick to Review",
     "summary": "本物のおやつを仕込んだ穴あきポスターで、犬の舐め跡そのものを星の代わりの「レビュー」にした屋外広告。",
