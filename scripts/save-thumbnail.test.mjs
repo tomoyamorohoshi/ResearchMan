@@ -589,3 +589,33 @@ test("redirect: 許可ホスト内のリダイレクトは従来どおり辿る�
     assert.ok(b && b.length === body.length);
   });
 });
+
+// ── JS描画ページ（Playwright）経由の候補 ──────────
+import { filterImageCandidates } from "./lib/render-page.mjs";
+
+test("render: 候補の絶対URL化・禁止ホスト除外・重複除去", () => {
+  const r = filterImageCandidates(
+    ["/a.jpg", "https://cdn.x.com/b.jpg", "https://www.lovethework.com/c.jpg", "https://i.ytimg.com/vi/x/hq.jpg", "data:image/png;base64,AA", "/a.jpg"],
+    "https://brand.com/work/1"
+  );
+  assert.deepEqual(r, ["https://brand.com/a.jpg", "https://cdn.x.com/b.jpg"]);
+});
+
+test("render: 静的取得で画像が無く render:true のとき描画候補を使う（render無しでは使わない）", async (t) => {
+  const id = `test-render-${Date.now()}`;
+  const png = await sharp({ create: { width: 800, height: 600, channels: 3, noise: { type: "gaussian", mean: 128, sigma: 60 } } }).jpeg().toBuffer();
+  const orig = { ..._deps };
+  t.after(async () => {
+    Object.assign(_deps, orig);
+    await fs.rm(path.join(THUMBNAILS_DIR, `${id}.jpg`), { force: true });
+    await fs.rm(path.join(THUMBNAILS_DIR, "../thumbnails-sm", `${id}.webp`), { force: true });
+  });
+  _deps.fetchOgImagePage = async () => ({ status: 200, html: "<html><body>spa</body></html>" });
+  _deps.curlFetchText = async () => "<html><body>spa</body></html>";
+  _deps.renderPageImages = async () => ["https://cdn.brand.com/hero.jpg"];
+  _deps.fetchImage = async () => png;
+  resetThumbnailDuplicateGuardForTest();
+  assert.equal(await saveThumbnailFromPage(id, "https://brand.com/w"), null);
+  resetThumbnailDuplicateGuardForTest();
+  assert.equal(await saveThumbnailFromPage(id, "https://brand.com/w", null, { render: true }), `/thumbnails/${id}.jpg`);
+});

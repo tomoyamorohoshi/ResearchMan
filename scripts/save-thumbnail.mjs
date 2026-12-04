@@ -11,6 +11,7 @@ import { execFile } from "child_process";
 import { promisify } from "util";
 import sharp from "sharp";
 import { ensureSmThumb } from "./lib/thumb-sm.mjs";
+import { renderPageImages } from "./lib/render-page.mjs";
 import { isFetchForbidden, isImageUseForbidden, classifySource } from "./lib/image-source-policy.mjs";
 import {
   MIN_THUMB_BYTES,
@@ -108,6 +109,7 @@ export const _deps = {
   fetchImage,
   fetchOgImagePage,
   curlFetchText,
+  renderPageImages,
 };
 
 /**
@@ -357,7 +359,17 @@ export async function saveThumbnailFromPage(id, pageUrl, caseObj, policyOpts = {
     if (saved) return saved;
   }
 
-  return saveThumbnailFromImgFallback(id, pageUrl, html);
+  const fb = await saveThumbnailFromImgFallback(id, pageUrl, html);
+  if (fb) return fb;
+
+  // 静的HTMLに画像が無い（JS描画ページ）: Playwright で描画後のDOMから候補を取り直す（opt-in）
+  if (policyOpts.render) {
+    for (const img of await _deps.renderPageImages(pageUrl)) {
+      const saved = await saveThumbnail(id, img, IMG_FALLBACK_MIN_BYTES, true);
+      if (saved) return saved;
+    }
+  }
+  return null;
 }
 
 /** ページ本文（既取得のHTML）の<img>タグ候補を上位から順に試し、最初に保存成功したものを採用する。 */
