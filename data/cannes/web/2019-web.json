@@ -10558,12 +10558,6 @@
    "note": "AI crawler Disallow (given by requester)"
   },
   {
-   "domain": "lovethework.com",
-   "robots": "not accessed",
-   "used": false,
-   "note": "forbidden by requester"
-  },
-  {
    "domain": "creativepool.com",
    "robots": "blocked (ClaudeBot/GPTBot group listed)",
    "used": false

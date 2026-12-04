@@ -17,7 +17,7 @@ const cases = JSON.parse(fs.readFileSync(path.join(ROOT, "data/cases.json"), "ut
 // 既知プレースホルダ（集約ページの共通og:image）。検出したら誤り。
 const BAD_HASHES = {
   "bb29396b91840b2ba5e129c29f64c555": "brand-innovators 金色WORKトロフィー",
-  "5bbace56884b362a081e835cbabce2bc": "lovethework 空白ベージュ",
+  "5bbace56884b362a081e835cbabce2bc": "Cannes公式サイト 空白ベージュ",
   "b994ce2d3b7ec1c4bafab4edcf687f0e": "roastbrief SHORTLIST(Media)スライド",
   "1baaf0555a904e649db3d2435ad3d859": "roastbrief SHORTLIST(Creative Commerce)スライド",
   "f933d7d3b62841c6f57b2307a1379f1c": "danstapub 仏PALMARESスライド",

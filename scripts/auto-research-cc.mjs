@@ -45,7 +45,7 @@ import { resolveClaudeBin, runClaudeJson } from "./lib/claude-cli.mjs";
 import { localDayIndex } from "./lib/day-index.mjs";
 import { logRejection } from "./lib/rejection-log.mjs";
 import { buildExistingTitlesText } from "./lib/existing-titles.mjs";
-import { normLink } from "./lib/norm-link.mjs";
+import { normLink, isBlockedLinkHost } from "./lib/norm-link.mjs";
 import {
   discoveryGatePromptSection,
   articleGatePromptSection,
@@ -368,7 +368,7 @@ ${exhibitionRoutingPromptSection()}
 ## 厳守事項
 1. **鮮度**: **作品自体**の公開・発表・リリース・バイラル化が${jaDate(win.cutoffYmd)}以降（直近${win.days}日以内）のものだけ。**受賞発表は鮮度の例外にしない**: 受賞・ショートリスト発表・受賞者一覧の公開が直近でも、作品自体の公開・発表がそれより前なら不可（賞の発表は「探す場所」として使い、日付は作品側で判定する）。過去の名作の掘り起こしは禁止。
 2. **多様性**: ${focus.diversity} 有名ブランドの大型事例だけでなく、小規模でも面白いものを混ぜる。
-3. **linkの正確性（最重要）**: linkには**あなたがWebSearchの結果で実際に確認した実在のURL**のみを書く。記憶からURLを組み立てることを禁止。確認できたURLがない事例は含めない。
+3. **linkの正確性（最重要）**: lovethework.com / canneslions.com（Cannes公式サイト）は link に使用禁止（ブランド・代理店・プレスリリース・業界メディアの記事を使う）。linkには**あなたがWebSearchの結果で実際に確認した実在のURL**のみを書く。記憶からURLを組み立てることを禁止。確認できたURLがない事例は含めない。
 4. **既存事例との重複禁止**: 下記の既存リストにあるものは出さない。
 5. **1記事1件**: 1つの記事URLからはその記事の主題である最重要の1件のみを出す。まとめ記事から複数の話題を切り出して複数件にしない。
 ${extraNote}${seenNote}
@@ -701,6 +701,12 @@ async function main() {
 
     try {
       // ── link 実在検証（誤リンクの根絶）──
+      if (isBlockedLinkHost(cand.link)) {
+        console.log(`却下（リンク採用禁止ホスト）: ${cand.title} → ${cand.link}`);
+        stats.rejected++;
+        await rejectLog(cand, "link-blocked");
+        return;
+      }
       if (!cand.link || !(await isUrlAlive(cand.link))) {
         console.log(`却下（リンク到達不可）: ${cand.title} → ${cand.link || "(なし)"}`);
         stats.rejected++;
