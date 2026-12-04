@@ -550,3 +550,42 @@ test("saveThumbnailFromPage: 禁止ホストのページはfetchせずnull", asy
   assert.equal(await saveThumbnailFromPage("policy-test-id", "https://www.lovethework.com/x", { id: "policy-test-id", client: "A", agency: "B" }), null);
   assert.equal(fetched, 0);
 });
+
+// ── リダイレクト経路の検査（禁止ホストへ飛ばされても取得しない） ──────────
+import http from "http";
+import { fetchImage, curlGuarded } from "./save-thumbnail.mjs";
+
+async function withServer(handler, fn) {
+  const srv = http.createServer(handler);
+  await new Promise((r) => srv.listen(0, "127.0.0.1", r));
+  const base = `http://127.0.0.1:${srv.address().port}`;
+  try { await fn(base); } finally { await new Promise((r) => srv.close(r)); }
+}
+
+test("redirect: 禁止ホストへのリダイレクトは Node/curl 両経路で辿らない", async () => {
+  const hit = [];
+  await withServer((req, res) => {
+    hit.push(req.url);
+    if (req.url === "/to-blocked") { res.writeHead(302, { Location: "https://www.lovethework.com/x.jpg" }); return res.end(); }
+    if (req.url === "/to-yt") { res.writeHead(301, { Location: "https://i.ytimg.com/vi/abcdefghijk/hqdefault.jpg" }); return res.end(); }
+    res.writeHead(404); res.end();
+  }, async (base) => {
+    assert.equal(await fetchImage(`${base}/to-blocked`), null);
+    assert.equal(await fetchImage(`${base}/to-yt`), null);
+    assert.equal(await curlGuarded(`${base}/to-blocked`, "buffer", 1e6), null);
+    assert.equal(await _deps.fetchOgImagePage(`${base}/to-blocked`), null);
+  });
+});
+
+test("redirect: 許可ホスト内のリダイレクトは従来どおり辿る（Node/curl）", async () => {
+  const body = await sharp({ create: { width: 8, height: 8, channels: 3, background: "#123" } }).png().toBuffer();
+  await withServer((req, res) => {
+    if (req.url === "/r") { res.writeHead(302, { Location: "/final.png" }); return res.end(); }
+    res.writeHead(200, { "Content-Type": "image/png" }); res.end(body);
+  }, async (base) => {
+    const a = await fetchImage(`${base}/r`);
+    assert.ok(a && a.length === body.length);
+    const b = await curlGuarded(`${base}/r`, "buffer", 1e6);
+    assert.ok(b && b.length === body.length);
+  });
+});
