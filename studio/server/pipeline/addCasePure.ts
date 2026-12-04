@@ -3,7 +3,7 @@
  * 純粋関数群（ネットワーク/git/Agent SDKに触れない部分）。caseResearch.tsのpure.tsと
  * 役割分担は同じ（DESIGN: 実装依頼「LINEでURLを送ると事例が cases.json に追加される」）。
  */
-import { normLink } from "../../../scripts/lib/norm-link.mjs";
+import { normLink, isBlockedLinkHost } from "../../../scripts/lib/norm-link.mjs";
 import { filterTagsByVocabulary, normalizeTitleKey, type CaseEntry, type TagVocabulary, type WriterFields } from "./pure.js";
 import {
   filterValidDomains,
@@ -149,7 +149,7 @@ export function parseExtractedCandidate(obj: Record<string, unknown>): Extracted
 
 /** found=trueかつ必須項目（title/year/link）が揃っているか。 */
 export function isUsableCandidate(c: ExtractedCandidate): boolean {
-  return c.found && !!c.title && !!String(c.year) && !!c.link;
+  return c.found && !!c.title && !!String(c.year) && !!c.link && !isBlockedLinkHost(c.link);
 }
 
 /**

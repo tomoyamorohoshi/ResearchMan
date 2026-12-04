@@ -132,17 +132,6 @@
     "note": "監査§7候補 / 2026-10-20 ベイクオフ上位として有効化"
   },
   {
-    "id": "lovethework",
-    "kind": "web",
-    "locator": "https://www.lovethework.com/en-gb/work",
-    "lang": "en",
-    "region": "グローバル",
-    "tier": 3,
-    "hitDensity": null,
-    "enabled": false,
-    "note": "賞シーズン限定ソース。日常巡回向けではない（監査§5-1補足）"
-  },
-  {
     "id": "the-brandidentity",
     "kind": "web",
     "locator": "https://the-brandidentity.com/",

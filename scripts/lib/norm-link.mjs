@@ -9,7 +9,7 @@
  *   - scheme/host は小文字化（http と https は別キーのまま。仕組み上scheme違いは別記事扱い）
  *   - #fragment は除去（同一記事内アンカーの差異を無視）
  *   - 末尾スラッシュは除去
- *   - path と query はそのまま保持（lovethework等はqueryでページが異なるため、
+ *   - path と query はそのまま保持（クエリでページが異なるサイトがあるため、
  *     queryを消すと別記事を同一視してしまう）
  */
 export function normLink(url) {
@@ -28,4 +28,21 @@ export function normLink(url) {
     pathname = pathname.slice(0, -1);
   }
   return `${scheme}//${host}${port}${pathname}${u.search}`;
+}
+
+/**
+ * `link` として採用してはならないホスト（robots.txt で ClaudeBot を禁止、または利用規約でDB収録を禁止）。
+ * サブドメインも対象。リンク選定にのみ使う（サムネイル保存は別）。
+ */
+export const BLOCKED_LINK_HOSTS = ["lovethework.com", "canneslions.com"];
+
+export function isBlockedLinkHost(url) {
+  if (!url) return false;
+  let host;
+  try {
+    host = new URL(url).hostname.toLowerCase();
+  } catch {
+    return false;
+  }
+  return BLOCKED_LINK_HOSTS.some((h) => host === h || host.endsWith(`.${h}`));
 }

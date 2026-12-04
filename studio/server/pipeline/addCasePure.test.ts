@@ -661,3 +661,9 @@ test("parseExhibitionCandidates: candidatesが無ければ空配列", () => {
 test("buildAddExhibitionCommitMessage", () => {
   assert.equal(buildAddExhibitionCommitMessage("光る音展"), "Studio(LINE) 展示追加: 光る音展");
 });
+test("isUsableCandidate: Cannes公式サイト(lovethework/canneslions)のlinkは使用不可", () => {
+  const base = { found: true, title: "t", client: "", agency: "", year: "2026", award: "", summary: "" };
+  assert.equal(isUsableCandidate({ ...base, link: "https://www.lovethework.com/en-gb/work/x" }), false);
+  assert.equal(isUsableCandidate({ ...base, link: "https://www.canneslions.com/news/x" }), false);
+  assert.equal(isUsableCandidate({ ...base, link: "https://example.com/a" }), true);
+});
