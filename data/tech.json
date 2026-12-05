@@ -1,5 +1,108 @@
 [
   {
+    "id": "splat-walkthrough",
+    "title": "Splat Walkthrough",
+    "org": "Michael Rubloff（Radiancefields.com）",
+    "type": "Tool",
+    "domains": [
+      "Spatial/3D",
+      "AI/Agents",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "実在の場所を撮ったGaussian Splat（.plyファイル）を、スマホで手持ち撮影したような歩き動画に変換する、AIコーディングエージェント（Claude Code等）向けのオープンソース「スキル」。",
+    "point": "3Dスキャンしたデータを渡して「この場所を紹介する動画にして」と頼むだけで、カメラの歩き方・手ぶれ・ピント合わせ・露出の変化・フィルムのようなざらつきまで再現した「スマホで歩きながら撮った風」の動画ができる点がすごいところです。足音や部屋の環境音、ナレーションと字幕まで付きます。広告・体験づくりでは、店舗・展示会場・ロケ地・イベント会場を一度スキャンしておけば、撮影班を出さずに下見動画、ブランドの場所紹介、SNS用の「潜入ルポ風」ショート、昼から夜への切り替えや建物が崩れて再構築される演出入りのティザー映像などを量産できそうです。3Dスキャンはあるのに「見せ方」を作る手間が大きかった現場で、映像化の工程を一気に短縮できます。",
+    "detail": "仕組み：エージェント（Claude Code等）に.plyを渡して場所の説明を伝えると、まず現実の寸法でスケールを合わせ、上下の向きを決め、スキャンが怪しい箇所を洗い出します。次に立ち寄る地点つきの歩行ルートを設計し、仮想のスマホカメラ（歩く揺れ、わずかに遅れて追従する手ぶれ補正、ローリングシャッター、オートフォーカスと被写界深度、露出変化、粒状ノイズ）で描画します。最初は音なしの1080pプレビューで、日本語でも自然な言葉で修正を伝えられ、動きを承認してから足音・環境音・ナレーション（ElevenLabsか無料のローカルモデルKokoro）を付けます。描画はRemotion、HyperFrames、PlayCanvasの3種から選べ、Remotion/HyperFramesはWorld LabsのSparkでスプラットを描くため同じ映像になります。\n\n従来との違い：これまでスプラットを動画にするには、カメラパスを手作業で付けるなど専門ツール上での作り込みが必要で、「いかにも3Dソフトの映像」になりがちでした。このスキルは「人が撮った実写っぽさ」を狙う撮影の癖の再現と、動きと音を人が確認する段階ゲートつきの進行をエージェントに任せる点が新しいところです。反面、近づくとスプラットは崩れ、小さな文字は読めず、記録されていない細部は補えません。仕上げまでに2〜4回の修正往復が目安とされています。\n\n使うには：Claude Code等のコマンド実行と画像確認ができるエージェント、WebGL対応のヘッドレスChromeが動くPC、スキャン済みの.plyが必要です。検証機はNVIDIA GPU搭載のWindows 11で、16GBのApple Siliconノートでも低解像度（640×360）なら動作確認済みですが、最小スペックは未確定です。導入はリポジトリを案内する1行をエージェントに貼るだけで、インストールは都度確認されます。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "conditional",
+      "note": "リポジトリ自体はApache-2.0で商用可。既定の描画エンジンRemotionは個人・従業員3名以下の組織・非営利は無料で、それ以上の企業は別途ライセンスが必要。サンプルのスキャンデータはCC BY-NC。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/michaelrubloff/splat-walkthrough"
+      },
+      {
+        "kind": "post",
+        "url": "https://radiancefields.com/splat-walkthrough-open-source-skill-gaussian-splat-video"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/splat-walkthrough.jpg",
+    "relatedWorks": [
+      {
+        "title": "Spark（World Labs）",
+        "description": "three.js向けのGaussian Splat描画ライブラリ。本スキルの描画の土台。",
+        "url": "https://radiancefields.com/platforms/spark"
+      },
+      {
+        "title": "Gaussian Splatting With Remotion",
+        "description": "Remotionでスプラットをリアルな動画として書き出す解説記事。",
+        "url": "https://radiancefields.com/gaussian-splatting-with-remotion"
+      },
+      {
+        "title": "Gaussian Splatting With HyperFrames",
+        "description": "HeyGenのApache 2.0動画フレームワークでスプラット動画を作る手順。",
+        "url": "https://radiancefields.com/gaussian-splatting-with-hyperframes"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "splatport",
+    "title": "SplatPort",
+    "org": "Zenefra",
+    "type": "Tool",
+    "domains": [
+      "Spatial/3D",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "Blender 5.3で標準対応したGaussian Splatに足りない「連番（アニメーション）の読み込み」と「PLY書き出し」を補う有償アドオン。Pro版は粒子が集まる／広がるエフェクト付き。",
+    "point": "Blender 5.3はスプラットの読み込みと描画はできても、書き出しと、フレームごとに動くスプラット（動くスキャン）の連番再生はできません。SplatPortはこの穴を埋め、番号付きのPLYやSPZの連番を1つのアニメーションオブジェクトとして再生し、標準の3DGS PLYとして書き出せます。Houdini向けにY-up設定もあります。広告・体験づくりでは、人物や商品の動くボリュメトリック撮影データをBlenderに持ち込み、カメラワークやライティングをつけてCG映像に合成したり、Pro版の「粒子が1点に吸い込まれて消える」「点から広がって現れる」演出でロゴや人物の登場シーンを作ったりできそうです。スキャン→編集→書き出しの往復がBlender内で完結するので、制作の手戻りが減ります。",
+    "detail": "仕組み：連番ファイル（例：frame_0001.ply、frame_0002.ply…）を選ぶと、1つのオブジェクトの中身が時間とともに差し替わる形で再生されます。メモリに先読みして滑らかに再生するか、ディスクから順次読み込んでメモリを節約するかを選べ、開始フレーム・間引き・ループも調整できます。書き出しは複数のスプラットを1ファイルに統合でき、球面調和関数（見る角度による色の変化）を含めるかや、オブジェクトの変形を反映するかを選べます。フレーム範囲を指定すれば1フレーム1ファイルの連番として出力されます。Pro版のAttract and Projectは、スプラットを指定のEmpty（空の目印オブジェクト）に時間差で吸い寄せて丸い点に縮めて消し、Reveal and Shrinkは逆にEmptyから光る縁とノイズ変形つきで広がって現れます。どちらも逆再生可能です。\n\n従来との違い：Blender 5.3標準のスプラット対応は静止した1シーンの読み込み・描画が中心で、連番の扱いも書き出しもありません。そのためこれまでは別ツールやスクリプトで個別に変換する必要がありました。同時期に公開されたSplat Prepなど他アドオンは主に静止スプラットの整理・出力向けで、本ツールは動くスプラット連番に特化している点が違いです。\n\n使うには：Blender 5.3以降（CyclesとEEVEE対応）が必要で、Superhive Marketで購入・ダウンロードします。インストールはZIPを解凍せず「ディスクからインストール」で入れます。費用は基本版$1表記、Pro版$12。連番のスプラット（4DGSなどから書き出したPLY/SPZ）を自分で用意する必要があります。",
+    "license": {
+      "spdx": "GPL-3.0-or-later",
+      "commercial": "paid",
+      "note": "Superhiveで基本版は$1表記（説明文では無料とも記載）、Pro版は$12。価格表記に不整合があるため購入前に要確認。ソースのGitHub公開は確認できていない。"
+    },
+    "links": [
+      {
+        "kind": "product",
+        "url": "https://superhivemarket.com/products/splatport"
+      },
+      {
+        "kind": "post",
+        "url": "https://radiancefields.com/splatport-brings-splat-sequence-import-and-export-to-blender"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/splatport.jpg",
+    "relatedWorks": [
+      {
+        "title": "Splat Prep",
+        "description": "Blender 5.3向けの有償アドオン。スプラットの整形・クリーンアップ・各形式での書き出し。",
+        "url": "https://radiancefields.com/splat-prep-brings-splat-export-to-blender-5-3"
+      },
+      {
+        "title": "V-Ray for Blender 7.50.00",
+        "description": "Blender 5.3標準のスプラット点群をレンダリングできるようになったV-Ray。",
+        "url": "https://radiancefields.com/v-ray-for-blender-7-50-00-renders-native-blender-5-3-splats"
+      },
+      {
+        "title": "Blender 5.3 ships with native Gaussian splat support",
+        "description": "Blender 5.3の標準スプラット対応を解説した記事。",
+        "url": "https://radiancefields.com/blender-5-3-ships-with-native-gaussian-splat-support"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "motion-mamba-2-0",
     "title": "Motion Mamba 2.0",
     "org": "AIGeeksGroup（北京大学ほか。Dacheng Tao、Hao Tang ら）",
