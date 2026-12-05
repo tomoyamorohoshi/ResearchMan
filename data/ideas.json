@@ -31585,5 +31585,215 @@
         "desc": "動画を見たAIがBlenderで、はさみなど可動物体の3Dと動きを復元する仕組み。"
       }
     ]
+  },
+  {
+    "id": "2026-12-05-1",
+    "date": "2026-12-05",
+    "title": "階段の足音を踊る写真に",
+    "pattern": "技術×技術",
+    "seed": "Staircase Orchestraのように歩行が音になる仕組みに、MACE-Danceを掛け、階段を上る人の足音リズムから、その人の写真が踊る動画を自動生成する掲示板ができるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "staircase-orchestra-by-2026",
+        "title": "Staircase Orchestra by ワントゥーテン",
+        "desc": "階段を上り下りすると音が重なったり解けたりする、歩くこと自体が音楽になる音のインスタレーション。"
+      },
+      {
+        "type": "tech",
+        "id": "mace-dance",
+        "title": "MACE-Dance",
+        "desc": "1枚の人物写真と1曲の音楽から、その人が曲に合わせて踊る動画を自動で作る技術。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-2",
+    "date": "2026-12-05",
+    "title": "見られなかったゴールを再演",
+    "pattern": "文脈×技術",
+    "seed": "Brahma「Unwatched Goals」の見逃された試合に、LynnReal-Handを掛け、ゴールの瞬間の手の動きだけを入力して、ファンが「触れて動かす」ように再演する映像体験が作れるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "unwatched-goals",
+        "title": "Unwatched Goals",
+        "desc": "誰にも見られなかった試合のゴールを、リアルタイムのデータで取り上げたBrahmaの施策。"
+      },
+      {
+        "type": "tech",
+        "id": "lynnreal-hand",
+        "title": "LynnReal-Hand",
+        "desc": "最初の画像と手の動きの映像から、手で物を触り動かす様子を映像として作る技術。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-3",
+    "date": "2026-12-05",
+    "title": "おねしょ言語を身振りに",
+    "pattern": "文脈×技術",
+    "seed": "Autismの「Language of Bedwetting」が示した非言語の伝達に、Hannah Motion Modelを掛け、AACの語彙をテキストから身振りへ変換して、保護者が子の合図を体で受け取れる表現が作れるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "autism-bedwetting-language",
+        "title": "Language of Bedwetting",
+        "desc": "おねしょを「伝えたいこと」と捉え、自閉症の子ども向けに作られたコミュニケーションの体系。"
+      },
+      {
+        "type": "tech",
+        "id": "hannah-motion-model",
+        "title": "Hannah Motion Model (motionlab)",
+        "desc": "話す文章から、その場で身振り手振りの3D動きを直接作る研究用モデル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-4",
+    "date": "2026-12-05",
+    "title": "絶滅した事務機の化石化",
+    "pattern": "文脈×技術",
+    "seed": "Zeroの「Make CRM history」が洞窟画で描いた事務機の絶滅を、Gaussian Point Splattingで1億点超の「化石」として再現し、古いオフィス機器の3D博物館を作れるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "zero-brand-identity-make-crm-history-2026",
+        "title": "Zero brand identity「Make CRM history」",
+        "desc": "AI CRMを旧来の事務機器が滅ぶ絶滅イベントに見立てた、洞窟画風のブランドID。"
+      },
+      {
+        "type": "tech",
+        "id": "gaussian-point-splatting",
+        "title": "Gaussian Point Splatting",
+        "desc": "1億個超の点で作る3Dを、並べ替えなしでリアルタイムに描く新しい手法。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-5",
+    "date": "2026-12-05",
+    "title": "納豆菌ウェアの敵対柄",
+    "pattern": "技術×技術",
+    "seed": "Digital Camouflageの敵対的パターンを、bioLogicの湿度で開閉する納豆菌の布に載せたら、汗をかくほど柄が変わり、人物検出AIが追従できないウェアになるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "digital-camouflage-2026",
+        "title": "Digital Camouflage",
+        "desc": "人物検出AIを欺く生成パターンを、服の全面に載せたウェアラブル。"
+      },
+      {
+        "type": "tech",
+        "id": "biologic",
+        "title": "bioLogic",
+        "desc": "納豆菌の湿度による伸び縮みを使い、汗や体温で開閉する布を作る研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-6",
+    "date": "2026-12-05",
+    "title": "男女合算順位のARスタジアム",
+    "pattern": "文脈×技術",
+    "seed": "Auf Equality Cupの合算順位表に、TuttiCamを掛け、男女の試合を観客のスマホ8台で同時撮影し、同じ3D空間で並べて見られるスタジアム体験にできるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "uruguayan-football-asociation-and-mcdonald-s-auf-equality-cup",
+        "title": "Auf Equality Cup",
+        "desc": "男女リーグの勝点を合わせて1つの順位表にし、女子サッカーを目立たせた大会。"
+      },
+      {
+        "type": "tech",
+        "id": "tutticam",
+        "title": "TuttiCam",
+        "desc": "スマホなど最大8台で同じ瞬間を自動撮影する、3D化用の撮影アプリ。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-7",
+    "date": "2026-12-05",
+    "title": "ジャズ譜面で動く操り人形",
+    "pattern": "転用",
+    "seed": "SwingScribeがジャズのソロを譜面にする力を、ikiの2Dパペットに転用し、スウィングの跳ね具合をそのまま顔の動きに変換して、演奏者の癖を表情で見せるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "swingscribe",
+        "title": "SwingScribe",
+        "desc": "ジャズ録音のソロを抜き出し、スウィングの譜面に起こす無料ソフト。"
+      },
+      {
+        "type": "tech",
+        "id": "iki",
+        "title": "iki",
+        "desc": "文章の指示でキャラ部品を作り、顔が動く2Dパペットを動かす無料エンジン。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-8",
+    "date": "2026-12-05",
+    "title": "詰め替え機が語る展示室",
+    "pattern": "文脈×技術",
+    "seed": "Unilever「Smart Fill」の店頭詰め替え機に、PixARMeshを掛け、持参容器の置き場の写真から小さな3D部屋を生成し、詰め替えるたびに部屋が増える収集体験ができるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "unilever-smart-fill",
+        "title": "Smart Fill",
+        "desc": "空の容器を持って行くと洗剤などを詰め替えられる、インドの店頭の自販機。"
+      },
+      {
+        "type": "tech",
+        "id": "pixarmesh",
+        "title": "PixARMesh",
+        "desc": "1枚の室内写真から、部屋の配置と編集できる3Dメッシュを作る研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-9",
+    "date": "2026-12-05",
+    "title": "太陽光の時間売りを踊りに",
+    "pattern": "文脈×技術",
+    "seed": "Kingoの時間単位で買う太陽光に、HTD-Refineを掛け、スマホで撮った村人の動きを3D化し、その動きの量が電力量に換算される村の参加型パフォーマンスにできるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "kingo",
+        "title": "Kingo",
+        "desc": "送電網のない村に、プリペイドのように時間単位で買える太陽光を届ける事業。"
+      },
+      {
+        "type": "tech",
+        "id": "htd-refine",
+        "title": "HTD-Refine",
+        "desc": "スマホ1台で撮った動画から、専用機材なしで人体の3D動きを復元するAI。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-10",
+    "date": "2026-12-05",
+    "title": "ビーズ素材で見る点群の手触り",
+    "pattern": "転用",
+    "seed": "MetaBeadsの形も硬さも変わるビーズ素材を、ARROWが追跡する3D点の動きに転用して、画面上の動きを手で触れる立体の模型として再現できるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "metabeads",
+        "title": "MetaBeads",
+        "desc": "ふつうのビーズと糸だけで、形や硬さを切り替えられる素材と装置を作る手法。"
+      },
+      {
+        "type": "tech",
+        "id": "arrow",
+        "title": "ARROW (Arbitrary Reconstruction and Tracking of 4D Observations in the Wild)",
+        "desc": "写真や動画から3D形状を復元し、点が3D空間でどう動いたかも追跡する研究。"
+      }
+    ]
   }
 ]
