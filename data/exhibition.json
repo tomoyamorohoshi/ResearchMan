@@ -1,7 +1,47 @@
 {
   "version": 1,
-  "statusAsOf": "2026-12-04",
+  "statusAsOf": "2026-12-05",
   "items": [
+    {
+      "id": "2026-yayoi-kusama-museum-kusama-light-sparkling",
+      "slug": "2026-yayoi-kusama-museum-kusama-light-sparkling",
+      "title": "パァーッと光が出て、キラキラッていろんなものが見えてくる。",
+      "artists": [
+        "草間彌生"
+      ],
+      "venue": "草間彌生美術館",
+      "venueType": "museum",
+      "prefecture": "東京都",
+      "city": "新宿区",
+      "startDate": "2026-10-08",
+      "endDate": "2027-01-31",
+      "status": "ongoing",
+      "admission": "一般1,100円 / 小中高生600円 / 未就学児無料（日時指定の完全予約制）",
+      "tags": [
+        "installation",
+        "light",
+        "sculpture"
+      ],
+      "score": 62,
+      "matchReason": "公式ページによると、本展は「光」を主題かつ素材として扱う構成で、ミラールーム、金属箔のモザイクタイルを使った大型立体、日本初公開の鏡を用いた屋外作品を含む。会期は2027-01-31まで残り7日以上ある。絵画やドローイングも多く含まれる。",
+      "sources": [
+        {
+          "name": "「パァーッと光が出て、キラキラッていろんなものが見えてくる。」",
+          "url": "https://yayoikusamamuseum.jp/exhibition/current/",
+          "kind": "official"
+        },
+        {
+          "name": "artscape",
+          "url": "https://artscape.jp/exhibitions/81222/",
+          "kind": "listing"
+        }
+      ],
+      "link": "https://yayoikusamamuseum.jp/exhibition/current/",
+      "thumbnail": "/thumbnails/exhibition/2026-yayoi-kusama-museum-kusama-light-sparkling.jpg",
+      "addedAt": "2026-12-05T01:48:22.348Z",
+      "origin": "auto",
+      "highlight": false
+    },
     {
       "id": "2027-top-museum-yebizo-2027-rules-of-play",
       "slug": "2027-top-museum-yebizo-2027-rules-of-play",
@@ -245,7 +285,7 @@
       "city": "新宿区",
       "startDate": "2026-12-05",
       "endDate": "2027-03-07",
-      "status": "upcoming",
+      "status": "ongoing",
       "admission": "一般800円",
       "tags": [
         "media_art",
