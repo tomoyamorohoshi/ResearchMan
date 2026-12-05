@@ -1,5 +1,276 @@
 [
   {
+    "id": "prompted-catalogue-ikea-alsulaiman-2026",
+    "title": "Prompted Catalogue（IKEA Alsulaiman）",
+    "summary": "商品カタログを、AIに貼るだけで部屋の改装案と買い物リストを生成する印刷プロンプト1枚に置き換えた。",
+    "client": "IKEA Alsulaiman（サウジアラビア・バーレーン）",
+    "agency": "McCann MENA / McCann Spain",
+    "categories": [
+      "AIクリエイティブ",
+      "ブランドエクスペリエンス"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "中東・アフリカ"
+    ],
+    "link": "https://creapills.com/ikea-catalogue-prompt-ia-20261202",
+    "thumbnail": "/thumbnails/prompted-catalogue-ikea-alsulaiman-2026.jpg",
+    "videoId": "",
+    "overview": "IKEAのサウジアラビア・バーレーンのフランチャイジーであるIKEA Alsulaimanが、McCann MENAとMcCann Spainと制作した「IKEA Prompted Catalogue」。商品を並べる従来のカタログの代わりに、生成AIへ与えるプロンプトを印刷した紙1枚を配る。AIは部屋の可視化画像と、実在するIKEA商品の買い物リストを生成する。",
+    "background": "IKEAは2020年12月に、70年続いた紙のカタログを2021年版で終了すると発表した。生成AIの普及で、消費者が家具選びにAIへ相談する場面も増えている。この流れの中で同社は、印刷物を商品の一覧ではなくAIを動かす指示書として再定義する企画に取り組んだ。",
+    "execution": "店舗では印刷された1枚を持ち帰れ、サウジとバーレーンの専用サイトからダウンロードもできる。利用者はプロンプトをAIに渡し、自分の部屋の情報をもとに改装案と買い物リストを得る。AI画像が実際の商品と完全には一致しない場合、リストには現地の取扱商品から最も近いものが載る。商品の購入はオンラインでも店舗でもできる。",
+    "evaluationImpact": "カタログという媒体の役割を「見せる」から「AIを動かす」へ読み替えた点が明快。紙という物理媒体とAIを接続する発想は、他の小売業にも転用できる。一方、AI画像と商品のずれを前提にしているため、精度は最も近い商品で補う設計にとどまる。確認できた情報源は業界媒体1件のみで、効果の数値は確認できていない。",
+    "relatedWorks": [
+      {
+        "title": "IKEA Kreativ",
+        "description": "2022年に公開された、部屋の写真上で家具を配置・入れ替えできるIKEAのAI活用デザイン体験。",
+        "url": "https://www.ikea.com/us/en/newsroom/corporate-news/ikea-launches-new-ai-powered-digital-experience-empowering-customers-to-create-lifelike-room-designs-pub58c94890"
+      },
+      {
+        "title": "The IKEA Human Catalogue",
+        "description": "IKEAのカタログ表現を扱った過去のD&AD掲載事例。",
+        "url": "https://www.dandad.org/work/d-ad-awards-archive/the-ikea-human-catalogue"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/AI",
+      "Form/Print",
+      "Theme/Retail"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "creapills",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "rawtimber-naturally-grown-timber-branches-as-structural-buil",
+    "title": "RawTimber – naturally grown timber branches as structural building material",
+    "summary": "製材で捨てられる枝分かれ部を、スキャンと構造解析で構造材に使う手法を示した",
+    "client": "RawTimber / RWTH Aachen University（Kevin Moreno Gata）",
+    "agency": "",
+    "categories": [
+      "テクノロジー×アイデア"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://materialdistrict.com/article/naturally-grown-timber-branches-become-structural-building-material/",
+    "thumbnail": "/thumbnails/rawtimber-naturally-grown-timber-branches-as-structural-buil.jpg",
+    "videoId": "",
+    "overview": "RWTH Aachen大学のKevin Moreno Gataらによる、自然に育った木の枝や幹の分岐部を、真っ直ぐに製材せず構造材として使う研究です。2024年の論文(Research Directions: Biotechnology Design)では、非破壊のスキャンと計算モデルで枝分かれ部の形状を解析しています。IASS 2024の論文では、自然成長木を使った歩道橋の事例も報告されています。",
+    "background": "論文によれば、伐採された木のうち建築材として使われるのは約30〜40%にとどまり、広葉樹では特に低いとされます。産業界は不規則に育った木を規格化された直線材へ加工しますが、この過程で繊維が切断されます。自然成長木は力学特性にばらつきがあり、幾何形状も多様なため、構造利用に必要な研究がまだ不十分だと論文は指摘しています。",
+    "execution": "枝や分岐部を非破壊でスキャンして幾何形状を取得し、計算モデルで構造設計に使えるかを検討します。2023年のWCTE論文では「自然成長木と曲げ抵抗接合による施工法の開発」を扱っています。IASS 2024の論文では、採取地の近くの小川を設置場所に選んだ歩道橋を事例にしています。彫り込み噛み合い接合や負荷試験の詳細は、今回の検索では確認できていません。",
+    "evaluationImpact": "歩留まりの低い樹木資源を、加工を最小限にして使う方向性を具体的な解析手法で示した点が評価できます。他の自然成長木や不整形素材を構造に使う仕事に転用できる手法です。ただし、RawTimberという名称や「Growing Bridge」という名称、材料の負荷試験結果は今回の検索で確認できていません。受賞も確認できていません。",
+    "relatedWorks": [
+      {
+        "title": "MIT: tree forks load-bearing structures (Caitlin Mueller group)",
+        "description": "枝の分岐部を「自然が設計した構造接合部」として扱い、スキャンした形状から強度を推定する研究",
+        "url": "https://www.dezeen.com/2022/05/05/tree-forks-mit-digital-structures-architecture/"
+      },
+      {
+        "title": "Expanding the Architectural Prospects of Timber in Its Natural Form",
+        "description": "自然な形のままの木材を建築に使う試みを紹介した記事",
+        "url": "https://www.archdaily.com/1006494"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/3D",
+      "Tech/Robotics",
+      "Form/Product",
+      "Theme/Sustainability"
+    ],
+    "gateCriterion": "D",
+    "sourceId": "materialdistrict",
+    "gateTier": "accept",
+    "discoveryLens": 3
+  },
+  {
+    "id": "where-we-live-and-where-we-don-t-2026",
+    "title": "Where We Live, and Where We Don't",
+    "summary": "人が住まない陸地を乾燥・寒冷・急峻など6つの理由に分類し、首都人口と同数が入る円で住む範囲を実感させる地図",
+    "client": "Alexander Bogachev",
+    "agency": "",
+    "categories": [
+      "データクリエイティブ"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://wherewelive.bogachev.fr/",
+    "thumbnail": "/thumbnails/where-we-live-and-where-we-don-t-2026.jpg",
+    "videoId": "",
+    "overview": "個人制作のインタラクティブ地図。約1km格子の人口データで、人が住む陸地は世界の約16%と示す。残りを「乾燥」「寒冷」「森林」「水域・湿地」「急峻・高地」「農牧地」の6つの理由に分類して地球儀上に重ねる。国ごとの内訳の閲覧や、国のランキングも可能。",
+    "background": "人口密度地図は多いが、「なぜ人が住まないのか」を理由別に全世界・国別で比べられる形にした例は少ない。制作者はAlexander Bogachev（bogachev.fr）。人口はEU共同研究センター(JRC)のGHS-POP、土地被覆はESA CCI、気候はCHELSAなど公開データを組み合わせている。",
+    "execution": "人口を30秒角（約1km）の格子に集計し、1人/km²以上を居住地とする。残りは乾燥指数、気温や積雪、標高3,500m以上または傾斜15度以上、水域、土地被覆の順に理由を割り当てる。首都比較では、カーソル周囲の円を広げ、中の人口が首都と同数になる大きさを示す。",
+    "evaluationImpact": "「居住地は陸の約16%」を、理由別の色分けと首都人口の円で、自分の国や場所に置き換えて確かめられる。公開データだけで作った手法は他の統計の可視化にも転用できる。一方、同サイト自身が農村人口の過小評価の可能性を注記しており、数値は推定値である。",
+    "relatedWorks": [],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/Data",
+      "Form/Website",
+      "Theme/Education"
+    ],
+    "gateCriterion": "D",
+    "sourceId": "",
+    "gateTier": "accept",
+    "discoveryLens": 2
+  },
+  {
+    "id": "tree-of-life-monument-ta-undp-cop31-2026",
+    "title": "Tree of Life（Monument-ta × UNDP, COP31）",
+    "summary": "戦争で解体した建物の煉瓦・タイル・ガラス片で、検閲で覆われた1967年の壁画『生命の樹』を再構成した",
+    "client": "UNDP / Monument-ta mosaic studio",
+    "agency": "Monument-ta",
+    "categories": [
+      "社会包摂",
+      "空間体験"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州",
+      "グローバル"
+    ],
+    "link": "https://www.designboom.com/art/ukrainian-artists-tree-of-life-mosaic-cop31/",
+    "thumbnail": "/thumbnails/tree-of-life-monument-ta-undp-cop31-2026.jpg",
+    "videoId": "",
+    "overview": "UNDPウクライナ事務所が発案し、キーウのモザイク工房Monument-taが制作したインタラクティブなモザイク・インスタレーション。COP31(トルコ・アンタルヤ)のウクライナ・パビリオンで展示された。南部・東部・中部の被災建物から集めた煉瓦、タイル、ガラス片(Designboomは約5,000片と報道)で構成されている。",
+    "background": "元になったのは1967年にマリウポリでアッラ・ホルスカ率いる芸術家グループが制作した大型モザイク『生命の樹』。ホルスカは1970年に殺害され、当局は作品を脅威とみなして煉瓦で覆い隠した。UNDPは修復不能な被災建物の解体を進めており、そこで出る瓦礫を素材にした。日本政府の資金支援を受けている。",
+    "execution": "Monument-taのアーティスト10名が80時間超をかけて組み上げた。素材は解体された建物の煉瓦・タイル・ガラスの破片。ホルスカ&ザレツキー財団も開発に関わった。なお、元のマリウポリ壁画の断片は使わず、形や象徴を引き継いだ新規の構成とされる。電柱が樹になり、22羽の粘土の鳥が枝に止まる別の展示も報じられている。",
+    "evaluationImpact": "『破壊の副産物である瓦礫を、記憶の継承と再生の象徴に読み替える』と一文で言える企画。COP31という気候交渉の場に、戦争による環境・都市被害と文化の再生を物理的な素材として持ち込んだ。ただし受賞は公式ソースで確認できず、片数の数字は報道間で食い違う(51点との記述もある)。",
+    "relatedWorks": [
+      {
+        "title": "Ukrainian artists reimagine historic Tree of Life mosaic with 5,000 reclaimed fragments (designboom)",
+        "description": "本事例の主要報道。UNDP・Monument-ta・ホルスカ&ザレツキー財団によるCOP31展示を解説している。",
+        "url": "https://www.designboom.com/art/ukrainian-artists-tree-of-life-mosaic-cop31/"
+      },
+      {
+        "title": "Land: The Bearer of Memory (UNDP Ukraine)",
+        "description": "人道的地雷除去をテーマにしたインスタレーション。UNDPウクライナが手がけた関連の展示。",
+        "url": "https://www.undp.org/ukraine/press-releases/land-bearer-memory-installation-dedicated-humanitarian-demining-now-kyivs-gulliver-shopping-mall"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Installation",
+      "Form/Exhibition",
+      "Theme/Art",
+      "Theme/SocialGood"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "colossal",
+    "gateTier": "accept",
+    "discoveryLens": 3
+  },
+  {
+    "id": "solo-en-el-hospital-mam-s-en-acci-n-2026",
+    "title": "Solo en el Hospital（Mamás en Acción）",
+    "summary": "『ホーム・アローン』の世界を病院に置き換え、付き添いのいない入院児の現実の孤独を示して寄付を募るクリスマス広告。",
+    "client": "Mamás en Acción",
+    "agency": "KIDS",
+    "categories": [
+      "カルチャーインサイト",
+      "社会包摂"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://creapills.com/maman-rate-avion-hopital-enfants-mamas-accion-20261203",
+    "thumbnail": "/thumbnails/solo-en-el-hospital-mam-s-en-acci-n-2026.jpg",
+    "videoId": "",
+    "overview": "スペインのNPO「Mamás en Acción」が2026年12月に公開したクリスマススポット『Solo en el Hospital』。映画『ホーム・アローン』(スペイン語題『Solo en casa』)の世界観を借り、結末で、家に一人でいる冒険の物語が、病院に実際に一人でいる子どもの現実だと明らかになる。寄付を呼びかける映像で、寄付はmamasenaccion.esで受け付ける。",
+    "background": "Mamás en Acciónは2013年にバレンシアで始まった団体で、創設にはMajo Gimenoが関わったとされる。きっかけは、付き添いの大人がいない入院児との出会いだった。ボランティアが入院児に寄り添う活動を続け、「#NiUnNiñoSolo(一人の子も孤独にしない)」を掲げる。Fundación Lealtadの透明性認証も得ている。2030年までに国内の小児拠点病院すべてへ広げる目標がある。",
+    "execution": "広告会社KIDSが発案し、制作はVESSMEDIA、監督はVíctor SuñerとRomán Soto。クリスマスの定番映画『ホーム・アローン』を下敷きにし、観客が知るお馴染みの設定を入口にする。終盤で意味が反転し、ケビンの孤独は冒険だが、病院の子どもの孤独は現実だという対比を見せる。映像の細かな演出は未確認。",
+    "evaluationImpact": "誰もが知る映画の設定を借りて、「家に一人」の楽しさと「病院に一人」の現実との落差を一瞬で伝える点が核。社会課題を説教でなく既知の文化の読み替えで届ける。スペインの複数媒体(Telecinco、El Publicista、IPMARK等)が報じた。受賞や成果の数値は確認できていない。",
+    "relatedWorks": [],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Film",
+      "Theme/SocialGood",
+      "Theme/Health",
+      "Theme/Entertainment"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "creapills",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "kristin-field-81-natural-pigments-grown-in-a-chicago-garden",
+    "title": "Kristin Field – 81 natural pigments grown in a Chicago garden",
+    "summary": "1夏かけて自宅の庭で77種の植物を育て、81色の顔料を自作した、素材栽培から始める制作手法。",
+    "client": "Kristin Field",
+    "agency": "",
+    "categories": [
+      "カルチャーインサイト"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "北米"
+    ],
+    "link": "https://www.thisiscolossal.com/2026/12/kristin-field-garden-pigments/",
+    "thumbnail": "/thumbnails/kristin-field-81-natural-pigments-grown-in-a-chicago-garden.jpg",
+    "videoId": "",
+    "overview": "シカゴのテキスタイル作家・天然染色家Kristin Fieldが、2025年5月から10月にかけて自宅の庭で77種の植物を育て、81種の天然顔料に加工した。作品名は「a slightly greener thing」。顔料を粉砕して水と混ぜればそのまま水彩絵具として使える。Colossalは2026年12月に、この取り組みを1夏で81の顔料を育てた作家として紹介した。",
+    "background": "FieldはSAICのFiber and Material Studies修士課程に在籍する作家です。庭では約7年にわたり、藍・西洋茜・コレオプシスなどの染料植物を食用の野菜や切り花と並べて育ててきました。シカゴ公共図書館のSummer Maker-in-Residenceも務めています。種から収穫まで世話をして、染料や顔料を取り出す実践を続けてきました。",
+    "execution": "植物を煮出して染料を取り出し、金属塩とソーダ灰を加えて顔料にします。その後、ろ過して時間をかけて仕上げます。種まきから収穫、抽出までを1シーズンで通し、81色をそろえました。完成した顔料は粉砕して水で溶くと水彩絵具になります。取材では、色の多くが時間とともに退色するとも紹介されています。",
+    "evaluationImpact": "絵具を買う前の工程にあたる「素材を育てる」段階から制作を始める点が、他の工芸・美術にも転用しやすい手法です。庭一つで81色を作った規模が、植物と色の関係を目に見える形で示しました。退色も含めて受け入れる姿勢は、素材の寿命を作品の一部とする見方につながります。公式な受賞は確認できていません。",
+    "relatedWorks": [
+      {
+        "title": "Patterned by Nature – Kristin Field（Chicago Botanic Garden）",
+        "description": "Fieldの染色・パターン制作を紹介するシカゴ植物園のページ。",
+        "url": "https://www.chicagobotanic.org/patterns/field"
+      },
+      {
+        "title": "Kristin Field（SAIC Graduate Show 2026）",
+        "description": "SAIC卒業展でのFieldの作家プロフィール。",
+        "url": "https://web.saic.edu/gradshow2026/artists/kristin-field/"
+      },
+      {
+        "title": "Heidi Gustafson: Book of Earth（Colossal）",
+        "description": "大地の天然顔料を集めて扱う、Colossal掲載の別の作家事例。",
+        "url": "https://www.thisiscolossal.com/2023/06/heidi-gustafson-book-of-earth/"
+      },
+      {
+        "title": "10 Questions for an Artist Who Grows Her Own Pigments（Hyperallergic）",
+        "description": "Ellie Ironsによる、自生する植物から顔料を作るFeral Huesの紹介。",
+        "url": "https://hyperallergic.com/837398/10-questions-for-ellie-irons-artist-who-grows-her-own-pigments-feral-hues/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Exhibition",
+      "Theme/Art",
+      "Theme/Sustainability"
+    ],
+    "gateCriterion": "D",
+    "sourceId": "colossal",
+    "gateTier": "accept",
+    "discoveryLens": 4
+  },
+  {
     "id": "organic-growth-borrowed-matter-2026",
     "title": "Organic Growth: Borrowed Matter",
     "summary": "1年・12か国で撮った682個の物を時系列に積み上げ、41MBのGaussian splatでブラウザ上に載せたデジタル彫刻",
