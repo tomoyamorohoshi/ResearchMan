@@ -13203,7 +13203,10 @@
       "Form/Product",
       "Tech/Device",
       "Theme/Entertainment"
-    ]
+    ],
+    "quarantined": true,
+    "quarantineReason": "link-dead(二重確認済): 到達不能（Jina救済も失敗）: https://creativebrandsmag.com/pepsi-brings-disney-magic-to-life-with-animated-bo",
+    "quarantineTs": "2026-12-06T09:39:10.363Z"
   },
   {
     "id": "a-british-original-2023",
@@ -83475,7 +83478,10 @@
       "Form/OOH",
       "Theme/Food"
     ],
-    "thumbnail": "/thumbnails/heinz-fries.jpg"
+    "thumbnail": "/thumbnails/heinz-fries.jpg",
+    "quarantined": true,
+    "quarantineReason": "link-dead(二重確認済): 404: https://wklondon.com/work/trigger-the-taste/",
+    "quarantineTs": "2026-12-06T09:39:10.363Z"
   },
   {
     "year": "2025",
