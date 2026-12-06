@@ -4,7 +4,8 @@
  * 公式画像が無い事例向けの「タイトルカード」サムネを、事例テキストだけから生成する。
  * 外部画像は一切使わない。3方向(A/B/C)を試作し、比較シートを出力する。
  *
- * 使い方: node scripts/make-title-cards.mjs   (出力先は OUT_DIR 固定)
+ * 使い方: node scripts/make-title-cards.mjs   (試作: 出力先は OUT_DIR 固定)
+ *   本番: --ids <ids.json> [--direction A|B|C(既定C)] [--public dir] [--archive dir]  / 復元: --undo
  *
  * サイズ: 1280x720 (サイト詳細のaspect-video) / sm=480x270 webp。
  * 注意: 一覧カードは aspect-square + object-cover で中央を切り抜くため、
@@ -293,6 +294,155 @@ export const STRESS_CASES = [
   { id: "stress-missing", title: "", client: "", agency: "", year: "", regions: [], categories: [], award: "（受賞情報なし）" },
 ];
 
+
+// ───────── 本番モード: サイトの実サムネ位置へ書き出し(可逆) ─────────
+// 旧ファイルは rehost-thumbnails.archiveOld と同じ規則で <archive>/{thumbnails,thumbnails-sm,thumbnails-graph}/ へ退避し、
+// <archive>/titlecards/manifest.json に記録。--undo で復元。同じ id の再実行は自分の出力を再退避しない(冪等)。
+const DERIV_DIRS = ["thumbnails", "thumbnails-sm", "thumbnails-graph"];
+export const DEFAULT_ARCHIVE = "C:/Users/tomoy/Projects/ClaudeApps/ResearchMan_archive/thumbnails";
+export const manifestPath = (archiveDir) => path.join(archiveDir, "titlecards", "manifest.json");
+export const statePath = (archiveDir) => path.join(archiveDir, "run-state-titlecards.json");
+const readJson = (p, fallback) => { try { return JSON.parse(fs.readFileSync(p, "utf8")); } catch { return fallback; } };
+const writeJson = (p, v) => { fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, JSON.stringify(v, null, 2)); };
+
+/** archiveOld 互換で id の旧ファイル(本体/sm/graph)を退避。既存の退避先を壊さないよう衝突時は別名にする。 */
+function archiveExisting(id, publicDir, archiveDir) {
+  const moved = [];
+  for (const sub of DERIV_DIRS) {
+    const dir = path.join(publicDir, sub);
+    let names = [];
+    try { names = fs.readdirSync(dir); } catch { continue; }
+    for (const n of names) {
+      if (path.parse(n).name !== id) continue;
+      const from = path.join(dir, n);
+      let to = path.join(archiveDir, sub, n);
+      if (fs.existsSync(to)) {
+        const { name, ext } = path.parse(n);
+        for (let i = 1; fs.existsSync(to); i++) to = path.join(archiveDir, sub, `${name}.tc-${i}${ext}`);
+      }
+      fs.mkdirSync(path.dirname(to), { recursive: true });
+      fs.copyFileSync(from, to);
+      fs.rmSync(from);
+      moved.push({ from, to });
+    }
+  }
+  return moved;
+}
+
+/**
+ * ids のタイトルカードを public へ書く。renderPng(direction, case) => {png:Buffer, overflow:string[]}。
+ * 戻り値 {written, skipped, warnings, manifest, state}。
+ */
+export async function produceTitleCards({ ids, cases, direction = "C", publicDir, archiveDir, renderPng, now = () => new Date().toISOString() }) {
+  const sharp = (await import("sharp")).default;
+  const { SM_WIDTH, SM_WEBP_QUALITY } = await import("./lib/thumb-sm.mjs");
+  const byId = new Map(cases.map((c) => [c.id, c]));
+  const manifest = readJson(manifestPath(archiveDir), { version: 1, entries: {} });
+  const state = readJson(statePath(archiveDir), { done: {} });
+  const written = [], skipped = [], warnings = [];
+  for (const id of ids) {
+    const c = byId.get(id);
+    if (!c) { skipped.push(id); continue; }
+    const prev = manifest.entries[id];
+    const archived = prev ? prev.archived : archiveExisting(id, publicDir, archiveDir);
+    // 前回の自分の出力が残っていれば上書き。他拡張子の旧ファイルは archiveExisting 済み(初回)なので触らない。
+    const { png, overflow } = await renderPng(direction, c);
+    if (overflow?.length) warnings.push(`${direction} ${id}: ${overflow.join(",")}`);
+    const out = {
+      thumbnails: path.join(publicDir, "thumbnails", `${id}.jpg`),
+      "thumbnails-sm": path.join(publicDir, "thumbnails-sm", `${id}.webp`),
+      "thumbnails-graph": path.join(publicDir, "thumbnails-graph", `${id}.jpg`),
+    };
+    for (const p of Object.values(out)) fs.mkdirSync(path.dirname(p), { recursive: true });
+    await sharp(png).jpeg({ quality: 90, progressive: true, mozjpeg: true }).toFile(out.thumbnails);
+    await sharp(png).resize({ width: SM_WIDTH }).webp({ quality: SM_WEBP_QUALITY }).toFile(out["thumbnails-sm"]);
+    await sharp(png).resize(256, 256, { fit: "cover" }).jpeg({ quality: 60, mozjpeg: true }).toFile(out["thumbnails-graph"]);
+    manifest.entries[id] = { id, direction, files: Object.values(out), archived, at: now() };
+    state.done[id] = { kind: "titlecard", direction, thumbnail: `/thumbnails/${id}.jpg` };
+    written.push(id);
+  }
+  writeJson(manifestPath(archiveDir), manifest);
+  writeJson(statePath(archiveDir), state);
+  return { written, skipped, warnings, manifest, state };
+}
+
+/** manifest から復元: 書いたファイルを消し、退避した旧ファイルを元の場所へ戻す。 */
+export async function undoTitleCards({ publicDir, archiveDir }) {
+  const manifest = readJson(manifestPath(archiveDir), { version: 1, entries: {} });
+  let restored = 0, removed = 0;
+  for (const e of Object.values(manifest.entries)) {
+    for (const f of e.files) if (fs.existsSync(f)) { fs.rmSync(f); removed++; }
+    for (const { from, to } of e.archived) { fs.mkdirSync(path.dirname(from), { recursive: true }); fs.copyFileSync(to, from); restored++; }
+  }
+  manifest.entries = {};
+  manifest.undoneAt = new Date().toISOString();
+  writeJson(manifestPath(archiveDir), manifest);
+  return { restored, removed };
+}
+
+/** 一覧と同じ中央正方形(720px)に切り出した確認シートを作る(1シート<=perSheet枚)。 */
+export async function makeReviewSheets({ ids, publicDir, outDir, direction, page, perSheet = 39, cols = 6, tile = 400 }) {
+  const sharp = (await import("sharp")).default;
+  fs.mkdirSync(outDir, { recursive: true });
+  const files = [];
+  for (let s = 0; s * perSheet < ids.length; s++) {
+    const chunk = ids.slice(s * perSheet, (s + 1) * perSheet);
+    const cells = [];
+    for (const id of chunk) {
+      const buf = await sharp(path.join(publicDir, "thumbnails", `${id}.jpg`)).extract({ left: 280, top: 0, width: 720, height: 720 }).resize(tile, tile).jpeg({ quality: 88 }).toBuffer();
+      cells.push(`<figure><img src="data:image/jpeg;base64,${buf.toString("base64")}"><figcaption>${esc(id)}</figcaption></figure>`);
+    }
+    const html = `<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#eeece7;font:12px Consolas,monospace;width:${cols * (tile + 12) + 12}px}
+h1{margin:0;padding:10px 12px;font:700 22px Arial}.g{display:grid;grid-template-columns:repeat(${cols},${tile}px);gap:12px;padding:12px}
+figure{margin:0}img{display:block;width:${tile}px;height:${tile}px}figcaption{padding:3px 0;color:#111;overflow-wrap:anywhere}</style>
+<h1>${direction} title cards ${s + 1} / ${Math.ceil(ids.length / perSheet)} (center square, as the grid shows) &mdash; ${chunk.length} cards</h1><div class="g">${cells.join("")}</div>`;
+    await page.setContent(html);
+    const file = path.join(outDir, `review_${direction}_${s + 1}.png`);
+    await page.screenshot({ path: file, fullPage: true });
+    files.push(file);
+  }
+  return files;
+}
+
+async function mainProd(opts) {
+  const { chromium } = await import(PW);
+  const all = JSON.parse(fs.readFileSync(CASES_JSON, "utf8"));
+  const cases = Array.isArray(all) ? all : all.cases;
+  const ids = JSON.parse(fs.readFileSync(path.resolve(opts.ids), "utf8"));
+  const browser = await chromium.launch({ channel: "msedge" });
+  try {
+    const ctx = await browser.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
+    const page = await ctx.newPage();
+    await page.goto(pathToFileURL(path.join(HERE, "title-card-template.html")).href);
+    await page.evaluate(() => document.fonts.ready);
+    const renderPng = async (dir, c) => {
+      const res = await page.evaluate((s) => window.renderCard(s), SPEC_FNS[dir](c));
+      await page.evaluate(() => document.fonts.ready);
+      return { png: await page.locator("#card").screenshot(), overflow: res.overflow };
+    };
+    const r = await produceTitleCards({ ids, cases, direction: opts.direction, publicDir: opts.publicDir, archiveDir: opts.archiveDir, renderPng });
+    console.log(`written=${r.written.length} skipped=${r.skipped.length}${r.skipped.length ? " (" + r.skipped.join(",") + ")" : ""} warnings=${r.warnings.length}`);
+    for (const w of r.warnings) console.log("WARN", w);
+    const rctx = await browser.newContext({ viewport: { width: 2600, height: 1000 } });
+    const sheets = await makeReviewSheets({ ids: r.written, publicDir: opts.publicDir, outDir: path.join(opts.archiveDir, "titlecards"), direction: opts.direction, page: await rctx.newPage() });
+    console.log("sheets:\n" + sheets.join("\n"));
+  } finally { await browser.close(); }
+}
+
+function parseArgs(argv) {
+  const o = { ids: null, direction: "C", undo: false, publicDir: path.join(HERE, "..", "public"), archiveDir: DEFAULT_ARCHIVE };
+  for (let i = 0; i < argv.length; i++) {
+    const a = argv[i];
+    if (a === "--ids") o.ids = argv[++i];
+    else if (a === "--direction") o.direction = String(argv[++i]).toUpperCase();
+    else if (a === "--undo") o.undo = true;
+    else if (a === "--public") o.publicDir = path.resolve(argv[++i]);
+    else if (a === "--archive") o.archiveDir = path.resolve(argv[++i]);
+  }
+  if (!["A", "B", "C"].includes(o.direction)) throw new Error("--direction must be A|B|C");
+  return o;
+}
+
 async function main() {
   const { chromium } = await import(PW);
   const sharp = (await import("sharp")).default;
@@ -388,5 +538,7 @@ async function main() {
 function esc(s) { return String(s ?? "").replace(/[&<>"]/g, (m) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[m]); }
 
 if (process.argv[1] && pathToFileURL(path.resolve(process.argv[1])).href === import.meta.url) {
-  main().catch((e) => { console.error(e); process.exit(1); });
+  const o = parseArgs(process.argv.slice(2));
+  const run = o.undo ? undoTitleCards(o).then((r) => console.log(`undo: restored=${r.restored} removed=${r.removed}`)) : o.ids ? mainProd(o) : main();
+  run.catch((e) => { console.error(e); process.exit(1); });
 }
