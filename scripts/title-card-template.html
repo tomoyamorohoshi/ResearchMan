@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>title card template (prototype)</title>
+<style>
+  /* 外部フォント/画像なし。ローカルのシステムフォントのみ(Noto Sans JP + 各言語の標準フォント) */
+  :root {
+    --sans: Arial, "Noto Sans JP", "Leelawadee UI", "Malgun Gothic", "Microsoft YaHei", "Segoe UI", Tahoma, sans-serif;
+    --safe: 608px; /* 一覧のaspect-square中央切り抜きに残る本文幅 */
+  }
+  html, body { margin: 0; background: #888; }
+  body { font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+  :lang(zh) { font-family: Arial, "Microsoft YaHei", "Noto Sans JP", sans-serif; }
+  :lang(ko) { font-family: Arial, "Malgun Gothic", "Noto Sans JP", sans-serif; }
+  :lang(ko) { word-break: keep-all; }
+  :lang(th) { font-family: Arial, "Leelawadee UI", Tahoma, sans-serif; }
+  :lang(ar) { font-family: "Segoe UI", Tahoma, Arial, sans-serif; }
+  #card { position: relative; width: 1280px; height: 720px; overflow: hidden; }
+  .t { unicode-bidi: plaintext; text-align: start; overflow-wrap: break-word; word-break: normal; line-break: strict; margin: 0; }
+  .col { position: absolute; left: 336px; width: var(--safe); top: 0; bottom: 0; box-sizing: border-box; }
+
+  /* ── A: 単色 + 巨大クライアント名 ── */
+  .A { color: #fff; }
+  .A .col { padding: 72px 0; display: flex; flex-direction: column; justify-content: space-between; }
+  .A .head { font-weight: 900; letter-spacing: -0.02em; line-height: 1.0; text-transform: uppercase; }
+  .A .rule { height: 10px; width: 120px; background: #fff; margin: 0 0 22px; }
+  .A .title { font-weight: 600; line-height: 1.2; opacity: .96; }
+  .A .meta { font-size: 21px; letter-spacing: .08em; margin-top: 26px; opacity: .8; font-weight: 600; text-transform: uppercase; }
+
+  /* ── B: エディトリアル (オフブラック + 1アクセント) ── */
+  .B { background: #0e0f11; color: #f4f4f2; }
+  .B .col { padding: 76px 0 72px; display: flex; flex-direction: column; justify-content: flex-end; }
+  .B .bar { position: absolute; left: 336px; top: 0; width: 6px; height: 100%; background: var(--acc); }
+  .B .inner { padding-left: 0; }
+  .B .tag { font-size: 20px; font-weight: 800; letter-spacing: .24em; text-transform: uppercase; color: var(--acc); margin: 0 0 26px; }
+  .B .title { font-weight: 800; letter-spacing: -0.025em; line-height: 1.08; }
+  .B .sub { font-weight: 400; color: #b6b8bc; line-height: 1.35; margin-top: 18px; }
+  .B .meta { font-size: 20px; color: #8d9096; margin-top: 34px; line-height: 1.4; border-top: 1px solid #2b2d31; padding-top: 18px; }
+  /* Bの縦棒は中央安全域の左端(336px)に置くので文字は少し右へ */
+  .B .col { left: 372px; width: 572px; }
+
+  /* ── C: ジェネレーティブ模様 + タイトル板 ── */
+  .C svg { position: absolute; inset: 0; }
+  .C .plate { position: absolute; left: 336px; width: 608px; box-sizing: border-box; padding: 34px 28px 30px; background: #0b0b0d; color: #fff; top: 50%; transform: translateY(-50%); border-left: 12px solid var(--acc); }
+  .C .title { font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }
+  .C .meta { font-size: 20px; color: #a9acb2; margin-top: 20px; line-height: 1.4; }
+</style>
+</head>
+<body>
+<div id="card"></div>
+<script>
+  const SVGNS = "http://www.w3.org/2000/svg";
+  function langOf(t) {
+    if (/[぀-ヿ]/.test(t)) return "ja";
+    if (/[가-힯]/.test(t)) return "ko";
+    if (/[฀-๿]/.test(t)) return "th";
+    if (/[؀-ۿ]/.test(t)) return "ar";
+    if (/[一-鿿]/.test(t)) return "zh";
+    return "en";
+  }
+  function el(tag, cls, parent, fit, bold) {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (fit) {
+      if (fit.items) {
+        fit.items.forEach((it, i) => {
+          if (i) e.appendChild(document.createTextNode(" · "));
+          const sp = document.createElement("span"); sp.textContent = it; sp.style.whiteSpace = "nowrap"; sp.lang = langOf(it); e.appendChild(sp);
+        });
+      } else e.textContent = fit.text;
+      e.lang = langOf(fit.text);
+      e.style.fontSize = fit.fs + "px";
+      e.dataset.maxh = fit.maxH;
+      e.dataset.minfs = fit.minFs;
+      e.dataset.maxlines = fit.maxLines;
+      e.classList.add("t");
+    }
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+  // 推定がずれても溢れないよう、実測で最終縮小する
+  function shrink(e, overflow, name) {
+    e.querySelectorAll("span").forEach((sp) => { if (sp.getBoundingClientRect().width > e.clientWidth) sp.style.whiteSpace = "normal"; });
+    let fs = parseFloat(e.style.fontSize);
+    const maxh = parseFloat(e.dataset.maxh), min = parseFloat(e.dataset.minfs);
+    while (e.getBoundingClientRect().height > maxh + 1 && fs > min * 0.7) { fs -= 2; e.style.fontSize = fs + "px"; }
+    if (e.getBoundingClientRect().height > maxh + 1) {
+      const lh = parseFloat(getComputedStyle(e).lineHeight) || fs * 1.2;
+      const lines = Math.max(1, Math.floor(maxh / lh));
+      e.style.display = "-webkit-box"; e.style.webkitBoxOrient = "vertical"; e.style.webkitLineClamp = lines; e.style.overflow = "hidden";
+      overflow.push(name + "(clamped)");
+    }
+  }
+  window.renderCard = function (s) {
+    const card = document.getElementById("card");
+    card.innerHTML = ""; card.className = s.dir; card.style.background = "";
+    const overflow = [];
+    const fits = [];
+    if (s.dir === "A") {
+      card.style.background = s.bg;
+      const col = el("div", "col", card);
+      const top = el("div", "", col);
+      fits.push(["head", el("div", "head", top, s.head)]);
+      const bot = el("div", "", col);
+      el("div", "rule", bot);
+      if (s.title.text) fits.push(["title", el("div", "title", bot, s.title)]);
+      if (s.meta) { const m = el("div", "meta", bot); m.textContent = s.meta; }
+    } else if (s.dir === "B") {
+      card.style.setProperty("--acc", s.accent);
+      el("div", "bar", card);
+      const col = el("div", "col", card);
+      const inner = el("div", "inner", col);
+      if (s.tag) { const t = el("div", "tag t", inner); t.textContent = s.tag; t.lang = langOf(s.tag); }
+      fits.push(["title", el("div", "title", inner, s.title)]);
+      if (s.sub.text) fits.push(["sub", el("div", "sub", inner, s.sub)]);
+      if (s.meta.text) fits.push(["meta", el("div", "meta", inner, s.meta)]);
+    } else {
+      card.style.setProperty("--acc", s.pat.accent);
+      card.style.background = s.pat.bg;
+      const svg = document.createElementNS(SVGNS, "svg");
+      svg.setAttribute("width", 1280); svg.setAttribute("height", 720); svg.setAttribute("viewBox", "0 0 1280 720");
+      const T = s.pat.tile;
+      for (const t of s.pat.tiles) svg.appendChild(shapeEl(t, T));
+      card.appendChild(svg);
+      const plate = el("div", "plate", card);
+      fits.push(["title", el("div", "title", plate, s.title)]);
+      if (s.meta.text) fits.push(["meta", el("div", "meta", plate, s.meta)]);
+    }
+    for (const [name, e] of fits) shrink(e, overflow, name);
+    // 安全域チェック: 全テキストが中央720(x=280..1000)に収まるか
+    for (const e of card.querySelectorAll(".t,.tag")) {
+      const r = e.getBoundingClientRect();
+      if (r.left < 280 - 1 || r.right > 1000 + 1 || r.top < -1 || r.bottom > 721) overflow.push("out-of-safe:" + (e.className || e.tagName));
+    }
+    return { overflow };
+  };
+  function shapeEl(t, T) {
+    const g = (n, a) => { const e = document.createElementNS(SVGNS, n); for (const k in a) e.setAttribute(k, a[k]); return e; };
+    const { x, y, color: c } = t, h = T / 2;
+    switch (t.shape) {
+      case "circle": return g("circle", { cx: x + h, cy: y + h, r: h * 0.82, fill: c });
+      case "ring": return g("circle", { cx: x + h, cy: y + h, r: h * 0.66, fill: "none", stroke: c, "stroke-width": 12 });
+      case "square": return g("rect", { x: x + 12, y: y + 12, width: T - 24, height: T - 24, fill: c });
+      case "half-t": return g("path", { d: `M${x} ${y + h}A${h} ${h} 0 0 1 ${x + T} ${y + h}Z`, fill: c });
+      case "half-b": return g("path", { d: `M${x} ${y + h}A${h} ${h} 0 0 0 ${x + T} ${y + h}Z`, fill: c });
+      case "qtl": return g("path", { d: `M${x} ${y}H${x + T}A${T} ${T} 0 0 1 ${x} ${y + T}Z`, fill: c });
+      case "qtr": return g("path", { d: `M${x + T} ${y}V${y + T}A${T} ${T} 0 0 1 ${x} ${y}Z`, fill: c });
+      case "qbl": return g("path", { d: `M${x} ${y + T}V${y}A${T} ${T} 0 0 1 ${x + T} ${y + T}Z`, fill: c });
+      case "qbr": return g("path", { d: `M${x + T} ${y + T}H${x}A${T} ${T} 0 0 1 ${x + T} ${y}Z`, fill: c });
+      case "tri-a": return g("path", { d: `M${x} ${y + T}L${x + T} ${y + T}L${x + T} ${y}Z`, fill: c });
+      case "tri-b": return g("path", { d: `M${x} ${y}L${x + T} ${y + T}L${x} ${y + T}Z`, fill: c });
+      default: return g("g", {});
+    }
+  }
+</script>
+</body>
+</html>

@@ -50,11 +50,17 @@ export const UNCONFIRMED_HOSTS = Object.freeze([
 export const YOUTUBE_HOSTS = Object.freeze(["youtube.com", "youtu.be", "ytimg.com", "youtube-nocookie.com"]);
 
 /** SNS・汎用プラットフォーム。ブランド名と偶然一致しても公式扱いにしない（overrideで個別許可のみ）。 */
-const GENERIC_PLATFORM_HOSTS = Object.freeze([
+export const GENERIC_PLATFORM_HOSTS = Object.freeze([
   "instagram.com", "facebook.com", "fb.com", "x.com", "twitter.com", "tiktok.com", "linkedin.com",
   "wikipedia.org", "medium.com", "pinterest.com", "reddit.com", "tumblr.com", "flickr.com", "google.com",
   "wixsite.com", "blogspot.com", "wordpress.com", "note.com", "github.io",
+  // 画像CDN（SNS/写真共有）
+  "pinimg.com", "staticflickr.com", "fbcdn.net", "cdninstagram.com", "twimg.com", "media.tumblr.com",
 ]);
+
+/** 業界メディア（公式ではない転載元）。UNCONFIRMED_HOSTS に無いもの。--manual と redirect 追跡で拒否する。 */
+export const TRADE_MEDIA_HOSTS = Object.freeze(["thedrum.com", "campaignlive.com", "campaignlive.co.uk", "shots.net", "creativereview.co.uk", "creativity-online.com",
+  "marketing-interactive.com", "mumbrella.com.au", "ispot.tv", "brandchannel.com", "ads-of-the-world.com", "contagious.com", "warc.com", "ad-mkt-review.com", "adforum.com"]);
 
 /** PR配信サイト。発行元がクライアント/代理店だと検証できたときだけ公式リリース扱い。 */
 export const PRESS_WIRE_HOSTS = Object.freeze([
@@ -88,6 +94,12 @@ export const isFetchForbidden = (url) => isBlockedHost(url);
 export function isImageUseForbidden(url) {
   const h = hostOf(url);
   return hostInList(h, BLOCKED_HOSTS) || hostInList(h, UNCONFIRMED_HOSTS) || hostInList(h, YOUTUBE_HOSTS);
+}
+
+/** redirect 追跡の途中/最終ホストとして拒否するか（使用禁止 + SNS/汎用プラットフォーム + 業界メディア）。 */
+export function isRedirectHostForbidden(url) {
+  const h = hostOf(url);
+  return isImageUseForbidden(url) || hostInList(h, GENERIC_PLATFORM_HOSTS) || hostInList(h, TRADE_MEDIA_HOSTS);
 }
 
 /** YouTube サムネは保存せずこのURLをそのまま表示に使う（hqdefault は全動画に存在する）。 */
