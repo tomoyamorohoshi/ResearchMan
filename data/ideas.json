@@ -31795,5 +31795,209 @@
         "desc": "写真や動画から3D形状を復元し、点が3D空間でどう動いたかも追跡する研究。"
       }
     ]
+  },
+  {
+    "id": "2026-12-06-1",
+    "date": "2026-12-06",
+    "title": "事故地点を写真から立体体験",
+    "pattern": "文脈×技術",
+    "seed": "Aami「Warning Spots」の事故多発地点を、GAEで1枚の写真から奥行きある映像にし、ドライバーの視点から事故直前へカメラを引けるようにしたら、音声だけより危険の距離感が伝わるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "aami-warning-spots",
+        "title": "Warning Spots",
+        "desc": "事故が多い場所に近づいた運転者にだけ、その場の危険を伝える音声広告を流した保険会社の施策。"
+      },
+      {
+        "type": "tech",
+        "id": "gae",
+        "title": "GAE (Geometry-Native Autoencoder)",
+        "desc": "1枚の画像から、カメラを動かせて奥行きもつじつまが合う映像を作る研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06-2",
+    "date": "2026-12-06",
+    "title": "公約を語り続けるアバター",
+    "pattern": "文脈×技術",
+    "seed": "ASDRA「Absurd Promises」の討論会に、Live Avatarで候補者そっくりのアバターを置き、実現しにくい公約を何時間でも真顔で語らせ続けたら、公約の空虚さが体感できるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "asdra-absurd-promises",
+        "title": "Absurd Promises",
+        "desc": "討論会で候補者の公約の実現しにくさをAIで数値化し、必要な政策と並べて見せた施策。"
+      },
+      {
+        "type": "tech",
+        "id": "live-avatar",
+        "title": "Live Avatar",
+        "desc": "顔写真1枚と音声から、長時間しゃべり続けるリアルタイム映像アバターを作るAI。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06-3",
+    "date": "2026-12-06",
+    "title": "走る動きを動物の骨格へ",
+    "pattern": "文脈×技術",
+    "seed": "Alma Preta「Running In Fear」の黒人ランナーの走りを、MoCapAnything V2で犬や鳥の骨格に移したら、同じ動きでも人だけが疑われる偏見のおかしさを見せられるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "alma-preta-running-in-fear",
+        "title": "Running In Fear",
+        "desc": "黒人ランナーが防弾チョッキで走り、走るだけで疑われる恐怖を見せたブラジルの施策。"
+      },
+      {
+        "type": "tech",
+        "id": "mocapanything-v2",
+        "title": "MoCapAnything V2",
+        "desc": "動画から、人や動物など任意の骨格の3Dキャラに使える動きデータを作る研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06-4",
+    "date": "2026-12-06",
+    "title": "法の壁を歩く迷路世界",
+    "pattern": "文脈×技術",
+    "seed": "Family Equality「Love, Lawyers And The Government」の法的な壁を、HY-World 1.5で歩き回れる迷路の世界にし、親になるまでの手続きを子どもの目線で一歩ずつ体験させたら、制度の重さが伝わるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "family-equality-love-lawyers-and-the-government",
+        "title": "Love, Lawyers And The Government",
+        "desc": "LGBTQ+の親が家族を持つまでに直面する法的な壁を描いた短編フィルム。"
+      },
+      {
+        "type": "tech",
+        "id": "hy-world-1-5-worldplay",
+        "title": "HY-World 1.5 / WorldPlay",
+        "desc": "1枚の画像から、操作に24fpsで反応する歩き回れる映像世界を作る世界モデル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06-5",
+    "date": "2026-12-06",
+    "title": "演奏で形を変える水滴楽譜",
+    "pattern": "技術×技術",
+    "seed": "ARRANGEが重ねる歌のメロディと工程を、MorphDropsの導電インク紙に流し、演奏に合わせて水滴が形を変える「動く楽譜」にしたら、作曲の過程が目で見えるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "arrange",
+        "title": "ARRANGE",
+        "desc": "自分のピアノ録音に、指示やメロディから歌を重ねるAIエージェントの仕組み。"
+      },
+      {
+        "type": "tech",
+        "id": "morphdrops",
+        "title": "MorphDrops",
+        "desc": "紙の導電インクに電気を流し、水滴の形を変えるディスプレイ。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06-6",
+    "date": "2026-12-06",
+    "title": "消した空間に声だけ残す",
+    "pattern": "技術×技術",
+    "seed": "Quick GS Editorで実在の場所のガウシアン・スプラットから建物や人を消し、AuKで話者分離した当時の声だけを残したら、「不在」を音で感じる空間作品になるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "quick-gs-editor",
+        "title": "Quick GS Editor（Quick Gaussian Splat Editor）",
+        "desc": "写真から作る3Dシーンをブラウザ上で消去・合成できる無料エディタ。"
+      },
+      {
+        "type": "tech",
+        "id": "auk",
+        "title": "AuK",
+        "desc": "声の生成・変換・ノイズ除去・話者分離を1つのAIでこなす音声モデル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06-7",
+    "date": "2026-12-06",
+    "title": "色覚の見え方で広告を検査",
+    "pattern": "転用",
+    "seed": "映画VFX向けの色空間管理ComfyUI-OCIOを、色覚特性ごとの見え方に変換する検査台として転用したら、広告の色が誰に読めないかを制作段階で確かめられるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "comfyui-ocio",
+        "title": "ComfyUI-OCIO",
+        "desc": "映画業界標準の色空間管理OpenColorIOをComfyUIで使えるようにする拡張。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06-8",
+    "date": "2026-12-06",
+    "title": "裏メニューが奏でる店の曲",
+    "pattern": "文脈×技術",
+    "seed": "KFC「Secret Menu」のようにアプリの奥へ隠し機能を置き、Iblisで店内BGMから学習した「その店だけの曲」を生成して聴けるようにしたら、発見の口コミが広がるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "kfc-secret-menu",
+        "title": "Secret Menu",
+        "desc": "アプリの奥に裏メニューを隠し、ファンの発見と口コミで利用を広げた施策。"
+      },
+      {
+        "type": "tech",
+        "id": "iblis",
+        "title": "Iblis",
+        "desc": "文章からローカルで曲を作り、手持ち音源から自分の音楽スタイルも学習できるアプリ。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06-9",
+    "date": "2026-12-06",
+    "title": "失われた壁画を合成空間へ",
+    "pattern": "文脈×技術",
+    "seed": "東京藝大「バーミヤン大仏天井壁画」の旧写真から、Marble x Nukeで壁画のあった空洞を3D空間として読み込み、爆破前の光を合成で戻したら、復元展の没入版になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "case-agi8ka-2016",
+        "title": "東京藝術大学アフガニスタン特別企画展「素心 バーミヤン大仏天井壁画」～流出文化財とともに～（スーパークローン文化財）",
+        "desc": "爆破された大仏の天井壁画を、写真と3D計測から原寸レプリカで復元した展覧会。"
+      },
+      {
+        "type": "tech",
+        "id": "marble-x-nuke",
+        "title": "Marble x Nuke",
+        "desc": "生成した3D世界を、合成ソフトNukeの3D空間にそのまま読み込めるプラグイン。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-06-10",
+    "date": "2026-12-06",
+    "title": "歩行機械が踊りだす",
+    "pattern": "技術×技術",
+    "seed": "AnyMachineで作った全高30mの歩行機械の3Dモデルに、LatentDanceでお手本のダンスを写し取らせたら、巨大な機械が繊細に踊る映像が作れるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "anymachine",
+        "title": "AnyMachine",
+        "desc": "AIがBlenderで、関節が実際に動く機械や日用品の3Dモデルを作る手順。"
+      },
+      {
+        "type": "tech",
+        "id": "latentdance",
+        "title": "LatentDance",
+        "desc": "参照キャラ画像とお手本のポーズ動画から、見た目を保った踊りの映像を作る研究。"
+      }
+    ]
   }
 ]
