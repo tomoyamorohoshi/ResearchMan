@@ -1,5 +1,151 @@
 [
   {
+    "id": "h3anim",
+    "title": "H3Anim（Comfyui-H3Anim）",
+    "org": "Ercelcan（個人開発）",
+    "type": "Tool",
+    "domains": [
+      "GenVideo",
+      "CreatorTools"
+    ],
+    "date": "2026-11",
+    "year": "2026",
+    "summary": "生成AI動画モデル MiniMax H3 で作ったキャラクター動画を、背景が透明な連番画像とゲーム用スプライトシート（アトラスJSON付き）に変換する ComfyUI 用の1ノード。",
+    "point": "キャラクターの参照画像を最大3枚入れるか、最初と最後のコマを指定するだけで、「手を振る」「歩く」といった短い動きを作り、背景を抜いた透明PNGの連番とスプライトシートまで書き出せます。生成、背景除去、コマの選別、位置合わせ、書き出しが1つの画面で終わるため、これまで複数のツールを往復していた作業が1か所にまとまります。広告やイベントでは、ブランドキャラクターをブラウザゲームやLINEスタンプ風の動くパーツ、サイネージ用の2Dアニメ素材に量産する用途が考えられます。AE（After Effects）に持ち込む透過素材づくりにも使えそうです。51種類の動きのプリセットがあるので、絵コンテなしでも動きの検討が早く進みます。",
+    "detail": "仕組みは、ComfyUI に標準で入っている MiniMax H3 の動画生成ノードを内部で呼び出し、その出力を後段で加工する構成です。流れは、生成、背景を透明にする処理（マット）、コマの選択と並べ替え、書き出しの順です。透明化は、外部マスク、背景除去モデル、色キー（緑背景を抜くのと同じ方式）から選べます。背景に無地の単色を指定できるので、色キーでも抜けやすくなります。出力は透明PNG連番、スプライトシート（コマを1枚に並べた画像）、各コマの位置を記したアトラスJSON、アニメーション一覧のマニフェストです。\n\n従来は、動画を生成し、別ツールで背景を抜き、手作業でコマを揃えてスプライトシートに詰める、という工程が別々でした。このツールは生成から書き出しまでを1ノードに閉じ、生成履歴の再読み込みもできます。リポジトリにはサンプルのスプライトシートと動画が入っており、出力形式をすぐ確認できます。\n\n使うには、MiniMax H3 のノードが入った ComfyUI と、H3 の拡散モデル、テキストエンコーダ、動画VAEが必要です。これらは同梱されないため自分で用意します（容量が大きいので GPU のある環境が前提）。導入は custom_nodes に clone して再起動するだけで、追加の Python パッケージは不要です。費用はツール自体は無料で、商用利用はH3側の条件の確認が必要です。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "conditional",
+      "note": "ノード本体は Apache-2.0。MiniMax H3 のモデル重みは同梱されず、利用者が MiniMax H3 のライセンス条件に従って別途入手する必要がある。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/Ercelcan/Comfyui-H3Anim"
+      },
+      {
+        "kind": "post",
+        "url": "https://comfyui-wiki.com/en/news/2026-11-30-h3anim"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/h3anim.jpg",
+    "relatedWorks": [
+      {
+        "title": "IAMCCS GrayTracker",
+        "description": "H3 の参照動画を灰色背景の疑似グリーンバックにして背景差し替えする ComfyUI ワークフロー",
+        "url": "https://comfyui-wiki.com/en/news/2026-12-01-iamccs-graytracker"
+      },
+      {
+        "title": "BEN3",
+        "description": "静止画・動画の背景を除去し、透明WebMも出せるMITライセンスのモデル",
+        "url": "https://huggingface.co/PramaLLC/BEN3"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "talkinghead",
+    "title": "talkinghead",
+    "org": "Ampixa Labs",
+    "type": "Tool",
+    "domains": [
+      "GenVideo",
+      "CreatorTools"
+    ],
+    "date": "2026-11",
+    "year": "2026",
+    "summary": "写真1枚と音声から、口の動きが合った話す動画を作る軽量モデル。重みは約170MBで、Mac と NVIDIA GPU の手元PCでほぼリアルタイム（約25fps）に動く。",
+    "point": "顔写真1枚と話し声を渡すと、口の動きと軽い頭の動きがついた「話す動画」ができます。蒸留（大きな先生モデルの動きを小さなモデルに写し取る手法）によって、重みが約170MBまで小さくなったのが大きな特徴です。Apple Silicon の Mac なら1コマ約36ms、RTX 3050 Ti のノートPCでも約40msで、クラウドを使わずに手元で動きます。企画段階では、キャラクターや肖像画に台詞をしゃべらせる試作、展示や店頭サイネージで来場者に応答するアバター、多言語ナレーションの口パク確認などに使えそうです。ブラウザ上（WebGPU）で動くデモもあるので、アップロード不要で試せます。",
+    "detail": "仕組みは、まず MediaPipe という顔検出器で顔を見つけて切り出します。次に、音声を HuBERT で特徴量に変換し、その特徴から顔の動きを生成するモデル（LMDM）と、顔を変形させるモデル、画像に戻すデコーダを順に通して動画にします。音声側や動き生成、変形のモデルは、Ant Group の Ditto を手本にした小型の「生徒」モデルです。リアルタイム用の描画は、デコーダを削った版を使います。\n\n従来の同種ツールは、大きなモデルと GPU サーバーが前提のものが多く、手元の PC では動画1本の生成に時間がかかりました。これは実行環境も Core ML（Mac）、TensorRT・CUDA（NVIDIA）、ONNX Runtime、CPU と幅広く選べます。ただし README が認めている制約もあります。対応言語は英語とネパール語のみで、写真は正面で口を閉じたものが前提です。絵画風の画像や小さい顔、横顔は苦手です。CPU のみだと8.6秒の動画に23〜30分かかります。\n\n使うには Python 3.11 と uv（または pipx）で入れ、コマンド1行で動かせます。初回に重みが自動でダウンロードされます。ComfyUI では別リポジトリのノード（Load Avatar と Speak の2つ）が使えます。費用は無料です。他人の写真で発言を捏造できる点について README が注意を促しているので、権利のある写真か著作権切れの作品を使い、AI生成であることを明示するのが前提です。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "ok",
+      "note": "コード・重みとも Apache-2.0。上流の Ditto（Apache-2.0）や LivePortrait 系（MIT）の表記は NOTICE に記載。一部デモ素材は CC BY-SA。ComfyUI ノード（voidash 作）も Apache-2.0。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/Ampixa/talkinghead"
+      },
+      {
+        "kind": "project",
+        "url": "https://huggingface.co/ampixa/talkinghead"
+      },
+      {
+        "kind": "github",
+        "url": "https://github.com/voidash/ComfyUI-talkinghead"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/talkinghead.jpg",
+    "relatedWorks": [
+      {
+        "title": "ComfyUI-talkinghead",
+        "description": "talkinghead を ComfyUI で使うためのコミュニティ製ノード（Load Avatar / Speak）",
+        "url": "https://github.com/voidash/ComfyUI-talkinghead"
+      },
+      {
+        "title": "talkinghead（ComfyUI Wiki）",
+        "description": "ComfyUI Wiki による紹介記事。速度とライセンスの要点をまとめている",
+        "url": "https://comfyui-wiki.com/en/news/2026-11-26-talkinghead"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "h3-ncnn-vulkan",
+    "title": "h3-ncnn-vulkan",
+    "org": "nihui（waifu2x-ncnn-vulkan の作者）",
+    "type": "Tool",
+    "domains": [
+      "GenVideo",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "動画と音声を同時に作れる MiniMax H3 を、CUDA も PyTorch も使わず Vulkan 対応GPUだけで動かせるようにした単体の実行ファイル（Linux・macOS・Windows）。",
+    "point": "これまで動画生成モデルは、NVIDIA GPU と Python 環境を整えないと動かせないのが普通でした。このツールは MiniMax H3 を ncnn（軽量な推論ライブラリ）に移植し、Vulkan 対応GPUなら AMD や Intel、Mac でも、ダウンロードした実行ファイルをコマンドで呼ぶだけで動画とステレオ音声を作れます。最小設定（832×480・124コマ）ではVRAM約3.5GBから動くと記載されています。テキスト指示、最初と最後のコマの指定、参照画像からの生成に対応し、LoRAも使えます。社内の普通のPCや Mac で動画案を作る、イベント会場のPCに組み込む、バッチ処理で大量のカットを作るといった使い方が考えられます。",
+    "detail": "仕組みは、MiniMax H3 の変換済みモデルを ncnn 形式で読み込み、GPU の汎用計算機能（Vulkan）で動画生成を行うものです。文字から動画と音声を作る、最初と最後のコマから作る、参照画像から作る、の3つの流れがあり、途中にキーフレームを挟んで長いクリップを作ることもできます。出力は WebM か、劣化のない MKV です。READMEには、同じ条件の生成で RX 9060 XT が1ステップ約39秒、RTX 3060 が約83秒という計測が載っています。比較対象の stable-diffusion.cpp は、それぞれ約84秒と約376秒です。\n\n従来の実行方法は Python・CUDA・PyTorch が前提で、環境構築が難しい点と、NVIDIA 以外では動かしにくい点が課題でした。これは実行ファイルとモデルフォルダを置くだけで動きます。ただし制約も大きく、モデル一式は約206GB（文字から動画の分だけでも約128GB）と非常に大きく、大きな解像度では最大約26GBのVRAMが必要です。README にも、機能と最適化はまだ開発中と書かれています。\n\n使うには、GitHub Releases から自分のOS用のパッケージを入れ、Hugging Face から `hf download` でモデルを取得します。ツール自体は無料ですが、重みには MiniMax H3 のライセンスが適用されます。ComfyUI のノードではなく、コマンドラインのツールです。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "conditional",
+      "note": "ソースコードは Apache-2.0。変換済み重みは MiniMax H3 Community License（地域制限あり）に従うため、商用利用は同ライセンスの確認が必要。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/nihui/h3-ncnn-vulkan"
+      },
+      {
+        "kind": "project",
+        "url": "https://huggingface.co/nihui-szyl/h3-ncnn"
+      },
+      {
+        "kind": "post",
+        "url": "https://comfyui-wiki.com/en/news/2026-12-01-h3-ncnn-vulkan"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/h3-ncnn-vulkan.jpg",
+    "relatedWorks": [
+      {
+        "title": "pi-H3",
+        "description": "MiniMax H3 を2〜4ステップで動かす高速化アダプター。h3-ncnn の追加データにも対応",
+        "url": "https://huggingface.co/Lakonik/pi-H3"
+      },
+      {
+        "title": "h3-ncnn（変換済みモデル）",
+        "description": "h3-ncnn-vulkan 用に変換された MiniMax H3 の重み",
+        "url": "https://huggingface.co/nihui-szyl/h3-ncnn"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "splat-walkthrough",
     "title": "Splat Walkthrough",
     "org": "Michael Rubloff（Radiancefields.com）",
