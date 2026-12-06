@@ -1,5 +1,50 @@
 [
   {
+    "id": "wet-meadow-biomass-pressed-into-natural-fibre-insulation-boa",
+    "title": "Wet Meadow Biomass Pressed Into Natural-Fibre Insulation Boards",
+    "summary": "湿地の草(パルディカルチャー由来バイオマス)を圧縮し、天然繊維の断熱ボードにする素材の取り組み。",
+    "client": "（Material District掲載・開発元は未確認）",
+    "agency": "",
+    "categories": [
+      "テクノロジー×アイデア"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://materialdistrict.com/article/wet-meadow-biomass-pressed-into-natural-fibre-insulation-boards/",
+    "thumbnail": "/thumbnails/wet-meadow-biomass-pressed-into-natural-fibre-insulation-boa.jpg",
+    "videoId": "",
+    "overview": "湿地の草などのバイオマスを圧縮して天然繊維の断熱ボードにする素材研究として、Material Districtに掲載された。ただし同サイトで該当見出しの記事は検索で確認できず、開発元・製品名・性能値は未確認。",
+    "background": "湿地を再び湿らせて作物を育てるパルディカルチャーでは、刈り取った湿地の草をどう使うかが課題になる。グライフスヴァルト大学の資料には、その草を断熱材に使う例がある。この事例の開発元との関係は未確認。",
+    "execution": "この事例そのものの製法・仕様は未確認。参考として、グライフスヴァルト大学の資料によると、湿地の草を使った繊維の軟質ボードは熱伝導率0.035〜0.04W/mK、密度35kg/m³とされる。これは別の事例の値で、本事例のものとは確認できていない。",
+    "evaluationImpact": "湿地の草の使い道を断熱材に求めること自体は、炭素を建材に固定する点で意義があるとされる。ただし本事例の独自の発明や成果を示す一次情報は確認できず、評価は保留とする。",
+    "relatedWorks": [
+      {
+        "title": "Gramitherm 断熱板(牧草系)",
+        "description": "牧草約90%と合成繊維約10%で作る断熱板。熱伝導率0.041W/mK。現時点のデータは通常の牧草のみが対象で、湿地の草は適しているとされる。",
+        "url": "https://mowi.botanik.uni-greifswald.de/files/doc/publikationen/Baumaterialien/englisch/Gramitherm%20Dämmplatten_englisch_layout_EUKI_mm.pdf"
+      },
+      {
+        "title": "Paludi 発泡ボード",
+        "description": "解繊した湿地バイオマス、過酸化水素、たんぱく質で作る断熱用の発泡ボード。2022年1月時点の注記では試作段階で、量産はされていない。",
+        "url": "https://www.succow-stiftung.de/fileadmin/Ablage/Dokumente/EUKI_Kohlenstoffarming_Baltikum/Factsheets_Baumaterialien/Paludi_Schaumplatten_englisch_layout_EUKI_mm.pdf"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Product",
+      "Theme/Sustainability"
+    ],
+    "gateCriterion": "C",
+    "sourceId": "materialdistrict",
+    "gateTier": "borderline",
+    "discoveryLens": 3
+  },
+  {
     "id": "prompted-catalogue-ikea-alsulaiman-2026",
     "title": "Prompted Catalogue（IKEA Alsulaiman）",
     "summary": "商品カタログを、AIに貼るだけで部屋の改装案と買い物リストを生成する印刷プロンプト1枚に置き換えた。",
@@ -48696,8 +48741,8 @@
       "北米"
     ],
     "link": "https://shots.net/news/view/spike-jonze-ben-stiller-and-benson-boone-flip-on-the-super-bowl-for-instacart",
-    "thumbnail": "https://i.ytimg.com/vi/a1ysUdRLjaE/hqdefault.jpg",
-    "videoId": "a1ysUdRLjaE",
+    "thumbnail": "https://i.ytimg.com/vi/ez7dTpruPew/hqdefault.jpg",
+    "videoId": "ez7dTpruPew",
     "overview": "Instacartの新機能「Preference Picker」を告知するスーパーボウルLX（2026年）の広告。スパイク・ジョーンズ監督のもと、ベン・スティラーとベンソン・ブーンが架空のユーロポップ・デュオとして共演。2分30秒の壮大なミュージカルで、兄弟が父の愛を勝ち取ろうと繰り広げる愛憎劇を描く。Cannes Lions 2026 Film Craft部門でSilverを受賞し、The One ShowではGold Pencilも獲得した。",
     "background": "食料品のオンライン注文において「自分好みの熟度のバナナを選べない」という消費者不安が、購入障壁のひとつだった。Instacartの内部データによれば、バナナは同社で最も注文数が多いアイテムで、3,200万人のユーザーが熟度に関する細かい指定を残していた。ブランドはこの「こだわり」をネガティブに捉えるのでなく、コントロール欲求の肯定として昇華するクリエイティブを模索した。",
     "execution": "McCann New YorkとEnergy BBDO Chicagoが共同開発し、監督には20年以上ぶりにスーパーボウル広告に復帰したスパイク・ジョーンズを起用。1980年代の放送機材をそのまま持ち込み、4:3のアスペクト比・フィルムグレイン・アナログ特有の色調で撮影することで、レトロ・ユーロポップ番組のような質感を実現。VFXに頼らずプラクティカルエフェクトを多用した60フィートのステージセットで、キャスティング・編集・音楽の各クラフト要素が高く評価された。",
@@ -64511,8 +64556,8 @@
       "中南米"
     ],
     "link": "https://www.adsoftheworld.com/campaigns/the-thousand-sponsors-of-muni-case-study",
-    "thumbnail": "https://i.ytimg.com/vi/tq775MZGE48/hqdefault.jpg",
-    "videoId": "tq775MZGE48",
+    "thumbnail": "https://i.ytimg.com/vi/_7XvWKTVlY8/hqdefault.jpg",
+    "videoId": "_7XvWKTVlY8",
     "overview": "ペルー・リマの老舗サッカークラブ Deportivo Municipal（通称Muni）が、約1,000人のファンや個人事業主・小規模ビジネスを「スポンサー」に変えた取り組み。資金力のある大企業に限られていたユニフォームのスポンサー枠を、白黒の小さな正方形を並べたピクセルグリッド状のデザインに作り変え、最大1,000の個人スポンサー枠を創出。スポンサーシップを分散型・集合的なモデルに転換し、ファンを観客からクラブを支える当事者へと変えた。",
     "background": "クラブは深刻な財政難に直面し、2023年にLiga 1（1部）から、2024年にLiga 2から降格、現在はLiga 3に所属。負債によりLiga 3からの除外にも直面する危機的状況にあった。資金力のある大企業スポンサーに頼るのではなく、起業家やファンから持続可能な収益を生み出す必要があった。",
     "execution": "サードキットのユニフォームに約1,000枠のピクセルグリッドをデザインし、1枠あたりS/100〜S/600（ペルーソル）の一回払いで個人事業主・小規模ビジネス・ファンに販売。公式ユニフォームとして使用し、後にコレクター向けエディションも発売した。集めた資金は『70%トップチーム/Liga 3参加費、10%女子サッカー、10%育成、10%マーケティング』の配分モデルで運用した。",
@@ -64554,8 +64599,8 @@
       "北米"
     ],
     "link": "https://copycatswelcome.com/",
-    "thumbnail": "https://i.ytimg.com/vi/izSoHjBvAwA/hqdefault.jpg",
-    "videoId": "izSoHjBvAwA",
+    "thumbnail": "https://i.ytimg.com/vi/dmxNEXN0_i4/hqdefault.jpg",
+    "videoId": "dmxNEXN0_i4",
     "overview": "世界的人気ゲームClash Royaleの模倣ゲーム（クローン）のプレイヤーを『敵』ではなく『獲得対象』と捉え直した施策。法的措置を取る代わりに、クローンゲームでの進行データを本家Clash Royaleのリアルな報酬に交換できる『進行スワップ』を提供。ブランドフィルム、専用サイト、コミュニティ施策を横断して展開した。",
     "background": "Clash Royaleは世界的人気ゆえに、名称・ビジュアル・ゲームプレイ・キャラクターを模倣する無数のクローン（『Bash Royale』『Space Royale』等）が乱立していた。従来はIP紛争のテイクダウンで対応していたが長期戦になりがちだったため、クローンを脅威ではなく新規プレイヤー獲得チャネルへ転換するという発想に切り替えた。",
     "execution": "Clash Royaleの象徴的キャラがポータルに吸い込まれ、低予算な偽物世界で自分の模倣キャラと対決し本家アリーナへ帰還する、クローン産業を風刺したブランドフィルムを制作。ライバルクローンのsubreddit等に動画を投稿し移行を促した。専用サイトcopycatswelcome.comでは、クローンゲームでのプレイを自己申告で答えるだけで最大50,000 Goldや200 Common Wild Cardsなどの報酬を請求できる仕組みとした。",
@@ -79813,7 +79858,7 @@
       "北米"
     ],
     "link": "https://www.aboutamazon.com/news/retail/amazon-prime-day-commercial-megan-thee-stallion",
-    "videoId": "S3uJ2b2bkYo",
+    "videoId": "qSzVXIQpBN0",
     "overview": "AmazonがMegan Thee Stallionと組み、Prime Dayの告知のために書き下ろした楽曲「It's Prime Day」とミュージックビデオ。本エントリのタイトル「Megan Thee [ ] ____」は、この「Megan Thee ___」形式の施策を指すと推定される。2025年の応募作そのものの説明は見つからず、2024年のPrime Day施策で代用している。",
     "background": "Amazonは2024年7月16〜17日のPrime Dayを告知するため、人気ラッパーを起用した。セール品が趣味や関心を後押しするという見せ方を、音楽で伝えた。",
     "execution": "aboutamazon.comによれば、監督はDave MeyersとMia Barnes（Radical Media）。映像ではChef、Lifeguard、Cosplayer、Daredevilなど、セール品に着想を得た「Megan」が次々に登場する。バイクジャンプは本人が実演した。楽曲はAmazon Musicのオリジナルとして書き下ろされ、アルバム『MEGAN』のボーナストラックにもなった。歌詞にはまつ毛、ジュエリー、服、キャンドルなど彼女が好む商品が登場する。",
@@ -79824,7 +79869,7 @@
       "Form/MV",
       "Tech/Audio"
     ],
-    "thumbnail": "https://i.ytimg.com/vi/S3uJ2b2bkYo/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/qSzVXIQpBN0/hqdefault.jpg"
   },
   {
     "year": "2025",
@@ -141124,7 +141169,7 @@
       "欧州"
     ],
     "link": "https://www.adsoftheworld.com/campaigns/when-harry-met-santa",
-    "videoId": "nDLumk_rQQw",
+    "videoId": "pCNnX7ahix8",
     "overview": "ノルウェー郵便Postenの2021年クリスマス広告。POL（オスロ）が制作し、2021年11月22日にノルウェー語版と英語版が公開された。タイトルは映画『恋人たちの予感』（原題 When Harry Met Sally...）のもじり。",
     "background": "2022年がノルウェーで男性間の性行為の非犯罪化（1972年）から50年にあたることを踏まえた作品。Adweekによれば、Postenは定番のクリスマスの物語をひねった広告で知られている。",
     "execution": "ハリーはクリスマスイブに、家に来たサンタと出会う。サンタは毎年彼のもとを訪れるようになり、やがてハリーは手紙を書き、2人はキスをする。サンタは新しい恋人と過ごす時間を作るため、Postenにプレゼントの配達を頼む。監督はSacarias Kiusalaas、制作はB-Reel Films（Wikipedia、Adweek）。",
@@ -141134,7 +141179,7 @@
       "Theme/SocialGood",
       "Theme/Entertainment"
     ],
-    "thumbnail": "https://i.ytimg.com/vi/nDLumk_rQQw/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/pCNnX7ahix8/hqdefault.jpg"
   },
   {
     "year": "2022",
