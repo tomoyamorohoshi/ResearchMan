@@ -1,7 +1,49 @@
 {
   "version": 1,
-  "statusAsOf": "2026-12-05",
+  "statusAsOf": "2026-12-06",
   "items": [
+    {
+      "id": "2026-neort-maruka-antenna-137",
+      "slug": "2026-neort-maruka-antenna-137",
+      "title": "Antenna 137",
+      "artists": [
+        "Yoshi Sodeoka"
+      ],
+      "venue": "maruka 3F（NEORT++）",
+      "venueType": "alt_space",
+      "prefecture": "東京都",
+      "city": "中央区",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-20",
+      "status": "upcoming",
+      "admission": "UNKNOWN",
+      "tags": [
+        "media_art",
+        "generative",
+        "installation",
+        "video_art",
+        "sound"
+      ],
+      "score": 72,
+      "matchReason": "NEORT++の展覧会。世界各地の放送局の音をリアルタイムで受信して映像と音響を生成する作品《Antenna 137》を、来場者がつまみで操作する形式で展示する。会場は東京都中央区日本橋馬喰町2-2-14 maruka 3F、開館は水〜日の14:00〜19:00。",
+      "sources": [
+        {
+          "name": "Antenna 137",
+          "url": "https://two.neort.io/ja/exhibitions/antenna137",
+          "kind": "official"
+        },
+        {
+          "name": "NEORT++ 展覧会一覧",
+          "url": "https://two.neort.io/ja/exhibitions",
+          "kind": "listing"
+        }
+      ],
+      "link": "https://two.neort.io/ja/exhibitions/antenna137",
+      "thumbnail": "/thumbnails/exhibition/2026-neort-maruka-antenna-137.jpg",
+      "addedAt": "2026-12-06T01:32:43.621Z",
+      "origin": "auto",
+      "highlight": false
+    },
     {
       "id": "2026-yayoi-kusama-museum-kusama-light-sparkling",
       "slug": "2026-yayoi-kusama-museum-kusama-light-sparkling",
