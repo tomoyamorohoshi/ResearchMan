@@ -17,15 +17,20 @@
 // scripts/apply-thumbnail-patch.mjs が id キーで最新の cases.json に適用する（再実行可）。
 //   --auto            対象を cases.json から自動算出（videoId持ち=ホットリンク切替 / 禁止ホストlinkでvideoIdなし=探索）
 //   --shard i/n       対象を n 分割した i 番目だけ処理（状態ファイルは --state で別名にする）
+//   --reject <id...> / --approve <id...>  (--manual と併用) done を human-review:rejected で needs_manual に戻し旧ファイル復元 / needsHumanReview を外す。
+//   --manual <glob|files...>  人手リサーチ済み候補（<archive>/manual/result_*.json）を処理する。状態は既定 <archive>/run-state-manual.json。
+//                     officialEvidence があれば名前トークン照合を上書き可（done に manualOfficial/manualEvidence を記録）。
+//                     YouTube の動画照合を evidence で上書きした場合は needsHumanReview:true。<archive>/manual/contact_manual*.png を出力。
 import fs from "fs/promises";
 import path from "path";
 import { fileURLToPath, pathToFileURL } from "url";
 import sharp from "sharp";
 import os from "os";
-import { classifySource, youtubeHotlinkUrl, isYouTubeHotlink, isBlockedHost, nameTokens } from "./lib/image-source-policy.mjs";
+import { classifySource, youtubeHotlinkUrl, isYouTubeHotlink, isBlockedHost, nameTokens, hostOf, hostInList, isImageUseForbidden, loadOverrides, GENERIC_PLATFORM_HOSTS, TRADE_MEDIA_HOSTS } from "./lib/image-source-policy.mjs";
 import { verifyImageMatch } from "./lib/match-verify.mjs";
 import { closeRenderer } from "./lib/render-page.mjs";
-import { saveThumbnailFromPage } from "./save-thumbnail.mjs";
+import { saveThumbnailFromPage, saveThumbnail, fetchPageHtmlAndOgImage } from "./save-thumbnail.mjs";
+import { buildContactSheetHtml } from "./lib/manual-contact-sheet.mjs";
 import { fetchYouTubeInfo, videoMatchesCase, isHumanVerifiedVideo } from "./verify-video.mjs";
 import { resolveClaudeBin, runClaudeJson } from "./lib/claude-cli.mjs";
 
@@ -145,6 +150,7 @@ async function verifyYoutubeThumbMatch(c, videoId) {
 const defaultDeps = {
   search: searchOfficial, saveFromPage: saveThumbnailFromPage, fetchYouTubeInfo,
   verifyMatch: verifyImageMatch, verifyYoutubeThumb: verifyYoutubeThumbMatch,
+  fetchPageHtml: (url) => fetchPageHtmlAndOgImage(url), saveImage: (id, url) => saveThumbnail(id, url, 10 * 1024, true),
 };
 const exists = (p) => fs.access(p).then(() => true, () => false);
 
@@ -256,14 +262,362 @@ export async function processCase(c, ctx) {
   return { status: "needs_manual", oldFile, queries, tried };
 }
 
+// ───────── --manual モード（人手リサーチ済み候補の処理） ─────────
+/** officialEvidence があっても絶対に通さない policy 理由（禁止/未確認ホスト・YouTube・SNS等・不正URL）。 */
+const HARD_REJECT_REASONS = new Set(["blocked-host", "unconfirmed-host", "youtube-hotlink-only", "generic-platform", "invalid-url"]);
+const hasText = (v) => typeof v === "string" && v.trim().length > 0;
+
+/** 1エントリ（本体→alternates の順）を試行順の候補配列にする。not_found / 候補無しは空。 */
+export function manualCandidates(entry) {
+  if (!entry || entry.status !== "found") return [];
+  const out = [];
+  for (const a of [entry, ...(Array.isArray(entry.alternates) ? entry.alternates : [])]) {
+    if (!a || typeof a !== "object") continue;
+    let videoId = a.videoId;
+    if (!videoId && a.pageUrl) { try { const u = new URL(a.pageUrl); videoId = u.searchParams.get("v") || (u.hostname.endsWith("youtu.be") ? u.pathname.slice(1) : undefined); } catch { /* */ } }
+    const kind = a.kind || (a.videoId ? "youtube" : "official_page");
+    if (kind === "youtube" ? !videoId : !a.pageUrl) continue;
+    out.push({ ...a, kind, videoId });
+  }
+  return out;
+}
+
+/** 公的2階層サフィックス（co.uk 等）。登録可能ドメインは3ラベルになる。 */
+const TWO_LEVEL_SUFFIXES = new Set(["co.uk", "gov.uk", "org.uk", "ac.uk", "me.uk", "com.au", "net.au", "org.au", "gov.au", "edu.au", "co.jp", "ne.jp", "or.jp", "ac.jp", "go.jp", "com.br", "net.br", "org.br", "gov.br",
+  "co.nz", "co.kr", "or.kr", "com.cn", "net.cn", "org.cn", "co.in", "net.in", "com.mx", "co.za", "com.sg", "com.hk", "com.tw", "com.tr", "com.ar", "com.co", "co.id", "co.th", "com.my", "com.ph", "com.vn"]);
+/** 共有ホスティング/CDN。サブドメイン＝別テナントなので、テナント名まで含めて同一サイト判定する。 */
+const SHARED_SUFFIXES = ["cloudfront.net", "herokuapp.com", "netlify.app", "vercel.app", "github.io", "wixsite.com", "squarespace.com", "azurewebsites.net", "pages.dev", "web.app", "firebaseapp.com",
+  "amazonaws.com", "appspot.com", "blogspot.com", "wordpress.com", "tumblr.com", "weebly.com", "webflow.io", "fastly.net", "akamaihd.net", "edgekey.net", "azureedge.net", "r2.dev", "workers.dev", "onrender.com", "fly.dev", "glitch.me", "surge.sh"];
+function siteKey(host) {
+  const h = String(host || "").toLowerCase();
+  const l = h.split(".");
+  for (const sfx of SHARED_SUFFIXES) {
+    if (h === sfx || h.endsWith("." + sfx)) { const rest = h.slice(0, h.length - sfx.length - 1).split("."); return (rest.length && rest[rest.length - 1] ? rest[rest.length - 1] + "." : "") + sfx; }
+  }
+  if (l.length >= 3 && TWO_LEVEL_SUFFIXES.has(l.slice(-2).join("."))) return l.slice(-3).join(".");
+  return l.slice(-2).join(".");
+}
+
+/** imageUrl が出典ページHTMLから（完全URLで）参照されている、またはページと同一サイト（共有ホスティングはテナント単位）か。パスのみの一致は認めない。 */
+export function imageReferencedByPage(html, imageUrl, pageUrl) {
+  const ih = hostOf(imageUrl), ph = hostOf(pageUrl);
+  if (ih && ph && siteKey(ih) === siteKey(ph)) return true;
+  if (!html) return false;
+  const h = String(html).replace(/&amp;/g, "&").split("\\/").join("/");
+  return h.includes(imageUrl) || h.includes(imageUrl.replace(/^https?:/, ""));
+}
+
+async function tryManualPage(c, cand, ctx, deps) {
+  const url = cand.pageUrl;
+  const fail = (result) => ({ ok: false, tried: { kind: cand.kind, url, result } });
+  if (isImageUseForbidden(url)) return fail("policy:forbidden-host");
+  if (hostInList(hostOf(url), TRADE_MEDIA_HOSTS)) return fail("policy:trade-media");
+  if (cand.imageUrl && (isImageUseForbidden(cand.imageUrl) || hostInList(hostOf(cand.imageUrl), TRADE_MEDIA_HOSTS) || hostInList(hostOf(cand.imageUrl), GENERIC_PLATFORM_HOSTS))) return fail("policy:image-host-forbidden");
+
+  const opts = { verifiedPressRelease: cand.kind === "press_release", render: true };
+  let verdict = classifySource(url, c, opts);
+  let manualOfficial = null;
+  if (!verdict.ok) {
+    if (HARD_REJECT_REASONS.has(verdict.reason) || !hasText(cand.officialEvidence)) return fail(`policy:${verdict.reason}`);
+    manualOfficial = cand.officialEvidence.trim();
+    verdict = { ok: true, kind: cand.kind };
+  }
+  const base = { ok: true, kind: verdict.kind, sourceUrl: url, ...(manualOfficial ? { manualOfficial, manualEvidence: String(cand.evidence || "") } : {}) };
+  if (ctx.dry) return base;
+
+  // 手動で公式確認済みのドメインだけ、保存側の policy にも case 単位 override として渡す
+  let saveOpts = opts;
+  if (manualOfficial) {
+    const ov = loadOverrides();
+    saveOpts = { ...opts, overrides: { byName: ov.byName || {}, byCase: { ...(ov.byCase || {}), [c.id]: [...(ov.byCase?.[c.id] || []), hostOf(url)] } } };
+  }
+  let saved = null, direct = false;
+  const notes = [];
+  if (cand.imageUrl) {
+    const pg = await deps.fetchPageHtml(url).catch(() => null);
+    if (imageReferencedByPage(pg?.html, cand.imageUrl, url)) {
+      saved = await deps.saveImage(c.id, cand.imageUrl);
+      if (saved) direct = true; else notes.push("image-save-failed");
+    } else notes.push("image-not-referenced");
+  }
+  if (!saved) saved = await deps.saveFromPage(c.id, url, c, saveOpts);
+  if (!saved) return fail(["no-image", ...notes].join(","));
+  if (saved.startsWith("/thumbnails/")) {
+    const file = path.join(ctx.publicDir, saved);
+    if (await isFlatImage(file)) { await removeNew(c.id, ctx); return fail("flat-image"); }
+    const m = await deps.verifyMatch(c, file);
+    if (!m.match) { await removeNew(c.id, ctx); return fail(`${m.error ? "match-error" : "match-false"}:${m.reason}`); }
+  }
+  c.thumbnail = saved;
+  return direct ? { ...base, imageUrl: cand.imageUrl } : base;
+}
+
+async function tryManualYoutube(c, cand, ctx, deps) {
+  const fail = (result) => ({ ok: false, tried: { kind: "youtube", videoId: cand.videoId, url: cand.pageUrl, result } });
+  const hot = youtubeHotlinkUrl(cand.videoId);
+  if (!hot) return fail("bad-videoId");
+  const info = await deps.fetchYouTubeInfo(cand.videoId);
+  if (!info) return fail("video-not-found");
+  const human = await isHumanVerifiedVideo(c.id, cand.videoId).catch(() => false);
+  const evidenceOk = hasText(cand.officialEvidence);
+  let manualOfficial = null, needsHumanReview = false;
+  if (!human) {
+    if (!channelMatchesCase(info.author, c)) {
+      if (!evidenceOk) return fail(`channel-not-official:${info.author}`);
+      manualOfficial = cand.officialEvidence.trim();
+    }
+    if (!videoMatchesCase(info, c.title, c.client)) {
+      if (!(evidenceOk && hasText(cand.evidence))) return fail("video-mismatch");
+      manualOfficial = manualOfficial || cand.officialEvidence.trim();
+      needsHumanReview = true;
+    }
+    const m = await deps.verifyYoutubeThumb(c, cand.videoId);
+    if (!m.match) return fail(`${m.error ? "match-error" : "match-false"}:${m.reason}`);
+  }
+  if (!ctx.dry) { c.thumbnail = hot; c.videoId = cand.videoId; }
+  return { ok: true, kind: "youtube", channel: String(info.author || ""), sourceUrl: `https://www.youtube.com/watch?v=${cand.videoId}`, videoId: cand.videoId,
+    ...(manualOfficial ? { manualOfficial, manualEvidence: String(cand.evidence || "") } : {}), ...(needsHumanReview ? { needsHumanReview: true } : {}) };
+}
+
+/**
+ * --manual: 人手リサーチの1エントリ（found なら本体→alternates の順）を処理する。c を更新（保存は呼び出し側）。
+ * 全候補が不採用なら旧ファイルを復元して needs_manual。
+ */
+export async function processManualCase(c, entry, ctx) {
+  const deps = { ...defaultDeps, ...(ctx.deps || {}) };
+  const oldFile = c.thumbnail || "";
+  const cands = manualCandidates(entry);
+  const queries = Array.isArray(entry?.searches) ? entry.searches : [];
+  if (!cands.length) return { status: "needs_manual", oldFile, queries, tried: [{ result: "manual-not-found", evidence: String(entry?.evidence || "") }] };
+  const tried = [];
+  const moved = ctx.dry ? [] : await archiveOld(c.id, ctx);
+  try {
+    for (const cand of cands) {
+      const r = cand.kind === "youtube" ? await tryManualYoutube(c, cand, ctx, deps) : await tryManualPage(c, cand, ctx, deps);
+      if (r.ok) { const { ok, ...rest } = r; return { status: "done", oldFile, ...rest }; }
+      tried.push(r.tried);
+    }
+  } catch (e) {
+    tried.push({ error: String(e?.message || e).slice(0, 200) });
+  }
+  await restoreOld(moved);
+  return { status: "needs_manual", oldFile, queries, tried };
+}
+
+/** --manual の引数（glob / ファイル）を実ファイルのパス配列に解決する。glob は basename 部分の * のみ対応。 */
+export async function resolveManualFiles(patterns) {
+  const out = [];
+  for (const p of patterns) {
+    if (!p.includes("*")) { out.push(path.resolve(p)); continue; }
+    const dir = path.dirname(p);
+    const re = new RegExp("^" + path.basename(p).replace(/[.+^${}()|[\]\\]/g, "\\$&").replace(/\*/g, ".*") + "$");
+    for (const n of (await fs.readdir(dir).catch(() => [])).sort()) if (re.test(n)) out.push(path.resolve(dir, n));
+  }
+  return [...new Set(out)];
+}
+
+async function findImageFile(dir, id) {
+  const names = await fs.readdir(path.join(dir, "thumbnails")).catch(() => []);
+  const n = names.find((x) => path.parse(x).name === id);
+  return n ? path.join(dir, "thumbnails", n) : null;
+}
+async function readCaseImage(id, ctx, preferArchive) {
+  for (const d of preferArchive ? [ctx.archiveDir, ctx.publicDir] : [ctx.publicDir]) {
+    const f = await findImageFile(d, id);
+    if (f) return fs.readFile(f);
+  }
+  return null;
+}
+/** コンタクトシート用: 旧画像=アーカイブ（無ければ public）のローカル file URL。 */
+async function oldImageSrc(id, ctx) {
+  for (const d of [ctx.archiveDir, ctx.publicDir]) {
+    const f = await findImageFile(d, id);
+    if (f) return pathToFileURL(f).href;
+  }
+  return null;
+}
+/** コンタクトシート用: YouTube はホットリンクURLのまま（保存しない）、保存済み画像はローカル file URL。 */
+function newImageSrc(thumbnail, ctx) {
+  const t = thumbnail || "";
+  if (/^https?:/.test(t)) return t;
+  if (t.startsWith("/thumbnails/")) return pathToFileURL(path.join(ctx.publicDir, t)).href;
+  return null;
+}
+
+/** state.done の全レコード（以前の実行分を含む）をコンタクトシート項目にする。 */
+export async function doneSheetItems(state, ctx) {
+  const items = [];
+  for (const [id, rec] of Object.entries(state.done || {})) {
+    items.push({ id, kind: rec.kind, status: "done", channel: rec.channel, sourceUrl: rec.sourceUrl, manualOfficial: !!rec.manualOfficial,
+      needsHumanReview: !!rec.needsHumanReview, oldSrc: await oldImageSrc(id, ctx), newSrc: newImageSrc(rec.thumbnail, ctx) });
+  }
+  return items;
+}
+
+/** state を厳密に読む。無ければ空、壊れていればバックアップを残して例外（空から始めて上書きしない）。欠けたキーは補う。 */
+export async function readStateStrict(p) {
+  let raw;
+  try { raw = await fs.readFile(p, "utf-8"); } catch (e) { if (e.code === "ENOENT") return { done: {}, needs_manual: {} }; throw e; }
+  let obj;
+  try { obj = JSON.parse(raw); if (!obj || typeof obj !== "object" || Array.isArray(obj)) throw new Error("not an object"); }
+  catch (e) {
+    const bak = `${p}.corrupt-${Date.now()}`;
+    await fs.copyFile(p, bak);
+    throw new Error(`state ファイルが壊れている（parse 失敗: ${e.message}）。バックアップ: ${bak}。処理を中断`);
+  }
+  if (!obj.done || typeof obj.done !== "object") obj.done = {};
+  if (!obj.needs_manual || typeof obj.needs_manual !== "object") obj.needs_manual = {};
+  return obj;
+}
+/** tmp に書いてから rename（途中で落ちても元ファイルは壊れない）。 */
+export async function writeJsonAtomic(p, obj) {
+  const tmp = `${p}.${process.pid}.tmp`;
+  await fs.writeFile(tmp, JSON.stringify(obj, null, 2));
+  await fs.rename(tmp, p);
+}
+
+/** archive に退避してある旧ファイル（本体・sm・graph）を public に戻す。 */
+async function restoreFromArchive(id, ctx) {
+  for (const sub of DERIV_DIRS) {
+    for (const n of await fs.readdir(path.join(ctx.archiveDir, sub)).catch(() => [])) {
+      if (path.parse(n).name === id) { await fs.mkdir(path.join(ctx.publicDir, sub), { recursive: true }); await fs.copyFile(path.join(ctx.archiveDir, sub, n), path.join(ctx.publicDir, sub, n)); }
+    }
+  }
+}
+
+/** --reject: 人間レビューで不採用になった done を needs_manual（human-review:rejected）に戻し、旧ファイルを復元する。 */
+export async function rejectManualDone(state, ids, ctx) {
+  const rejected = [], notFound = [];
+  for (const id of ids) {
+    const rec = state.done?.[id];
+    if (!rec) { notFound.push(id); continue; }
+    await removeNew(id, ctx);
+    await restoreFromArchive(id, ctx);
+    delete state.done[id];
+    state.needs_manual[id] = { queries: [], tried: [{ kind: rec.kind, url: rec.sourceUrl, result: "human-review:rejected" }], sec: 0 };
+    rejected.push(id);
+  }
+  return { rejected, notFound };
+}
+/** --approve: needsHumanReview フラグを外す（承認）。 */
+export function approveManualReview(state, ids) {
+  const approved = [];
+  for (const id of ids) { const r = state.done?.[id]; if (r?.needsHumanReview) { delete r.needsHumanReview; approved.push(id); } }
+  return { approved };
+}
+
+/**
+ * 新ルール（imageUrl の SNS/業界メディア拒否・参照判定の厳格化）で manual の done を再検証し、
+ * 反するものは新画像を消し旧ファイルを復元して needs_manual に戻す。YouTube は保存物が無いので対象外。
+ */
+export async function revalidateManualDone(state, entries, ctx) {
+  const deps = { ...defaultDeps, ...(ctx.deps || {}) };
+  const reverted = [];
+  for (const [id, rec] of Object.entries(state.done || {})) {
+    if (rec.kind === "youtube") continue;
+    const entry = entries.find((e) => e?.id === id);
+    const cand = entry && manualCandidates(entry).find((x) => x.pageUrl === rec.sourceUrl);
+    if (!cand) continue;
+    const img = rec.imageUrl || cand.imageUrl;
+    let reason = null;
+    if (isImageUseForbidden(rec.sourceUrl) || hostInList(hostOf(rec.sourceUrl), TRADE_MEDIA_HOSTS) || hostInList(hostOf(rec.sourceUrl), GENERIC_PLATFORM_HOSTS)) reason = "revalidate:page-host-forbidden";
+    else if (img && (isImageUseForbidden(img) || hostInList(hostOf(img), TRADE_MEDIA_HOSTS) || hostInList(hostOf(img), GENERIC_PLATFORM_HOSTS))) reason = "revalidate:image-host-forbidden";
+    else if (rec.imageUrl && !imageReferencedByPage("", rec.imageUrl, rec.sourceUrl)) {
+      const pg = await deps.fetchPageHtml(rec.sourceUrl).catch(() => null);
+      if (!imageReferencedByPage(pg?.html, rec.imageUrl, rec.sourceUrl)) reason = "revalidate:image-not-referenced";
+    }
+    if (!reason) continue;
+    await removeNew(id, ctx);
+    await restoreFromArchive(id, ctx);
+    delete state.done[id];
+    state.needs_manual[id] = { queries: [], tried: [{ kind: rec.kind, url: rec.sourceUrl, result: reason }], sec: 0 };
+    reverted.push({ id, reason });
+  }
+  return { reverted };
+}
+
+async function runManual(opt, cases) {
+  const files = await resolveManualFiles(opt.manual);
+  if (!files.length) { console.error("--manual: 対象ファイルが見つからない"); process.exit(2); }
+  const entries = [];
+  for (const f of files) {
+    const arr = await readJson(f, []);
+    console.log(`[manual] ${path.basename(f)}: ${Array.isArray(arr) ? arr.length : 0} entries`);
+    if (Array.isArray(arr)) entries.push(...arr);
+  }
+  const ctx = { publicDir: path.join(ROOT, "public"), archiveDir: opt.archive, dry: opt.dry };
+  await fs.mkdir(ctx.archiveDir, { recursive: true });
+  const statePath = opt.state || path.join(ctx.archiveDir, "run-state-manual.json");
+  const logPath = path.join(ctx.archiveDir, "log.csv");
+  const state = await readStateStrict(statePath);
+  if (!opt.dry && !(await exists(logPath))) await fs.writeFile(logPath, csvRow(["id", "old_file", "new_source_url", "kind"]) + "\n");
+  const byId = new Map(cases.map((c) => [c.id, c]));
+  const sheet = [];
+  if (!opt.dry) {
+    const rv = await revalidateManualDone(state, entries, ctx);
+    for (const r of rv.reverted) console.log(`[revert] ${r.id} ${r.reason}`);
+    if (rv.reverted.length) await writeJsonAtomic(statePath, state);
+  }
+  if (!opt.dry && (opt.reject.length || opt.approve.length)) {
+    const rj = await rejectManualDone(state, opt.reject, ctx);
+    const ap = approveManualReview(state, opt.approve);
+    for (const id of rj.rejected) console.log(`[reject] ${id}`);
+    for (const id of rj.notFound) console.log(`[reject] ${id}: done に無い`);
+    for (const id of ap.approved) console.log(`[approve] ${id}`);
+    await writeJsonAtomic(statePath, state);
+  }
+  const counts = { done: 0, needs_manual: 0, skipped: 0, review: 0 };
+  for (const entry of entries) {
+    const id = entry?.id;
+    const c = byId.get(id);
+    if (!c) { console.log(`[skip] ${id}: cases.json に無い`); counts.skipped++; continue; }
+    if (state.done[id]) { console.log(`[skip] ${id}: 処理済み(${state.done[id].kind})`); counts.skipped++; continue; }
+    if (state.needs_manual[id]?.tried?.some((x) => x.result === "human-review:rejected")) { console.log(`[skip] ${id}: 人間レビューで不採用`); counts.skipped++; continue; }
+    if (isYouTubeHotlink(c.thumbnail, c.videoId)) { console.log(`[skip] ${id}: 既にホットリンク`); counts.skipped++; continue; }
+    const t0 = Date.now();
+    const r = await processManualCase(c, entry, ctx);
+    const sec = Math.round((Date.now() - t0) / 1000);
+    const why = r.status === "done" ? "" : ` ${(r.tried || []).map((x) => x.result || x.error).join(" | ")}`;
+    console.log(`[${r.status}] ${id} ${r.kind || ""} ${r.sourceUrl || ""}${r.needsHumanReview ? " [REVIEW]" : ""}${r.manualOfficial ? " [manualOfficial]" : ""} (${sec}s)${why}`);
+    counts[r.status]++;
+    if (r.needsHumanReview) counts.review++;
+    if (opt.dry) continue;
+    const isNotFound = !manualCandidates(entry).length;
+    if (!isNotFound && r.status !== "done") sheet.push({ id, kind: r.kind || (manualCandidates(entry)[0]?.kind), status: r.status, oldSrc: await oldImageSrc(id, ctx), newSrc: null, reason: (r.tried || []).map((x) => x.result || x.error).join(" | ").slice(0, 200) });
+    if (r.status === "done") {
+      state.done[id] = { kind: r.kind, sourceUrl: r.sourceUrl, ...(r.imageUrl ? { imageUrl: r.imageUrl } : {}), ...(r.channel ? { channel: r.channel } : {}), thumbnail: c.thumbnail, videoId: c.videoId || "", sec,
+        ...(r.manualOfficial ? { manualOfficial: r.manualOfficial, manualEvidence: r.manualEvidence } : {}), ...(r.needsHumanReview ? { needsHumanReview: true } : {}) };
+      delete state.needs_manual[id];
+      await fs.appendFile(logPath, csvRow([id, r.oldFile, r.sourceUrl, r.kind]) + "\n");
+    } else {
+      state.needs_manual[id] = { queries: r.queries, tried: r.tried, sec };
+    }
+    await writeJsonAtomic(statePath, state);
+  }
+  if (!opt.dry && (sheet.length || Object.keys(state.done).length)) {
+    const outDir = path.join(ctx.archiveDir, "manual");
+    await fs.mkdir(outDir, { recursive: true });
+    for (const rec of Object.values(state.done)) if (rec.kind === "youtube" && !rec.channel && rec.videoId) rec.channel = String((await defaultDeps.fetchYouTubeInfo(rec.videoId).catch(() => null))?.author || "");
+    await writeJsonAtomic(statePath, state);
+    for (const n of await fs.readdir(outDir).catch(() => [])) if (/^contact_manual.*\.png$/.test(n)) await fs.rm(path.join(outDir, n), { force: true }); // YouTube 画像を含みうる旧PNGは残さない
+    const html = await buildContactSheetHtml([...(await doneSheetItems(state, ctx)), ...sheet], outDir);
+    console.log(`[contact] ${html}`);
+  }
+  console.log(`[summary] done=${counts.done} needs_manual=${counts.needs_manual} skipped=${counts.skipped} needsHumanReview=${counts.review} state=${statePath}`);
+  await closeRenderer();
+}
+
 async function readJson(p, fallback) { try { return JSON.parse(await fs.readFile(p, "utf-8")); } catch { return fallback; } }
 
 async function main() {
   const argv = process.argv.slice(2);
-  const opt = { ids: [], dry: false, state: null, archive: DEFAULT_ARCHIVE, targets: null, auto: false, shard: null, stages: null };
+  const opt = { ids: [], dry: false, state: null, archive: DEFAULT_ARCHIVE, targets: null, auto: false, shard: null, stages: null, manual: null, reject: [], approve: [] };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === "--dry") opt.dry = true;
+    else if (a === "--manual") { opt.manual = []; while (argv[i + 1] && !argv[i + 1].startsWith("--")) opt.manual.push(argv[++i]); }
+    else if (a === "--reject") { while (argv[i + 1] && !argv[i + 1].startsWith("--")) opt.reject.push(argv[++i]); }
+    else if (a === "--approve") { while (argv[i + 1] && !argv[i + 1].startsWith("--")) opt.approve.push(argv[++i]); }
     else if (a === "--targets") opt.targets = argv[++i];
     else if (a === "--auto") opt.auto = true;
     else if (a === "--shard") opt.shard = argv[++i];
@@ -277,6 +631,7 @@ async function main() {
     opt.ids.push(...(raw.startsWith("[") ? JSON.parse(raw) : raw.split(/\r?\n/).map((s) => s.trim()).filter(Boolean)));
   }
   const cases = JSON.parse(await fs.readFile(CASES_PATH, "utf-8"));
+  if (opt.manual) return runManual(opt, cases);
   if (opt.auto) opt.ids.push(...listTargets(cases).map((t) => t.id));
   opt.ids = shardOf([...new Set(opt.ids)], opt.shard);
   if (!opt.ids.length) { console.error("usage: rehost-thumbnails.mjs <ids...|--targets file|--auto> [--shard i/n] [--dry]"); process.exit(2); }

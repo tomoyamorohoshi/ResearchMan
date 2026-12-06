@@ -12,7 +12,7 @@ import { promisify } from "util";
 import sharp from "sharp";
 import { ensureSmThumb } from "./lib/thumb-sm.mjs";
 import { renderPageImages } from "./lib/render-page.mjs";
-import { isFetchForbidden, isImageUseForbidden, classifySource } from "./lib/image-source-policy.mjs";
+import { isFetchForbidden, isImageUseForbidden, isRedirectHostForbidden, classifySource } from "./lib/image-source-policy.mjs";
 import {
   MIN_THUMB_BYTES,
   normalizeAndEnforceMinBytes,
@@ -65,7 +65,7 @@ const CURL_MARK = "@@RM-CURL@@";
 export async function curlGuarded(url, encoding, maxBuffer) {
   let cur = url;
   for (let hop = 0; hop <= CURL_MAX_HOPS; hop++) {
-    if (isImageUseForbidden(cur)) { console.log(`[image-policy] CURL-REJECT ${cur}`); return null; }
+    if (isImageUseForbidden(cur) || (cur !== url && isRedirectHostForbidden(cur))) { console.log(`[image-policy] CURL-REJECT ${cur}`); return null; }
     const { stdout } = await execFileAsync(
       "curl",
       ["-sS", "--max-time", String(CURL_MAX_TIME_SEC), "-A", UA, "-w", `
@@ -217,7 +217,7 @@ function fetchImageNode(url, redirects = 4) {
         if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location && redirects > 0) {
           res.resume();
           const next = new URL(res.headers.location, url).toString();
-          if (isImageUseForbidden(next)) { console.log(`[image-policy] REDIRECT-REJECT ${next}`); settle(null); req.destroy(); return; }
+          if (isRedirectHostForbidden(next)) { console.log(`[image-policy] REDIRECT-REJECT ${next}`); settle(null); req.destroy(); return; }
           settle(fetchImageNode(next, redirects - 1));
           req.destroy();
           return;
@@ -408,7 +408,7 @@ function fetchOgImagePage(url, redirects = 3) {
         if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location && redirects > 0) {
           res.resume();
           const next = new URL(res.headers.location, url).toString();
-          if (isImageUseForbidden(next)) { console.log(`[image-policy] REDIRECT-REJECT ${next}`); settle(null); req.destroy(); return; }
+          if (isRedirectHostForbidden(next)) { console.log(`[image-policy] REDIRECT-REJECT ${next}`); settle(null); req.destroy(); return; }
           settle(fetchOgImagePage(next, redirects - 1));
           req.destroy();
           return;
@@ -449,7 +449,7 @@ function fetchOgImagePage(url, redirects = 3) {
  * og:image無しと判定した場合に必ず行われるため、imgタグフォールバックの候補抽出も
  * 60KB打ち切りの影響を受けない（review指摘B）。
  */
-async function fetchPageHtmlAndOgImage(url, redirects = 3) {
+export async function fetchPageHtmlAndOgImage(url, redirects = 3) {
   const page = await _deps.fetchOgImagePage(url, redirects);
   if (page && !isChallengeResponse(page.status, page.html)) {
     const img = extractOgImage(page.html);
