@@ -84,6 +84,10 @@
     e.querySelectorAll("span").forEach((sp) => { if (sp.getBoundingClientRect().width > e.clientWidth) sp.style.whiteSpace = "normal"; });
     let fs = parseFloat(e.style.fontSize);
     const maxh = parseFloat(e.dataset.maxh), min = parseFloat(e.dataset.minfs);
+    // 長い1語(URL等)は途中で折らず、収まるまで縮小。下限でも収まらなければ従来どおり break-word で折る
+    e.style.overflowWrap = "normal";
+    while (e.scrollWidth > e.clientWidth + 1 && fs > min * 0.7) { fs -= 2; e.style.fontSize = fs + "px"; }
+    if (e.scrollWidth > e.clientWidth + 1) e.style.overflowWrap = "";
     while (e.getBoundingClientRect().height > maxh + 1 && fs > min * 0.7) { fs -= 2; e.style.fontSize = fs + "px"; }
     if (e.getBoundingClientRect().height > maxh + 1) {
       const lh = parseFloat(getComputedStyle(e).lineHeight) || fs * 1.2;
