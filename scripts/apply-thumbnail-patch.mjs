@@ -20,6 +20,16 @@ export function applyPatch(cases, done) {
   return { applied, missing };
 }
 
+/** state の done を target へ統合。後勝ちだが、kind "titlecard" は非 titlecard の既存レコードを上書きしない(順序非依存)。 */
+export function mergeDone(target, incoming) {
+  for (const [id, d] of Object.entries(incoming)) {
+    const cur = target[id];
+    if (cur && cur.kind !== "titlecard" && d.kind === "titlecard") continue;
+    target[id] = d;
+  }
+  return target;
+}
+
 async function main() {
   const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
   const args = process.argv.slice(2);
@@ -33,7 +43,7 @@ async function main() {
   }
   if (!states.length) { console.error("usage: apply-thumbnail-patch.mjs <state.json...> [--cases file] [--dry]"); process.exit(2); }
   const done = {};
-  for (const s of states) Object.assign(done, JSON.parse(await fs.readFile(s, "utf-8")).done || {});
+  for (const s of states) mergeDone(done, JSON.parse(await fs.readFile(s, "utf-8")).done || {});
   const cases = JSON.parse(await fs.readFile(casesPath, "utf-8")); // 実行時点の最新を読む
   const r = applyPatch(cases, done);
   if (!dry && r.applied) await fs.writeFile(casesPath, JSON.stringify(cases, null, 2));

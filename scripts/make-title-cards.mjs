@@ -5,13 +5,14 @@
  * 外部画像は一切使わない。3方向(A/B/C)を試作し、比較シートを出力する。
  *
  * 使い方: node scripts/make-title-cards.mjs   (試作: 出力先は OUT_DIR 固定)
- *   本番: --ids <ids.json> [--direction A|B|C(既定C)] [--public dir] [--archive dir]  / 復元: --undo
+ *   本番: --ids <ids.json> [--direction A|B|C(既定C)] [--public dir] [--archive dir] [--force]  / 復元: --undo [--public dir] [--archive dir]
  *
  * サイズ: 1280x720 (サイト詳細のaspect-video) / sm=480x270 webp。
  * 注意: 一覧カードは aspect-square + object-cover で中央を切り抜くため、
  *       文字は中央 720x720 の「安全域」内に収める (SAFE_W)。
  */
 import fs from "node:fs";
+import crypto from "node:crypto";
 import path from "node:path";
 import { pathToFileURL, fileURLToPath } from "node:url";
 
@@ -302,10 +303,29 @@ const DERIV_DIRS = ["thumbnails", "thumbnails-sm", "thumbnails-graph"];
 export const DEFAULT_ARCHIVE = "C:/Users/tomoy/Projects/ClaudeApps/ResearchMan_archive/thumbnails";
 export const manifestPath = (archiveDir) => path.join(archiveDir, "titlecards", "manifest.json");
 export const statePath = (archiveDir) => path.join(archiveDir, "run-state-titlecards.json");
-const readJson = (p, fallback) => { try { return JSON.parse(fs.readFileSync(p, "utf8")); } catch { return fallback; } };
-const writeJson = (p, v) => { fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, JSON.stringify(v, null, 2)); };
 
-/** archiveOld 互換で id の旧ファイル(本体/sm/graph)を退避。既存の退避先を壊さないよう衝突時は別名にする。 */
+/** JSON を読む。無ければ fallback。壊れていたら .corrupt-<ts>.bak へ退避して例外(空扱いで上書きしない)。 */
+function readJson(p, fallback) {
+  let txt;
+  try { txt = fs.readFileSync(p, "utf8"); } catch (e) { if (e.code === "ENOENT") return fallback; throw e; }
+  try { return JSON.parse(txt); } catch (e) {
+    const bak = `${p}.corrupt-${Date.now()}.bak`;
+    fs.copyFileSync(p, bak);
+    throw new Error(`JSON parse error in ${p} (backup: ${bak}): ${e.message}`);
+  }
+}
+/** tmp に書いてから rename(途中で落ちても元ファイルは壊れない)。 */
+function writeJson(p, v) {
+  fs.mkdirSync(path.dirname(p), { recursive: true });
+  const tmp = `${p}.tmp-${process.pid}`;
+  fs.writeFileSync(tmp, JSON.stringify(v, null, 2));
+  fs.renameSync(tmp, p);
+}
+const rel = (base, p) => path.relative(base, p).split(path.sep).join("/");
+const abs = (base, p) => (path.isAbsolute(p) ? p : path.resolve(base, p)); // 旧 manifest(絶対パス)互換
+const sha256 = (p) => crypto.createHash("sha256").update(fs.readFileSync(p)).digest("hex");
+
+/** 旧ファイル退避。戻り値の from/to は publicDir/archiveDir 相対。衝突時は別名にして既存の退避先を壊さない。 */
 function archiveExisting(id, publicDir, archiveDir) {
   const moved = [];
   for (const sub of DERIV_DIRS) {
@@ -313,7 +333,7 @@ function archiveExisting(id, publicDir, archiveDir) {
     let names = [];
     try { names = fs.readdirSync(dir); } catch { continue; }
     for (const n of names) {
-      if (path.parse(n).name !== id) continue;
+      if (path.parse(n).name !== id || n.includes(".tmp-")) continue;
       const from = path.join(dir, n);
       let to = path.join(archiveDir, sub, n);
       if (fs.existsSync(to)) {
@@ -323,7 +343,7 @@ function archiveExisting(id, publicDir, archiveDir) {
       fs.mkdirSync(path.dirname(to), { recursive: true });
       fs.copyFileSync(from, to);
       fs.rmSync(from);
-      moved.push({ from, to });
+      moved.push({ from: rel(publicDir, from), to: rel(archiveDir, to) });
     }
   }
   return moved;
@@ -331,21 +351,29 @@ function archiveExisting(id, publicDir, archiveDir) {
 
 /**
  * ids のタイトルカードを public へ書く。renderPng(direction, case) => {png:Buffer, overflow:string[]}。
- * 戻り値 {written, skipped, warnings, manifest, state}。
+ * - id ごとに「描画→tmp書き出し→旧ファイル退避→rename→manifest/state を原子的に保存」。失敗した id は退避を戻して例外(それまでの id は記録済み)。
+ * - blockedIds(他のrun-stateでdone) / YouTubeホットリンク / videoId 付きの事例は force 無しでは refused。自分が書いた id は case チェック免除。
+ * - 再実行時、public の現ファイルが manifest 記録のハッシュと違えば(=自分の出力でない)上書き前に退避する。
+ * 戻り値 {written, skipped, refused, warnings, manifest, state}。
  */
-export async function produceTitleCards({ ids, cases, direction = "C", publicDir, archiveDir, renderPng, now = () => new Date().toISOString() }) {
+export async function produceTitleCards({ ids, cases, direction = "C", publicDir, archiveDir, renderPng, blockedIds = new Set(), force = false, now = () => new Date().toISOString() }) {
   const sharp = (await import("sharp")).default;
   const { SM_WIDTH, SM_WEBP_QUALITY } = await import("./lib/thumb-sm.mjs");
   const byId = new Map(cases.map((c) => [c.id, c]));
   const manifest = readJson(manifestPath(archiveDir), { version: 1, entries: {} });
   const state = readJson(statePath(archiveDir), { done: {} });
-  const written = [], skipped = [], warnings = [];
+  const written = [], skipped = [], refused = [], warnings = [];
   for (const id of ids) {
     const c = byId.get(id);
     if (!c) { skipped.push(id); continue; }
     const prev = manifest.entries[id];
-    const archived = prev ? prev.archived : archiveExisting(id, publicDir, archiveDir);
-    // 前回の自分の出力が残っていれば上書き。他拡張子の旧ファイルは archiveExisting 済み(初回)なので触らない。
+    if (!force) {
+      let reason = null;
+      if (blockedIds.has(id)) reason = "done in another run-state";
+      else if (!prev && /^https?:\/\//.test(c.thumbnail || "")) reason = "youtube/remote thumbnail";
+      else if (!prev && c.videoId) reason = "has videoId";
+      if (reason) { refused.push({ id, reason }); continue; }
+    }
     const { png, overflow } = await renderPng(direction, c);
     if (overflow?.length) warnings.push(`${direction} ${id}: ${overflow.join(",")}`);
     const out = {
@@ -353,30 +381,62 @@ export async function produceTitleCards({ ids, cases, direction = "C", publicDir
       "thumbnails-sm": path.join(publicDir, "thumbnails-sm", `${id}.webp`),
       "thumbnails-graph": path.join(publicDir, "thumbnails-graph", `${id}.jpg`),
     };
-    for (const p of Object.values(out)) fs.mkdirSync(path.dirname(p), { recursive: true });
-    await sharp(png).jpeg({ quality: 90, progressive: true, mozjpeg: true }).toFile(out.thumbnails);
-    await sharp(png).resize({ width: SM_WIDTH }).webp({ quality: SM_WEBP_QUALITY }).toFile(out["thumbnails-sm"]);
-    await sharp(png).resize(256, 256, { fit: "cover" }).jpeg({ quality: 60, mozjpeg: true }).toFile(out["thumbnails-graph"]);
-    manifest.entries[id] = { id, direction, files: Object.values(out), archived, at: now() };
+    const outs = Object.values(out);
+    const tmps = outs.map((p) => `${p}.tmp-${process.pid}${path.extname(p)}`);
+    let archivedNow = [];
+    let touched = false;
+    try {
+      for (const p of outs) fs.mkdirSync(path.dirname(p), { recursive: true });
+      await sharp(png).jpeg({ quality: 90, progressive: true, mozjpeg: true }).toFile(tmps[0]);
+      await sharp(png).resize({ width: SM_WIDTH }).webp({ quality: SM_WEBP_QUALITY }).toFile(tmps[1]);
+      await sharp(png).resize(256, 256, { fit: "cover" }).jpeg({ quality: 60, mozjpeg: true }).toFile(tmps[2]);
+      // 退避: 初回は旧ファイル全部。再実行は「自分の出力でない現ファイル」がある時だけ(ハッシュ不一致)。
+      const mine = prev?.hashes;
+      touched = true;
+      if (!prev) archivedNow = archiveExisting(id, publicDir, archiveDir);
+      else if (mine && outs.some((p) => fs.existsSync(p) && mine[rel(publicDir, p)] !== sha256(p))) {
+        archivedNow = archiveExisting(id, publicDir, archiveDir);
+      }
+      outs.forEach((p, i) => fs.renameSync(tmps[i], p));
+    } catch (e) {
+      for (const t of tmps) fs.rmSync(t, { force: true });
+      if (touched) {
+        if (!prev) for (const p of outs) fs.rmSync(p, { force: true });
+        for (const { from, to } of archivedNow) {
+          fs.mkdirSync(path.dirname(abs(publicDir, from)), { recursive: true });
+          fs.copyFileSync(abs(archiveDir, to), abs(publicDir, from));
+        }
+      }
+      throw e;
+    }
+    const files = outs.map((p) => rel(publicDir, p));
+    const hashes = Object.fromEntries(outs.map((p) => [rel(publicDir, p), sha256(p)]));
+    manifest.entries[id] = { id, direction, files, hashes, archived: [...(prev ? prev.archived : []), ...archivedNow], at: now() };
     state.done[id] = { kind: "titlecard", direction, thumbnail: `/thumbnails/${id}.jpg` };
+    writeJson(manifestPath(archiveDir), manifest);
+    writeJson(statePath(archiveDir), state);
     written.push(id);
   }
-  writeJson(manifestPath(archiveDir), manifest);
-  writeJson(statePath(archiveDir), state);
-  return { written, skipped, warnings, manifest, state };
+  return { written, skipped, refused, warnings, manifest, state };
 }
 
-/** manifest から復元: 書いたファイルを消し、退避した旧ファイルを元の場所へ戻す。 */
+/** manifest から復元: 書いたファイルを消し、退避した旧ファイルを元の場所へ戻す。run-state-titlecards.json の done からも除く。 */
 export async function undoTitleCards({ publicDir, archiveDir }) {
   const manifest = readJson(manifestPath(archiveDir), { version: 1, entries: {} });
+  const state = readJson(statePath(archiveDir), null);
   let restored = 0, removed = 0;
   for (const e of Object.values(manifest.entries)) {
-    for (const f of e.files) if (fs.existsSync(f)) { fs.rmSync(f); removed++; }
-    for (const { from, to } of e.archived) { fs.mkdirSync(path.dirname(from), { recursive: true }); fs.copyFileSync(to, from); restored++; }
+    for (const f of e.files) { const p = abs(publicDir, f); if (fs.existsSync(p)) { fs.rmSync(p); removed++; } }
+    for (const { from, to } of e.archived) {
+      const src = abs(archiveDir, to), dst = abs(publicDir, from);
+      fs.mkdirSync(path.dirname(dst), { recursive: true }); fs.copyFileSync(src, dst); restored++;
+    }
+    if (state?.done) delete state.done[e.id];
   }
   manifest.entries = {};
   manifest.undoneAt = new Date().toISOString();
   writeJson(manifestPath(archiveDir), manifest);
+  if (state) writeJson(statePath(archiveDir), state);
   return { restored, removed };
 }
 
@@ -409,6 +469,12 @@ async function mainProd(opts) {
   const all = JSON.parse(fs.readFileSync(CASES_JSON, "utf8"));
   const cases = Array.isArray(all) ? all : all.cases;
   const ids = JSON.parse(fs.readFileSync(path.resolve(opts.ids), "utf8"));
+  // 他の run-state(自動run/手動レビュー)で done の id は、--force 無しではカードにしない
+  const blockedIds = new Set();
+  for (const n of ["run-state-0", "run-state-1", "run-state-2", "run-state-manual"]) {
+    const p = path.join(opts.archiveDir, `${n}.json`);
+    if (fs.existsSync(p)) for (const k of Object.keys(readJson(p, {}).done || {})) blockedIds.add(k);
+  }
   const browser = await chromium.launch({ channel: "msedge" });
   try {
     const ctx = await browser.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
@@ -420,8 +486,9 @@ async function mainProd(opts) {
       await page.evaluate(() => document.fonts.ready);
       return { png: await page.locator("#card").screenshot(), overflow: res.overflow };
     };
-    const r = await produceTitleCards({ ids, cases, direction: opts.direction, publicDir: opts.publicDir, archiveDir: opts.archiveDir, renderPng });
-    console.log(`written=${r.written.length} skipped=${r.skipped.length}${r.skipped.length ? " (" + r.skipped.join(",") + ")" : ""} warnings=${r.warnings.length}`);
+    const r = await produceTitleCards({ ids, cases, direction: opts.direction, publicDir: opts.publicDir, archiveDir: opts.archiveDir, renderPng, blockedIds, force: opts.force });
+    console.log(`written=${r.written.length} skipped=${r.skipped.length}${r.skipped.length ? " (" + r.skipped.join(",") + ")" : ""} warnings=${r.warnings.length} refused=${r.refused.length}`);
+    for (const x of r.refused) console.log("REFUSED", x.id, x.reason, "(--force で上書き)");
     for (const w of r.warnings) console.log("WARN", w);
     const rctx = await browser.newContext({ viewport: { width: 2600, height: 1000 } });
     const sheets = await makeReviewSheets({ ids: r.written, publicDir: opts.publicDir, outDir: path.join(opts.archiveDir, "titlecards"), direction: opts.direction, page: await rctx.newPage() });
@@ -430,12 +497,13 @@ async function mainProd(opts) {
 }
 
 function parseArgs(argv) {
-  const o = { ids: null, direction: "C", undo: false, publicDir: path.join(HERE, "..", "public"), archiveDir: DEFAULT_ARCHIVE };
+  const o = { ids: null, direction: "C", undo: false, force: false, publicDir: path.join(HERE, "..", "public"), archiveDir: DEFAULT_ARCHIVE };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === "--ids") o.ids = argv[++i];
     else if (a === "--direction") o.direction = String(argv[++i]).toUpperCase();
     else if (a === "--undo") o.undo = true;
+    else if (a === "--force") o.force = true;
     else if (a === "--public") o.publicDir = path.resolve(argv[++i]);
     else if (a === "--archive") o.archiveDir = path.resolve(argv[++i]);
   }
