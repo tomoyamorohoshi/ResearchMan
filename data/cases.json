@@ -1,5 +1,43 @@
 [
   {
+    "id": "dunkin-kosmos-2026",
+    "title": "Dunkin' Kosmos",
+    "summary": "観光天文台に8m超のカップ型アンテナを建て、メニューを2進符号で宇宙へ送り『宇宙の客』を勧誘した",
+    "client": "Dunkin' Chile",
+    "agency": "theplan",
+    "categories": [
+      "OOH革新",
+      "ブランドエクスペリエンス",
+      "メディア発明"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "中南米"
+    ],
+    "link": "https://www.reasonwhy.es/actualidad/dunkin-chile-kosmos-antena-espacio-abrir-tienda-otro-planeta",
+    "thumbnail": "https://i.ytimg.com/vi/px7bTNX5H3Y/hqdefault.jpg",
+    "videoId": "px7bTNX5H3Y",
+    "overview": "Dunkin' Chileが、コキンボ州ビクーニャの観光天文台マママルカ（Mamalluca）に、高さ8m超のカップ型の大型電波アンテナを設置した。ブランドのロゴと企業カラーをまとい、メニュー・ブランド情報・デザイン・歴史などを2進符号の電波に変えて24時間宇宙へ送信する。「宇宙に知的生命がいれば、そこにもフランチャイズ希望者や客がいるかもしれない」という発想の企画で、制作はtheplanが手がけた。",
+    "background": "Dunkin'はチリで1997年から展開し、同国のコーヒーチェーンではStarbucksに次ぐ存在とされ、店舗網の拡大を続けている。今回はその拡大を地球の外にまで広げるという大げさな見立てを企画の起点にした。発表は2026年12月上旬に報じられた。同社は地域観光や地域経済の後押しも狙いに挙げており、天文観光で知られる地域の施設を組み合わせた。",
+    "execution": "観光向けの天文台という既存施設に、ブランドのカップを模した高さ8m超のアンテナを建てて、メニューやブランド情報を2進符号の電波で24時間送信する。電波望遠鏡や天文台という本来は広告と無縁の場を媒体に転用し、「宇宙の知的生命も潜在的な顧客」という読み替えで見せている。公式のローンチにはビクーニャ市長も出席し、地域の視認性向上の価値に言及した。",
+    "evaluationImpact": "一文で言える読み替えと、実際に動くアンテナという物理的な裏付けが評価点。観光天文台との組み合わせで、話題づくりと地域への還元を両立させている。一方、受賞や、リーチ・来店といった成果の数値は確認できておらず、評価は発表時点の企画内容に基づく。企業の拡大戦略を宇宙規模のジョークに変えた点で、フランチャイズ募集の広報としても記憶に残りやすい。",
+    "relatedWorks": [],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/Audio",
+      "Form/Installation",
+      "Form/Stunt",
+      "Theme/Food"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "reasonwhy-es",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
     "id": "wet-meadow-biomass-pressed-into-natural-fibre-insulation-boa",
     "title": "Wet Meadow Biomass Pressed Into Natural-Fibre Insulation Boards",
     "summary": "湿地の草(パルディカルチャー由来バイオマス)を圧縮し、天然繊維の断熱ボードにする素材の取り組み。",
@@ -99073,7 +99111,7 @@
       "北米"
     ],
     "link": "https://www.macrumors.com/2024/03/18/apple-iphone-15-storage-ad",
-    "videoId": "bks2zGnssMY",
+    "videoId": "LHwrBTITIUY",
     "overview": "Appleが2024年3月に公開したiPhone 15の広告。男性が容量を空けようと写真を削除していくと、写真の被写体たちが歌い出して引き留める。最後は男性が1枚も消さず、「Lots of storage for lots of photos」のメッセージで終わる。",
     "background": "MacRumorsによれば、iPhone 15の標準モデルは128GBから始まり、256GB・512GBの選択肢がある。「容量不足で写真を消す」という誰もが経験する場面を使い、容量の多さをユーモアで伝える内容にした。",
     "execution": "各写真が歌う曲はTerrace Martin、Mr. Talkbox、PJ Mortonの「Don't Let Go」。Mr. Talkboxが編曲を手直しし、歌詞に「me」を加えて「Don't Let Me Go」とした。ただし128GBを「十分な容量」とする訴求には疑問を示す記事もあった。",
@@ -99083,7 +99121,7 @@
       "Theme/Music",
       "Tech/Device"
     ],
-    "thumbnail": "https://i.ytimg.com/vi/bks2zGnssMY/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/LHwrBTITIUY/hqdefault.jpg"
   },
   {
     "year": "2024",
@@ -153246,7 +153284,7 @@
       "グローバル"
     ],
     "link": "https://www.adweek.com/creativity/smirnoff-embraces-its-wild-backstory-with-infamous-since-1864-global-ad-campaign/",
-    "videoId": "lvUVHZlnAAI",
+    "videoId": "pPcUplGn3Yg",
     "overview": "ディアジオ傘下のウォッカブランドSmirnoffが72andSunny New Yorkと制作したグローバルキャンペーン「Infamous Since 1864」のローンチフィルム。監督はRupert Sanders（MJZ）で、VFXとカラーグレーディングをBlacksmithが担当した。",
     "background": "Adweekによれば、スミノフは1864年に元農奴の起業家ピョートル・スミルノフが最初の蒸留所を開いたことに始まり、ロシア皇帝に好まれたのち、ロシア革命で国を離れ、曲折を経て世界最大級の酒類ブランドになった。この「悪名高い」来歴そのものをブランドの物語として打ち出した。",
     "execution": "60秒のフィルムは、当局の手入れを受ける蒸留所から男がスミノフの瓶を持って逃げ出す場面から始まり、ロシアから、フランスでの再興、欧州への広がり、1950年代米国のカクテルブーム（shots）まで時代をまたいで逃走が続く。音楽はEl Michels Affairによる「Shimmy Shimmy Ya」のカバーをWoodwork Musicが再編曲した。2019年10月に欧州で始まり、テレビ、屋外広告、デジタル、音楽配信、SNSで展開された。",
@@ -153255,7 +153293,7 @@
       "Form/Film",
       "Theme/Food"
     ],
-    "thumbnail": "https://i.ytimg.com/vi/lvUVHZlnAAI/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/pPcUplGn3Yg/hqdefault.jpg"
   },
   {
     "year": "2021",
@@ -161194,7 +161232,7 @@
       "グローバル"
     ],
     "link": "https://www.idownloadblog.com/?p=841017",
-    "videoId": "b3VcGKv9Cfw",
+    "videoId": "8kF5x2D3rqo",
     "overview": "Appleが2018年から続ける「Behind the Mac」シリーズの1本で、約1分の映像。2020年11月10日、M1チップ搭載Macを発表したオンラインイベント「One More Thing」に合わせて公開された。",
     "background": "「Behind the Mac」は、Macの画面の向こうで創造的な仕事をする人々に光を当てるシリーズとして2018年に始まった。新しいM1 Macの発表に合わせ、Macが多様な分野の作り手に使われてきたことを改めて示す狙いがあった（iDownloadBlog、iMore報道）。",
     "execution": "ケンドリック・ラマー、ビリー・アイリッシュ、グロリア・スタイネム、スティーヴン・コルベア、村上隆、スパイク・リー、ル・ポール、タラナ・バークらが、ステッカーで飾った自分のMacBookに向かう場面を短いカットでつないだ。音楽にはRauryの「Take Back the Power」を使った（iDownloadBlog、iSpot.tv）。",
@@ -161204,7 +161242,7 @@
       "Theme/Art",
       "Tech/Device"
     ],
-    "thumbnail": "https://i.ytimg.com/vi/b3VcGKv9Cfw/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/8kF5x2D3rqo/hqdefault.jpg"
   },
   {
     "year": "2021",
