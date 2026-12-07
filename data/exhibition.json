@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "statusAsOf": "2026-12-06",
+  "statusAsOf": "2026-12-07",
   "items": [
     {
       "id": "2026-neort-maruka-antenna-137",
@@ -2179,7 +2179,7 @@
       "city": "山口市",
       "startDate": "2026-07-24",
       "endDate": "2026-12-06",
-      "status": "ongoing",
+      "status": "ended",
       "admission": "無料",
       "tags": [
         "media_art",
@@ -2553,7 +2553,7 @@
       "city": "江東区",
       "startDate": "2026-08-29",
       "endDate": "2026-12-06",
-      "status": "ongoing",
+      "status": "ended",
       "admission": "一般1600円",
       "tags": [
         "light",
