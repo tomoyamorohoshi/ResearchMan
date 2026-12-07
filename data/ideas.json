@@ -31999,5 +31999,215 @@
         "desc": "参照キャラ画像とお手本のポーズ動画から、見た目を保った踊りの映像を作る研究。"
       }
     ]
+  },
+  {
+    "id": "2026-12-07-1",
+    "date": "2026-12-07",
+    "title": "洞窟壁画のサウンドトラック",
+    "pattern": "技術×技術",
+    "seed": "FreeRockの「遊び方に応じて5本のパートを混ぜ替える」仕組みに、MiniMax Music 3で生成した長尺の楽曲を割り当てたら、プレイヤーの動きや場面ごとに歌詞の展開まで変わる、一人ひとり違う主題歌が立ち上がるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "freerock",
+        "title": "FreeRock",
+        "desc": "ゲーム画面の端の白黒の帯から状況を読み取り、5本の録音済みパートを混ぜ替える反応型サウンドトラック。"
+      },
+      {
+        "type": "tech",
+        "id": "minimax-music-3",
+        "title": "MiniMax Music 3 (MiniMax-Music3)",
+        "desc": "歌詞と指示文から、ボーカル入りの完成した曲を最大5分まで一気に作る音楽生成AI。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-2",
+    "date": "2026-12-07",
+    "title": "ダビデ像の光の再演",
+    "pattern": "文脈×技術",
+    "seed": "ドバイに「渡航」したMichelangelo's David 3D Printed Replicaの発想に、StarLightGSを掛けたら、門外不出の彫刻をスキャンした粒の集合を、時間帯や観客の動きで照明を変えて何度も違う表情で見せられるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "michelangelo-s-david-3d-printed-replica-italy-pavilion-expo",
+        "title": "Michelangelo's David 3D Printed Replica (Italy Pavilion, Expo 2020 Dubai)",
+        "desc": "門外不出のダビデ像を3Dスキャンして原寸大の複製を作り、ドバイ万博のイタリア館に運んだ企画。"
+      },
+      {
+        "type": "tech",
+        "id": "starlightgs",
+        "title": "StarLightGS",
+        "desc": "3Dスキャンの光の粒の表現を、UE5のライトで後から照らし直せるようにするプラグイン。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-3",
+    "date": "2026-12-07",
+    "title": "頭で弾く集合解禁",
+    "pattern": "文脈×技術",
+    "seed": "Taylor Swiftの1989 VAULT PUZZLEの「みんなで解くまで曲名は教えない」仕組みに、bFaaaPの頭の傾きペダルを掛けたら、世界中の人の首の動きが少しずつ集まって曲が解禁される参加型の仕掛けになるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "taylor-swift-1989-vault-puzzle",
+        "title": "1989 VAULT PUZZLE（Taylor Swift × Google）",
+        "desc": "Google検索でパズルを出し、3,300万回解かれるまで収録曲名を隠した集合解禁の企画。"
+      },
+      {
+        "type": "tech",
+        "id": "bfaaap",
+        "title": "bFaaaP (barrier-Free assist as a Pedal)",
+        "desc": "iPhoneで頭の傾きを読み取り、ピアノのペダルを動かす日本発の支援楽器システム。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-4",
+    "date": "2026-12-07",
+    "title": "乳清が震える包装",
+    "pattern": "技術×技術",
+    "seed": "HapticLensで映像の細かな動きから振動を作り、それをNestléのSelf-Packing Cheeseのような生分解性フィルムの包装に仕込めたら、開封の手触りだけで「ほどける映像」を感じさせる食品パッケージが作れるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "hapticlens",
+        "title": "HapticLens",
+        "desc": "動画の好きな部分から、1個の振動子で触感を自動生成するツール。"
+      },
+      {
+        "type": "case",
+        "id": "nestle-self-packing-cheese",
+        "title": "Self-Packing Cheese",
+        "desc": "チーズ製造の余りの乳清から、生分解性フィルムを作って包装する試作。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-5",
+    "date": "2026-12-07",
+    "title": "砂漠の足跡を再演",
+    "pattern": "文脈×技術",
+    "seed": "Macpacのデッドパンなコメディ広告Weather Anythingの「過酷な状況で製品を信じる」構図に、FlowHMRで1台のカメラの動画から滑らない人体モーションを取り出して重ねたら、実際に撮れない危険な登山を安全に再現する見せ方ができるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "macpac-weather-anything",
+        "title": "Weather Anything",
+        "desc": "崖にぶら下がる登山者たちが、ジャケットの丈夫さを笑いで伝えた広告。"
+      },
+      {
+        "type": "tech",
+        "id": "flowhmr",
+        "title": "FlowHMR",
+        "desc": "普通の動画から、足が滑らず自然な3D人体モーションを取り出す生成モデル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-6",
+    "date": "2026-12-07",
+    "title": "ホエイ農場の肖像",
+    "pattern": "転用",
+    "seed": "ModlyはもともとPCだけで写真を3Dメッシュ化する道具だが、GENTLE MONSTER「Veggiemon」のような野菜キャラを、農家が育てた実物の野菜から作る道具に転用したら、収穫物が一点物のキャラになるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "modly",
+        "title": "Modly",
+        "desc": "写真をクラウドに送らず、自分のPCだけで3Dメッシュにするデスクトップアプリ。"
+      },
+      {
+        "type": "case",
+        "id": "gentle-monster-veggiemon-2026",
+        "title": "GENTLE MONSTER \"Veggiemon\" ポップアップ（原宿駅前）",
+        "desc": "原宿駅前に巨大トマト農場を出し、擬人化した野菜キャラで新作を見せたポップアップ。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-7",
+    "date": "2026-12-07",
+    "title": "ゾートロープの採譜",
+    "pattern": "技術×技術",
+    "seed": "dettatoで録音から楽器ごとのMIDIを取り出し、Open4DGSで撮った複数カメラの動く3D空間に流し込んだら、演奏の音符が立体の空間にそのまま浮かぶ、歩き回れる楽譜が作れるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "dettato",
+        "title": "dettato",
+        "desc": "録音から、楽器ごとのトラックとドラムのMIDIを書き出す小型の採譜ツール。"
+      },
+      {
+        "type": "tech",
+        "id": "open4dgs",
+        "title": "Open4DGS",
+        "desc": "同期装置のない普通のカメラ複数台から、動く3Dシーンを作るオープンソース。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-8",
+    "date": "2026-12-07",
+    "title": "セリフを消した広告",
+    "pattern": "文脈×技術",
+    "seed": "Uber Eats Super Bowl :60の「有名人が笑いを取る」CMに、ComfyUI-DBSで音声を音楽・効果音・セリフに分けたら、セリフだけ消した版を作れて、無音の表情だけで笑わせる別バージョンの広告が生まれるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "uber-eats-super-bowl-60",
+        "title": "Super Bowl :60",
+        "desc": "食べ物以外も届けるUber Eatsを、有名人の風刺で伝えたSuper BowlのCM。"
+      },
+      {
+        "type": "tech",
+        "id": "comfyui-dbs",
+        "title": "ComfyUI-DBS",
+        "desc": "映画やCMの音声を音楽・効果音・セリフに分けるComfyUIノード。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-9",
+    "date": "2026-12-07",
+    "title": "ミュージアムの髪を揺らす",
+    "pattern": "転用",
+    "seed": "HairDeckは髪の毛束と揺れるボーンを作る技術だが、T.umのような体験型ミュージアムで、展示物の布や草や糸に転用したら、1枚の画像からそよぐ展示物が作れるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "hairdeck",
+        "title": "HairDeck",
+        "desc": "1枚の画像から髪の毛束の板状メッシュと、それを揺らす骨を同時に作る技術。"
+      },
+      {
+        "type": "case",
+        "id": "tum-sk-telecom-museum-if-2019",
+        "title": "T.um",
+        "desc": "AR・VR・ホログラムを使ったSKテレコムの体験型テクノロジーミュージアム。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-07-10",
+    "date": "2026-12-07",
+    "title": "ほどける夏の連作",
+    "pattern": "文脈×技術",
+    "seed": "Magnumのポスター「Stairs」が陽光1本で夏を描いた引き算に、ComfyUI-Photoshootを掛けたら、同じ階段を構図や時間帯だけ変えて大量に作れ、見る人の街ごとに違う「夏の入り口」を配れるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "magnum-stairs",
+        "title": "Stairs",
+        "desc": "階段に差す陽光だけで夏を描いた、冬にアイスを売るための白黒ポスター。"
+      },
+      {
+        "type": "tech",
+        "id": "comfyui-photoshoot",
+        "title": "ComfyUI-Photoshoot",
+        "desc": "一度作ったキャラを、構図や表情を変えて大量に生成するComfyUI拡張。"
+      }
+    ]
   }
 ]
