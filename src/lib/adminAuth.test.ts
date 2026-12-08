@@ -5,6 +5,7 @@ import {
   adminCookieValue,
   isAdminRequest,
   failureDelayMs,
+  isSameSiteRequest,
   trashedIdsOf,
   buildAdminSetCookie,
 } from "./adminAuth";
@@ -50,7 +51,7 @@ test("失敗遅延は回数で増え、上限で頭打ち", () => {
   assert.ok(failureDelayMs(1) >= 1000);
   assert.ok(failureDelayMs(3) > failureDelayMs(1));
   assert.equal(failureDelayMs(50), failureDelayMs(20));
-  assert.ok(failureDelayMs(50) <= 10000);
+  assert.ok(failureDelayMs(50) <= 3000);
 });
 
 test("trashedIdsOf は fav:true のidだけ返す（tombstoneは除く）", () => {
@@ -67,4 +68,19 @@ test("Set-Cookie 属性は HttpOnly/Secure/SameSite=Lax/約400日", () => {
   assert.equal(c.options.sameSite, "lax");
   assert.equal(c.options.maxAge, 400 * 24 * 60 * 60);
   assert.equal(c.options.path, "/");
+});
+
+test("isSameSiteRequest: 同一サイトのみ許可し、他サイトOriginは拒否", () => {
+  assert.equal(isSameSiteRequest({ origin: null, secFetchSite: null, host: "a.example" }), true); // 非ブラウザ
+  assert.equal(isSameSiteRequest({ origin: "https://a.example", secFetchSite: "same-origin", host: "a.example" }), true);
+  assert.equal(isSameSiteRequest({ origin: null, secFetchSite: "none", host: "a.example" }), true);
+  assert.equal(isSameSiteRequest({ origin: "https://a.example", secFetchSite: null, host: "a.example" }), true);
+  assert.equal(isSameSiteRequest({ origin: "https://evil.example", secFetchSite: "cross-site", host: "a.example" }), false);
+  assert.equal(isSameSiteRequest({ origin: "https://evil.example", secFetchSite: null, host: "a.example" }), false);
+  assert.equal(isSameSiteRequest({ origin: null, secFetchSite: "same-site", host: "a.example" }), false);
+  assert.equal(isSameSiteRequest({ origin: "null", secFetchSite: null, host: "a.example" }), false);
+});
+
+test("failureDelayMs: 上限は3秒", () => {
+  assert.equal(failureDelayMs(20), 3000);
 });

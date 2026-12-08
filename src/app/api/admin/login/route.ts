@@ -4,7 +4,7 @@
 import type { NextRequest } from "next/server";
 import { NextResponse } from "next/server";
 import { normalizePassphrase, passphraseMatches } from "@/lib/siteGate";
-import { adminCookieValue, buildAdminSetCookie, failureDelayMs } from "@/lib/adminAuth";
+import { adminCookieValue, buildAdminSetCookie, failureDelayMs, isSameSiteRequest } from "@/lib/adminAuth";
 
 export const dynamic = "force-dynamic";
 
@@ -27,7 +27,18 @@ function noteFailure(key: string): number {
   return n;
 }
 
+function forbidCrossSite(request: NextRequest): NextResponse | null {
+  const ok = isSameSiteRequest({
+    origin: request.headers.get("origin"),
+    secFetchSite: request.headers.get("sec-fetch-site"),
+    host: request.headers.get("x-forwarded-host") ?? request.headers.get("host") ?? request.nextUrl.host,
+  });
+  return ok ? null : new NextResponse("Forbidden", { status: 403, headers: { "Cache-Control": "no-store" } });
+}
+
 export async function POST(request: NextRequest) {
+  const blocked = forbidCrossSite(request);
+  if (blocked) return blocked;
   const form = await request.formData().catch(() => null);
   const input = form?.get("passphrase");
   const passphrase = normalizePassphrase(process.env.SITE_PASSPHRASE);

@@ -61,9 +61,23 @@ export function buildAdminSetCookie(value: string) {
 }
 
 /** ログイン失敗時の待ち時間（ms）。連続失敗回数で倍々に増え、上限で頭打ち。 */
+/**
+ * 状態を変えるPOST（login/logout）の CSRF 対策。ブラウザが付ける Sec-Fetch-Site / Origin で
+ * 同一サイトか判定する。どちらも無い（非ブラウザ）場合は許可（ブラウザの他サイトPOSTは必ずOriginを付ける）。
+ */
+export function isSameSiteRequest(h: { origin: string | null; secFetchSite: string | null; host: string | null }): boolean {
+  if (h.secFetchSite) return h.secFetchSite === "same-origin" || h.secFetchSite === "none";
+  if (h.origin === null) return true;
+  try {
+    return !!h.host && new URL(h.origin).host === h.host;
+  } catch {
+    return false;
+  }
+}
+
 export function failureDelayMs(consecutiveFailures: number): number {
   const n = Math.max(1, Math.min(Math.floor(consecutiveFailures) || 1, 20));
-  return Math.min(1000 * 2 ** (n - 1), 8000);
+  return Math.min(1000 * 2 ** (n - 1), 3000);
 }
 
 /** ゴミ箱 Blob（tombstone 付き）から「今ゴミ箱にある id」だけを取り出す。 */
