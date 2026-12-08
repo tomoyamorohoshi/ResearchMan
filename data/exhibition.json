@@ -1,7 +1,148 @@
 {
   "version": 1,
-  "statusAsOf": "2026-12-07",
+  "statusAsOf": "2026-12-08",
   "items": [
+    {
+      "id": "2026-komaba-museum-ai-for-all-asia",
+      "slug": "2026-komaba-museum-ai-for-all-asia",
+      "title": "AI for All　アジアから問い直す社会と芸術",
+      "artists": [],
+      "venue": "東京大学駒場博物館",
+      "venueType": "museum",
+      "prefecture": "東京都",
+      "city": "目黒区",
+      "startDate": "2026-12-19",
+      "endDate": "2027-01-24",
+      "status": "upcoming",
+      "admission": "無料",
+      "tags": [
+        "ai_media_art",
+        "media_art"
+      ],
+      "score": 60,
+      "matchReason": "インド・日本・フィリピン・韓国・台湾・米国の作家の作品を通じて、AIが創造性や知性の理解をどう変えるかを扱う展覧会。国際研究プロジェクトの成果発表でもある。",
+      "sources": [
+        {
+          "name": "東京大学東アジア藝文書院（EAA）",
+          "url": "https://www.eaa.c.u-tokyo.ac.jp/events/aiforall/",
+          "kind": "official"
+        }
+      ],
+      "link": "https://www.eaa.c.u-tokyo.ac.jp/events/aiforall/",
+      "thumbnail": "/thumbnails/exhibition/2026-komaba-museum-ai-for-all-asia.jpg",
+      "addedAt": "2026-12-08T01:35:06.496Z",
+      "origin": "auto",
+      "highlight": false
+    },
+    {
+      "id": "2026-kitaya-park-resonant-field-kitaya-park-afterglow",
+      "slug": "2026-kitaya-park-resonant-field-kitaya-park-afterglow",
+      "title": "Resonant Field at Kitaya Park: Afterglow/余韻",
+      "artists": [
+        "paysages studio"
+      ],
+      "venue": "渋谷区立北谷公園",
+      "venueType": "other",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-31",
+      "status": "ongoing",
+      "admission": "無料",
+      "tags": [
+        "installation",
+        "sound"
+      ],
+      "score": 62,
+      "matchReason": "モントリオールのpaysages studioが、アンビエント音楽と空間音響で公園の自然と周囲の都市に呼応させる没入型サウンドインスタレーション。",
+      "sources": [
+        {
+          "name": "株式会社シアターワークショップ",
+          "url": "https://theatre-workshop.co.jp/event/261201-afterglow",
+          "kind": "official"
+        },
+        {
+          "name": "PR TIMES",
+          "url": "https://prtimes.jp/main/html/rd/p/000000158.000033364.html",
+          "kind": "news"
+        }
+      ],
+      "link": "https://theatre-workshop.co.jp/event/261201-afterglow",
+      "thumbnail": "/thumbnails/exhibition/2026-kitaya-park-resonant-field-kitaya-park-afterglow.jpg",
+      "addedAt": "2026-12-08T01:35:06.103Z",
+      "origin": "auto",
+      "highlight": false,
+      "boostedBy": "userPick"
+    },
+    {
+      "id": "2026-kemco-tsuda-michiko-sunny-intervals",
+      "slug": "2026-kemco-tsuda-michiko-sunny-intervals",
+      "title": "津田道子　からだの天気",
+      "artists": [
+        "津田道子"
+      ],
+      "venue": "慶應義塾ミュージアム・コモンズ（KeMCo）",
+      "venueType": "museum",
+      "prefecture": "東京都",
+      "city": "港区",
+      "startDate": "2026-10-28",
+      "endDate": "2026-12-24",
+      "status": "ongoing",
+      "admission": "無料",
+      "tags": [
+        "media_art",
+        "video_art"
+      ],
+      "score": 63,
+      "matchReason": "身体や映像を通した世界の認識を探究してきた美術家・津田道子の個展。海底で撮影した映像から生まれた新作《呼吸の地質学》を含む。",
+      "sources": [
+        {
+          "name": "慶應義塾",
+          "url": "https://www.keio.ac.jp/ja/event-museum/20261028-kemco-tsudamichiko/",
+          "kind": "official"
+        }
+      ],
+      "link": "https://www.keio.ac.jp/ja/event-museum/20261028-kemco-tsudamichiko/",
+      "thumbnail": "/thumbnails/exhibition/2026-kemco-tsuda-michiko-sunny-intervals.jpg",
+      "addedAt": "2026-12-08T01:35:02.336Z",
+      "origin": "auto",
+      "highlight": false
+    },
+    {
+      "id": "2026-ogaki-suitopia-center-komatsu-kosei-light-shadow-mobile",
+      "slug": "2026-ogaki-suitopia-center-komatsu-kosei-light-shadow-mobile",
+      "title": "小松宏誠展　光と影のモビール　重なって雨になる",
+      "artists": [
+        "小松宏誠"
+      ],
+      "venue": "大垣市スイトピアセンター アートギャラリー",
+      "venueType": "other",
+      "prefecture": "岐阜県",
+      "city": "大垣市",
+      "startDate": "2026-12-19",
+      "endDate": "2027-02-14",
+      "status": "upcoming",
+      "admission": "一般700円",
+      "tags": [
+        "installation",
+        "light",
+        "kinetic"
+      ],
+      "score": 75,
+      "matchReason": "watch作家の小松宏誠の個展。モーターで動く《雨のうた》を中心に、動き・光・影を核としたインスタレーションを展示する。",
+      "sources": [
+        {
+          "name": "大垣市スイトピアセンター",
+          "url": "https://www.og-bunka.or.jp/event/20260618121512.html",
+          "kind": "official"
+        }
+      ],
+      "link": "https://www.og-bunka.or.jp/event/20260618121512.html",
+      "thumbnail": "/thumbnails/exhibition/2026-ogaki-suitopia-center-komatsu-kosei-light-shadow-mobile.jpg",
+      "addedAt": "2026-12-08T01:35:01.712Z",
+      "origin": "auto",
+      "highlight": false
+    },
     {
       "id": "2026-neort-maruka-antenna-137",
       "slug": "2026-neort-maruka-antenna-137",
