@@ -1,5 +1,166 @@
 [
   {
+    "id": "emr",
+    "title": "EMR (Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands)",
+    "org": "Southeast University / MBZUAI",
+    "type": "Research",
+    "domains": [
+      "Motion/Body"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "人の動きを、体型の違う人型ロボットや多指ハンドへ高速に移し替える「モーションリターゲティング」の公開コード。足の床へのめり込みや自分の体どうしの衝突を抑えながら、CPUだけで動く。",
+    "point": "何がすごいかは、速さと破綻の少なさを両立させた点です。人の動きをロボットにそのまま写すと、体型の違いで足が床に沈んだり、腕が胴を突き抜けたり、指が物をすり抜けたりします。接触まで計算する従来手法は毎秒数コマと遅いのが難点でした。EMRは著者の計測で、歩きや踊りなど全身の移動なら毎秒1,300〜1,800コマ、接触を考慮する従来手法の8〜600倍の速さです。公式映像では他手法との並べ比較も見られます。広告や体験づくりでは、ダンサーの振付を複数の人型ロボットに踊らせるショー、体に付けたトラッカーでロボットをその場で操る遠隔パフォーマンス、物を手に取って渡すような接客演出の下準備に使えそうです。同じ振付を機種ごとに作り直す手間が減るため、本番直前のロボット機種変更にも対応しやすくなります。",
+    "detail": "仕組みは、人の動きを「ロボットの関節をどう曲げれば一番近い姿勢になるか」という計算問題として1コマずつ解くものです。衝突の判定には、細かい3D形状をそのまま使わず、事前に作っておいた簡略な代わりの形を使います。マネキンを数個の単純な部品に置き換えて、ぶつかるかを素早く確かめるイメージです。さらに、重要な条件だけに絞って計算量を一定に保ちます。\n\n従来は、速いが接触を無視する手法と、丁寧だが遅い手法に分かれがちでした。EMRは全身の移動、指先の細かい操作、全身で物を扱う動作を同じ枠組みで扱い、コマが届くたびに順次処理する遠隔操作にも対応します。READMEには人型ロボット12機種と6種のロボットハンドが挙げられています。\n\n利用にはPython 3.11か3.12とパッケージ管理ツールのuvが必要です。Linux、Apple Silicon版Mac、Windowsに対応し、計算はCPUのみでGPUは不要です。人体モデルや一部のモーションデータは各配布元から別途入手します。Claude CodeやCodex用の操作手順（エージェントスキル）も同梱されています。実機のロボットを動かすには、別途、制御の仕組みと安全対策が必要です。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "conditional",
+      "note": "EMRのコードはApache-2.0。データセット・人体モデル・ロボットモデルは同梱されず、それぞれの利用条件に従う。READMEによると一部のロボットモデル（RoboParty RP1／RP Hand、EngineAI PM01 Edu／T800）は配布元のライセンス表記がなく、利用者側の確認が必要。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/Beat-in-our-hearts/EMR"
+      },
+      {
+        "kind": "project",
+        "url": "https://rcl-robotics.github.io/emr-project/"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.03948"
+      },
+      {
+        "kind": "video",
+        "url": "https://youtu.be/x8dq0EiZ_So"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/emr.jpg",
+    "relatedWorks": [
+      {
+        "title": "GMR (General Motion Retargeting)",
+        "description": "人の動きを多数の人型ロボットへCPUでリアルタイムに移し替える定番ツール。EMRの比較対象の一つ。",
+        "url": "https://github.com/YanjieZe/GMR"
+      },
+      {
+        "title": "SOMA Retargeter",
+        "description": "NVIDIAによる、人体の骨格データ（BVH）を人型ロボットの関節アニメーションに変換するツール。",
+        "url": "https://github.com/NVIDIA/soma-retargeter"
+      },
+      {
+        "title": "roto",
+        "description": "動き全体をまとめて最適化して人型ロボットへ移し替える公開コード。",
+        "url": "https://github.com/qiayuanl/roto"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "usdcraft-v2",
+    "title": "USDCraft v2",
+    "org": "NVIDIA Research (NVlabs) ほか",
+    "type": "Research",
+    "domains": [
+      "AI/Agents",
+      "Spatial/3D"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "AIのコーディングエージェントがプログラムを書いて、布・ぬいぐるみ・ケーブル・液体まで「触ると物理的に反応する3D小道具」を作る仕組み。文章・画像などから生成でき、v2が2026年12月に公開された。",
+    "point": "何がすごいかは、見た目だけでなく「触ったときのふるまい」まで持った3Dの物を作れることです。普通の3D生成は置物のような形ができるだけですが、これは布なら折れる、ぬいぐるみや歯みがきチューブなら潰れる、ケーブルなら曲がる、といった性質を部品ごとに設定します。作った物は、吊るす・畳む・握る・注ぐといった日常動作でシミュレーション上の試験を受けます。著者の評価では、硬い物と関節物の動作成功率が100%、変形する物で90%でした。広告や体験づくりでは、来場者が手で触れて揺らせるバーチャル商品、飲料を注ぐ・パッケージを開けるといった事前検証用の映像、インタラクティブ展示に並べる大量の小道具づくりに使えそうです。写真から商品の「触れる3D版」を起こす入口としても注目できます。",
+    "detail": "仕組みは、AIが3Dモデルを直接こね上げるのではなく、組み立て説明書にあたるPythonプログラムを書く方式です。部品ごとに「硬い物」「ひも」「薄い布や紙」「中身の詰まった柔らかい物」のどれかを指定し、部品どうしのつなぎ方も記述します。できた物をNVIDIAのシミュレーターIsaac Simで動かし、失敗したら原因を分析して、生成のルールや検査項目の側を直します。1個ずつの手直しではなく、次に作る物にも改善が効くのが特徴です。\n\n前版のv1は引き出しや蝶番のような硬い関節物が中心でしたが、v2は布、柔らかい固体、空気で膨らむ物、ケーブル、液体に広がりました。出力はUSD、USDZ、URDFという3D・ロボット向けの形式です。\n\n基本機能はmacOSかLinux、Python 3.12、uv、Node.jsで動きます。生成にはOpenAIのAPIキーかCodexアカウントを使います。READMEの目安では、既定モデルで1個あたり約0.30ドル、約2分です（論文の評価条件では約0.92ドル、7.6分）。動作テストにはNVIDIA製GPUと約30GBのIsaac Sim環境が別に必要です。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "conditional",
+      "note": "リポジトリはApache-2.0で、第三者の帰属表示はNOTICE類に記載。生成にはOpenAIのAPIキーかCodexアカウントなど外部AIモデル、動作テストにはIsaac Simが必要で、それぞれの利用条件と費用がかかる。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/NVlabs/USDCraft"
+      },
+      {
+        "kind": "project",
+        "url": "https://nvlabs.github.io/USDCraft/v2/"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.03411"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/usdcraft-v2.jpg",
+    "relatedWorks": [
+      {
+        "title": "USDCraft v1",
+        "description": "硬い部品と関節を持つ3D物体をプログラムとして生成・復元する前版。",
+        "url": "https://nvlabs.github.io/USDCraft/v1/"
+      },
+      {
+        "title": "Articraft",
+        "description": "文章から可動部のある3Dアセットをプログラムで生成する公開ツール。v2の比較対象。",
+        "url": "https://github.com/mattzh72/articraft"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "motioneva",
+    "title": "MotionEVA",
+    "org": "法政大学・DFKI（ドイツ人工知能研究センター）・東京大学",
+    "type": "Research",
+    "domains": [
+      "Motion/Body"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "文章で指示すると、人の3D動作をその場で途切れず生成し続けるモデル。指示を途中で切り替えても追従し、CPUでもリアルタイムで動くと報告されている。",
+    "point": "何がすごいかは、反応の速さです。「歩く」「手を振る」「座る」といった文章を順に入れると、人型の動きが指示の切り替わりに合わせて流れるように生成されます。論文の測定では、最初の1コマが出るまで約0.04秒で、比較した手法の中で最短でした。高性能GPUがなくても、8コアのサーバー向けCPUでリアルタイム生成できたと報告されています。広告や体験づくりでは、来場者の言葉や司会者の入力にすぐ応じて踊ったり身ぶりをしたりする展示キャラクター、配信中のコメントで動きが変わるバーチャル出演者、ゲームや映像の動きのラフを文章を打ちながら試すプレビズ（本番前の仮映像）ツールなどが考えられます。待ち時間が会話のテンポを壊さないことが、体験型の企画では大きな価値になります。",
+    "detail": "仕組みは、動きを短いまとまりの「圧縮した信号」に置き換え、直前までの流れと今の文章から次の信号を1回の計算で選んで動きに戻す、というものです。よく使われる拡散モデルは、ぼやけた下書きを何度も描き直して仕上げるため待ち時間が出ますが、MotionEVAはその繰り返しがありません。文章が切り替わった瞬間を知らせる目印と、新しい指示への従い方を少しずつ強める調整も加え、つなぎ目の破綻を抑えています。\n\n従来のストリーミング型の手法より最初の反応が速い一方、全体をまとめて作り直せるオフライン生成では、他の拡散モデルが上回る場合があると著者自身が述べています。\n\n使うにはPython 3.10とPyTorch 2.5の環境を用意し、Hugging Faceから学習済みモデルを入手します。ブラウザで操作するデモと、文章ごとに秒数を指定して生成するスクリプトが公開されています。学習・評価用のコードは今回の公開分には見当たりません。自作キャラクターに使うには、出力された動きの変換作業が必要になると考えられます。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "conditional",
+      "note": "コードはMIT（第三者由来部分を除く）。学習済みモデルとデータセットはそれぞれの条件に従う。Hugging Face側にはライセンス表記が見当たらないため、商用利用前に確認が必要"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/highbridge75/MotionEVA"
+      },
+      {
+        "kind": "project",
+        "url": "https://highbridge75.github.io/MotionEVAPage/"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.07664"
+      },
+      {
+        "kind": "product",
+        "url": "https://huggingface.co/highbridge75/MotionEVA"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/motioneva.jpg",
+    "relatedWorks": [
+      {
+        "title": "DartControl (DART)",
+        "description": "文章指示でリアルタイムに動作を生成・制御する自己回帰型拡散モデル",
+        "url": "https://github.com/zkf1997/DART"
+      },
+      {
+        "title": "MotionStreamer",
+        "description": "文章から人の動きを逐次生成するストリーミング型モデル",
+        "url": "https://github.com/zju3dv/MotionStreamer"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "aria-structure",
     "title": "Aria-Structure",
     "org": "Soatto, Spangher, Caren, Fan, Yang ら（研究チーム。所属はarXivページに記載なし）",
