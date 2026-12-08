@@ -11,16 +11,11 @@
  * を再利用し、この潜在バグを踏襲しない（元スクリプト自体は無改変のため挙動差は生じない）。
  */
 import { normalizeTitleKey } from "./pure.js";
+import { toId } from "../../../scripts/lib/tech-id.mjs";
 
-// ── id生成（build-tech-from-research.mjs::toId と同一アルゴリズム） ────────
+// ── id生成（scripts/lib/tech-id.mjs と共通実装。括弧除去で空なら括弧を残して再slug化） ──
 export function toTechId(name: string): string {
-  return (name || "")
-    .toLowerCase()
-    .replace(/[（(].*?[）)]/g, "")
-    .replace(/[:：].*$/, "")
-    .replace(/[^a-z0-9぀-ヿ一-龯]+/g, "-")
-    .replace(/^-+|-+$/g, "")
-    .slice(0, 60);
+  return toId(name || "");
 }
 
 // ── 書式検証 ────────────────────────────────────────────────────

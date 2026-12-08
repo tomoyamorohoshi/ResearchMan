@@ -13,7 +13,8 @@ import { join } from "node:path";
 // 日次ジョブ(scripts/windows/run-job.mjs)と共有する（意味を一致させるため）。
 import { isHeld, releaseOwnedLock, tryAcquire } from "../../../scripts/lib/git-lock.mjs";
 
-export const DEFAULT_LOCK_PATH = join(tmpdir(), "researchman-git.lock");
+// STUDIO_LOCK_PATH はテスト隔離用（server/testEnv.ts）。本番は日次ジョブと共有の tmpdir 固定パス。
+export const DEFAULT_LOCK_PATH = process.env.STUDIO_LOCK_PATH ?? join(tmpdir(), "researchman-git.lock");
 export const STALE_MS = 90 * 60 * 1000;
 
 export function isLockStale(mtimeMs: number, now: number, staleMs: number = STALE_MS): boolean {

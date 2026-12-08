@@ -28,6 +28,15 @@ test("toTechId: 英語名は小文字スラッグ化される", () => {
   assert.equal(toTechId("Wild3R"), "wild3r");
 });
 
+test("toTechId: 括弧除去で空になる名前は括弧を残して再slug化する（π⁴ (Pi4) → pi4）", () => {
+  assert.equal(toTechId("π⁴ (Pi4)"), "pi4");
+});
+
+test("toTechId: それでも空なら空文字（id生成不可）", () => {
+  assert.equal(toTechId("π⁴"), "");
+  assert.equal(toTechId(""), "");
+});
+
 test("toTechId: 括弧・コロン以降は除去される", () => {
   assert.equal(toTechId("SpatialClaw (NVIDIA)"), "spatialclaw");
   assert.equal(toTechId("Foo: A New Method"), "foo");
