@@ -6,13 +6,14 @@
  * mergeCombinedPhases: Case→Tech直列実行後、2フェーズの結果を1つのJobパッチへ統合する。
  * DESIGN.md §6「両方」・タスク指示: 「途中失敗時はCaseは反映済み・Techは失敗を正確に伝える」。
  */
+import "../testEnv.js";
 import assert from "node:assert/strict";
 import { randomUUID } from "node:crypto";
 import { rm } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import test from "node:test";
-import { getJob, updateJob, writeJobFile, type Job } from "../jobs.js";
+import { JOBS_DIR, getJob, updateJob, writeJobFile, type Job } from "../jobs.js";
 import { buildFailPatch, buildPushFailPatch, terminalStatus as techTerminalStatus } from "./techResearch.js";
 import { terminalStatus as caseTerminalStatus } from "./caseResearch.js";
 import {
@@ -24,7 +25,6 @@ import {
 } from "./combinedResearch.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const JOBS_DIR = path.join(__dirname, "..", "..", "workdir", "jobs");
 
 function phase(overrides: Partial<PhaseResult> = {}): PhaseResult {
   return {
