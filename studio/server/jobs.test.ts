@@ -15,6 +15,7 @@
  * 確認は、パイプラインを経由しない `writeJobFile` で直接ジョブJSONを用意して行う
  * （検証したいのは「ジョブJSONの永続化と読み出し」であってパイプラインの起動ではない）。
  */
+import "./testEnv.js";
 import assert from "node:assert/strict";
 import { randomUUID } from "node:crypto";
 import { mkdir, rm, writeFile } from "node:fs/promises";
@@ -38,13 +39,13 @@ import {
   writeJobFile,
   ValidationError,
   type Job,
+  JOBS_DIR,
 } from "./jobs.js";
 import { DEFAULT_LOCK_PATH } from "./pipeline/lock.js";
 import { enqueueJob, queueSnapshot } from "./pipeline/jobQueue.js";
 import { isJobCancelled, requestCancel, runInJobContext } from "./jobCancel.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const JOBS_DIR = path.join(__dirname, "..", "workdir", "jobs");
 
 /** パイプラインを起動せず、ジョブJSONの永続化(writeJobFile)だけを検証するためのfixture。 */
 function makeFixtureJob(overrides: Partial<Job> = {}): Job {

@@ -28,7 +28,8 @@ import { validateResearchRequest } from "./pipeline/pure.js";
 import { validateIdeaRequest } from "./pipeline/ideaPure.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const JOBS_DIR = path.join(__dirname, "..", "workdir", "jobs");
+// テストは STUDIO_WORKDIR（server/testEnv.ts）で一時ディレクトリへ隔離する（本番のworkdirと共有しない）。
+export const JOBS_DIR = path.join(process.env.STUDIO_WORKDIR ?? path.join(__dirname, "..", "workdir"), "jobs");
 
 // job id は createJob 内の randomUUID() 由来。getJob に渡された id はこの
 // 形式でなければファイルパスに使わずnullを返す（パス・トラバーサル対策）。

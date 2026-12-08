@@ -15,6 +15,7 @@
  * ファイルはテスト内で確実にrm済みにする＝仮に後で誰かがdrainしてもgetJobがnullを返し
  * "skipped"にしかならない）。
  */
+import "../testEnv.js";
 import assert from "node:assert/strict";
 import { randomUUID } from "node:crypto";
 import { mkdirSync, rmSync } from "node:fs";
@@ -22,7 +23,7 @@ import { rm } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import test from "node:test";
-import { writeJobFile, type Job } from "../jobs.js";
+import { JOBS_DIR, writeJobFile, type Job } from "../jobs.js";
 import { DEFAULT_LOCK_PATH } from "./lock.js";
 import { clearPendingRollback, trackForRollback, withThumbTracking } from "./pendingRollback.js";
 import { enqueueJob, processQueueOnce, queueSnapshot, recoverQueueOnStartup, removeFromQueue } from "./jobQueue.js";
@@ -30,7 +31,6 @@ import { enqueueJob, processQueueOnce, queueSnapshot, recoverQueueOnStartup, rem
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 // jobQueue.test.ts は server/pipeline/ に置かれる（server/直下のjobs.test.tsより1階層深い）ため、
 // jobs.ts::JOBS_DIR（server/../workdir/jobs = studio/workdir/jobs）と揃えるには ".." が1つ多く要る。
-const JOBS_DIR = path.join(__dirname, "..", "..", "workdir", "jobs");
 
 function makeFixtureJob(overrides: Partial<Job> = {}): Job {
   return {
