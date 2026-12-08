@@ -144,3 +144,21 @@ test("/api/trash-ids: 認証なしで 200、idの配列だけ（Blob未設定は
     assert.ok(Number(/s-maxage=(\d+)/.exec(cc)?.[1]) <= 120);
   });
 });
+
+test("/api/admin/logout と login: 他サイトOriginからのPOSTは403", async () => {
+  const h = { origin: "https://evil.example", "sec-fetch-site": "cross-site" };
+  const lo = await logoutRoute.POST(new NextRequest("http://localhost/api/admin/logout", { method: "POST", headers: h }));
+  assert.equal(lo.status, 403);
+  assert.ok(!(lo.headers.get("set-cookie") ?? "").includes(ADMIN_COOKIE));
+  const li = await loginRoute.POST(
+    new NextRequest("http://localhost/api/admin/login", { method: "POST", headers: h, body: new URLSearchParams({ passphrase: "x" }) }),
+  );
+  assert.equal(li.status, 403);
+});
+
+test("/api/admin/logout: 同一Originなら通る", async () => {
+  const res = await logoutRoute.POST(
+    new NextRequest("http://localhost/api/admin/logout", { method: "POST", headers: { origin: "http://localhost", host: "localhost" } }),
+  );
+  assert.equal(res.status, 303);
+});
