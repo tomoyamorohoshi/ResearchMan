@@ -3,6 +3,9 @@
 //
 // Cookie の値は「固定ラベルの HMAC-SHA256（鍵=SITE_PASSPHRASE）」で、合言葉そのものは載せない。
 // 合言葉を変えると全 Cookie が無効になる。
+//
+// 【既定は無効（オプトイン）】環境変数 SITE_GATE が "on" のときだけゲートが働く。それ以外は全リクエスト allow。
+// ゲートを戻すとき: Vercel の環境変数に SITE_GATE=on を足して再デプロイするだけ（SITE_PASSPHRASE も必要）。
 
 export const GATE_COOKIE = "rm_gate";
 export const GATE_MAX_AGE_SECONDS = 400 * 24 * 60 * 60;
@@ -90,6 +93,8 @@ export type GateInput = {
   method: string;
   cookieHeader?: string | null;
   authorization?: string | null;
+  /** process.env.SITE_GATE（"on" のときだけゲート有効。未設定・それ以外はゲート無し） */
+  gate?: string | null;
   /** process.env.SITE_PASSPHRASE */
   passphrase?: string | null;
   /** process.env.FAVORITES_SYNC_TOKEN */
@@ -104,7 +109,7 @@ export type GateInput = {
 };
 
 export type GateDecision =
-  | { action: "allow"; reason: "dev" | "exempt" | "bearer" | "cookie" | "signed-image" }
+  | { action: "allow"; reason: "gate-off" | "dev" | "exempt" | "bearer" | "cookie" | "signed-image" }
   | { action: "redirect"; to: string }
   | { action: "deny"; status: 401; error: string };
 
@@ -154,6 +159,14 @@ export async function signedImageOk(
 }
 
 export async function decideGate(input: GateInput): Promise<GateDecision> {
+  if ((input.gate ?? "").trim() !== "on") {
+    // ゲート無効。残存する /unlock へのリンク・ブックマークは next か / へ逃がす。
+    if (input.pathname === "/unlock") {
+      return { action: "redirect", to: safeNextPath(new URLSearchParams(input.search ?? "").get("next")) };
+    }
+    return { action: "allow", reason: "gate-off" };
+  }
+
   const passphrase = normalizePassphrase(input.passphrase);
   if (!passphrase && input.nodeEnv === "development") return { action: "allow", reason: "dev" };
 
