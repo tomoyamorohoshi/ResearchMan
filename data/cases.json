@@ -1,5 +1,47 @@
 [
   {
+    "id": "dear-santa-2026",
+    "title": "dear santa",
+    "summary": "サンタ宛ての手紙52,109通を、子どもの願いや暮らしの困難を読み解くデータに変えた記事。",
+    "client": "The Pudding（Russell Samora / Shelly Tan）",
+    "agency": "",
+    "categories": [
+      "データクリエイティブ",
+      "コンテンツ革新"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "北米"
+    ],
+    "link": "https://pudding.cool/2026/12/santa",
+    "thumbnail": "/thumbnails/dear-santa-2026.jpg",
+    "videoId": "",
+    "overview": "米The PuddingのRussell SamoraとShelly Tanによるインタラクティブ記事。2025年にUSPS Operation Santaに掲載された手紙52,109通を分析し、年齢、欲しい物、綴り間違い、サンタへの質問などを、実際の手紙の画像や引用と図表で読ませる。金銭面の悩みや健康、亡くなった家族に触れる手紙も取り上げている。",
+    "background": "USPS Operation Santaは、サンタ宛ての手紙を匿名化して公式サイトに掲載し、一般の人が「引き受けて」贈り物を届けられる米郵便公社のプログラム。記事は、Internet Archiveに保存された個人情報を伏せた手紙のスキャンを素材にした。ただし2025年に掲載された全通を網羅していない可能性があると注記している。",
+    "execution": "手紙のスキャンをAIで文字起こしし、年齢や願いの内容などを集計。年齢が書かれた37,903通では中央値が5歳で、「Christmas」の綴り間違いは132通りあった。集計の図表やランキングに、手紙を1通ずつめくるカルーセルや全文表示を組み合わせ、手書きの実物と全体傾向を行き来できる構成にしている。本文中の名前は伏せている。",
+    "evaluationImpact": "毎年の季節行事として消費されがちなサンタへの手紙を、子どもの関心や生活を映すまとまった資料として読み直した点が核。年齢や性別による願いの違いに加え、1,000人超の子どもが金銭面の困りごとを書いていたことも示した。大量の手書き文書をAIで文字起こしして分析し、原文と併せて見せる手法は他の題材にも転用できる。",
+    "relatedWorks": [
+      {
+        "title": "USPS Operation Santa",
+        "description": "記事の素材となった手紙が寄せられる米郵便公社のプログラム。匿名化された手紙を一般の人が引き受けて贈り物を届けられる。",
+        "url": "https://en.wikipedia.org/wiki/USPS_Operation_Santa"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/Data",
+      "Tech/AI",
+      "Form/Website"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "pudding",
+    "gateTier": "accept",
+    "discoveryLens": 2
+  },
+  {
     "id": "transvox-tbs-vivant-2023",
     "title": "TransVox™による価値共創 ―ドラマ制作の現場へ―（TBSドラマ『VIVANT』での声質変換技術活用）",
     "summary": "ヤマハの声質変換技術「TransVox™」をTBSドラマ『VIVANT』の制作に提供し、演者の演技表現を保ったまま声色を変換してキャラクター表現を広げた協業事例。",
@@ -130424,7 +130466,7 @@
       "アフリカ"
     ],
     "link": "https://grey.com/ideas/savanna-cider-jab-jab",
-    "videoId": "",
+    "videoId": "qBFHCGAJRvI",
     "overview": "DistellのサイダーブランドSavannaがGrey South Africaと作ったラジオ広告。「toyi-toyi」「gogo」のように音節を重ねる現地の言い回しを使い、新型コロナワクチンの2回接種を呼びかけた。",
     "background": "2021年の年末商戦期に、Savannaは18〜24歳の主要顧客層へ向けて発信した。この層は2回目の接種をあまり意識しておらず、1回で十分だと誤解している人も多かった。そこで2回接種のPfizerワクチンを例に、「2回目も打つ」ことを伝えようとした（Grey）。",
     "execution": "音節を繰り返す言葉が南アフリカの言語に多いことに着目し、そのような語を集めて脚本に使った。繰り返しの語感で「2回が1回に勝る」ことをユーモラスに伝えるラジオ広告「Jab Jab」にした。ラジオは南アフリカで広く聴かれる媒体で、広告の言い回しは日常会話にも広がったとされる。",
@@ -130434,7 +130476,7 @@
       "Tech/Audio",
       "Theme/SocialGood"
     ],
-    "thumbnail": "/thumbnails/distell-jab-jab-kv2.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/qBFHCGAJRvI/hqdefault.jpg"
   },
   {
     "year": "2022",
@@ -156738,7 +156780,7 @@
       "北米"
     ],
     "link": "https://www.provideocoalition.com/adobe-makes-a-tv-commercial-for-adobe-premiere-pro/",
-    "videoId": "47wc2i8N-iM",
+    "videoId": "1Iskkqn0MmE",
     "overview": "Adobeが72andSunny Los Angelesと制作したPremiere Proの広告映画。2021年5月28日に公開された。監督はLinda Codega（RESET）。本編の編集はPremiere Proで行い、VFXとカラーはAlt.vfxが担当した。",
     "background": "ProVideo Coalitionは、プロ向け映像編集ソフトの広告を一般のTV枠で流すこと自体が珍しいとし、新しい動画クリエイターの取り込みを狙った施策と見ている。72andSunnyによれば、制作は世界がロックダウンに入った時期に始まった。",
     "execution": "部屋に閉じこもった若者が周囲の世界を想像で作り替える。アパートの床が抜け落ち、建物が動き、通りの人々が虹色に光る。走り出すと、世界がそのまま彼の想像の風景になる。Queen「Don't Stop Me Now」のカバーに合わせた速いカットでつなぎ、YouTube版は1分15秒。編集はCartel（Chris Catanach）、サウンドデザインはBallad。",
@@ -156748,7 +156790,7 @@
       "Theme/Art",
       "Tech/3D"
     ],
-    "thumbnail": "https://i.ytimg.com/vi/47wc2i8N-iM/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/1Iskkqn0MmE/hqdefault.jpg"
   },
   {
     "year": "2021",
@@ -164383,7 +164425,7 @@
       "欧州"
     ],
     "link": "https://musebyclios.com/sports/lacoste-depicts-loves-destruction-in-epic-ad-from-betc-and-megaforce/",
-    "videoId": "UyYmxuOpTxk",
+    "videoId": "nfJK8kPJzfs",
     "overview": "ラコステのブランドプラットフォーム「Life is a Beautiful Sport」の一作として、BETC Parisが制作した短編フィルム。監督はフランスの映像集団Megaforce。2019年5月に公開され、6秒から98秒までの複数の長さで展開された。",
     "background": "Muse by Cliosによれば、本作は「The Big Leap」「Timeless」に続くシリーズ第3弾で、長年連れ添い疲れの見える恋愛をテーマにした。CB Newsは、ラコステのエレガンスを日常の試練の中で見せる狙いがあったと報じている。",
     "execution": "オウラヤ・アマムラとケヴィン・アザイスが演じるカップルが巨大なアパートで口論し、言葉が激しくなるほど建物にひびが入って崩れ、二人は終末的な光景に投げ込まれる。台詞もナレーションもなく、エディット・ピアフの「愛の讃歌」を全市場でフランス語のまま使った。制作はIconoclast、VFXはTime Based Arts（Shoot報道）。TV、映画館、機内、デジタル、ソーシャルで展開し、写真家オリヴァー・ハドリー・ピアーチによるポートレート3点も同時に公開された（Muse by Clios）。",
@@ -164392,7 +164434,7 @@
       "Form/Film",
       "Theme/Fashion"
     ],
-    "thumbnail": "https://i.ytimg.com/vi/UyYmxuOpTxk/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/nfJK8kPJzfs/hqdefault.jpg"
   },
   {
     "year": "2021",
@@ -164434,7 +164476,7 @@
       "北米"
     ],
     "link": "https://www.bandt.com.au/apples-new-bounce-ad-possibly-coolest-thing-youll-see-week/",
-    "videoId": "yyNtm0LZiKc",
+    "videoId": "9tJcNSl7ju8",
     "overview": "AppleのAirPodsのテレビ・オンライン向けCMで、TBWA\\Media Arts Labが制作した。監督はOscar Hudson（Pulse Films）。2019年6月に公開された。",
     "background": "B&Tによれば、ワイヤレスイヤホンを着けたときの身軽さや音楽に乗る高揚感を、製品説明ではなく身体の動きとして見せることを狙った。1960年代のフランスのノワール映画を思わせるモノクロ映像を採用した。",
     "execution": "暗い通勤風景の中で、AirPodsを着けた男性が地面や壁、車の上で弾みながら街を進む。音楽はTessellatedの「I Learnt Some Jazz Today」。スケートボード映像出身のHudsonが監督し、ウクライナのキーウで撮影した（B&T報道）。",
@@ -164444,7 +164486,7 @@
       "Tech/Device",
       "Theme/Music"
     ],
-    "thumbnail": "https://i.ytimg.com/vi/yyNtm0LZiKc/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/9tJcNSl7ju8/hqdefault.jpg"
   },
   {
     "year": "2021",
