@@ -10669,7 +10669,7 @@
       "メディア発明",
       "コンテンツ革新"
     ],
-    "award": "Media Week Awards 2026 ファイナリスト（Shortlist）：『Turning Human Truth into Content People Trust』『From data to human truth』『Reinventing Media Planning』『From audience to automated conversation targeting』の4エントリーがShortlist入り（受賞ではない）",
+    "award": "Media Week Awards 2026 ファイナリスト（Shortlist）：『Turning Human Truth into Content People Trust』『From data to human truth』『Reinventing Media Planning』『From audience to automated conversation targeting』の4エントリーがShortlist入り（受賞ではない） / Cannes Lions 2026 Media Lions Bronze",
     "year": "2026",
     "regions": [
       "欧州"
@@ -10695,6 +10695,14 @@
       "Tech/Data",
       "Tech/AI",
       "Form/Website"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -25429,7 +25437,7 @@
     "categories": [
       "空間体験"
     ],
-    "award": "",
+    "award": "Cannes Lions 2018 Brand Experience & Activation Lions Gold / Cannes Lions 2018 Design Lions Gold",
     "year": "2018",
     "regions": [
       "アジア"
@@ -25449,6 +25457,20 @@
       "Tech/Robotics",
       "Form/Event",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Brand Experience & Activation",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Design",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -32980,7 +33002,7 @@
     "categories": [
       "社会包摂"
     ],
-    "award": "Cannes Lions 2017 Titanium & Grand Prix for Good",
+    "award": "Cannes Lions 2017 Titanium & Grand Prix for Good / Cannes Lions 2018 Creative Effectiveness Lions Bronze",
     "year": "2016",
     "regions": [
       "グローバル"
@@ -33006,6 +33028,14 @@
       "Form/Product",
       "Theme/SocialGood",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Creative Effectiveness",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -40612,6 +40642,32 @@
       "Form/OOH",
       "Form/App",
       "Theme/Health"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Entertainment",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Health & Wellness",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Health & Wellness",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Sustainable Development Goals",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -47755,6 +47811,20 @@
       "Form/Film",
       "Theme/Health",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Pharma",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Pharma",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -47804,6 +47874,20 @@
       "Form/Installation",
       "Form/OOH",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Industry Craft",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -47854,54 +47938,14 @@
       "Form/Stunt",
       "Theme/Health",
       "Theme/SocialGood"
-    ]
-  },
-  {
-    "id": "mcdonalds-gig-wedding-bowling",
-    "title": "Gig / Wedding / Bowling",
-    "summary": "深夜にマクドナルドへ向かう「カメラロール」を屋外広告に変えた、文化的必然性の証明。",
-    "client": "McDonald's",
-    "agency": "Leo London",
-    "categories": [
-      "Outdoor",
-      "Social",
-      "Brand Experience"
     ],
-    "award": "Cannes Lions 2026 Outdoor Lions Gold",
-    "year": "2026",
-    "regions": [
-      "欧州"
-    ],
-    "link": "https://brand-innovators.com/cannes-lions-winners-2026/",
-    "thumbnail": "https://i.ytimg.com/vi/Po6ryc9F-Hs/hqdefault.jpg",
-    "videoId": "Po6ryc9F-Hs",
-    "overview": "Leo UKがマクドナルド向けに制作した「Camera Rolls」キャンペーンの屋外3部作。ギグ、結婚式、ボウリングという異なる夜の始まりを持つOOHビジュアルが、いずれも同じ結末——深夜のマクドナルドへの立ち寄り——で締めくくられる。スマートフォンのカメラロールUIを忠実に模したグリッド形式で、リアルなファンの写真を使い屋外広告として展開。2026年カンヌライオンズ Outdoor部門ゴールドを受賞した。",
-    "background": "マクドナルドUKは深夜時間帯の来店促進と長期的なブランド愛着の構築という二重課題を抱えていた。競合ひしめくQSR市場で差別化するには、磨き上げたブランドイメージよりも、人々の日常に実際に存在する「文化的必然性」を証明する必要があった。「どんな夜の始まりも、最後はマクドナルドで終わる」というリアルな行動パターンをどう広告化するかが問われていた。",
-    "execution": "Leo UKはファンが自発的に共有したカメラロールを調査し、ギグ・結婚式・ボウリングから始まった夜がマクドナルドで終わるパターンを発見。スマートフォンのフォトグリッドUIを屋外広告面に再現し、実際の写真のような質感でその夜の流れを1コマずつ見せ、最終フレームにマクドナルドの袋とゴールデンアーチを配置した。2026年ブリット・アワードに合わせてローンチし、クリエイターGK BarryがBrits後の自身のカメラロールを投稿してキャンペーンを自然増幅。TikTokとInstagramでも「Add Yours」スタンプを使ったUGC展開へ波及した。",
-    "evaluationImpact": "キャンペーン始動直後にGK Barryの投稿が10万いいねを突破し、ソーシャルでのオーガニック拡散を証明。屋外広告でありながらUGCプラットフォームとして機能するという新しいOOHの在り方を示し、カンヌライオンズ審査員から「プライベートな行動を文化的声明に変えた」と評価された。「Camera Rolls」プラットフォームはコンサートや大型スポーツイベントなど年間の文化的瞬間に連動して繰り返し展開される設計で、英国外のグローバル展開も予定されている。",
-    "relatedWorks": [
+    "awardEntries": [
       {
-        "title": "McDonald's 'Raise Your Arches' (2023)",
-        "description": "眉を上げるだけでマクドナルドに行く合図になるというインサイトを描いたフィルムキャンペーン。Leo UKによるブランドコードの再発明として高く評価された。",
-        "url": "https://leoburnett.co.uk/"
-      },
-      {
-        "title": "McDonald's 'Next Stop, McDonald's' (2024)",
-        "description": "交通機関の案内板フォーマットを模倣したOOHキャンペーン。「いつも近くにある」という存在感を駅や空港の看板言語で表現した。",
-        "url": "https://leoburnett.co.uk/mcdonalds-next-stop-mcdonalds/"
-      },
-      {
-        "title": "Mercado Livre 'Outdoor Grand Prix' Cannes 2026",
-        "description": "2026年カンヌアウトドア部門グランプリ受賞作。公共空間を活用した創造的なOOH表現として同年最高賞を獲得した比較軸となる作品。",
-        "url": "https://www.campaignlive.co.uk/article/mercado-livre-gut-sao-paulo-win-outdoor-grand-prix-cannes-lions-2026/1962414"
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Gold"
       }
-    ],
-    "sources": [
-      "Cannes 2026"
-    ],
-    "tags": [
-      "Form/OOH",
-      "Theme/Food"
     ]
   },
   {
@@ -47952,6 +47996,20 @@
       "Form/OOH",
       "Form/Print",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Print & Publishing",
+        "level": "Grand Prix"
+      }
     ]
   },
   {
@@ -47997,6 +48055,14 @@
     ],
     "sources": [
       "Cannes 2026"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -48046,6 +48112,20 @@
       "Form/Film",
       "Form/OOH",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -48097,6 +48177,20 @@
       "Form/OOH",
       "Theme/Art",
       "Theme/Health"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -48146,6 +48240,14 @@
       "Form/OOH",
       "Form/Print",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Print & Publishing",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -48196,6 +48298,20 @@
       "Form/OOH",
       "Theme/Health",
       "Theme/Mobility"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Industry Craft",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -48242,6 +48358,20 @@
       "Form/Print",
       "Form/Stunt",
       "Theme/Sustainability"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative B2B",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Print & Publishing",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -48289,6 +48419,14 @@
     "tags": [
       "Form/Film",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Brand",
+        "level": "Grand Prix"
+      }
     ]
   },
   {
@@ -48338,6 +48476,32 @@
     "tags": [
       "Form/OOH",
       "Theme/Sustainability"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Print & Publishing",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -48385,6 +48549,14 @@
       "Tech/Data",
       "Form/Event",
       "Theme/Sustainability"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative B2B",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -48435,6 +48607,56 @@
       "Form/SNS",
       "Form/OOH",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Audio & Radio",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Grand Prix"
+      }
     ]
   },
   {
@@ -48484,6 +48706,44 @@
       "Tech/Data",
       "Form/Film",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative B2B",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Business Transformation",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Strategy",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Strategy",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -48532,6 +48792,20 @@
     "tags": [
       "Form/Product",
       "Theme/Health"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Pharma",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -48581,6 +48855,14 @@
       "Form/OOH",
       "Form/SNS",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -48630,6 +48912,26 @@
       "Form/Film",
       "Theme/Health",
       "Theme/Entertainment"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -48679,6 +48981,26 @@
       "Form/Film",
       "Form/OOH",
       "Theme/Retail"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Audio & Radio",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -48728,6 +49050,50 @@
       "Form/Film",
       "Form/App",
       "Theme/Health"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Audio & Radio",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Music",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -48774,6 +49140,38 @@
     "tags": [
       "Form/Film",
       "Theme/Retail"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -48821,6 +49219,20 @@
     "tags": [
       "Form/Film",
       "Theme/Entertainment"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -48868,6 +49280,14 @@
     "tags": [
       "Form/Film",
       "Theme/Fashion"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -48915,6 +49335,26 @@
     "tags": [
       "Form/Film",
       "Theme/Retail"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -48964,6 +49404,32 @@
       "Tech/Device",
       "Form/Film",
       "Theme/Music"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Digital Craft",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -49013,6 +49479,14 @@
       "Form/Film",
       "Theme/Music",
       "Theme/Art"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Audio & Radio",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -49062,6 +49536,20 @@
       "Form/Film",
       "Theme/Fashion",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -49106,6 +49594,14 @@
     "tags": [
       "Form/Film",
       "Theme/Fashion"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -49153,6 +49649,44 @@
     "tags": [
       "Form/Film",
       "Theme/Entertainment"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -49201,6 +49735,26 @@
       "Form/Film",
       "Theme/Sports",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Sport",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -49251,6 +49805,26 @@
       "Form/OOH",
       "Theme/Art",
       "Theme/Sustainability"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Design",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Digital Craft",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Industry Craft",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -49299,6 +49873,20 @@
       "Tech/Web",
       "Form/Website",
       "Theme/Fashion"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Design",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Industry Craft",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -49347,6 +49935,20 @@
     "tags": [
       "Form/Stunt",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -49393,6 +49995,14 @@
     "tags": [
       "Form/OOH",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -49440,6 +50050,14 @@
     "tags": [
       "Form/Film",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -49487,6 +50105,20 @@
     "tags": [
       "Form/OOH",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Industry Craft",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -49537,6 +50169,26 @@
       "Form/OOH",
       "Theme/Sports",
       "Theme/Retail"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Sport",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -49585,6 +50237,20 @@
       "Form/OOH",
       "Form/Stunt",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -49632,6 +50298,14 @@
       "Form/Print",
       "Theme/Sustainability",
       "Theme/Art"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Industry Craft",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -49681,6 +50355,20 @@
       "Form/Product",
       "Theme/Art",
       "Theme/Retail"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -49731,6 +50419,32 @@
       "Form/OOH",
       "Form/Website",
       "Theme/Health"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Design",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -49778,6 +50492,14 @@
       "Form/Event",
       "Form/Installation",
       "Theme/Retail"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -49825,6 +50547,14 @@
     "tags": [
       "Form/OOH",
       "Theme/Retail"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -49874,6 +50604,14 @@
       "Form/OOH",
       "Form/Stunt",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -49923,6 +50661,14 @@
       "Form/Stunt",
       "Form/Installation",
       "Theme/Mobility"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -49972,6 +50718,20 @@
       "Form/OOH",
       "Theme/Sports",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Print & Publishing",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -50020,6 +50780,14 @@
     "tags": [
       "Form/OOH",
       "Theme/Mobility"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -50069,6 +50837,14 @@
       "Form/Print",
       "Theme/Mobility",
       "Theme/Sustainability"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Print & Publishing",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -50117,6 +50893,14 @@
       "Form/Print",
       "Form/Installation",
       "Theme/Sustainability"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Print & Publishing",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -50167,6 +50951,20 @@
       "Form/Exhibition",
       "Theme/Fashion",
       "Theme/Entertainment"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Luxury & Lifestyle",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -50217,6 +51015,26 @@
       "Tech/Data",
       "Form/Website",
       "Theme/Sustainability"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Design",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Digital Craft",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Digital Craft",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -50266,6 +51084,20 @@
       "Form/Film",
       "Theme/Sports",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Data",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -50314,6 +51146,14 @@
       "Tech/Device",
       "Form/Film",
       "Theme/Music"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -50360,6 +51200,14 @@
       "Form/Event",
       "Theme/Art",
       "Theme/Health"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -50409,6 +51257,20 @@
       "Form/Stunt",
       "Theme/Sports",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Print & Publishing",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -50455,6 +51317,14 @@
     "tags": [
       "Form/Film",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -50506,6 +51376,26 @@
       "Tech/Device",
       "Form/Film",
       "Theme/Music"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Music",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -50555,6 +51445,26 @@
       "Form/Stunt",
       "Theme/SocialGood",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Audio & Radio",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Sport",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -50605,6 +51515,32 @@
       "Form/Stunt",
       "Theme/Sports",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Sport",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -50653,6 +51589,14 @@
     "tags": [
       "Form/Film",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -50701,6 +51645,14 @@
       "Form/Stunt",
       "Theme/Health",
       "Theme/Music"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Music",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -50747,6 +51699,14 @@
       "Tech/AI",
       "Form/Event",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Sport",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -50795,6 +51755,14 @@
       "Tech/Data",
       "Form/OOH",
       "Theme/Sustainability"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative B2B",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -50846,6 +51814,14 @@
       "Form/Film",
       "Theme/Sports",
       "Theme/Entertainment"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Gaming",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -50896,6 +51872,50 @@
       "Form/Film",
       "Theme/Health",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Sport",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Sport",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -50944,6 +51964,20 @@
       "Tech/Game",
       "Form/SNS",
       "Theme/Entertainment"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Gaming",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -50995,6 +52029,38 @@
       "Form/SNS",
       "Theme/Health",
       "Theme/Retail"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative B2B",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Commerce",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -51043,6 +52109,20 @@
     "tags": [
       "Form/Film",
       "Theme/Health"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -51091,6 +52171,14 @@
       "Form/SNS",
       "Theme/Health",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -51140,6 +52228,14 @@
     "tags": [
       "Tech/AI",
       "Form/Film"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative B2B",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -51190,6 +52286,26 @@
       "Form/Product",
       "Theme/Mobility",
       "Theme/Health"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Audio & Radio",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Data",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -51240,6 +52356,20 @@
       "Form/Product",
       "Theme/Sports",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Design",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -51288,6 +52418,14 @@
     "tags": [
       "Form/Exhibition",
       "Theme/Health"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -51339,6 +52477,14 @@
       "Form/SNS",
       "Theme/Music",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Audio & Radio",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -51389,6 +52535,20 @@
       "Form/Website",
       "Theme/SocialGood",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Sport",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -51436,6 +52596,14 @@
     "tags": [
       "Form/Stunt",
       "Theme/Retail"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Audio & Radio",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -51484,6 +52652,14 @@
     "tags": [
       "Form/Product",
       "Theme/Music"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Audio & Radio",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -51530,6 +52706,14 @@
       "Form/Installation",
       "Theme/SocialGood",
       "Theme/Fashion"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -51599,6 +52783,18 @@
         "year": 2025,
         "category": "PR",
         "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Strategy",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Design",
+        "level": "Silver"
       }
     ]
   },
@@ -51649,6 +52845,14 @@
       "Form/Product",
       "Theme/Health",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Design",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -51698,6 +52902,14 @@
       "Form/Product",
       "Theme/Health",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Design",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -51747,6 +52959,14 @@
       "Tech/Data",
       "Form/OOH",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -51792,6 +53012,14 @@
       "Form/OOH",
       "Form/Stunt",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -51840,6 +53068,14 @@
     "tags": [
       "Form/OOH",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -51889,6 +53125,38 @@
     "tags": [
       "Form/Product",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Design",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -51939,6 +53207,14 @@
       "Form/Installation",
       "Theme/Health",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -51987,6 +53263,20 @@
     "tags": [
       "Form/Product",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Design",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Design",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -52034,6 +53324,14 @@
       "Form/Product",
       "Form/Print",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Design",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -52082,6 +53380,26 @@
       "Form/Print",
       "Form/OOH",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Design",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Industry Craft",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Industry Craft",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -52131,6 +53449,14 @@
       "Tech/Data",
       "Form/Event",
       "Form/OOH"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -52178,6 +53504,14 @@
       "Form/OOH",
       "Form/Stunt",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -52227,6 +53561,20 @@
       "Tech/AI",
       "Form/OOH",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -52275,6 +53623,20 @@
     "tags": [
       "Form/OOH",
       "Form/Stunt"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -52324,6 +53686,14 @@
       "Form/Stunt",
       "Theme/Retail",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -52370,6 +53740,14 @@
     "tags": [
       "Tech/Device",
       "Form/Stunt"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -52418,6 +53796,32 @@
     "tags": [
       "Form/Product",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -52467,6 +53871,14 @@
       "Form/Event",
       "Theme/Fashion",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -52514,6 +53926,14 @@
       "Form/Stunt",
       "Theme/SocialGood",
       "Theme/Entertainment"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -52562,6 +53982,14 @@
     "tags": [
       "Form/OOH",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -52610,56 +54038,14 @@
       "Form/Print",
       "Form/Film",
       "Theme/Retail"
-    ]
-  },
-  {
-    "id": "back-market-lets-end-fast-tech-print",
-    "title": "Let's End Fast Tech (Print)",
-    "summary": "Appleの「Shot on iPhone」をハイジャックし、スマホ世代間の環境破壊をビジュアル化した印刷広告。",
-    "client": "Back Market",
-    "agency": "Marcel",
-    "categories": [
-      "Design",
-      "Outdoor",
-      "Craft"
     ],
-    "award": "Cannes Lions 2026 Print & Publishing Lions Bronze",
-    "year": "2026",
-    "regions": [
-      "欧州",
-      "北米"
-    ],
-    "link": "https://brand-innovators.com/cannes-lions-winners-2026/",
-    "thumbnail": "https://i.ytimg.com/vi/ArGtdytCMjc/hqdefault.jpg",
-    "videoId": "ArGtdytCMjc",
-    "overview": "Back Marketとマルセル・エージェンシーが展開した「Let's End Fast Tech」のプリント拡張施策。Appleの象徴的な「Shot on iPhone」のビジュアルコードを逆手に取り、スマートフォン世代を跨いだ環境破壊の実態を「ビフォー・アフター」形式で告発。ニューヨーク、ロンドン、パリ、マドリード、ハンブルクの主要屋外面に掲出された。",
-    "background": "使い捨てを前提とした「ファスト・テック」文化が拡大するなか、電子廃棄物は世界規模の環境問題に発展している。デジタル産業は現在の温室効果ガス排出量の4%を占め、2040年には14%に達すると予測される。リファービッシュ品マーケットプレイスのBack Marketは、消費者の買い替え行動を変えるため、業界構造そのものへの問題提起を打ち手として選んだ。",
-    "execution": "4枚の印刷広告は、スイス・アルプスのローヌ氷河やユタ州レイク・パウエルのローン・ロック・ビーチなど実在する自然景観を題材に、スマートフォンの世代交代に合わせた環境劣化を並置。Appleの「Shot on iPhone」フォーマットを精巧にパロディ化することで、テックブランドの美的言語をそのまま批判の武器に転換した。アース・デイ（4月22日）直前にローンチし、OOH・SNS・インフルエンサー施策・マニフェスト映像と連動して展開された。",
-    "evaluationImpact": "「Shot on iPhone」というポップカルチャーの記号を批評的に転用した逆説的アプローチが、プリント広告のクラフトとコンセプトの両面で高く評価された。同キャンペーンはCannes Lions 2026でPrint & Publishing Lions Bronzeのほか、別部門でGold Lionも受賞。スマートフォンの寿命を2.5年から5年に延ばすだけで年間CO2排出量を49%削減できるという科学的根拠を視覚化し、消費者行動変容を促すメッセージとして広く波及した。",
-    "relatedWorks": [
+    "awardEntries": [
       {
-        "title": "Back Market – Life After Ad",
-        "description": "OOH広告素材を農業用育苗バッグにリサイクルした環境活動型キャンペーン。廃材に第二の命を与えることでリファービッシュの哲学を体現した。",
-        "url": "https://www.adsoftheworld.com/campaigns/let-s-end-fast-tech"
-      },
-      {
-        "title": "Back Market – The Last Shot Gallery",
-        "description": "ロンドン・フィッツロビアで開催された2日間の没入型展覧会。著名な自然景観を環境破壊データに基づくデジタルアートで再解釈し、ファスト・テックの代償を可視化した。",
-        "url": "https://adsofbrands.net/en/news/back-market-launches-the-last-shot-gallery-a-bold-campaign-exposing-fast-tech-s-hidden-damage/8806"
-      },
-      {
-        "title": "Patagonia – Don't Buy This Jacket",
-        "description": "自社製品の購入自粛を訴えた反消費主義の広告。環境負荷を正面から告発するブランドコミュニケーションの先駆的事例として、Back Marketの戦略的姿勢と共鳴する。",
-        "url": "https://www.patagonia.com/stories/dont-buy-this-jacket/story-18615.html"
+        "org": "cannes",
+        "year": 2026,
+        "category": "Print & Publishing",
+        "level": "Bronze"
       }
-    ],
-    "sources": [
-      "Cannes 2026"
-    ],
-    "tags": [
-      "Form/Print",
-      "Form/OOH",
-      "Theme/Sustainability"
     ]
   },
   {
@@ -52709,6 +54095,14 @@
       "Form/Print",
       "Theme/Art",
       "Theme/Retail"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Print & Publishing",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -52758,6 +54152,32 @@
       "Form/Film",
       "Theme/Health",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Strategy",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Digital Craft",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -52806,6 +54226,20 @@
       "Tech/AI",
       "Tech/3D",
       "Form/App"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Digital Craft",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Digital Craft",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -52854,6 +54288,14 @@
     "tags": [
       "Form/Print",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Print & Publishing",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -52902,55 +54344,20 @@
       "Tech/AI",
       "Form/Event",
       "Theme/Sports"
-    ]
-  },
-  {
-    "id": "heinz-look-familiar-outdoor",
-    "title": "Heinz Look Familiar (Outdoor)",
-    "summary": "世界中のフライドポテトボックスがハインツのキーストーンロゴと同じ形だという視覚的真実を屋外広告で証明し、競合なき「暗黙のブランド支配」を宣言した。",
-    "client": "Heinz",
-    "agency": "Rethink",
-    "categories": [
-      "Outdoor",
-      "Design",
-      "Integrated"
     ],
-    "award": "Cannes Lions 2026 Outdoor Lions Bronze",
-    "year": "2026",
-    "regions": [
-      "北米",
-      "グローバル"
-    ],
-    "link": "https://brand-innovators.com/cannes-lions-winners-2026/",
-    "thumbnail": "https://i.ytimg.com/vi/ipKFJHdSxv0/hqdefault.jpg",
-    "videoId": "ipKFJHdSxv0",
-    "overview": "ハインツが世界33市場の交通ハブや都市中心部に展開した屋外広告キャンペーン。ファストフード店のフライドポテトボックスの形状がハインツ150年の歴史を持つキーストーンロゴと酷似しているという視覚的事実を活用し、製品を見せずにブランドの存在感を証明。翻訳不要のビジュアル言語で、ハインツが「フライドポテトには必須」であることをグローバルに訴求した。",
-    "background": "ハインツはケチャップカテゴリにおける価格競争を避け、ブランドの感情的つながりで市場優位を維持する戦略を持つ。2023年に始まったグローバルプラットフォーム「It Has To Be HEINZ」のもと、150年以上守り続けてきたキーストーンロゴが「フライドポテトを頼む場所どこにでもある」という潜在的真実を消費者に気づかせる必要があった。特にUber Eatsなどデジタルチャネルでの購買行動拡大を見据えたブランド再想起が課題だった。",
-    "execution": "世界中のファストフード店・テイクアウト店のフライドポテトボックスとハインツのキーストーンロゴを並置する高インパクトOOHポスターを米国・カナダ・英国・ブラジル・メキシコ・UAE・中国・ドイツの33市場に展開。テキスト不要の純粋ビジュアル表現で言語の壁を超えた。屋外広告にとどまらずUber Eatsとの購買連携、デジタル・ソーシャル・インフルエンサーとも統合されたキャンペーンのOOH軸として機能した。",
-    "evaluationImpact": "Cannes Lions 2026 Outdoor Lions Bronze（Social Behaviourサブカテゴリ）受賞に加え、同キャンペーンはPrint &amp; Publishing Grand Prixも獲得。カナダでは世帯浸透率3.38%増加・年間売上18.5億円超、米国ではUber Eats内販売+222%増を達成。審査委員長は「製品を見せずにブランドの存在感を示した傑出した自信」と高く評価。33市場でのOOH展開が購買行動への直接転換に貢献した。",
-    "relatedWorks": [
+    "awardEntries": [
       {
-        "title": "Heinz \"It Has To Be HEINZ\" (2023)",
-        "description": "Look Familiarの母体となったハインツ150年史上初のグローバル統一クリエイティブプラットフォーム。ブランドへの感情的偏愛を世界共通言語で表現した起点。",
-        "url": "https://www.youtube.com/watch?v=GR2NjU6fhZw"
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Bronze"
       },
       {
-        "title": "Mercado Livre \"Field Barcode\" (2026)",
-        "description": "スタジアムのピッチ全体をスキャン可能なバーコードに変えたCannes 2026 Outdoor Grand Prix。物理空間をブランド体験に転換する同年のOOH革新事例。",
-        "url": "https://www.youtube.com/watch?v=0R4EG1IZ7lE"
-      },
-      {
-        "title": "Heinz \"Look Familiar?\" Case Study",
-        "description": "同キャンペーンの詳細ケーススタディ。Rethink Torontoによる戦略・クリエイティブ・結果をまとめた公式資料。",
-        "url": "https://www.famouscampaigns.com/2026/06/case-study-heinz-look-familiar/"
+        "org": "cannes",
+        "year": 2026,
+        "category": "Digital Craft",
+        "level": "Bronze"
       }
-    ],
-    "sources": [
-      "Cannes 2026"
-    ],
-    "tags": [
-      "Form/OOH",
-      "Theme/Food"
     ]
   },
   {
@@ -53000,6 +54407,14 @@
       "Form/Print",
       "Theme/Sports",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Print & Publishing",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -53045,6 +54460,14 @@
     "tags": [
       "Form/Film",
       "Theme/Music"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -53094,6 +54517,20 @@
       "Tech/AI",
       "Form/SNS",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Digital Craft",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -53142,6 +54579,14 @@
     "tags": [
       "Form/Print",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Print & Publishing",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -53187,56 +54632,14 @@
     "tags": [
       "Form/Film",
       "Theme/Mobility"
-    ]
-  },
-  {
-    "id": "persil-it-starts-outside-print",
-    "title": "It Starts Outside (Print)",
-    "summary": "アーセナル女子選手の幼少期の写真で、屋外遊びが未来のアスリートを育てると証明したプリントキャンペーン。",
-    "client": "Dirt is Good / Persil",
-    "agency": "Frank",
-    "categories": [
-      "Outdoor",
-      "Design",
-      "PR"
     ],
-    "award": "Cannes Lions 2026 Print & Publishing Lions Bronze",
-    "year": "2026",
-    "regions": [
-      "欧州"
-    ],
-    "link": "https://brand-innovators.com/cannes-lions-winners-2026/",
-    "thumbnail": "/thumbnails/persil-it-starts-outside-print.jpg",
-    "videoId": "",
-    "overview": "Persil（Dirt is Good）がアーセナル女子フットボールクラブと組み、屋外遊びの重要性を訴えるプリント＆OOHキャンペーン「It Starts Outside」を展開。アレッシア・ルッソ、クロエ・ケリー、ベス・ミードら選手の幼少期に撮影された初公開の写真を使い、偉大なアスリートの旅がすべて屋外での自由な遊びから始まることを視覚的に証明した。ロンドンのエミレーツ・スタジアム周辺やサルフォードのメディアシティなど、象徴的な屋外広告枠と印刷媒体で展開された。",
-    "background": "Persilの調査によると、英国の保護者世代（58%）は子ども時代に週3日以上の屋外遊びを経験していたが、現代の女の子でそれを体験しているのはわずか33%にとどまる。女の子が屋外遊びから離れる平均年齢は8歳で、スポーツイングランドのデータでは女の子は男の子より22%屋外活動が少ない。「泥で汚れるのが嫌」という理由で屋外遊びを避ける女の子は5人に1人に上り、ブランドのパーパス「Dirt Is Good」を体現する社会課題として訴求する必然性があった。",
-    "execution": "選手たちが実家から取り寄せた自身の幼少期の写真をスキャンし、加工を最小限に抑えた生々しくリアルな映像でビジュアルを構成。プロデビュー前の庭先や公園、路地で無邪気に遊ぶ姿が、エリートアスリートのイメージを覆す親しみやすさをもたらした。Frank（London）がクリエイティブを主導し、MINDSHARE Londonによるメディアプランニング、GOLINによるPR、キャンペーン全体の制作にはOFFCUT LondonやCURIOUS PRODUCTIONSが参加。プリント媒体と大型屋外広告を核に、小学校でのプログラムやアーセナルの試合会場でのアクティベーションも実施した。",
-    "evaluationImpact": "ブランドの長年のプラットフォーム「Dirt Is Good」を感情的・社会的な文脈で再活性化し、文化エンゲージメントの力を示したことがカンヌ審査員に評価された。プリントという媒体でありながら、実在の選手の個人的アーカイブ写真を使うことで高い信頼性と感情的共鳴を生み出した点が差別化要因。キャンペーン認知層の50%が「Persilの使用量が増えた」と回答し、ブランドの親和性も向上。女の子の屋外遊び促進という社会課題への取り組みとして国内外のメディアでも広く報道された。",
-    "relatedWorks": [
+    "awardEntries": [
       {
-        "title": "Persil – Free Rangers (2016)",
-        "description": "子どもの自由な外遊びを支持したPersilのロングランキャンペーン。「Dirt is Good」プラットフォームの原点となった感情訴求フィルムシリーズ。",
-        "url": "https://www.dirtisgood.com/"
-      },
-      {
-        "title": "Sport England – This Girl Can (2015)",
-        "description": "女性とスポーツ参加の障壁を取り除くためにスポーツイングランドが展開した社会変革キャンペーン。女性の身体活動促進に大きく貢献した。",
-        "url": "https://www.thisgirlcan.co.uk/"
-      },
-      {
-        "title": "Nike – Dream Crazier (2019)",
-        "description": "女性アスリートの闘いと勝利を描いたナイキのプリント＆フィルムキャンペーン。女性スポーツの社会的価値を再定義した。",
-        "url": "https://www.nike.com/"
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment",
+        "level": "Bronze"
       }
-    ],
-    "sources": [
-      "Cannes 2026"
-    ],
-    "tags": [
-      "Form/Print",
-      "Form/OOH",
-      "Theme/Sports",
-      "Theme/SocialGood"
     ]
   },
   {
@@ -53286,6 +54689,14 @@
       "Tech/AI",
       "Form/Event",
       "Theme/Entertainment"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -53335,6 +54746,20 @@
       "Form/Film",
       "Theme/Sports",
       "Theme/Entertainment"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Sport",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -53384,6 +54809,32 @@
       "Tech/Web",
       "Form/Website",
       "Theme/Music"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Audio & Radio",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Music",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -53431,6 +54882,26 @@
       "Form/SNS",
       "Form/Film",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -53479,6 +54950,38 @@
       "Form/Film",
       "Theme/SocialGood",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative B2B",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Strategy",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -53527,6 +55030,14 @@
     "tags": [
       "Form/MV",
       "Theme/Music"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Music",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -53576,6 +55087,26 @@
       "Tech/Game",
       "Form/Event",
       "Theme/Music"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Gaming",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Music",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -53622,6 +55153,32 @@
       "Form/MV",
       "Form/SNS",
       "Theme/Music"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Music",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -53673,6 +55230,14 @@
       "Form/SNS",
       "Theme/Music",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Music",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -53724,6 +55289,14 @@
       "Form/Product",
       "Theme/Entertainment",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -53772,6 +55345,14 @@
       "Form/Stunt",
       "Theme/Sports",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Sport",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -53822,6 +55403,14 @@
       "Form/Exhibition",
       "Theme/Music",
       "Theme/Entertainment"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Music",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -53871,6 +55460,38 @@
       "Form/Stunt",
       "Theme/Music",
       "Theme/Retail"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Music",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -53921,6 +55542,20 @@
       "Form/Film",
       "Theme/Sports",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Sport",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -53971,6 +55606,14 @@
       "Tech/Data",
       "Form/Product",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Sport",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -54018,6 +55661,20 @@
       "Tech/Data",
       "Form/Film",
       "Theme/Sustainability"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Strategy",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Gaming",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -54066,6 +55723,14 @@
       "Form/Event",
       "Form/Stunt",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Sport",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -54114,6 +55779,14 @@
       "Tech/Game",
       "Form/SNS",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Gaming",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -54165,6 +55838,14 @@
       "Form/SNS",
       "Form/Film",
       "Theme/Entertainment"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Gaming",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -54211,6 +55892,14 @@
       "Tech/Game",
       "Form/App",
       "Theme/Entertainment"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Gaming",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -54261,6 +55950,14 @@
       "Form/Film",
       "Form/SNS",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Sport",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -54310,6 +56007,14 @@
       "Form/Product",
       "Theme/Sports",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Sport",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -54359,6 +56064,14 @@
       "Form/Stunt",
       "Theme/Sports",
       "Theme/Health"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -54408,6 +56121,14 @@
       "Form/Product",
       "Form/Event",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Sport",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -54456,6 +56177,14 @@
     "tags": [
       "Form/Film",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Sport",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -54505,6 +56234,20 @@
       "Form/Stunt",
       "Form/Film",
       "Theme/Sustainability"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -54579,6 +56322,36 @@
         "year": 2025,
         "category": "Titanium",
         "level": "Titanium"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Effectiveness",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Effectiveness",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Effectiveness",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Bronze"
       }
     ]
   },
@@ -54629,6 +56402,14 @@
       "Form/Event",
       "Theme/Food",
       "Theme/Health"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -54678,6 +56459,14 @@
       "Tech/Device",
       "Form/App",
       "Theme/Health"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -54727,6 +56516,26 @@
       "Form/Website",
       "Form/Film",
       "Theme/Health"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Strategy",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -54775,6 +56584,14 @@
     "tags": [
       "Form/Film",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -54824,6 +56641,20 @@
       "Form/Film",
       "Form/SNS",
       "Theme/Mobility"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative B2B",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -54875,52 +56706,38 @@
       "Form/SNS",
       "Form/Film",
       "Theme/Health"
-    ]
-  },
-  {
-    "id": "hansa-pilsener-delulu-is-the-solulu",
-    "title": "Delulu is the Solulu",
-    "summary": "Gen Zスラングを逆手に取り「30歳未満お断り」のビールが贈る、痛快なラジオスポット。",
-    "client": "Hansa Pilsener",
-    "agency": "Joe Public",
-    "categories": [
-      "Audio"
     ],
-    "award": "Cannes Lions 2026 Audio & Radio Lions Bronze",
-    "year": "2026",
-    "regions": [
-      "中東・アフリカ"
-    ],
-    "link": "https://lbbonline.com/work/168873",
-    "thumbnail": "/thumbnails/hansa-pilsener-delulu-is-the-solulu.jpg",
-    "videoId": "",
-    "overview": "「Delulu is the Solulu」は、南アフリカのビールブランドHansa Pilsenerが展開したラジオキャンペーン「You Deserve a Beer」の一篇。Gen Zスラングを駆使した熱弁調スポットで若者の\"努力\"を称えるふりをしつつ、最後に「でも、ハンサは30歳以上のためのビールだ」と落とす逆説的ユーモアが話題を呼び、Cannes Lions 2026でBronzeを受賞した。",
-    "background": "南アフリカのビール市場では多くのブランドが18〜30歳の若者獲得を競う中、Hansa Pilsenerはあえて逆張りし「30歳未満お断り」というポジションを確立してきた。同ブランドは「Not for persons under the age of 30」プラットフォームを2024年に打ち出し、世代間の\"仕事観の違い\"というリアルな文化的洞察を武器に、30代以上への訴求を強化する必要があった。",
-    "execution": "南アフリカのコメディアンMojak独特のドライな語り口を起用し、Gen Zスラング「Delulu is the Solulu（妄想こそが解決策）」を題材に、ロッカールーム式の感動的スピーチ風の構成で制作。アップリフティングな楽曲と力強いナレーションで若者の\"努力\"を讃えるかのように見せながら、最後に「ハンサはあなたのような人のためのビールではない」とひっくり返すオーディオ演出が核となっている。「Healing Era」「The Hustle」と合わせた3篇のキャンペーンとして展開された。",
-    "evaluationImpact": "Cannes Lions 2026 Radio & Audio LionsにてScript部門Bronze（キャンペーン）を受賞。若者文化のスラングを逆手に取ったコピーライティングの妙と、30歳以上という逆張りターゲティング戦略が審査員に評価された。若者を排除することで熟年層のブランドロイヤルティを高めるという希少なアプローチが、南アフリカ広告界で注目を集めた。",
-    "relatedWorks": [
+    "awardEntries": [
       {
-        "title": "Hansa Pilsener – The Hustle (Cannes Lions 2026 Bronze)",
-        "description": "同キャンペーンの別篇。「The Hustle」でもGen Zの仕事ぶりをからかいながら、ハンサが30代以上のビールであることを宣言するラジオスポット。",
-        "url": "https://www.youtube.com/watch?v=cqUa2mLcc5o"
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Bronze"
       },
       {
-        "title": "Hansa Pilsener – Not for Sale to Persons Under 30 (Joe Public)",
-        "description": "「30歳未満販売禁止」という逆張りプラットフォームを確立した元祖キャンペーン。ブランドの独自ポジショニングの起点となった。",
-        "url": "https://www.joepublic.com/work/hansa-pilsener---not-for-sale-to-persons-under-30"
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Bronze"
       },
       {
-        "title": "Hansa Pilsener – There's a Beer for You (The One Show)",
-        "description": "AB InBevとJoe Publicによる関連受賞作。成熟世代に向けた「あなたのためのビールがある」というメッセージで国際的評価を受けた。",
-        "url": "https://www.oneclub.org/awards/theoneshow/-award/58670/theres-a-beer-for-you/"
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Bronze"
       }
-    ],
-    "sources": [
-      "Cannes 2026"
-    ],
-    "tags": [
-      "Form/Film",
-      "Theme/Food"
     ]
   },
   {
@@ -54970,53 +56787,14 @@
       "Form/Film",
       "Theme/Health",
       "Theme/SocialGood"
-    ]
-  },
-  {
-    "id": "hansa-pilsener-healing-era",
-    "title": "Healing Era",
-    "summary": "30歳以上の「本物の苦労」を称え、Z世代の自称ハードワークを笑い飛ばす痛快なラジオキャンペーン。",
-    "client": "Hansa Pilsener (AB InBev)",
-    "agency": "Joe Public",
-    "categories": [
-      "Audio",
-      "Craft"
     ],
-    "award": "Cannes Lions 2026 Audio & Radio Lions Bronze",
-    "year": "2026",
-    "regions": [
-      "中東・アフリカ"
-    ],
-    "link": "https://lbbonline.com/work/168873",
-    "thumbnail": "https://i.ytimg.com/vi/HPDgR3wQj8E/hqdefault.jpg",
-    "videoId": "HPDgR3wQj8E",
-    "overview": "南アフリカのビールブランド、ハンサ・ピルスナーが展開した3本のラジオスポットキャンペーン。「Healing Era」「The Hustle」「Delulu is the Solulu」で構成され、Z世代の\"努力\"を壮大なロッカールームスピーチ風に称える演出を使いながら、最後にオチで「それはハンサの飲み手ではない」と突き放すユーモラスな構成が話題を呼んだ。",
-    "background": "ハンサ・ピルスナーは南アフリカで長年親しまれてきた30歳以上の男性をコアターゲットとするビールブランド。若者向けプレミアムビール市場が拡大するなか、あえて「30歳未満お断り」というブランドプラットフォームを2024年に確立。人生経験を積んだ世代こそが相応しいというポジショニングを徹底強化する必要があった。",
-    "execution": "南アフリカのコメディアン、Mojak Lehokoの乾いた語り口を起用し、感動的なBGMとともにZ世代の日常的な「頑張り」（セルフケア、ソーシャルメディア的な努力など）を英雄的に称え上げる。スポット終盤でそれが実はハンサには値しないと逆転する構成が鍵。クリエイティブディレクター Daniel Fisherが脚本を書き、サウンドデザイナーSergio Da Cruzが音響演出を担当した。",
-    "evaluationImpact": "Cannes Lions 2026のRadio & Audio LionsでScript（Campaign）部門のBronze Lionを受賞し、南アフリカのジョー・パブリックにとって同年カンヌ初受賞となった。同キャンペーンはThe One Show 2026でもMerit（Use of Humor）を獲得。ラジオという南アフリカで依然影響力を持つメディアを活かし、現代のスラングと文化的ユーモアを巧みに融合させたクラフトが国際的に高く評価された。",
-    "relatedWorks": [
+    "awardEntries": [
       {
-        "title": "There's a Beer for You (Hansa Pilsener)",
-        "description": "同じJoe PublicによるハンサのTVCMキャンペーン。30歳以上の人生経験を讃えるブランドプラットフォームの起点となった作品。",
-        "url": "https://www.youtube.com/watch?v=-_eeomhqbaw"
-      },
-      {
-        "title": "Hansa Pilsener You Deserve a Beer – The Hustle",
-        "description": "Healing Eraと同シリーズのラジオスポット。Z世代の「ハッスル」ぶりをユーモラスに称えながらブランドの世代観を示す。",
-        "url": "https://www.youtube.com/watch?v=cqUa2mLcc5o"
-      },
-      {
-        "title": "AB InBev / Hansa Pilsener – The One Show 2026",
-        "description": "同キャンペーンがThe One Show 2026でMerit（Craft – Use of Humor）を受賞した際のエントリーページ。",
-        "url": "https://www.oneclub.org/awards/theoneshow/-award/58670/theres-a-beer-for-you/"
+        "org": "cannes",
+        "year": 2026,
+        "category": "Pharma",
+        "level": "Bronze"
       }
-    ],
-    "sources": [
-      "Cannes 2026"
-    ],
-    "tags": [
-      "Form/Film",
-      "Theme/Food"
     ]
   },
   {
@@ -55064,6 +56842,14 @@
     "tags": [
       "Tech/Audio",
       "Form/Stunt"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Audio & Radio",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -55113,6 +56899,14 @@
       "Tech/Data",
       "Form/App",
       "Theme/Health"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Pharma",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -55159,6 +56953,14 @@
     "tags": [
       "Form/Product",
       "Theme/Health"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Pharma",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -55209,6 +57011,26 @@
       "Tech/Audio",
       "Form/App",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Audio & Radio",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Sustainable Development Goals",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -55258,52 +57080,14 @@
       "Form/Website",
       "Theme/Food",
       "Theme/SocialGood"
-    ]
-  },
-  {
-    "id": "hansa-pilsener-the-hustle",
-    "title": "The Hustle",
-    "summary": "30歳以上の飲み手を讃えるためにZ世代の「努力」を皮肉ったラジオキャンペーン。",
-    "client": "Hansa Pilsener",
-    "agency": "Joe Public",
-    "categories": [
-      "Audio"
     ],
-    "award": "Cannes Lions 2026 Audio & Radio Lions Bronze",
-    "year": "2026",
-    "regions": [
-      "中東・アフリカ"
-    ],
-    "link": "https://www.bizcommunity.com/article/hansa-pilseners-witty-radio-campaign-raises-a-beer-to-the-over-30s-956564a",
-    "thumbnail": "https://i.ytimg.com/vi/cqUa2mLcc5o/hqdefault.jpg",
-    "videoId": "cqUa2mLcc5o",
-    "overview": "「The Hustle」は、南アフリカのHansa Pilsenerが展開する「You Deserve a Beer」シリーズのラジオCMの一つ。「Healing Era」「Delulu is the Solulu」とともに3本のスポットで構成され、Z世代の\"頑張り\"を大げさに称賛しつつ、最後に「でもHansaは30歳以上のビールです」と落とすユーモラスな構成がカンヌ2026のAudio &amp; Radio LionsでBronzeを受賞した。",
-    "background": "南アフリカのビール市場では多くのブランドが18〜30歳の若年層獲得に躍起になっている。Hansa Pilsenerはその逆張りを選び、2024年に「30歳未満お断り（Not for persons under the age of 30）」というプラットフォームを立ち上げ、30歳以上の消費者を正面から訴求するブランドポジションを確立。本キャンペーンはそのプラットフォームを発展させ、世代間の「仕事観の違い」という文化的インサイトを武器に新たなラジオシリーズとして展開した。",
-    "execution": "南アフリカの人気コメディアンMojak Lehokoが、スポーツの試合前のロッカールームスピーチを模した語り口で「ベッドの上でメールを返した」「在宅でがんばった」といったZ世代の行動を壮大に称える。エモーショナルなBGMと力強いナレーションで英雄譚のように積み上げながら、最後に「あなたはビールに値する…でもHansaじゃない」と落とすツイスト構成。制作はJoe PublicのサウンドスタジオStudiJoeで行われた。",
-    "evaluationImpact": "カンヌライオンズ2026のAudio &amp; Radio LionsにてScript（Campaign）部門でBronzeを受賞し、南アフリカのJoe Publicとして同年カンヌ初受賞を記録。またThe One Show 2026ではRadio &amp; Audio-First Craft（Use of Humor）部門でMeritを獲得。2025年のCreative Circle Best of the Year Awardsではラジオ部門1位に輝いており、明確なブランドプラットフォームを一貫したユーモアと文化的洞察で実行した好例として業界から高く評価されている。",
-    "relatedWorks": [
+    "awardEntries": [
       {
-        "title": "Hansa Pilsener – Healing Era (Radio Spot)",
-        "description": "「The Hustle」と同シリーズ。「癒しの時間」を過ごすZ世代を壮大に称えつつHansaは30歳以上のビールと落とすスポット。",
-        "url": "https://www.youtube.com/watch?v=cqUa2mLcc5o"
-      },
-      {
-        "title": "Hansa Pilsener – Not for Persons Under the Age of 30 (Platform Launch 2024)",
-        "description": "本キャンペーンの母体となったブランドプラットフォーム。30歳以上をターゲットに据え、Z世代文化を逆手にとった独自ポジショニングを確立した。",
-        "url": "https://www.bizcommunity.com/article/hansa-pilseners-witty-radio-campaign-raises-a-beer-to-the-over-30s-956564a"
-      },
-      {
-        "title": "Joe Public – Cannes Lions 2026 受賞報告",
-        "description": "Joe PublicがカンヌライオンズでBronzeを獲得し、南アフリカのエージェンシーとして2026年の受賞第一号となったことを伝えるBizCommunityの記事。",
-        "url": "https://www.bizcommunity.com/article/joe-public-kickstarts-sas-2026-campaign-953574a"
+        "org": "cannes",
+        "year": 2026,
+        "category": "Audio & Radio",
+        "level": "Bronze"
       }
-    ],
-    "sources": [
-      "Cannes 2026"
-    ],
-    "tags": [
-      "Form/Film",
-      "Theme/Food"
     ]
   },
   {
@@ -55353,54 +57137,32 @@
       "Form/OOH",
       "Theme/Sports",
       "Theme/Retail"
-    ]
-  },
-  {
-    "id": "the-ordinary-periodic-fable",
-    "title": "THE PERIODIC FABLE（The Ordinary）",
-    "summary": "美容業界の「科学的っぽいが意味のない言葉」に正面から反論——The OrdinaryがCannes 2026でHealth & Wellness Grand Prixを受賞した、美容マーケティングの欺瞞を告発する寓話広告。",
-    "client": "The Ordinary（DECIEM）",
-    "agency": "Uncommon Creative Studio / Smuggler London",
-    "categories": [
-      "カルチャーインサイト",
-      "コンテンツ革新",
-      "社会包摂"
     ],
-    "award": "Cannes Lions 2026 Health & Wellness Grand Prix",
-    "year": "2026",
-    "regions": [
-      "グローバル"
-    ],
-    "link": "https://www.youtube.com/watch?v=Ev3KoGalZdM",
-    "thumbnail": "https://i.ytimg.com/vi/N0PofH4blq8/hqdefault.jpg",
-    "videoId": "N0PofH4blq8",
-    "overview": "美容業界で横行する「科学的に聞こえるが実証されていない」マーケティング言語（「細胞レベルで再生」「量子エネルギー注入」等）を寓話（ファブル）形式で批判したキャンペーン。The Ordinaryの「成分を正直に表示する」というブランドポリシーを、業界全体への告発として視覚化した。",
-    "background": "The Ordinary（DECIEM）は「美容業界の誇大広告に反対し、成分をそのまま正直に表示する」というブランドアイデンティティで成長した。Uncommon Creative Studioが「競合他社の誇大広告を寓話として告発する」というアプローチを提案し、業界全体への公開状として制作された。",
-    "execution": "架空の美容ブランドが「時代の流行語（量子・AI・バイオハック等）」を使った架空の製品プロモーションを寓話形式で展開し、最後に「The Ordinaryはこうした言葉を使わない」というメッセージで締める。Smuggler London制作の映像は「お伽話」の絵本スタイルで制作。",
-    "evaluationImpact": "Cannes Lions 2026 Health & Wellness Grand Prix受賞。「競合批判」ではなく「業界批判」という設計が誠実さを担保した。美容・ウェルネス広告の言語規制議論を再燃させ、業界団体が自主基準見直しを検討した。",
-    "relatedWorks": [
+    "awardEntries": [
       {
-        "title": "Dove「Real Beauty Redefined for the AI Era」(2024年）",
-        "description": "同じく美容業界の「作られた美」への反論キャンペーン。AI生成美女問題へのDoveの回答。",
-        "url": "https://www.youtube.com/watch?v=8vYoL8nga-A"
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Silver"
       },
       {
-        "title": "Dove「Evolution」(2006年）",
-        "description": "美容業界の「作られた美」を暴いた原点。The Periodic Fableの20年後の後継事例として系譜が繋がる。",
-        "url": "https://www.youtube.com/watch?v=iYhCn0jf46U"
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Silver"
       },
       {
-        "title": "Burger King「Moldy Whopper」(2020年）",
-        "description": "「業界の暗黙のルールを逆手に取って正直さを体現する」という同じ設計思想。",
-        "url": "https://www.youtube.com/watch?v=f9B9HGQsx0k"
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Bronze"
       }
-    ],
-    "sources": [
-      "Cannes 2026"
-    ],
-    "tags": [
-      "Form/Film",
-      "Theme/Health"
     ]
   },
   {
@@ -55450,6 +57212,14 @@
       "Tech/Audio",
       "Form/Stunt",
       "Theme/Mobility"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Audio & Radio",
+        "level": "Grand Prix"
+      }
     ]
   },
   {
@@ -57743,47 +59513,6 @@
     ]
   },
   {
-    "id": "sounds-right-nature-as-an-artist-2024",
-    "title": "SOUNDS RIGHT（NATURE as an Artist）",
-    "summary": "自然そのものを「NATURE」としてストリーミングの公式アーティストに登録し、再生印税を生物多様性保全へ還流させたムーブメント。",
-    "client": "Museum for the United Nations – UN Live / Spotify",
-    "agency": "AKQA",
-    "categories": [
-      "メディア発明",
-      "社会包摂",
-      "データクリエイティブ"
-    ],
-    "award": "Cannes Lions 2025 Innovation グランプリ",
-    "year": "2024",
-    "regions": [
-      "グローバル"
-    ],
-    "link": "https://www.soundsright.earth/",
-    "thumbnail": "/thumbnails/sounds-right-nature-as-an-artist-2024.jpg",
-    "videoId": "5newTxSZ9bU",
-    "overview": "国連のMuseum for the United Nations – UN LiveとSpotifyが、波の音や鳥のさえずり、熱帯雨林の環境音といった自然音を「NATURE」名義の公式アーティストとしてストリーミングに登録。リスナーが自然音入りの楽曲を再生するたびに発生する印税が、EarthPercentを通じて最前線の保全プロジェクトに還元される。デヴィッド・ボウイ×ブライアン・イーノ、エリー・ゴールディングらが参加した。",
-    "background": "気候・生物多様性危機への関心は高いが、個人の日常行動を継続的な資金支援に変換する仕組みが乏しかった。一方で音楽ストリーミングは世界6億人超が日常的に使うインフラであり、再生＝印税という既存の経済構造を持つ。ここに「自然をアーティストとして経済主体化する」という発想を接続し、リスニングという無意識の行為を保全への寄付行為へと転換する設計が求められた。",
-    "execution": "Spotify・Apple Music・Deezer等に世界で初めて「NATURE」をアーティストとして実装。アーティストとの共作トラックに自然音をクレジットし、サウンドウェーブから着想したフォントやポップカルチャー的カラーパレットでNATUREの世界観をデザイン化。2024年アースデイにローンチし、再生印税はEarthPercent経由でアンデス熱帯地域などの先住民・地域主導の保全に直接配分した。",
-    "evaluationImpact": "ストリーミングの印税構造を保全資金調達のメカニズムへ転用した発明性が評価され、Cannes Lions 2025でInnovation部門グランプリを受賞。launch初期で22.5万ドル超を保全に拠出し、4年間で6億人超のリスナーから4,000万ドル超の調達を見込む。「自然を権利を持つアーティスト＝経済主体とみなす」という概念提示自体が、自然の権利をめぐる文化的議論を喚起した。",
-    "relatedWorks": [
-      {
-        "title": "EcoRecord（Coldplay × Moon Music）",
-        "description": "音楽消費そのものを環境アクションに変換した先行事例",
-        "url": "https://www.akqa.com/work/sounds-right/"
-      },
-      {
-        "title": "Sounds Right Fund — EarthPercent",
-        "description": "印税を保全に分配するファンドの仕組み",
-        "url": "https://www.earthpercent.org/sounds-right-fund"
-      }
-    ],
-    "tags": [
-      "Form/Stunt",
-      "Theme/Music",
-      "Theme/Sustainability"
-    ]
-  },
-  {
     "id": "iown-perfume-2025",
     "title": "IOWN × Perfume",
     "summary": "NTTの次世代基盤IOWNで万博記念公園と夢洲をリアルタイム3D空間伝送し、Perfumeが時空を超えるライブを世界初で実演。",
@@ -57834,7 +59563,7 @@
       "OOH革新",
       "データクリエイティブ"
     ],
-    "award": "Cannes Lions 2019 OOH Finalist",
+    "award": "",
     "year": "2018",
     "regions": [
       "北米",
@@ -58052,6 +59781,26 @@
       "Form/Exhibition",
       "Theme/Music",
       "Theme/Art"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Media",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Outdoor",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Entertainment Lions for Music",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -58094,6 +59843,14 @@
       "Tech/Data",
       "Form/OOH",
       "Theme/Music"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Outdoor",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -58149,7 +59906,7 @@
       "社会包摂",
       "コンテンツ革新"
     ],
-    "award": "Clio Music Grand Clio (Music Marketing / Film)",
+    "award": "Clio Music Grand Clio (Music Marketing / Film) / Cannes Lions 2018 Entertainment Lions for Music Gold / Cannes Lions 2018 Entertainment Lions for Music Bronze",
     "year": "2018",
     "regions": [
       "北米"
@@ -58177,6 +59934,20 @@
       "Form/MV",
       "Theme/Health",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Entertainment Lions for Music",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Entertainment Lions for Music",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -58712,6 +60483,14 @@
       "Form/MV",
       "Theme/Music",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Entertainment Lions for Music",
+        "level": "Grand Prix"
+      }
     ]
   },
   {
@@ -58752,6 +60531,56 @@
     "tags": [
       "Form/Film",
       "Theme/Music"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Entertainment",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Film Craft",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Film Craft",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Film",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Entertainment Lions for Music",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Entertainment Lions for Music",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Mobile",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Social & Influencer",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -59068,7 +60897,7 @@
       "コンテンツ革新",
       "社会包摂"
     ],
-    "award": "Cannes Lions 2023 PR Grand Prix / Cannes Lions 2025 Creative Effectiveness Lions Gold / Cannes Lions 2024 Audio & Radio Lions Grand Prix / Cannes Lions 2024 Audio & Radio Lions Gold / Cannes Lions 2024 Audio & Radio Lions Silver / Cannes Lions 2024 Health & Wellness Lions Silver / Cannes Lions 2024 PR Lions Grand Prix / Cannes Lions 2024 PR Lions Silver",
+    "award": "Cannes Lions 2025 Creative Effectiveness Lions Gold / Cannes Lions 2024 Audio & Radio Lions Grand Prix / Cannes Lions 2024 Audio & Radio Lions Gold / Cannes Lions 2024 Audio & Radio Lions Silver / Cannes Lions 2024 Health & Wellness Lions Silver / Cannes Lions 2024 PR Lions Grand Prix / Cannes Lions 2024 PR Lions Silver",
     "year": "2023",
     "regions": [
       "欧州"
@@ -59321,7 +61150,7 @@
       "カルチャーインサイト",
       "ブランドエクスペリエンス"
     ],
-    "award": "Cannes Lions 2017 Entertainment Lions for Music Grand Prix",
+    "award": "Cannes Lions 2017 Entertainment Lions for Music Grand Prix / Cannes Lions 2018 Creative Effectiveness Lions Bronze",
     "year": "2017",
     "regions": [
       "グローバル"
@@ -59354,6 +61183,14 @@
       "Form/Film",
       "Theme/Music",
       "Theme/Fashion"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Creative Effectiveness",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -59506,7 +61343,7 @@
       "メディア発明",
       "コンテンツ革新"
     ],
-    "award": "2025 Brit Award Album of the Year / Cannes Lions 2025 Entertainment Lions受賞",
+    "award": "2025 Brit Award Album of the Year",
     "year": "2024",
     "regions": [
       "グローバル"
@@ -60639,7 +62476,7 @@
       "カルチャーインサイト",
       "ブランドエクスペリエンス"
     ],
-    "award": "Cannes Lions 2022 PR Grand Prix",
+    "award": "",
     "year": "2022",
     "regions": [
       "欧州"
@@ -60836,7 +62673,7 @@
       "社会包摂",
       "AIクリエイティブ"
     ],
-    "award": "Cannes Lions 2025 Glass Grand Prix",
+    "award": "Cannes Lions 2025 Media Lions Grand Prix / Cannes Lions 2025 Media Lions Silver",
     "year": "2024",
     "regions": [
       "グローバル"
@@ -61552,7 +63389,15 @@
     ],
     "quarantined": true,
     "quarantineReason": "link-dead(二重確認済): 404: https://www.tbwahakuhodo.co.jp/en/news/260305-rtm/",
-    "quarantineTs": "2026-08-09T09:33:04.137Z"
+    "quarantineTs": "2026-08-09T09:33:04.137Z",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Innovation",
+        "level": "Silver"
+      }
+    ]
   },
   {
     "id": "trex-leather",
@@ -61603,6 +63448,32 @@
       "Form/Product",
       "Theme/Fashion",
       "Theme/Sustainability"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative B2B",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Innovation",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -61654,6 +63525,32 @@
       "Form/Product",
       "Theme/SocialGood",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Design",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Sport",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Innovation",
+        "level": "Grand Prix"
+      }
     ]
   },
   {
@@ -61705,6 +63602,32 @@
       "Tech/AI",
       "Form/OOH",
       "Theme/Sustainability"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative B2B",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -61755,6 +63678,20 @@
     "tags": [
       "Form/Stunt",
       "Theme/Sustainability"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative B2B",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Strategy",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -61806,6 +63743,14 @@
       "Tech/AI",
       "Form/App",
       "Theme/Health"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -61857,6 +63802,50 @@
       "Tech/Device",
       "Form/Product",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Data",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Data",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Digital Craft",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Innovation",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -62122,6 +64111,30 @@
         "year": 2024,
         "category": "Innovation",
         "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Effectiveness",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Effectiveness",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Effectiveness",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Sustainable Development Goals",
+        "level": "Silver"
       }
     ]
   },
@@ -62205,6 +64218,12 @@
         "year": 2025,
         "category": "PR",
         "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Effectiveness",
+        "level": "Bronze"
       }
     ]
   },
@@ -62730,7 +64749,7 @@
       "テクノロジー×アイデア",
       "社会包摂"
     ],
-    "award": "Cannes Lions 2023 Film Grand Prix",
+    "award": "",
     "year": "2023",
     "regions": [
       "欧州"
@@ -63283,7 +65302,7 @@
       "社会包摂",
       "テクノロジー×アイデア"
     ],
-    "award": "Cannes Lions 2019 Film Grand Prix",
+    "award": "",
     "year": "2019",
     "regions": [
       "北米"
@@ -63490,6 +65509,50 @@
       "Form/Print",
       "Form/Stunt",
       "Theme/Sustainability"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Brand Experience & Activation",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Direct",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Media",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Sustainable Development Goals",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Sustainable Development Goals",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Sustainable Development Goals",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Titanium",
+        "level": "Grand Prix"
+      }
     ]
   },
   {
@@ -63502,7 +65565,7 @@
       "OOH革新",
       "社会包摂"
     ],
-    "award": "Cannes Lions 2017 Titanium Grand Prix / Outdoor Grand Prix",
+    "award": "Cannes Lions 2017 Titanium Grand Prix / Outdoor Grand Prix / Cannes Lions 2018 Creative Effectiveness Lions Silver / Cannes Lions 2018 Creative Effectiveness Lions Bronze / Cannes Lions 2018 Sustainable Development Goals Lions Bronze",
     "year": "2017",
     "regions": [
       "北米"
@@ -63538,6 +65601,26 @@
       "Form/OOH",
       "Form/Stunt",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Creative Effectiveness",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Creative Effectiveness",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Sustainable Development Goals",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -63597,7 +65680,7 @@
       "データクリエイティブ",
       "メディア発明"
     ],
-    "award": "Cannes Lions 2019 Creative Data Grand Prix",
+    "award": "",
     "year": "2017",
     "regions": [
       "グローバル"
@@ -63743,7 +65826,7 @@
       "ブランドエクスペリエンス",
       "OOH革新"
     ],
-    "award": "Cannes Lions 2015 Outdoor Grand Prix / Cannes Lions 2025 Creative Effectiveness Lions Grand Prix / Cannes Lions 2024 Entertainment Lions Silver / Cannes Lions 2024 Film Lions Bronze / Cannes Lions 2024 Media Lions Bronze",
+    "award": "Cannes Lions 2015 Outdoor Grand Prix / Cannes Lions 2025 Creative Effectiveness Lions Grand Prix / Cannes Lions 2024 Entertainment Lions Silver / Cannes Lions 2024 Film Lions Bronze / Cannes Lions 2024 Media Lions Bronze / Cannes Lions 2018 Film Lions Bronze",
     "year": "2015",
     "regions": [
       "グローバル"
@@ -63808,6 +65891,12 @@
         "org": "cannes",
         "year": 2024,
         "category": "Entertainment",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Film",
         "level": "Bronze"
       }
     ]
@@ -64519,6 +66608,14 @@
     "tags": [
       "Form/Film",
       "Theme/Entertainment"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Design",
+        "level": "Grand Prix"
+      }
     ]
   },
   {
@@ -64564,6 +66661,26 @@
       "Form/Product",
       "Theme/Music",
       "Theme/Fashion"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Music",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -64607,6 +66724,14 @@
     "tags": [
       "Form/MV",
       "Theme/Music"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Music",
+        "level": "Grand Prix"
+      }
     ]
   },
   {
@@ -64649,6 +66774,26 @@
     "tags": [
       "Form/Film",
       "Theme/Entertainment"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Strategy",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -64692,6 +66837,38 @@
     "tags": [
       "Form/Product",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Design",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Sport",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -64737,6 +66914,32 @@
       "Form/Film",
       "Form/Website",
       "Theme/Entertainment"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Commerce",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Gaming",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -64782,6 +66985,26 @@
       "Form/Film",
       "Theme/Entertainment",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Grand Prix"
+      }
     ]
   },
   {
@@ -64821,6 +67044,62 @@
       "Form/Stunt",
       "Form/Film",
       "Theme/Fashion"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Titanium",
+        "level": "Titanium"
+      }
     ]
   },
   {
@@ -64866,6 +67145,44 @@
       "Tech/Data",
       "Form/Website",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Commerce",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Commerce",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Data",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Sport",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -64910,6 +67227,14 @@
       "Form/Product",
       "Theme/Sustainability",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Business Transformation",
+        "level": "Grand Prix"
+      }
     ]
   },
   {
@@ -64954,6 +67279,50 @@
       "Form/Stunt",
       "Form/SNS",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -65003,6 +67372,14 @@
       "Form/Film",
       "Form/OOH",
       "Theme/Fashion"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Luxury & Lifestyle",
+        "level": "Grand Prix"
+      }
     ]
   },
   {
@@ -65053,6 +67430,32 @@
       "Tech/Data",
       "Form/Website",
       "Theme/Sustainability"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Data",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Titanium",
+        "level": "Grand Prix"
+      }
     ]
   },
   {
@@ -65127,6 +67530,18 @@
         "year": 2025,
         "category": "Industry Craft",
         "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Data",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Glass: The Lion for Change",
+        "level": "Grand Prix"
       }
     ]
   },
@@ -65176,6 +67591,20 @@
       "Form/Stunt",
       "Theme/Food",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Strategy",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Sustainable Development Goals",
+        "level": "Grand Prix"
+      }
     ]
   },
   {
@@ -65209,6 +67638,32 @@
       "Tech/Data",
       "Form/Stunt",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Data",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Grand Prix for Good",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Titanium",
+        "level": "Titanium"
+      }
     ]
   },
   {
@@ -65242,6 +67697,50 @@
       "Form/Film",
       "Form/Product",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Commerce",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Titanium",
+        "level": "Titanium"
+      }
     ]
   },
   {
@@ -65273,6 +67772,20 @@
       "Form/Stunt",
       "Form/Print",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Titanium",
+        "level": "Titanium"
+      }
     ]
   },
   {
@@ -65303,6 +67816,26 @@
     "tags": [
       "Form/Film",
       "Theme/Retail"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Industry Craft",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Industry Craft",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -65333,6 +67866,14 @@
     "tags": [
       "Form/Film",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -65364,6 +67905,32 @@
     "tags": [
       "Form/Film",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -65397,6 +67964,32 @@
       "Form/Film",
       "Theme/SocialGood",
       "Theme/Music"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Music",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -65429,6 +68022,20 @@
       "Tech/3D",
       "Form/MV",
       "Theme/Music"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -65459,6 +68066,26 @@
     "tags": [
       "Form/Film",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -65492,6 +68119,14 @@
       "Form/Website",
       "Theme/Health",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Digital Craft",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -65523,6 +68158,20 @@
     "tags": [
       "Form/Print",
       "Theme/Art"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Design",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Industry Craft",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -65554,6 +68203,14 @@
     "tags": [
       "Form/Product",
       "Theme/Mobility"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Design",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -65586,6 +68243,14 @@
       "Form/OOH",
       "Form/Print",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Design",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -65618,6 +68283,20 @@
     "tags": [
       "Form/Film",
       "Theme/Music"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -65652,6 +68331,20 @@
       "Form/Film",
       "Theme/Health",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -65684,6 +68377,32 @@
     "tags": [
       "Form/SNS",
       "Form/Stunt"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -65714,6 +68433,20 @@
     "tags": [
       "Form/Stunt",
       "Theme/Health"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -65744,6 +68477,20 @@
     "tags": [
       "Form/Stunt",
       "Theme/Health"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -65777,6 +68524,44 @@
     "tags": [
       "Form/OOH",
       "Form/SNS"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Strategy",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Strategy",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -65809,6 +68594,14 @@
       "Form/Film",
       "Form/SNS",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -65840,6 +68633,14 @@
       "Form/Stunt",
       "Form/Product",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -65871,6 +68672,14 @@
       "Tech/Audio",
       "Form/Website",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -65903,6 +68712,14 @@
     "tags": [
       "Form/SNS",
       "Form/Stunt"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -65934,6 +68751,32 @@
       "Form/Product",
       "Form/Stunt",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Commerce",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -65965,6 +68808,26 @@
       "Form/Product",
       "Theme/Sports",
       "Theme/Retail"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Commerce",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment Lions for Sport",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -65998,6 +68861,32 @@
       "Form/Product",
       "Theme/SocialGood",
       "Theme/Education"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Commerce",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Strategy",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Sustainable Development Goals",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -66030,6 +68919,20 @@
       "Form/Film",
       "Theme/Food",
       "Theme/Sustainability"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Business Transformation",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -66062,6 +68965,14 @@
       "Form/Product",
       "Theme/Mobility",
       "Theme/Sustainability"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Innovation",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -66095,6 +69006,14 @@
       "Form/Film",
       "Theme/Fashion",
       "Theme/Entertainment"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Entertainment",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -66125,6 +69044,20 @@
     "tags": [
       "Form/Film",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Glass: The Lion for Change",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Sustainable Development Goals",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -66157,6 +69090,20 @@
       "Tech/AI",
       "Form/Film",
       "Theme/Fashion"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -66190,6 +69137,20 @@
       "Form/Film",
       "Theme/Entertainment",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -66221,6 +69182,14 @@
     "tags": [
       "Form/Film",
       "Theme/Health"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -66251,6 +69220,26 @@
     "tags": [
       "Form/Film",
       "Theme/Retail"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -66282,6 +69271,20 @@
       "Form/OOH",
       "Theme/Retail",
       "Theme/Mobility"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -66311,6 +69314,32 @@
     "tags": [
       "Form/Film",
       "Theme/Entertainment"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -66354,6 +69383,12 @@
         "year": 2025,
         "category": "Creative Strategy",
         "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Silver"
       }
     ]
   },
@@ -66385,6 +69420,14 @@
       "Form/Print",
       "Theme/Health",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -66416,6 +69459,26 @@
       "Form/SNS",
       "Theme/Sustainability",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -66447,6 +69510,26 @@
       "Form/Website",
       "Theme/Sustainability",
       "Theme/Retail"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Business Transformation",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -66477,6 +69560,14 @@
     "tags": [
       "Form/SNS",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -66507,6 +69598,14 @@
     "tags": [
       "Form/SNS",
       "Theme/Retail"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -66537,6 +69636,14 @@
       "Tech/Game",
       "Form/Stunt",
       "Theme/Retail"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -66589,6 +69696,30 @@
         "year": 2025,
         "category": "Sustainable Development Goals",
         "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Strategy",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Glass: The Lion for Change",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Bronze"
       }
     ]
   },
@@ -66623,6 +69754,32 @@
       "Form/Film",
       "Form/Website",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Glass: The Lion for Change",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -66657,7 +69814,15 @@
     ],
     "quarantined": true,
     "quarantineReason": "link-dead(二重確認済): 到達不能（Jina救済も失敗）: https://www.olympics.com/ioc/news/olympic-rings-pasta-for-milano-cortina-2026-ho",
-    "quarantineTs": "2026-07-26T09:32:29.904Z"
+    "quarantineTs": "2026-07-26T09:32:29.904Z",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Silver"
+      }
+    ]
   },
   {
     "id": "the-feathered-lamb",
@@ -66687,6 +69852,14 @@
       "Tech/AI",
       "Form/SNS",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -66718,6 +69891,14 @@
       "Form/SNS",
       "Theme/Music",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -66748,6 +69929,14 @@
     "tags": [
       "Form/Film",
       "Theme/Entertainment"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -66778,6 +69967,20 @@
     "tags": [
       "Form/Film",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -66807,6 +70010,14 @@
     "tags": [
       "Form/Website",
       "Theme/Retail"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Commerce",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -66837,6 +70048,20 @@
       "Form/Website",
       "Form/Stunt",
       "Theme/Retail"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Commerce",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -66867,6 +70092,14 @@
       "Tech/Data",
       "Form/SNS",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Data",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -66903,6 +70136,12 @@
         "year": 2025,
         "category": "Industry Craft",
         "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Strategy",
+        "level": "Silver"
       }
     ]
   },
@@ -66934,6 +70173,14 @@
       "Form/SNS",
       "Theme/Health",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Strategy",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -67039,6 +70286,24 @@
         "year": 2026,
         "category": "Creative Business Transformation",
         "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Business Transformation",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Effectiveness",
+        "level": "Bronze"
       }
     ]
   },
@@ -67101,6 +70366,18 @@
         "year": 2025,
         "category": "Social & Creator",
         "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Effectiveness",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Strategy",
+        "level": "Silver"
       }
     ]
   },
@@ -67163,6 +70440,12 @@
         "org": "cannes",
         "year": 2025,
         "category": "Direct",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Effectiveness",
         "level": "Silver"
       }
     ]
@@ -67237,6 +70520,12 @@
         "year": 2025,
         "category": "Media",
         "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Effectiveness",
+        "level": "Silver"
       }
     ]
   },
@@ -67270,6 +70559,20 @@
       "Form/Print",
       "Theme/SocialGood",
       "Theme/Retail"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Business Transformation",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Luxury & Lifestyle",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -67300,6 +70603,14 @@
       "Form/Event",
       "Theme/Health",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Sustainable Development Goals",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -67330,6 +70641,20 @@
     "tags": [
       "Form/Stunt",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Glass: The Lion for Change",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -67358,6 +70683,14 @@
     ],
     "tags": [
       "Form/Film"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -67388,6 +70721,14 @@
     "tags": [
       "Form/Film",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -67418,7 +70759,21 @@
       "Form/Film",
       "Theme/Food"
     ],
-    "videoId": "CIN0cXeX2Kk"
+    "videoId": "CIN0cXeX2Kk",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Bronze"
+      }
+    ]
   },
   {
     "id": "boticario-departures",
@@ -67447,6 +70802,14 @@
     "videoId": "3GtHW1yAQ48",
     "tags": [
       "Form/Film"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -67478,6 +70841,14 @@
     "tags": [
       "Form/OOH",
       "Theme/Sports"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Industry Craft",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -67511,6 +70882,14 @@
       "Form/Print",
       "Theme/Mobility",
       "Theme/Art"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Industry Craft",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -67542,6 +70921,14 @@
       "Form/Print",
       "Theme/Health",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Industry Craft",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -67579,6 +70966,12 @@
         "year": 2025,
         "category": "Pharma",
         "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Industry Craft",
+        "level": "Bronze"
       }
     ]
   },
@@ -67610,6 +71003,14 @@
     "tags": [
       "Form/Print",
       "Theme/Art"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Industry Craft",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -67641,6 +71042,14 @@
     "tags": [
       "Form/Print",
       "Theme/Art"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Design",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -67671,6 +71080,14 @@
     "tags": [
       "Form/Print",
       "Theme/Art"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Design",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -67701,6 +71118,14 @@
     "tags": [
       "Form/Installation",
       "Theme/Mobility"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Design",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -67731,6 +71156,14 @@
     "tags": [
       "Form/Print",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Design",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -67763,6 +71196,14 @@
       "Form/Product",
       "Theme/SocialGood",
       "Theme/Mobility"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Design",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -67795,6 +71236,14 @@
       "Tech/Web",
       "Form/Website",
       "Theme/Entertainment"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Design",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -67825,6 +71274,14 @@
     "tags": [
       "Form/OOH",
       "Theme/Mobility"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Outdoor",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -67856,6 +71313,14 @@
       "Tech/Audio",
       "Form/Film",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Audio & Radio",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -67888,6 +71353,14 @@
       "Form/Print",
       "Theme/Education",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -67918,6 +71391,14 @@
     "tags": [
       "Form/Installation",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -67948,6 +71429,14 @@
     "tags": [
       "Form/Film",
       "Form/SNS"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -67979,6 +71468,14 @@
       "Form/Product",
       "Form/SNS",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -68010,6 +71507,32 @@
       "Form/Event",
       "Theme/SocialGood",
       "Theme/Sustainability"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Sustainable Development Goals",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -68041,6 +71564,14 @@
       "Form/OOH",
       "Theme/Sports",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -68072,6 +71603,14 @@
       "Form/Product",
       "Theme/Retail",
       "Theme/Health"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Commerce",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -68103,6 +71642,26 @@
       "Form/App",
       "Theme/Sports",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Commerce",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Direct",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -68134,6 +71693,14 @@
       "Tech/AI",
       "Form/App",
       "Theme/Retail"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Commerce",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -68170,7 +71737,21 @@
     ],
     "quarantined": true,
     "quarantineReason": "link-dead(二重確認済): 到達不能（Jina救済も失敗）: https://strategyonline.ca/2026/03/30/broadfork-cancer-prevention-discounts/",
-    "quarantineTs": "2026-10-11T09:34:35.215Z"
+    "quarantineTs": "2026-10-11T09:34:35.215Z",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Commerce",
+        "level": "Bronze"
+      }
+    ]
   },
   {
     "id": "fantasy-herd-meadow-fresh",
@@ -68202,6 +71783,14 @@
       "Tech/Game",
       "Form/Website",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Data",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -68233,6 +71822,14 @@
       "Tech/Data",
       "Form/Website",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Data",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -68266,6 +71863,14 @@
       "Tech/Data",
       "Form/Website",
       "Theme/Sustainability"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Data",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -68334,6 +71939,18 @@
         "year": 2025,
         "category": "Media",
         "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Effectiveness",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Strategy",
+        "level": "Bronze"
       }
     ]
   },
@@ -68366,6 +71983,14 @@
       "Form/Film",
       "Form/Product",
       "Theme/Fashion"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Strategy",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -68397,6 +72022,14 @@
       "Form/Print",
       "Theme/Sustainability",
       "Theme/Retail"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Strategy",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -68447,6 +72080,12 @@
         "year": 2023,
         "category": "Industry Craft",
         "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Creative Effectiveness",
+        "level": "Bronze"
       }
     ]
   },
@@ -68479,6 +72118,14 @@
       "Form/Event",
       "Theme/Fashion",
       "Theme/Music"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Luxury & Lifestyle",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -68510,6 +72157,14 @@
       "Tech/Data",
       "Form/Event",
       "Theme/Mobility"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Luxury & Lifestyle",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -68541,6 +72196,14 @@
     "tags": [
       "Form/Film",
       "Theme/Entertainment"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -68572,6 +72235,14 @@
     "tags": [
       "Form/Film",
       "Theme/Mobility"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film Craft",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -68604,6 +72275,26 @@
       "Form/SNS",
       "Form/Stunt",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -68638,6 +72329,14 @@
       "Form/Event",
       "Theme/Music",
       "Theme/Health"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "PR",
+        "level": "Silver"
+      }
     ]
   },
   {
@@ -68670,6 +72369,20 @@
     "tags": [
       "Form/Film",
       "Theme/Food"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Film",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -68702,6 +72415,14 @@
       "Form/Film",
       "Theme/Health",
       "Theme/Education"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Pharma",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -68735,6 +72456,14 @@
       "Form/Product",
       "Theme/Sustainability",
       "Theme/Health"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Sustainable Development Goals",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -68767,6 +72496,14 @@
     "tags": [
       "Form/Stunt",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Sustainable Development Goals",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -80143,7 +83880,7 @@
       "Film",
       "Film Craft"
     ],
-    "award": "Cannes Lions 2025 Entertainment Lions Silver / Cannes Lions 2025 Film Lions Silver / Cannes Lions 2025 Film Craft Lions Bronze",
+    "award": "Cannes Lions 2025 Entertainment Lions Silver / Cannes Lions 2025 Film Lions Silver / Cannes Lions 2025 Film Craft Lions Bronze / Cannes Lions 2026 Health & Wellness Lions Bronze",
     "awardEntries": [
       {
         "org": "cannes",
@@ -80161,6 +83898,12 @@
         "org": "cannes",
         "year": 2025,
         "category": "Film Craft",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Health & Wellness",
         "level": "Bronze"
       }
     ],
@@ -81154,7 +84897,7 @@
       "Direct",
       "Media"
     ],
-    "award": "Cannes Lions 2025 Direct Lions Bronze / Cannes Lions 2025 Media Lions Bronze",
+    "award": "Cannes Lions 2025 Direct Lions Bronze / Cannes Lions 2025 Media Lions Bronze / Cannes Lions 2026 Social & Creator Lions Bronze",
     "awardEntries": [
       {
         "org": "cannes",
@@ -81166,6 +84909,12 @@
         "org": "cannes",
         "year": 2025,
         "category": "Media",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Social & Creator",
         "level": "Bronze"
       }
     ],
@@ -81967,7 +85716,7 @@
       "Industry Craft",
       "Print & Publishing"
     ],
-    "award": "Cannes Lions 2025 Design Lions Silver / Cannes Lions 2025 Industry Craft Lions Bronze / Cannes Lions 2025 Print & Publishing Lions Silver",
+    "award": "Cannes Lions 2025 Design Lions Silver / Cannes Lions 2025 Industry Craft Lions Bronze / Cannes Lions 2025 Print & Publishing Lions Silver / Cannes Lions 2026 Brand Experience & Activation Lions Bronze",
     "awardEntries": [
       {
         "org": "cannes",
@@ -81986,6 +85735,12 @@
         "year": 2025,
         "category": "Print & Publishing",
         "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Brand Experience & Activation",
+        "level": "Bronze"
       }
     ],
     "regions": [
@@ -82894,13 +86649,25 @@
     "categories": [
       "Film Craft"
     ],
-    "award": "Cannes Lions 2025 Film Craft Lions Silver",
+    "award": "Cannes Lions 2025 Film Craft Lions Silver / Cannes Lions 2018 Film Craft Lions Bronze / Cannes Lions 2018 Film Lions Bronze",
     "awardEntries": [
       {
         "org": "cannes",
         "year": 2025,
         "category": "Film Craft",
         "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Film Craft",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Film",
+        "level": "Bronze"
       }
     ],
     "regions": [
@@ -87681,7 +91448,7 @@
       "Outdoor",
       "Print & Publishing"
     ],
-    "award": "Cannes Lions 2025 Brand Experience & Activation Lions Gold / Cannes Lions 2025 Brand Experience & Activation Lions Silver / Cannes Lions 2025 Creative Commerce Lions Silver / Cannes Lions 2025 Design Lions Silver / Cannes Lions 2025 Design Lions Bronze / Cannes Lions 2025 Direct Lions Gold / Cannes Lions 2025 Direct Lions Bronze / Cannes Lions 2025 Outdoor Lions Gold / Cannes Lions 2025 Print & Publishing Lions Grand Prix",
+    "award": "Cannes Lions 2025 Brand Experience & Activation Lions Gold / Cannes Lions 2025 Brand Experience & Activation Lions Silver / Cannes Lions 2025 Creative Commerce Lions Silver / Cannes Lions 2025 Design Lions Silver / Cannes Lions 2025 Design Lions Bronze / Cannes Lions 2025 Direct Lions Gold / Cannes Lions 2025 Direct Lions Bronze / Cannes Lions 2025 Outdoor Lions Gold / Cannes Lions 2025 Print & Publishing Lions Grand Prix / Cannes Lions 2026 Media Lions Bronze",
     "awardEntries": [
       {
         "org": "cannes",
@@ -87736,6 +91503,12 @@
         "year": 2025,
         "category": "Print & Publishing",
         "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2026,
+        "category": "Media",
+        "level": "Bronze"
       }
     ],
     "regions": [
@@ -90528,17 +94301,11 @@
     "categories": [
       "Entertainment Lions for Gaming"
     ],
-    "award": "Cannes Lions 2024 Entertainment Lions for Gaming Bronze / Cannes Lions 2023 Entertainment Lions for Gaming Bronze",
+    "award": "Cannes Lions 2024 Entertainment Lions for Gaming Bronze",
     "awardEntries": [
       {
         "org": "cannes",
         "year": 2024,
-        "category": "Entertainment Lions for Gaming",
-        "level": "Bronze"
-      },
-      {
-        "org": "cannes",
-        "year": 2023,
         "category": "Entertainment Lions for Gaming",
         "level": "Bronze"
       }
@@ -95455,7 +99222,7 @@
     "categories": [
       "Creative Effectiveness"
     ],
-    "award": "Cannes Lions 2024 Creative Effectiveness Lions Bronze / Cannes Lions 2023 Creative Strategy Lions Silver",
+    "award": "Cannes Lions 2024 Creative Effectiveness Lions Bronze / Cannes Lions 2023 Creative Strategy Lions Silver / Cannes Lions 2022 Creative B2B Lions Gold / Cannes Lions 2022 Creative B2B Lions Silver / Cannes Lions 2022 Creative Business Transformation Lions Grand Prix / Cannes Lions 2022 Design Lions Gold / Cannes Lions 2022 Innovation Lions Bronze",
     "awardEntries": [
       {
         "org": "cannes",
@@ -95468,6 +99235,36 @@
         "year": 2023,
         "category": "Creative Strategy",
         "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2022,
+        "category": "Creative B2B",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2022,
+        "category": "Creative B2B",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2022,
+        "category": "Creative Business Transformation",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2022,
+        "category": "Design",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2022,
+        "category": "Innovation",
+        "level": "Bronze"
       }
     ],
     "regions": [
@@ -96540,36 +100337,12 @@
     "categories": [
       "Audio & Radio"
     ],
-    "award": "Cannes Lions 2024 Audio & Radio Lions Bronze / Cannes Lions 2023 Creative Effectiveness Lions Gold / Cannes Lions 2021 Brand Experience & Activation Lions Silver / Cannes Lions 2021 Brand Experience & Activation Lions Bronze / Cannes Lions 2021 Design Lions Bronze",
+    "award": "Cannes Lions 2024 Audio & Radio Lions Bronze",
     "awardEntries": [
       {
         "org": "cannes",
         "year": 2024,
         "category": "Audio & Radio",
-        "level": "Bronze"
-      },
-      {
-        "org": "cannes",
-        "year": 2023,
-        "category": "Creative Effectiveness",
-        "level": "Gold"
-      },
-      {
-        "org": "cannes",
-        "year": 2021,
-        "category": "Brand Experience & Activation",
-        "level": "Silver"
-      },
-      {
-        "org": "cannes",
-        "year": 2021,
-        "category": "Brand Experience & Activation",
-        "level": "Bronze"
-      },
-      {
-        "org": "cannes",
-        "year": 2021,
-        "category": "Design",
         "level": "Bronze"
       }
     ],
@@ -107387,6 +111160,12 @@
         "year": 2022,
         "category": "Titanium",
         "level": "Titanium"
+      },
+      {
+        "org": "cannes",
+        "year": 2022,
+        "category": "Digital Craft",
+        "level": "Bronze"
       }
     ],
     "regions": [
@@ -125935,6 +129714,42 @@
         "year": 2022,
         "category": "Pharma",
         "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2022,
+        "category": "Brand Experience & Activation",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2022,
+        "category": "Direct",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2022,
+        "category": "Pharma",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2022,
+        "category": "Print & Publishing",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2022,
+        "category": "Radio & Audio",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2022,
+        "category": "Radio & Audio",
+        "level": "Bronze"
       }
     ],
     "regions": [
@@ -126764,12 +130579,24 @@
     "categories": [
       "Radio & Audio"
     ],
-    "award": "Cannes Lions 2022 Radio & Audio Lions Bronze",
+    "award": "Cannes Lions 2022 Radio & Audio Lions Bronze / Cannes Lions 2018 Social & Influencer Lions Bronze",
     "awardEntries": [
       {
         "org": "cannes",
         "year": 2022,
         "category": "Radio & Audio",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2022,
+        "category": "Creative Data",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Social & Influencer",
         "level": "Bronze"
       }
     ],
@@ -128192,73 +132019,6 @@
       "Form/Film"
     ],
     "thumbnail": "/thumbnails/d-ieteren-reduce-the-ride.jpg"
-  },
-  {
-    "year": "2022",
-    "relatedWorks": [],
-    "sources": [
-      "Cannes 2022"
-    ],
-    "id": "dole-sunshine-company-ananas-anam-pinatex",
-    "title": "Piñatex",
-    "summary": "農園で廃棄されるパイナップルの葉を、Doleが革の代替素材Piñatexの原料として供給し、廃棄物を収益に変えた取り組み。",
-    "client": "Dole Sunshine Company + Ananas Anam",
-    "agency": "L&C, New York",
-    "categories": [
-      "Creative B2B",
-      "Creative Business Transformation",
-      "Design",
-      "Innovation"
-    ],
-    "award": "Cannes Lions 2022 Creative B2B Lions Gold / Cannes Lions 2022 Creative B2B Lions Silver / Cannes Lions 2022 Creative Business Transformation Lions Grand Prix / Cannes Lions 2022 Design Lions Gold / Cannes Lions 2022 Innovation Lions Bronze",
-    "awardEntries": [
-      {
-        "org": "cannes",
-        "year": 2022,
-        "category": "Creative B2B",
-        "level": "Gold"
-      },
-      {
-        "org": "cannes",
-        "year": 2022,
-        "category": "Creative B2B",
-        "level": "Silver"
-      },
-      {
-        "org": "cannes",
-        "year": 2022,
-        "category": "Creative Business Transformation",
-        "level": "Grand Prix"
-      },
-      {
-        "org": "cannes",
-        "year": 2022,
-        "category": "Design",
-        "level": "Gold"
-      },
-      {
-        "org": "cannes",
-        "year": 2022,
-        "category": "Innovation",
-        "level": "Bronze"
-      }
-    ],
-    "regions": [
-      "北米"
-    ],
-    "link": "https://vegconomist.com/materials/dole-wins-creative-business-transformation-award-for-pineapple-based-alt-leather/",
-    "videoId": "",
-    "overview": "世界最大級の青果生産者Dole Sunshine Companyと、パイナップルの葉の繊維から動物由来でない革代替素材Piñatexを作るAnanas Anam、L&C New Yorkによる取り組み。Doleが農園の葉をAnanas Anamに供給する提携を、素材のビジネスとして打ち出した。",
-    "background": "パイナップルの葉は、本来なら捨てられてしまう農業廃棄物だった。vegconomistによれば、この葉を原料にするPiñatexは、環境負荷の低いファッション、家具、自動車向けの素材として使われる。",
-    "execution": "vegconomistによれば、DoleはAnanas Anamにパイナップルの葉を供給している。Ananas AnamのCEOは、この提携により、ファッション・内装・自動車向けの繊維を増やせ、栽培地域の雇用と収入も生まれると述べた。Piñatexは、Paul Smith、Nike、Hugo Boss、H&Mなどのブランドが採用している（Adobo Magazine）。",
-    "evaluationImpact": "カンヌライオンズ2022でCreative Business Transformation部門Grand Prixを受賞した（Creative B2B部門Gold・Silver、Design部門Gold、Innovation部門Bronzeも獲得）。同部門審査員長のRonald Ngは、廃棄物を利益に変えた点を評価し、「誰もが勝者だ」と述べた（vegconomist報道）。",
-    "tags": [
-      "Theme/Sustainability",
-      "Theme/Fashion",
-      "Form/Product",
-      "Theme/Food"
-    ],
-    "thumbnail": "/thumbnails/dole-sunshine-company-ananas-anam-pinatex.jpg"
   },
   {
     "year": "2022",
@@ -131632,7 +135392,7 @@
     "categories": [
       "Creative Effectiveness"
     ],
-    "award": "Cannes Lions 2022 Creative Effectiveness Lions Bronze / Cannes Lions 2019 Sustainable Development Goals Lions Bronze",
+    "award": "Cannes Lions 2022 Creative Effectiveness Lions Bronze / Cannes Lions 2019 Sustainable Development Goals Lions Bronze / Cannes Lions 2018 Health & Wellness Lions Silver",
     "awardEntries": [
       {
         "org": "cannes",
@@ -131645,6 +135405,12 @@
         "year": 2019,
         "category": "Sustainable Development Goals",
         "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Health & Wellness",
+        "level": "Silver"
       }
     ],
     "regions": [
@@ -132261,6 +136027,12 @@
         "org": "cannes",
         "year": 2022,
         "category": "Industry Craft",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2022,
+        "category": "Outdoor",
         "level": "Bronze"
       }
     ],
@@ -133681,6 +137453,12 @@
         "org": "cannes",
         "year": 2022,
         "category": "PR",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2022,
+        "category": "Film",
         "level": "Bronze"
       }
     ],
@@ -136159,6 +139937,12 @@
         "year": 2022,
         "category": "Film Craft",
         "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2022,
+        "category": "Film",
+        "level": "Bronze"
       }
     ],
     "regions": [
@@ -136756,12 +140540,18 @@
     "categories": [
       "Film Craft"
     ],
-    "award": "Cannes Lions 2022 Film Craft Lions Bronze",
+    "award": "Cannes Lions 2022 Film Craft Lions Bronze / Cannes Lions 2018 Creative Effectiveness Lions Bronze",
     "awardEntries": [
       {
         "org": "cannes",
         "year": 2022,
         "category": "Film Craft",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Creative Effectiveness",
         "level": "Bronze"
       }
     ],
@@ -137422,6 +141212,12 @@
         "org": "cannes",
         "year": 2022,
         "category": "Film Craft",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2022,
+        "category": "Film",
         "level": "Bronze"
       }
     ],
@@ -138913,6 +142709,24 @@
         "org": "cannes",
         "year": 2022,
         "category": "Design",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2022,
+        "category": "Brand Experience & Activation",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2022,
+        "category": "Health & Wellness",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2022,
+        "category": "PR",
         "level": "Bronze"
       }
     ],
@@ -142945,7 +146759,7 @@
     "categories": [
       "Creative Business Transformation"
     ],
-    "award": "Cannes Lions 2021 Creative Business Transformation Lions Bronze / Cannes Lions 2019 Creative Strategy Lions Silver",
+    "award": "Cannes Lions 2021 Creative Business Transformation Lions Bronze / Cannes Lions 2019 Creative Strategy Lions Silver / Cannes Lions 2018 Product Design Lions Grand Prix",
     "awardEntries": [
       {
         "org": "cannes",
@@ -142958,6 +146772,12 @@
         "year": 2019,
         "category": "Creative Strategy",
         "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Product Design",
+        "level": "Grand Prix"
       }
     ],
     "regions": [
@@ -157065,7 +160885,7 @@
     "categories": [
       "Outdoor"
     ],
-    "award": "Cannes Lions 2021 Outdoor Lions Silver / Cannes Lions 2019 PR Lions Gold / Cannes Lions 2019 PR Lions Silver",
+    "award": "Cannes Lions 2021 Outdoor Lions Silver / Cannes Lions 2019 PR Lions Gold / Cannes Lions 2019 PR Lions Silver / Cannes Lions 2018 Industry Craft Lions Bronze",
     "awardEntries": [
       {
         "org": "cannes",
@@ -157084,6 +160904,12 @@
         "year": 2019,
         "category": "PR",
         "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Industry Craft",
+        "level": "Bronze"
       }
     ],
     "regions": [
@@ -161639,13 +165465,19 @@
     "categories": [
       "Film"
     ],
-    "award": "Cannes Lions 2021 Film Lions Bronze",
+    "award": "Cannes Lions 2021 Film Lions Bronze / Cannes Lions 2018 Creative Effectiveness Lions Silver",
     "awardEntries": [
       {
         "org": "cannes",
         "year": 2021,
         "category": "Film",
         "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2018,
+        "category": "Creative Effectiveness",
+        "level": "Silver"
       }
     ],
     "regions": [
