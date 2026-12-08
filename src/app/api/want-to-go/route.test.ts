@@ -35,7 +35,7 @@ function post(body: string) {
   return new NextRequest("http://localhost/api/x", {
     method: "POST",
     body,
-    headers: { "content-type": "application/json" },
+    headers: { "content-type": "application/json", authorization: `Bearer ${TOKEN}` }, // POST は認証必須（2026-12 管理者モード化）
   });
 }
 function get(auth?: string) {

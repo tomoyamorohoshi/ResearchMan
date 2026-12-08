@@ -8,6 +8,7 @@ import IdeaShapeCard from "@/components/IdeaShapeCard";
 import IdeaCardControls from "@/components/IdeaCardControls";
 import { useIdeaLikes } from "@/hooks/useIdeaLikes";
 import { useIdeaTrash } from "@/hooks/useIdeaTrash";
+import { useAdmin } from "@/hooks/useAdmin";
 import { fetchDataJson } from "@/lib/publicDataBlob";
 
 // 巨大データJSONのBlob配信の有無（next.config.tsがビルド時に埋め込む。無効なら /data/ のみ）。
@@ -93,6 +94,7 @@ export default function IdeasPoster({
 
   // いいね・ゴミ箱（/ideas 機能追加）。同期機構はcases/tech側と同じcreateSyncedIdSet
   // ファクトリだが、localStorageキー・APIエンドポイントは独立している（互いに影響しない）
+  const { isAdmin } = useAdmin();
   const { likes, toggle: toggleLike, mounted: likesMounted } = useIdeaLikes();
   const { trashed, toggle: toggleTrash, mounted: trashMounted } = useIdeaTrash();
   const [showTrashOnly, setShowTrashOnly] = useState(false);
@@ -137,22 +139,24 @@ export default function IdeasPoster({
             </span>
           ))}
         </div>
-        <button
-          type="button"
-          onClick={() => setShowTrashOnly((v) => !v)}
-          className={`flex items-center gap-1 text-[10px] tracking-[0.2em] uppercase font-bold transition-colors ${
-            showTrashOnly ? "text-red-500" : "text-gray-400 hover:text-gray-900"
-          }`}
-        >
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.5} className="w-3 h-3" aria-hidden="true">
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              d="M6 7h12M9 7V5a1 1 0 011-1h4a1 1 0 011 1v2m2 0l-.867 12.142A2 2 0 0115.138 21H8.862a2 2 0 01-1.995-1.858L6 7z"
-            />
-          </svg>
-          Trash{trashCount > 0 ? ` ${trashCount}` : ""}
-        </button>
+{isAdmin && (
+          <button
+            type="button"
+            onClick={() => setShowTrashOnly((v) => !v)}
+            className={`flex items-center gap-1 text-[10px] tracking-[0.2em] uppercase font-bold transition-colors ${
+              showTrashOnly ? "text-red-500" : "text-gray-400 hover:text-gray-900"
+            }`}
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.5} className="w-3 h-3" aria-hidden="true">
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M6 7h12M9 7V5a1 1 0 011-1h4a1 1 0 011 1v2m2 0l-.867 12.142A2 2 0 0115.138 21H8.862a2 2 0 01-1.995-1.858L6 7z"
+              />
+            </svg>
+            Trash{trashCount > 0 ? ` ${trashCount}` : ""}
+          </button>
+)}
       </div>
 
       {TIERS.map((tier) => {
@@ -206,13 +210,15 @@ export default function IdeasPoster({
                   style={style}
                 >
                   <IdeaShapeCard idea={idea} category={category} shape={card.shape} scale={card.scale} />
-                  <IdeaCardControls
-                    liked={likesMounted && likes.has(id)}
-                    onToggleLike={() => toggleLike(id)}
-                    trashed={trashMounted && trashed.has(id)}
-                    trashMode={showTrashOnly}
-                    onToggleTrash={() => toggleTrash(id)}
-                  />
+                  {isAdmin && (
+                    <IdeaCardControls
+                      liked={likesMounted && likes.has(id)}
+                      onToggleLike={() => toggleLike(id)}
+                      trashed={trashMounted && trashed.has(id)}
+                      trashMode={showTrashOnly}
+                      onToggleTrash={() => toggleTrash(id)}
+                    />
+                  )}
                 </div>
               );
             })}

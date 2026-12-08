@@ -1,11 +1,14 @@
 "use client";
 
 import { useWantToGo } from "@/hooks/useWantToGo";
+import { useAdmin } from "@/hooks/useAdmin";
 
 // 詳細ページ用の「行きたい」ボタン（ページ本体は Server Component のため分離）
 export default function WantToGoButton({ id }: { id: string }) {
   const { wantToGo, toggle, mounted } = useWantToGo();
+  const { isAdmin } = useAdmin();
   const on = mounted && wantToGo.has(id);
+  if (!isAdmin) return null; // 一般訪問者には操作UIを出さない
   return (
     <button
       type="button"
