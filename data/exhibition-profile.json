@@ -558,7 +558,7 @@
       "type": "venue",
       "tier": "core",
       "fetch": "WebFetch(取得確認済)。開催中の展覧会が会期付きで並ぶ。個別 /data_list.php?g=65&d={id}",
-      "notes": "trial 2026-11-23〜11-30(1週間試行。件数と使用量を見て継続判断)"
+      "notes": "2026-12-08 継続決定"
     },
     {
       "name": "アーツ前橋",
@@ -566,7 +566,7 @@
       "type": "venue",
       "tier": "core",
       "fetch": "WebFetch(取得確認済)。開催中の展覧会＋会期＋個別URL。個別 /exhibition_post/{slug}/",
-      "notes": "trial 2026-11-23〜11-30(1週間試行。件数と使用量を見て継続判断)"
+      "notes": "2026-12-08 継続決定"
     },
     {
       "name": "CCBT(シビック・クリエイティブ・ベース東京)",
@@ -574,7 +574,7 @@
       "type": "venue",
       "tier": "core",
       "fetch": "WebFetch(取得確認済)。展覧会・ワークショップ混在。展覧会のみ拾う。個別 /events/{slug}",
-      "notes": "trial 2026-11-23〜11-30(1週間試行。件数と使用量を見て継続判断)"
+      "notes": "2026-12-08 継続決定"
     },
     {
       "name": "日本科学未来館",
@@ -582,15 +582,15 @@
       "type": "venue",
       "tier": "core",
       "fetch": "WebFetch(取得確認済)。特別展の開催中/予定が会期付き。個別 /exhibitions/spexhibition/{slug}.html",
-      "notes": "trial 2026-11-23〜11-30(1週間試行。件数と使用量を見て継続判断)"
+      "notes": "2026-12-08 継続決定"
     },
     {
       "name": "ポーラ美術館",
       "url": "https://www.polamuseum.or.jp/exhibition/",
       "type": "venue",
-      "tier": "core",
+      "tier": "secondary",
       "fetch": "WebFetch(取得確認済)。開催中の企画展・コレクション展が会期付き。個別 /exhibition/{YYYYMMDDNN}/",
-      "notes": "trial 2026-11-23〜11-30(1週間試行。件数と使用量を見て継続判断)"
+      "notes": "2026-12-08 試行を終了し core から secondary へ一段下げて継続"
     }
   ],
   "unreachable": [

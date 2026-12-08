@@ -145,47 +145,68 @@ function addsFromGit(root, file, sinceDay, grep) {
 const cnt = (v) => (Array.isArray(v) ? v.length : typeof v === "number" ? v : 0);
 
 // ───────── チェック1: 追加ペース ─────────
-function checkPace({ pipeline, label, byDay, today }) {
+function checkPace({ pipeline, label, byDay, today, runs = [] }) {
   const findings = [];
   const rFrom = dayAdd(today, -(RECENT_DAYS - 1));
   const bFrom = dayAdd(today, -(RECENT_DAYS - 1 + BASELINE_DAYS));
   const bTo = dayAdd(rFrom, -1);
-  let recent = 0, base = 0;
+  // ジョブ停止日（Node.js消失等で実行ログに起動記録が無い日）の0件を「追加が無かった」と数えない。
+  // 実行ログに窓内の起動が1件も無い（ログ欠損・未配置）ときは従来どおり全日を稼働日扱いにする。
+  const ranDays = new Set(runs.map((r) => r.day).filter(Boolean));
+  const useRuns = [...ranDays].some((d) => d >= bFrom && d <= today);
+  const isActive = (d) => !useRuns || ranDays.has(d) || cnt(byDay.get(d)) > 0;
+  let recent = 0, base = 0, recentActive = 0, baseActive = 0;
+  const stoppedRecent = [], stoppedBase = [];
   for (let d = bFrom; d <= today; d = dayAdd(d, 1)) {
     const c = cnt(byDay.get(d));
-    if (d >= rFrom) recent += c; else if (d <= bTo) base += c;
+    const act = isActive(d);
+    if (d >= rFrom) { recent += c; if (act) recentActive++; else stoppedRecent.push(d); }
+    else if (d <= bTo) { base += c; if (act) baseActive++; else stoppedBase.push(d); }
   }
-  const baseWeekly = base / (BASELINE_DAYS / RECENT_DAYS);
-  const relDrop = baseWeekly >= PACE_MIN_BASELINE_WEEKLY && recent < baseWeekly * PACE_DROP_RATIO;
+  // 稼働日数で週(7日)あたりに正規化（停止日が無ければ従来と同値）
+  const recentNorm = recentActive > 0 ? (recent / recentActive) * RECENT_DAYS : 0;
+  const baseWeekly = baseActive > 0 ? (base / baseActive) * RECENT_DAYS : 0;
+  const stopNote = stoppedRecent.length || stoppedBase.length
+    ? `（ジョブ停止日を除外して稼働日数で換算: 直近の停止${stoppedRecent.length}日[${stoppedRecent.join(",")}]・基準の停止${stoppedBase.length}日。直近の稼働${recentActive}日で${recent}件）`
+    : "";
+  const stopEvidence = stoppedRecent.length || stoppedBase.length
+    ? { stoppedDaysRecent: stoppedRecent, stoppedDaysBaseline: stoppedBase, recentActiveDays: recentActive, baselineActiveDays: baseActive }
+    : {};
+  const relDrop = baseWeekly >= PACE_MIN_BASELINE_WEEKLY && recentNorm < baseWeekly * PACE_DROP_RATIO;
   const floor = ABS_MIN_WEEKLY[pipeline];
-  if (!relDrop && recent < floor) {
+  if (!relDrop && recentNorm < floor) {
     findings.push({
       severity: "med", pipeline, code: "pace-floor", sig: "med",
       title: `${label}の追加が絶対下限を下回っている`,
-      detail: `直近${RECENT_DAYS}日の追加は${recent}件で、下限${floor}件未満です（直前28日の週平均は${baseWeekly.toFixed(1)}件。基準自体が低下済みでも検知するための絶対下限）。`,
-      evidence: { recent7d: recent, absoluteMinWeekly: floor, baselineWeeklyAvg: Number(baseWeekly.toFixed(2)) },
+      detail: `直近${RECENT_DAYS}日の追加は週換算${recentNorm.toFixed(1)}件で、下限${floor}件未満です（直前28日の週平均は${baseWeekly.toFixed(1)}件。基準自体が低下済みでも検知するための絶対下限）。${stopNote}`,
+      evidence: { recent7d: Number(recentNorm.toFixed(2)), absoluteMinWeekly: floor, baselineWeeklyAvg: Number(baseWeekly.toFixed(2)), ...stopEvidence },
     });
   }
   if (relDrop) {
     findings.push({
       severity: "med", pipeline, code: "pace-drop", sig: "med",
       title: `${label}の追加ペースが激減`,
-      detail: `直近${RECENT_DAYS}日の追加は${recent}件で、直前28日の週平均${baseWeekly.toFixed(1)}件の${PACE_DROP_RATIO * 100}%未満です。発見の空振り・情報源の無効化・検証段階の誤却下を疑ってください。`,
-      evidence: { recent7d: recent, baselineWeeklyAvg: Number(baseWeekly.toFixed(2)), baselineWindow: `${bFrom}〜${bTo}`, ratio: Number((recent / baseWeekly).toFixed(2)) },
+      detail: `直近${RECENT_DAYS}日の追加は週換算${recentNorm.toFixed(1)}件で、直前28日の週平均${baseWeekly.toFixed(1)}件の${PACE_DROP_RATIO * 100}%未満です。発見の空振り・情報源の無効化・検証段階の誤却下を疑ってください。${stopNote}`,
+      evidence: { recent7d: Number(recentNorm.toFixed(2)), baselineWeeklyAvg: Number(baseWeekly.toFixed(2)), baselineWindow: `${bFrom}〜${bTo}`, ratio: Number((recentNorm / baseWeekly).toFixed(2)), ...stopEvidence },
     });
   }
   // 連続0件日（今日は実行前かもしれないので昨日から遡る。今日に追加があれば0）
+  // ジョブ停止日（実行ログに起動記録が無い日）は「稼働したのに0件」ではないので、数えず・連続も途切れさせない
   let streak = 0;
+  const stoppedSkipped = [];
   if (cnt(byDay.get(today)) === 0) {
-    for (let d = dayAdd(today, -1); d >= bFrom && cnt(byDay.get(d)) === 0; d = dayAdd(d, -1)) streak++;
+    for (let d = dayAdd(today, -1); d >= bFrom && cnt(byDay.get(d)) === 0; d = dayAdd(d, -1)) {
+      if (!isActive(d)) { stoppedSkipped.push(d); continue; }
+      streak++;
+    }
   }
   const limit = ZERO_STREAK_HIGH[pipeline];
   if (base > 0 && streak >= limit) {
     findings.push({
       severity: "high", pipeline, code: "adds-stalled", sig: "high",
       title: `${label}の追加が長期間0件`,
-      detail: `連続${streak}日0件です（しきい値${limit}日）。（毎日ジョブは動いていても、検証・照合段階で全落ちしている可能性があります）。`,
-      evidence: { zeroDaysUntilYesterday: streak, threshold: limit, baselineAdds28d: base },
+      detail: `稼働日で連続${streak}日0件です（しきい値${limit}日）。（毎日ジョブは動いていても、検証・照合段階で全落ちしている可能性があります）。${stoppedSkipped.length ? `ジョブ停止日${stoppedSkipped.length}日[${stoppedSkipped.join(",")}]は数えていません。` : ""}`,
+      evidence: { zeroDaysUntilYesterday: streak, threshold: limit, baselineAdds28d: base, ...(stoppedSkipped.length ? { stoppedDaysSkipped: stoppedSkipped } : {}) },
     });
   }
   return findings;
@@ -676,7 +697,7 @@ export async function runResearchHealthReview({ root, now = new Date(), logDir =
     return [];
   });
   const labels = { cc: "Case Study", tech: "Technology", exhibition: "Exhibition" };
-  for (const p of PIPELINES) guard(`追加ペース(${p})`, () => checkPace({ pipeline: p, label: labels[p], byDay: adds[p], today }));
+  for (const p of PIPELINES) guard(`追加ペース(${p})`, () => checkPace({ pipeline: p, label: labels[p], byDay: adds[p], today, runs: parseRuns(readText(path.join(logDir, LOG_FILES[p]))) }));
   for (const p of PIPELINES) guard(`発見の空振り(${p})`, () => checkDiscovery({ pipeline: p, label: labels[p], runs: parseRuns(readText(path.join(logDir, LOG_FILES[p]))), today }));
   guard("検証段階の偏り", () => checkVerification({ events: loadEvents(root, today), today }));
   guard("フリップフロップ", () => checkFlipFlop({ root, today }));

@@ -44,7 +44,7 @@ import {
   patchIntakeResults,
   makeSaveThumb,
 } from "./lib/exhibition-io.mjs";
-import { logRejection } from "./lib/rejection-log.mjs";
+import { logRejection, rememberedExhibitionRejects } from "./lib/rejection-log.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = process.env.EXHIBITION_JOB_ROOT || path.join(__dirname, "..");
@@ -258,7 +258,9 @@ async function main() {
     const sourceList = pickSourcesForDay(profile.sources, dayIndex);
     const queries = expandQueries(profile.watch.discoveryQueries, TODAY, dayIndex, PREFECTURES);
     console.log(`本日のソース: ${sourceList.map((s) => s.name).join(" / ")}`);
-    const existingTitles = data.items.map((i) => i.title);
+    // 日をまたいで同じ落選候補を再提案しない: 直近14日の恒久理由の未検証・却下タイトルを既出扱いに足す
+    const rememberedRejects = await rememberedExhibitionRejects({ unverifiedPath: path.join(ROOT, "data/inbox/exhibition-unverified.json") }).catch(() => []);
+    const existingTitles = [...data.items.map((i) => i.title), ...rememberedRejects];
     const seenThisRun = [];
     let discoveryErrors = 0;
     let roundsAttempted = 0;
