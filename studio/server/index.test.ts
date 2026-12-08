@@ -9,6 +9,7 @@
  * P4 #2: GET /api/jobs/:id/stream（SSE進捗）。jobs.ts::updateJob() が subscribeJob() 経由で
  * emitするイベントをそのままSSEフレームとして流す契約を確認する。
  */
+import "./testEnv.js";
 import assert from "node:assert/strict";
 import { randomUUID } from "node:crypto";
 import { rm } from "node:fs/promises";
@@ -17,10 +18,9 @@ import { fileURLToPath } from "node:url";
 import test from "node:test";
 import type { AddressInfo } from "node:net";
 import { createApp } from "./index.js";
-import { updateJob, writeJobFile, type Job } from "./jobs.js";
+import { JOBS_DIR, updateJob, writeJobFile, type Job } from "./jobs.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const JOBS_DIR = path.join(__dirname, "..", "workdir", "jobs");
 
 function makeFixtureJob(overrides: Partial<Job> = {}): Job {
   return {

@@ -18,7 +18,7 @@ import { fileURLToPath } from "node:url";
 import type { LineRequestKind } from "./classify.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const PENDING_PATH = path.join(__dirname, "..", "..", "workdir", "line-pending.json");
+const PENDING_PATH = path.join(process.env.STUDIO_WORKDIR ?? path.join(__dirname, "..", "..", "workdir"), "line-pending.json");
 
 /** 各応答のたびに更新するTTL（ミリ秒）。DESIGN合意: 30分。 */
 export const PENDING_TTL_MS = 30 * 60 * 1000;
