@@ -2,6 +2,7 @@ import { exhibitionItems, getExhibitionBySlug, todayJst } from "@/lib/exhibition
 import { formatPeriod, OwnerIntakeBadge } from "@/components/ExhibitionBadge";
 import ExhibitionBadgeLive from "@/components/ExhibitionBadgeLive";
 import WantToGoButton from "@/components/WantToGoButton";
+import TrashedRedirect from "@/components/TrashedRedirect";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
@@ -38,6 +39,7 @@ export default async function ExhibitionPage({ params }: { params: Promise<{ slu
 
   return (
     <div className="min-h-screen bg-[#eeece7]">
+      <TrashedRedirect id={e.id} to="/exhibition" />
       <header className="border-b border-gray-300 px-4 py-4 flex items-center gap-6">
         <Link href="/exhibition" className="text-xl font-black tracking-tight text-gray-900 leading-none">
           ResearchMan
