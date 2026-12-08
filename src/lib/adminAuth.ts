@@ -46,6 +46,16 @@ export async function isAdminCookie(input: Omit<AdminCheckInput, "authorization"
   return (await isAdminRequest(input)) === "cookie";
 }
 
+/** サーバコンポーネント用: next/headers の cookies() 相当（get(name) を持つもの）から管理者判定。 */
+export async function isAdminFromCookieJar(
+  jar: { get(name: string): { value: string } | undefined },
+  passphrase: string | undefined,
+): Promise<boolean> {
+  const c = jar.get(ADMIN_COOKIE);
+  if (!c) return false;
+  return isAdminCookie({ cookieHeader: `${ADMIN_COOKIE}=${c.value}`, passphrase });
+}
+
 export function buildAdminSetCookie(value: string) {
   return {
     name: ADMIN_COOKIE,

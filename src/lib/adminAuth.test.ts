@@ -84,3 +84,13 @@ test("isSameSiteRequest: 同一サイトのみ許可し、他サイトOriginは�
 test("failureDelayMs: 上限は3秒", () => {
   assert.equal(failureDelayMs(20), 3000);
 });
+
+test("isAdminFromCookieJar: 正しい管理者Cookieだけ true（/admin のサーバ側出し分け用）", async () => {
+  const { isAdminFromCookieJar } = await import("./adminAuth");
+  const v = await adminCookieValue(PASS);
+  const jar = (val?: string) => ({ get: (n: string) => (n === ADMIN_COOKIE && val !== undefined ? { value: val } : undefined) });
+  assert.equal(await isAdminFromCookieJar(jar(v), PASS), true);
+  assert.equal(await isAdminFromCookieJar(jar(), PASS), false);
+  assert.equal(await isAdminFromCookieJar(jar("forged"), PASS), false);
+  assert.equal(await isAdminFromCookieJar(jar(v), undefined), false);
+});
