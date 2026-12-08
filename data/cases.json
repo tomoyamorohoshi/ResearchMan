@@ -167661,5 +167661,496 @@
       "Tech/App"
     ],
     "thumbnail": "/thumbnails/samsung-back2life.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Cannes 2019"
+    ],
+    "id": "spark-kupu",
+    "title": "KUPU",
+    "summary": "身の回りの物をスマホで撮ると、その名前をマオリ語で教えてくれる無料の学習アプリ。",
+    "client": "SPARK",
+    "agency": "COLENSO BBDO, Auckland",
+    "categories": [
+      "Digital Craft",
+      "Sustainable Development Goals"
+    ],
+    "award": "Cannes Lions 2019 Sustainable Development Goals Lions Bronze / Cannes Lions 2019 Digital Craft Lions Bronze",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Sustainable Development Goals",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Digital Craft",
+        "level": "Bronze"
+      }
+    ],
+    "regions": [
+      "オセアニア"
+    ],
+    "link": "https://www.thedrum.com/news/2018/09/11/spark-google-and-colensobbdo-collaborate-image-recognition-translation-app-celebrate",
+    "videoId": "GDRFATzTCsA",
+    "overview": "ニュージーランドの通信大手SparkがColenso BBDOと開発した、te reo Māori（マオリ語）の学習アプリ「Kupu」。カメラを辞書の入口にして、日常の物からマオリ語の単語を学べるようにした。",
+    "background": "2018年9月のマオリ語週間（Te Wiki o te Reo Māori）に合わせて公開された。教室や教材の中だけでなく、日々の暮らしの中でマオリ語に触れるきっかけをつくる取り組み。",
+    "execution": "利用者が物を撮影すると、Googleの画像認識と翻訳の技術、Te Aka Māori Dictionaryの辞書データを使ってマオリ語の訳語を表示する。第一候補のほかに別の候補も示し、発音の音声も聞ける。結果は保存や共有ができ、誤訳は利用者が報告できる。公開から1年後には、学校の幅広い端末で使いたいという教師の要望を受けた「Kupu 2」も登場した。",
+    "evaluationImpact": "カンヌライオンズ2019のSustainable Development Goals部門とDigital Craft部門でそれぞれBronzeを受賞した。テレビニュースや業界メディアでも取り上げられた。",
+    "tags": [
+      "Form/App",
+      "Tech/AI",
+      "Theme/Education",
+      "Theme/SocialGood"
+    ],
+    "thumbnail": "/thumbnails/spark-kupu.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Cannes 2019"
+    ],
+    "id": "nike-never-ask",
+    "title": "NEVER ASK",
+    "summary": "モスクワのストリートサッカー場を舞台に、夢を追う少年の姿を実写とアニメーションで描いたNikeのロシア向けフィルム。",
+    "client": "NIKE",
+    "agency": "WIZZ / QUAD GROUP, Paris / WIEDEN+KENNEDY AMSTERDAM",
+    "categories": [
+      "Digital Craft"
+    ],
+    "award": "Cannes Lions 2019 Digital Craft Lions Gold",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Digital Craft",
+        "level": "Gold"
+      }
+    ],
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://wkams.com/work/nike-never-ask/",
+    "videoId": "",
+    "overview": "Nikeがロシアで展開した「Never Ask」キャンペーンの一作。「コロブカ」と呼ばれる金網に囲まれたサッカー場を舞台に、大きな夢を持つ若いサッカー選手の物語を描いた。制作はWieden+Kennedy Amsterdamと、アニメーションを担ったWizz（CRCR）ら。",
+    "background": "2018年にロシアで開かれたサッカーの世界大会を前に公開された。キャンペーンは、ロシアの若者に自分の可能性と夢を追うよう促すもので、コロブカはロシアの子どもたちがサッカーを覚える身近な場所である。",
+    "execution": "モスクワのコロブカに2〜16メートルの壁画を240点以上描き、それらをつなぎ合わせて映像にした。監督はDavid WilsonとCRCRで、実写にストップモーションを含むアニメーションを重ねている。音楽にはJoan Jettの「Bad Reputation」を使った。キャンペーンではほかに、サッカー選手のFedor Smolov、男子アーティスティックスイミングのAleksandr Maltsev、視覚障害のあるランナーElena Fedoseevaを描くフィルムも公開した。",
+    "evaluationImpact": "カンヌライオンズ2019のDigital Craft部門でGoldを受賞した。街の壁画と映像を一体にした表現が、業界メディアでも紹介された。",
+    "tags": [
+      "Form/Film",
+      "Theme/Sports",
+      "Theme/Art",
+      "Form/OOH"
+    ],
+    "thumbnail": "/thumbnails/nike-never-ask.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Cannes 2019"
+    ],
+    "id": "volkswagenvolkswagen-snelweg-sprookjes",
+    "title": "SNELWEG SPROOKJES",
+    "summary": "高速道路沿いの風景を登場人物に変え、車の現在地に合わせて物語が進む子ども向け音声童話アプリ。",
+    "client": "VOLKSWAGENVOLKSWAGEN",
+    "agency": "ISOBAR , Amsterdam / ACHTUNG!mcgarrybowen, Amsterdam",
+    "categories": [
+      "Digital Craft"
+    ],
+    "award": "Cannes Lions 2019 Digital Craft Lions Silver",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Digital Craft",
+        "level": "Silver"
+      }
+    ],
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://elmcip.net/creative-work/snelweg-sprookjes",
+    "videoId": "KLdiSzSVG6o",
+    "overview": "オランダのVolkswagenがACHTUNG! mcgarrybowenらと制作した無料アプリ「Snelweg Sprookjes（高速道路の童話）」。位置情報と連動する音声物語で、車での移動を家族で楽しむ読み聞かせの時間にした。",
+    "background": "車内で画面を見て過ごしがちな子どもに窓の外へ目を向けてもらい、想像力と家族の時間を引き出すことを狙った。オランダの読み聞かせ推進週間「Nationale Voorleesdagen」に合わせ、2019年1月に公開された。",
+    "execution": "橋、風車、木、ガソリンスタンドなど、高速道路から見えるありふれた物を物語の要素にする。アプリは現在地に応じて話をリアルタイムに組み立て、時間帯や天気、周囲の交通状況にも反応する。物語はJoke van Leeuwen、Daan Remmerts de Vriesら児童文学などの書き手が手がけた。対象は4〜11歳で、車のスピーカーにつないで聴く。",
+    "evaluationImpact": "カンヌライオンズ2019のDigital Craft部門でSilverを受賞した。オランダの業界メディアは、同作がほかの部門でも複数のSilverを獲得したと報じている。",
+    "tags": [
+      "Form/App",
+      "Tech/Audio",
+      "Tech/Data",
+      "Theme/Mobility",
+      "Theme/Entertainment"
+    ],
+    "thumbnail": "/thumbnails/volkswagenvolkswagen-snelweg-sprookjes.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Cannes 2019"
+    ],
+    "id": "google-age-of-sail",
+    "title": "AGE OF SAIL",
+    "summary": "北大西洋を漂流する老船乗りと、海に落ちた少女の出会いを描いた、Google Spotlight StoriesのVR短編アニメーション。",
+    "client": "Google",
+    "agency": "GOOGLE SPOTLIGHT STORIES, Mountain View",
+    "categories": [
+      "Digital Craft"
+    ],
+    "award": "Cannes Lions 2019 Digital Craft Lions Silver",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Digital Craft",
+        "level": "Silver"
+      }
+    ],
+    "regions": [
+      "北米"
+    ],
+    "link": "https://roadtovr.com/googles-latest-spotlight-story-age-sail-delivers-powerful-emotional-vr-experience",
+    "videoId": "TH3HOcRayC8",
+    "overview": "Google Spotlight Storiesが制作した約12分の短編『Age of Sail』。アカデミー賞受賞監督のジョン・カーズが監督し、老船乗りウィリアム・エイヴリーの声をイアン・マクシェーンが演じた。VRでの鑑賞に加え、2Dの映像としても公開された。",
+    "background": "Google Spotlight Storiesは、VRやモバイル向けの物語表現に取り組んできたGoogleのプロジェクト。本作では従来の映画的な物語の組み立てと、観客がその場にいるような没入感の両立が試みられた。",
+    "execution": "舞台は1900年の北大西洋。ひとりで漂流する老船乗りが、客船から落ちた少女ララを助けたことで希望を取り戻していく。ChromosphereとEvil Eye Picturesが制作に参加。VR版はリアルタイムレンダリングで、揺れる船上にいる感覚を味わえる。2018年のヴェネチア国際映画祭で披露された後、同年11月にSteamやViveport、モバイル向けアプリ、YouTube（2D版）などで公開された。",
+    "evaluationImpact": "UploadVRは、伝統的な映画とVRの橋渡しとなる作品として没入感を評価した。2019年のエミー賞ではアニメーションの個人業績部門（審査員選出）で色彩、キャラクターデザイン、プロダクションデザインの3件を受賞。カンヌライオンズ2019のDigital Craft部門でSilverを受賞した。",
+    "tags": [
+      "Tech/XR",
+      "Form/Film",
+      "Tech/3D",
+      "Theme/Entertainment"
+    ],
+    "thumbnail": "/thumbnails/google-age-of-sail.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Cannes 2019"
+    ],
+    "id": "google-pixel-3-x-childish-gambino",
+    "title": "GOOGLE PIXEL 3 X CHILDISH GAMBINO",
+    "summary": "Childish GambinoをARキャラクター化し、Pixelのカメラ内で一緒に踊って撮影できるようにしたGoogleの施策。",
+    "client": "GOOGLE",
+    "agency": "CASHMERE AGENCY, Los Angeles / ROYALTY, Los Angeles",
+    "categories": [
+      "Digital Craft"
+    ],
+    "award": "Cannes Lions 2019 Digital Craft Lions Bronze",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Digital Craft",
+        "level": "Bronze"
+      }
+    ],
+    "regions": [
+      "北米"
+    ],
+    "link": "https://blog.google/products-and-platforms/devices/pixel/childish-gambino-dances-playground-pixel/",
+    "videoId": "dMu4HpT7xSM",
+    "overview": "Googleが、Pixelのカメラ機能「Playground」にChildish GambinoのPlaymoji（ARキャラクター）を追加した取り組み。ユーザーは目の前の空間やセルフィーにキャラクターを呼び出し、写真や動画を撮れる。",
+    "background": "Googleは2018年10月のPixel 3発表時に、カメラのARステッカー機能をPlaygroundとして打ち出し、Childish GambinoのPlaymojiを披露していた。2019年2月に配信を開始し、初代Pixelを含むPixelシリーズで使えるようにした。",
+    "execution": "本人とミュージックビデオの振付師Sherrie Silverの協力を得て、モーションキャプチャーでダンスを再現。「Redbone」「Summertime Magic」「This is America」の3曲に合わせた固有の動きを用意した。ARCoreのモーショントラッキングや光の推定で周囲になじませ、機械学習でユーザーの表情にリアルタイムに反応させた。#pixeldanceoffのダンスチャレンジも実施し、グラミー賞の放送では本人とPlaymojiがダンスで競う広告を流した。",
+    "evaluationImpact": "9to5GoogleやEngadgetなどのテクノロジーメディアが、本人の動きを再現したARキャラクターとして取り上げた。カンヌライオンズ2019のDigital Craft部門でBronzeを受賞した。",
+    "tags": [
+      "Tech/XR",
+      "Theme/Music",
+      "Tech/AI",
+      "Tech/Device",
+      "Form/App"
+    ],
+    "thumbnail": "/thumbnails/google-pixel-3-x-childish-gambino.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Cannes 2019"
+    ],
+    "id": "adidas-originals-complexcon",
+    "title": "COMPLEXCON",
+    "summary": "イベント公式アプリとAR、ビーコン、ロッカーを組み合わせ、行列に並ばず限定スニーカーを買えるようにしたadidas Originalsの施策。",
+    "client": "ADIDAS ORIGINALS",
+    "agency": "JAM3, Toronto",
+    "categories": [
+      "Digital Craft"
+    ],
+    "award": "Cannes Lions 2019 Digital Craft Lions Bronze",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Digital Craft",
+        "level": "Bronze"
+      }
+    ],
+    "regions": [
+      "北米"
+    ],
+    "link": "https://www.engadget.com/2018/11/02/adidas-originals-complexcon-drops-ar/",
+    "videoId": "",
+    "overview": "米ロングビーチで2018年11月に開かれたカルチャーイベントComplexConで、adidas Originalsが実施した限定スニーカーの販売体験。Jam3が設計し、会場内でのARを使った購入からロッカーでの受け取りまでをスマートフォンでつないだ。",
+    "background": "ComplexConの限定スニーカー販売は行列や混雑が起きやすく、転売目的の客が在庫の多くを押さえてコレクターに行き渡らないことが課題だった。Jam3は既存のイベントアプリを拡張し、来場者に公平な購入機会を与える仕組みを提案した。",
+    "execution": "来場者がComplexConアプリを入れると、販売開始に合わせて「Unlock the Drop」の場所が通知される。ビーコンを設置した地点でARに対応したサインにスマートフォンをかざし、サイズを選んで決済。商品はスタッフを介さず、会場の専用ロッカーで受け取る。ドラゴンボールZとのコラボモデルなどが対象となった。会場に吊るしたキューブをARのトリガーにする演出も用いた。",
+    "evaluationImpact": "EngadgetやMarketing Diveが、ARで限定品を販売し混雑を避ける試みとして報じた。2019年のThe One ShowでBronze Pencilを獲得し、カンヌライオンズ2019のDigital Craft部門でBronzeを受賞した。",
+    "tags": [
+      "Tech/XR",
+      "Tech/App",
+      "Form/Event",
+      "Theme/Fashion",
+      "Theme/Retail"
+    ],
+    "thumbnail": "/thumbnails/adidas-originals-complexcon.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Cannes 2019"
+    ],
+    "id": "congresso-em-foco-trending-botics",
+    "title": "TRENDING BOTICS",
+    "summary": "ブラジル大統領選で、Twitter上のボットがどの候補や話題を拡散しているかを可視化した監視プラットフォーム。",
+    "client": "CONGRESSO EM FOCO",
+    "agency": "FCB BRASIL, São Paulo",
+    "categories": [
+      "Digital Craft"
+    ],
+    "award": "Cannes Lions 2019 Digital Craft Lions Bronze",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Digital Craft",
+        "level": "Bronze"
+      }
+    ],
+    "regions": [
+      "南米"
+    ],
+    "link": "https://www.ihu.unisinos.br/78-noticias/583158-bolsonaro-e-o-presidenciavel-mais-citado-por-robos-no-twitter-mostra-nova-ferramenta-do-congresso-em-foco",
+    "videoId": "",
+    "overview": "ブラジルの政治ニュースサイトCongresso em FocoがFCB Brasilと開発した「Trending Botics」。ボットとみられるアカウントの投稿を追跡し、拡散されている政治的な話題を利用者が日ごとに追って比較できるようにした。",
+    "background": "ブラジルではFGV/DAPPの調査で、SNS上の政治議論の約2割がボット発とされていた。ボットは実在の利用者を装って話題を押し上げ、世論を操作する恐れがある。2018年の大統領選を前に、その危険を有権者に知らせ、どの候補に有利に働いているかを示すことを目指した。",
+    "execution": "TwitterのStreaming APIで登録した語を含む投稿を収集し、機械学習でアカウントがボットかどうかを判定するBotometerにかける。ボットの可能性があるアカウントと投稿をデータベースに蓄積し、ウェブ上のプラットフォームに反映した。投稿内容の良し悪しは判断せず、好意的な言及も批判的な言及も集計した。2018年9月に公開し、選挙期間を通じて運用した。",
+    "evaluationImpact": "ボットによる候補者への言及やハッシュタグの押し上げを示すデータが、ブラジルのメディアで紹介された。カンヌライオンズ2019のDigital Craft部門でBronzeを受賞した。",
+    "tags": [
+      "Tech/Data",
+      "Tech/AI",
+      "Form/Website",
+      "Theme/SocialGood"
+    ],
+    "thumbnail": "/thumbnails/congresso-em-foco-trending-botics.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Cannes 2019"
+    ],
+    "id": "bacardi-live-moves",
+    "title": "LIVE MOVES",
+    "summary": "Instagramの投票でファンが振付やカメラアングルをリアルタイムに決め、ミュージックビデオを作ったBacardiの施策。",
+    "client": "BACARDI",
+    "agency": "BBDO NEW YORK",
+    "categories": [
+      "Digital Craft"
+    ],
+    "award": "Cannes Lions 2019 Digital Craft Lions Bronze",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Digital Craft",
+        "level": "Bronze"
+      }
+    ],
+    "regions": [
+      "北米"
+    ],
+    "link": "https://www.adweek.com/creativity/for-its-first-push-into-igtv-bacardi-is-helping-fans-create-a-music-video-in-real-time/",
+    "videoId": "",
+    "overview": "BacardiとBBDO New Yorkによる「Live Moves」。ダンスデュオLes Twinsが出演し、DJのA-Trakが音楽を担当した。ファンがInstagram Storiesの投票で演出を指示し、完成した映像をIGTVで公開した。",
+    "background": "Bacardiは音楽とダンスを軸にした「Do What Moves You」キャンペーンを展開していた。本作はその一環で、公開されて間もないInstagramの長尺縦型動画サービスIGTVを同社が初めて活用する試みでもあった。",
+    "execution": "2018年6月29日、ニューヨークで約9時間にわたり撮影を実施。ファンはInstagram Storiesの投票機能で、撮影場所、振付、照明、色調、カメラアングルなどを選んだ。Les Twinsは投票結果を反映した様子を次々とStoriesに投稿。素材は約2分の映像にまとめ、翌日にBacardiとLes TwinsのIGTVチャンネルで公開した。",
+    "evaluationImpact": "AdweekやMarketing Diveが、IGTVの早期活用とファンがリアルタイムに監督する仕組みを取り上げた。2019年のADC AwardsでMeritに選ばれ、カンヌライオンズ2019のDigital Craft部門でBronzeを受賞した。",
+    "tags": [
+      "Form/SNS",
+      "Form/MV",
+      "Theme/Music",
+      "Theme/Entertainment"
+    ],
+    "thumbnail": "/thumbnails/bacardi-live-moves.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Cannes 2019"
+    ],
+    "id": "dot-inc-dot-translation-engine-the-first-ai-braille-translation-software",
+    "title": "DOT TRANSLATION ENGINE. THE FIRST AI BRAILLE TRANSLATION SOFTWARE",
+    "summary": "AIでテキストを点字に翻訳するソフトを開発し、無料で公開したDot社の取り組み。",
+    "client": "DOT INC.",
+    "agency": "SERVICEPLAN GERMANY, Munich / SERVICEPLAN KOREA, Seoul / DOT INCORPORATION, Seoul",
+    "categories": [
+      "Digital Craft"
+    ],
+    "award": "Cannes Lions 2019 Digital Craft Lions Bronze",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Digital Craft",
+        "level": "Bronze"
+      }
+    ],
+    "regions": [
+      "欧州",
+      "アジア"
+    ],
+    "link": "https://www.adsoftheworld.com/campaigns/dot-translate-the-first-braille-translator-based-on-ai",
+    "videoId": "F7ChS5hw9ik",
+    "overview": "点字デバイスを手がける韓国発のDot Inc.が、Serviceplanと組んで開発したAI点字翻訳エンジン（公開名はDot Translate）。デジタル上の文章を点字に変換し、視覚障害者が触れて読める情報を増やすことを狙った。",
+    "background": "Dot社の公式サイトによれば、点字は規則が複雑で制作コストもかかるため、点字や触知できる資料が不足している。既存の翻訳ソフトは言葉のニュアンスや専門分野への対応に課題があった。Ads of the Worldの掲載情報では、既存の点字翻訳ソフトには最大700ドルかかるものもある。",
+    "execution": "点字の規則に合わせたRNN型のニューラルネットワークを構築し、Dot社の公式サイトによれば検証済みの60万文で学習させた。専用のウェブ画面では、テキストやPDFのドラッグ＆ドロップ、URL入力によるウェブページの翻訳、訳文の編集ができる。点字ディスプレイなどの機器でも利用でき、外部のサービスや製品への組み込みにも対応する。利用は無料とされた。",
+    "evaluationImpact": "高価なソフトに頼らず点字に変換できる手段を無料で開き、AIをアクセシビリティの向上に使った点が特徴。カンヌライオンズ2019のDigital Craft部門でBronzeを受賞した。",
+    "tags": [
+      "Tech/AI",
+      "Theme/SocialGood",
+      "Form/Product",
+      "Tech/Web"
+    ],
+    "thumbnail": "/thumbnails/dot-inc-dot-translation-engine-the-first-ai-braille-translation-software.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Cannes 2019"
+    ],
+    "id": "cricket-wireless-live-social-press-junket",
+    "title": "LIVE SOCIAL PRESS JUNKET",
+    "summary": "ブランドの3DCGキャラクターが映画スターのように記者会見風の生配信に登場し、司会者や視聴者の質問にリアルタイムで答えた施策。",
+    "client": "CRICKET WIRELESS",
+    "agency": "San Francisco",
+    "categories": [
+      "Digital Craft"
+    ],
+    "award": "Cannes Lions 2019 Digital Craft Lions Bronze",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Digital Craft",
+        "level": "Bronze"
+      }
+    ],
+    "regions": [
+      "北米"
+    ],
+    "link": "https://www.adstasher.com/2018/11/cricket-wireless-launches-four-for.html",
+    "videoId": "RQ5nZW2nLdk",
+    "overview": "米国の携帯通信会社Cricket Wirelessが、ホリデーキャンペーンの短編映画「Four for the Holidays」の公開に合わせて実施したSNSのライブ配信イベント。映画の出演者という設定のキャラクター、DustyとRoseが宣伝インタビューに応じた。",
+    "background": "2018年のホリデー商戦で、同社は代理店ARGONAUTとともに、自社キャラクターを主役にした短編映画を軸にしたキャンペーンを展開した。映画の公開に合わせた俳優の取材会という映画宣伝の定番を、CGキャラクターで再現した。",
+    "execution": "2018年11月9日、タレントのMario Lopezを司会に、Facebook Liveなどでバーチャル記者会見を配信した。演者の動きをリアルタイムでCGキャラクターに反映して描画し、DustyとRoseがその場で司会者やファンの質問に答えた。リアルタイム化はPsyopが担い、Unreal Engineの公式動画でも制作事例として紹介されている。",
+    "evaluationImpact": "事前収録のアニメではなく、キャラクターがその場で受け答えする体験にしたことで、ブランドキャラクターを視聴者と会話できる存在に広げた。カンヌライオンズ2019のDigital Craft部門でBronzeを受賞した。",
+    "tags": [
+      "Form/SNS",
+      "Tech/3D",
+      "Theme/Entertainment",
+      "Form/Event"
+    ],
+    "thumbnail": "/thumbnails/cricket-wireless-live-social-press-junket.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Cannes 2019"
+    ],
+    "id": "ubisoft-echos-23",
+    "title": "ECHOS 23",
+    "summary": "ゲーム『The Division 2』の荒廃した世界の出来事を、Messenger上のARで身近な街の場所に再現して探させた発売前施策。",
+    "client": "UBISOFT",
+    "agency": "DDB PARIS",
+    "categories": [
+      "Digital Craft"
+    ],
+    "award": "Cannes Lions 2019 Digital Craft Lions Bronze",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Digital Craft",
+        "level": "Bronze"
+      }
+    ],
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://www.ubisoft.com/en-gb/game/the-division/the-division-2/news-updates/3HUg1CLdm6gaV6sIshfNOD/echo-augmented-reality-experience",
+    "videoId": "IoDfP-_StRg",
+    "overview": "UbisoftとDDB Parisによる『The Division 2』のAR体験「ECHOs」。プレイヤーはスマートフォンのFacebook Messengerを使い、現実の街に点在する物語の断片を探して回る。制作にはデジタルスタジオのmakemepulseが参加した。",
+    "background": "『The Division 2』はウイルス感染拡大後の荒廃した世界が舞台で、2019年3月15日の発売を控えていた。ゲーム内で過去の出来事を再現して見せる「ECHO」の仕組みを現実の場所に持ち出し、発売前から世界観を体験できるようにした。",
+    "execution": "専用アプリは不要で、MessengerのボットでゲームのAI「I.S.A.C.」と会話すると、近くのECHOの位置が地図とともに示される。現地に行くと、食料品店、学校、ガソリンスタンド、銀行などの場所にひもづいた3Dの場面がARで現れる。物語は全50種類。集めるとUbisoft Clubを通じて、製品版で使える衣装や武器スキンなどの報酬が得られた。",
+    "evaluationImpact": "位置情報、ARとメッセンジャーのボットを組み合わせ、ゲームの物語を日常の風景に重ねて発売前の参加を促した。カンヌライオンズ2019のDigital Craft部門でBronzeを受賞した。",
+    "tags": [
+      "Tech/XR",
+      "Tech/Game",
+      "Theme/Entertainment",
+      "Form/SNS"
+    ],
+    "thumbnail": "/thumbnails/ubisoft-echos-23.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Cannes 2019"
+    ],
+    "id": "petz-pet-commerce",
+    "title": "PET-COMMERCE",
+    "summary": "犬の表情や頭の動きをAIで読み取り、反応した商品がカートに入る「犬が買い物できる」ECサイト。",
+    "client": "PETZ",
+    "agency": "OGILVY, São Paulo",
+    "categories": [
+      "Creative Data"
+    ],
+    "award": "Cannes Lions 2019 Creative Data Lions Gold",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Creative Data",
+        "level": "Gold"
+      }
+    ],
+    "regions": [
+      "南米"
+    ],
+    "link": "https://www.ogilvy.com/work/pet-commerce",
+    "videoId": "inspuhmcLAE",
+    "overview": "ブラジルのペット用品チェーンPetzとOgilvy São Pauloが公開した「Pet-Commerce」。飼い主が選ぶのではなく、画面を見る犬の反応を手がかりに商品を選べるようにした。",
+    "background": "オンラインの買い物では、実際に使う犬の好みが反映されにくい。Petzは顔認識技術を使い、犬が商品選びに参加する体験を通じて、ペットと飼い主の結びつきを深めることを打ち出した。",
+    "execution": "飼い主がサイトを開き、カメラを犬の顔に向けて商品の動画を見せる。AIが顔や頭の動きから関心の度合いを判定し、商品を骨のマーク1〜5個で評価する。関心を示した商品はカートに入り、購入の確定と支払いは飼い主が行う。動画には犬が見分けやすい黄色と青を使い、判定する行動の設定にはドッグトレーナーが協力した。対象は犬のみ。",
+    "evaluationImpact": "顔認識をペット向けの買い物体験に応用した試みとして、Adweekなど各国のメディアが取り上げた。一方でOddity Centralは、犬が商品を気に入ったのか、音や動き、画面そのものに反応しただけなのかは区別できないと指摘している。カンヌライオンズ2019のCreative Data部門でGoldを受賞した。",
+    "tags": [
+      "Tech/AI",
+      "Theme/Retail",
+      "Form/Website",
+      "Tech/Data"
+    ],
+    "thumbnail": "/thumbnails/petz-pet-commerce.jpg"
   }
 ]
