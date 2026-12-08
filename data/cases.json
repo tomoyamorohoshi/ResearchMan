@@ -168152,5 +168152,667 @@
       "Tech/Data"
     ],
     "thumbnail": "/thumbnails/petz-pet-commerce.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Cannes 2019"
+    ],
+    "id": "black-abroad-go-back-to-africa",
+    "title": "GO BACK TO AFRICA",
+    "summary": "黒人への差別的な罵倒「アフリカへ帰れ」を、アフリカ旅行への誘いの言葉に塗り替えようとした、黒人旅行者向け旅行会社の施策。",
+    "client": "BLACK & ABROAD",
+    "agency": "FCB/SIX, Toronto",
+    "categories": [
+      "Creative Data",
+      "Media",
+      "Mobile",
+      "Social & Influencer"
+    ],
+    "award": "Cannes Lions 2019 Creative Data Lions Grand Prix / Cannes Lions 2019 Media Lions Silver / Cannes Lions 2019 Mobile Lions Bronze / Cannes Lions 2019 Social & Influencer Lions Bronze",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Creative Data",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Media",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Mobile",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Social & Influencer",
+        "level": "Bronze"
+      }
+    ],
+    "regions": [
+      "北米"
+    ],
+    "link": "https://www.dandad.org/insights/awards/go-back-to-africa-case-study-insights",
+    "videoId": "PoyutLAPUbQ",
+    "overview": "黒人旅行者向けの旅行・ライフスタイル企業Black & AbroadがFCB/SIXと組み、2019年に始めた汎アフリカの観光キャンペーン。差別表現「Go back to Africa」を、アフリカ各国の魅力と結びつく前向きな言葉として取り戻すことを狙った。",
+    "background": "D&ADの事例ページによれば、ザンビアからカナダに移住したFCB/SIXのコピーライターが、かつて浴びせられたこの言葉を前向きなメッセージに反転できると考えたことが出発点。ソーシャルリスニングでは、この言葉がオンラインで月に約4,500回、否定的な文脈で使われていた。ストックフォトで「Africa」を検索すると白人旅行者の画像が目立つという、表象の偏りも課題だった。",
+    "execution": "実際の投稿から差別的な文脈を取り除き、「Go back to Africa」の言葉をアフリカ54か国の風景や旅の写真に重ねて広告にした。この言葉を使った投稿には、InstagramやTwitterで画像付きの返信を自動で送った。さらにGoogle VisionのAIを使い、SNSに投稿された写真から黒人旅行者が写る可能性の高いものを見つけ出し、キャンペーンサイトGoBackToAfrica.comに集約した。",
+    "evaluationImpact": "カンヌライオンズ2019のCreative Data部門でGrand Prixを受賞し、Media部門でSilver、Mobile部門とSocial & Influencer部門でBronzeも獲得した。CNNなどの報道でも、差別語を取り戻す試みとして紹介された。",
+    "tags": [
+      "Theme/SocialGood",
+      "Tech/AI",
+      "Tech/Data",
+      "Form/SNS",
+      "Form/Website"
+    ],
+    "thumbnail": "/thumbnails/black-abroad-go-back-to-africa.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Cannes 2019"
+    ],
+    "id": "volvo-cars-the-e-v-a-initiative",
+    "title": "THE E.V.A. INITIATIVE",
+    "summary": "女性がけがを負いやすいという車の安全性の偏りを訴え、ボルボが蓄積してきた事故研究を誰でも使えるデジタルライブラリとして公開した施策。",
+    "client": "VOLVO CARS",
+    "agency": "FORSMAN & BODENFORS, Gothenburg",
+    "categories": [
+      "Brand Experience & Activation",
+      "Creative Data",
+      "Creative Strategy"
+    ],
+    "award": "Cannes Lions 2019 Creative Data Lions Gold / Cannes Lions 2019 Creative Strategy Lions Grand Prix / Cannes Lions 2019 Creative Strategy Lions Silver / Cannes Lions 2019 Brand Experience & Activation Lions Gold",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Creative Data",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Creative Strategy",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Creative Strategy",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Brand Experience & Activation",
+        "level": "Gold"
+      }
+    ],
+    "regions": [
+      "欧州",
+      "グローバル"
+    ],
+    "link": "https://www.newswire.ca/news-releases/volvo-cars-celebrates-60-years-of-sharing-safety-knowledge-with-open-for-all-digital-library-836299874.html",
+    "videoId": "3o8mJADE7ao",
+    "overview": "Volvo Carsが2019年3月に発表した「E.V.A.（Equal Vehicles for All）Initiative」。安全研究の共有60年を機に、自社の研究成果を他の自動車メーカーも使えるように公開し、性別や体格を問わず安全な車づくりを呼びかけた。Forsman & Bodenforsが手がけた。",
+    "background": "自動車の衝突試験では、男性の体格を基準にしたダミー人形が標準とされてきた。ボルボは自社データや他の研究をもとに、女性は一部のけがのリスクが高いと指摘した。たとえば体の構造や首の筋力の違いから、女性はむち打ち症を負いやすい。同社は1970年代から実際の事故データを収集してきた。",
+    "execution": "40年以上にわたる実事故データに基づく研究を、専用のデジタルライブラリで無償公開した。研究から作った仮想ダミー人形を安全技術の開発に使っていることも紹介し、1998年導入のむち打ち保護システムWHIPSなどを成果として示した。告知には、衝突の衝撃と人体を表現したCG中心の映像を用いた。",
+    "evaluationImpact": "カンヌライオンズ2019のCreative Strategy部門でGrand PrixとSilver、Creative Data部門とBrand Experience & Activation部門でGoldを受賞した。自社の安全研究を他社にも開放し、車の安全における男女差を提起した取り組みとして、自動車メディアなどで広く取り上げられた。",
+    "tags": [
+      "Theme/Mobility",
+      "Theme/SocialGood",
+      "Tech/Data",
+      "Form/Website",
+      "Form/Film"
+    ],
+    "thumbnail": "/thumbnails/volvo-cars-the-e-v-a-initiative.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Cannes 2019"
+    ],
+    "id": "nrma-safety-hub",
+    "title": "SAFETY HUB",
+    "summary": "事故が起きてから保険金を払うのではなく、家の安全対策をした契約者にアプリを通じて事前にお金を返す、NRMA保険の施策。",
+    "client": "NRMA",
+    "agency": "CHE PROXIMITY, Melbourne",
+    "categories": [
+      "Creative Data",
+      "Creative Strategy",
+      "Mobile"
+    ],
+    "award": "Cannes Lions 2019 Creative Data Lions Silver / Cannes Lions 2019 Creative Strategy Lions Bronze / Cannes Lions 2019 Mobile Lions Silver / Cannes Lions 2019 Mobile Lions Bronze",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Creative Data",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Creative Strategy",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Mobile",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Mobile",
+        "level": "Bronze"
+      }
+    ],
+    "regions": [
+      "オセアニア"
+    ],
+    "link": "https://www.contagious.com/en/article/news-and-views/how-to-advertise-insurance-without-resorting-to-scare-tactics",
+    "videoId": "",
+    "overview": "オーストラリアの保険会社NRMA InsuranceがCHE Proximityと開発したアプリ「Safety Hub」。自宅の火災や浸水などのリスクを知らせ、対策を実行した契約者に費用を還元することで、被害を未然に防ぐことを狙った。",
+    "background": "従来の保険は、災害や事故が起きた後に支払うことが中心だった。一方で住まいの被害には、老朽化した給水用フレキシブルホースの交換や雨どいの掃除など、手軽な対策で防げるものがある。NRMAは保険金請求や地域、気象などのデータを使い、リスクの高い家庭を絞り込んだ。",
+    "execution": "契約者はアプリで自宅が抱える火災や浸水などのリスクを確認し、提案された安全対策に取り組む。対策にはホースの交換、雨どいの掃除、火災警報器の確認、消火用品の買い替えなどがある。完了するとNRMAが費用を口座に直接返金し、専門業者が必要な作業では、業者の訪問費用を負担することもできる。",
+    "evaluationImpact": "カンヌライオンズ2019のMobile部門でSilverとBronze、Creative Data部門でSilver、Creative Strategy部門でBronzeを受賞した。Contagiousは、請求の発生や被害の程度を抑えながら顧客の信頼も築ける仕組みとして紹介している。",
+    "tags": [
+      "Form/App",
+      "Tech/Data",
+      "Theme/SocialGood"
+    ],
+    "thumbnail": "/thumbnails/nrma-safety-hub.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Cannes 2019"
+    ],
+    "id": "diageo-searching-for-the-special-colour-of-seville",
+    "title": "SEARCHING FOR THE SPECIAL COLOUR OF SEVILLE",
+    "summary": "「セビリアには特別な色がある」という歌の言葉を街の画像データで検証し、導き出したオレンジ色を新作ジンの顔にしたTanquerayの施策。",
+    "client": "DIAGEO",
+    "agency": "PS21, Madrid",
+    "categories": [
+      "Creative Data"
+    ],
+    "award": "Cannes Lions 2019 Creative Data Lions Silver",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Creative Data",
+        "level": "Silver"
+      }
+    ],
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://www.insights.la/2018/09/04/tanqueray-color-especial-sevilla-pantone/",
+    "videoId": "",
+    "overview": "Diageoのジンブランド Tanqueray が、新商品「Flor de Sevilla」の発売に合わせて2018年にスペインで展開した施策。セビリアの街を色のデータから分析し、街を象徴する色を特定した。カンヌの受賞クレジットはPS21 Madridで、当時のスペイン語報道には制作会社としてdommoの名もある。",
+    "background": "Flor de Sevillaは、セビリアのビターオレンジやオレンジの花に着想を得たジン。スペインではLos del Ríoの歌「Sevilla tiene un color especial（セビリアには特別な色がある）」が街を象徴する曲として親しまれており、その「特別な色」が実際には何色なのかを突き止めることを企画の軸にした。",
+    "execution": "ヒートマップで街の人通りの多いエリアを割り出し、Google Street Viewの画像をアルゴリズムで解析した。1,000超の通りと30の名所から約1万枚の画像を集め、抽出した色を平均して、オレンジ色の#FFAB60を導いた。この色はPantoneから「セビリアの特別な色」として認定され、商品のボトルにも使われた。発表はセビリアの春祭りに合わせ、Los del Ríoを起用した。",
+    "evaluationImpact": "カンヌライオンズ2019のCreative Data部門でSilverを受賞した。街の色をデータで特定してPantoneの認定につなげた試みは、スペインの広告・マーケティングメディアなどで紹介された。",
+    "tags": [
+      "Theme/Food",
+      "Tech/Data",
+      "Theme/Art"
+    ],
+    "thumbnail": "/thumbnails/diageo-searching-for-the-special-colour-of-seville.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Cannes 2019"
+    ],
+    "id": "pernod-richard-the-time-we-have-left-case",
+    "title": "THE TIME WE HAVE LEFT - CASE",
+    "summary": "大切な人と今後一緒に過ごせる時間を統計データから算出して突きつけ、「もっと会おう」と促したスペインのリキュールブランドの施策。",
+    "client": "PERNOD RICHARD",
+    "agency": "LEO BURNETT, Madrid",
+    "categories": [
+      "Creative Data",
+      "Social & Influencer"
+    ],
+    "award": "Cannes Lions 2019 Creative Data Lions Silver / Cannes Lions 2019 Social & Influencer Lions Silver",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Creative Data",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Social & Influencer",
+        "level": "Silver"
+      }
+    ],
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://www.reasonwhy.es/actualidad/ruavieja-tenemos-vernos-mas-2018",
+    "videoId": "MiXwBNiFM58",
+    "overview": "Pernod RicardのリキュールブランドRuaviejaが、Leo Burnett Madridと2018年のクリスマス期に展開した「El tiempo que nos queda（残された時間）」。2017年から掲げる「Tenemos que vernos más（もっと会わなくては）」の第2弾にあたる。",
+    "background": "前年の施策は、SNS上のつながりにとどまらず、人との絆を保つことを訴えた。続編では、人は残された時間を意識しないために会うことを先延ばしにしがちだという点に着目し、大切な人と過ごせる時間を具体的な数字で示すことにした。",
+    "execution": "専用サイトの計算ツールに、相手と会う頻度や年齢、居住地などを入力すると、スペイン国立統計局（INE）の平均余命などの統計と組み合わせて、今後一緒に過ごせる時間の推計が表示される。映像では俳優ではない実在の人々がその結果を知り、反応する様子を映した。反響が広がるとブランドは映像の有料プロモーションを止め、長距離バス会社ALSAと組んで、会いに行くための往復乗車券を提供した。",
+    "evaluationImpact": "Telecincoは2018年11月22日の時点で、YouTubeの再生が800万回近くに達したと報じた。スペインの広告祭El Sol 2019では最高賞のSol de Platinoを受賞した。カンヌライオンズ2019ではCreative Data部門とSocial & Influencer部門でSilverを受賞した。",
+    "tags": [
+      "Form/Film",
+      "Form/Website",
+      "Tech/Data"
+    ],
+    "thumbnail": "/thumbnails/pernod-richard-the-time-we-have-left-case.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Cannes 2019"
+    ],
+    "id": "e-moving-steep-discount",
+    "title": "STEEP DISCOUNT",
+    "summary": "通勤経路の坂がきついほど電動自転車の割引が大きくなる、地形データを使ったE-Movingの販促施策。",
+    "client": "E-MOVING",
+    "agency": "TRIBAL WORLDWIDE , Sao Paulo",
+    "categories": [
+      "Creative Data"
+    ],
+    "award": "Cannes Lions 2019 Creative Data Lions Bronze",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Creative Data",
+        "level": "Bronze"
+      }
+    ],
+    "regions": [
+      "南米"
+    ],
+    "link": "https://marcommnews.com/new-algorithm-gives-discounts-to-purchase-electric-bikes-in-brazil/",
+    "videoId": "",
+    "overview": "ブラジルの電動自転車会社E-Movingが、Tribal São Pauloと組んでサンパウロで始めた「Steep Discount（ポルトガル語名：Desconto na Subida）」。利用者ごとの通勤経路の高低差に応じて割引クーポンを発行する。",
+    "background": "サンパウロは坂の多い街で、現地メディアのCatraca Livreによれば市内の道路の少なくとも30%に上り下りがあり、傾斜が45度に達する場所もある。渋滞や大気汚染を背景に自転車利用が望まれる一方、坂が障壁になっていた。",
+    "execution": "利用者が特設サイトに自宅と勤務先の郵便番号を入力すると、Google Mapsの標高データで経路上の高低差を測定し、その大きさに応じた割引クーポンを発行する。現地報道では、割引額は経路によって1,000レアルを超える場合もあるとされた。",
+    "evaluationImpact": "坂という自転車利用の弱点を、そのまま割引の根拠に変えた仕組みとして、Olhar DigitalやCatraca Livreなどブラジルのメディアに取り上げられた。カンヌライオンズ2019のCreative Data部門でBronzeを受賞した。",
+    "tags": [
+      "Tech/Data",
+      "Theme/Mobility",
+      "Form/Website"
+    ],
+    "thumbnail": "/thumbnails/e-moving-steep-discount.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Cannes 2019"
+    ],
+    "id": "tv-rain-ai-versus",
+    "title": "AI VERSUS",
+    "summary": "国営放送と独立系放送のニュースを別々のAIに学習させ、回答の違いから「人は見ているものでできている」と示したTV Rainの施策。",
+    "client": "TV RAIN",
+    "agency": "VOSKHOD, Ekaterinburg / ISD GROUP, Kiev",
+    "categories": [
+      "Creative Data"
+    ],
+    "award": "Cannes Lions 2019 Creative Data Lions Bronze",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Creative Data",
+        "level": "Bronze"
+      }
+    ],
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://www.adsoftheworld.com/campaigns/ai-versus",
+    "videoId": "DZ83RadEOy8",
+    "overview": "ロシアの独立系テレビ局TV Rain（Dozhd）のために、Voskhodが企画した「AI Versus」。同じ作りの2つのAIに異なるテレビ局の番組を学ばせ、利用者が同じ質問への答えを比べられるようにした。",
+    "background": "プロパガンダと報道は何が違うのかという問いが出発点。国営放送Russia-1と独立系のTV Rainが伝える世界の違いを、AIの受け答えとして体感できる形にした。",
+    "execution": "一方のAIにはRussia-1、もう一方にはTV Rainのニュース番組を6か月分学習させた。AIは学んだ番組の知識と語彙だけで質問に答え、利用者は両者の回答を比べて支持する方に投票できる。開発に参加したThe App Solutionsによれば、番組の音声をGoogle Speech-to-Textで文字化し、DeepPavlovの質問応答モデルをもとに構築した。",
+    "evaluationImpact": "視聴する情報源の偏りを、2つのAIの答えの差として可視化した点が特徴。ロシアのメディアでも話題として報じられ、カンヌライオンズ2019のCreative Data部門でBronzeを受賞した。",
+    "tags": [
+      "Tech/AI",
+      "Tech/Data",
+      "Form/Website"
+    ],
+    "thumbnail": "/thumbnails/tv-rain-ai-versus.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Cannes 2019"
+    ],
+    "id": "ovk-pevr-parents-of-road-victims-blindmeters",
+    "title": "BLINDMETERS",
+    "summary": "地図上の道路に文字を打つと、運転中のスマホ操作で「前を見ずに走る距離」が文字の長さになって現れる交通安全サイト。",
+    "client": "OVK / PEVR (PARENTS OF ROAD VICTIMS)",
+    "agency": "HAPPINESS BRUSSELS, Brussels",
+    "categories": [
+      "Creative Data",
+      "Design",
+      "Digital Craft"
+    ],
+    "award": "Cannes Lions 2019 Creative Data Lions Bronze / Cannes Lions 2019 Design Lions Bronze / Cannes Lions 2019 Digital Craft Lions Silver",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Creative Data",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Design",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Digital Craft",
+        "level": "Silver"
+      }
+    ],
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://campaignsoftheworld.com/tech-innovations/blindmeters-road-safety-campaign/",
+    "videoId": "k8qfHFQPJ-k",
+    "overview": "ベルギーの交通事故被害者の親の会OVK/PEVRとHappiness Brusselsによる「BlindMeters」。Google Mapsをテキストエディタに変え、ながら運転の危険を距離として体感させる。",
+    "background": "ベルギーの公共放送VRTは、運転中の携帯電話の使用が交通事故の約30%に関わるというキャンペーン側の問題提起を伝えている。「ながら運転はやめよう」という呼びかけだけでなく、短いメッセージを打つ間にどれだけ進むのかを自分の知る道で実感させることを狙った。",
+    "execution": "blindmeters.comで好きな道路を選んで文章を入力すると、制限速度に応じて文字が道路の上に引き伸ばされる。時速90kmでは1文字あたり約19.75m、時速120kmでは約26.33m、前を見ずに進む計算になる。道路の形状と制限速度のデータを衛星画像に重ね、専用の可変フォントで距離を正確に表現した。テレビ、映画館、ラジオ、SNS向けの映像などでも展開した。",
+    "evaluationImpact": "数字で語られがちな危険を、見慣れた道の上の文字の長さに置き換えた表現が、VRTや広告業界メディアで紹介された。カンヌライオンズ2019ではDigital Craft部門でSilver、Creative Data部門とDesign部門でBronzeを受賞した。",
+    "tags": [
+      "Theme/SocialGood",
+      "Theme/Mobility",
+      "Tech/Data",
+      "Form/Website"
+    ],
+    "thumbnail": "/thumbnails/ovk-pevr-parents-of-road-victims-blindmeters.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Cannes 2019"
+    ],
+    "id": "burger-king-mexico-the-traffic-jam-whopper",
+    "title": "THE TRAFFIC JAM WHOPPER",
+    "summary": "渋滞で動けないドライバーの車まで、バイクでWhopperを届けるBurger King Mexicoのデリバリー施策。",
+    "client": "BURGER KING MEXICO",
+    "agency": "WE BELIEVERS, New York",
+    "categories": [
+      "Creative Data",
+      "Mobile"
+    ],
+    "award": "Cannes Lions 2019 Creative Data Lions Bronze / Cannes Lions 2019 Mobile Lions Bronze",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Creative Data",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Mobile",
+        "level": "Bronze"
+      }
+    ],
+    "regions": [
+      "中南米"
+    ],
+    "link": "https://www.nrn.com/restaurant-technology/tech-tracker-burger-king-to-deliver-to-l-a-motorists-stuck-in-traffic",
+    "videoId": "",
+    "overview": "Burger KingがWe Believersと組み、メキシコシティで試験導入した「The Traffic Jam Whopper」。交通データをもとに、渋滞中の車を配達先に変えた。",
+    "background": "渋滞の激しいメキシコシティでは、ドライバーが長時間車内に足止めされる。その時間を注文の機会と捉え、アプリを使ったデリバリーにつなげた。",
+    "execution": "リアルタイムの交通データで渋滞区間を把握し、近くの店舗の周囲約3km（約1.9マイル）を配達エリアに設定した。エリアに入ったドライバーにはプッシュ通知やデジタル屋外広告で知らせる。注文はアプリから音声操作で行え、バイクの配達員が地図上で車を探して届ける。メニューはWhopperのセットに限定した。",
+    "evaluationImpact": "渋滞という不便を販売の場に変えた発想が、Marketing DiveやNation's Restaurant Newsなど多くのメディアで報じられた。Burger Kingはロサンゼルス、サンパウロ、上海など他の渋滞都市への展開の意向も示した。カンヌライオンズ2019ではCreative Data部門とMobile部門でBronzeを受賞した。",
+    "tags": [
+      "Theme/Food",
+      "Theme/Mobility",
+      "Tech/Data",
+      "Tech/App",
+      "Form/OOH"
+    ],
+    "thumbnail": "/thumbnails/burger-king-mexico-the-traffic-jam-whopper.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Cannes 2019"
+    ],
+    "id": "hindustan-unilever-limited-the-infection-alert-system",
+    "title": "THE INFECTION ALERT SYSTEM",
+    "summary": "公的な疾病データから流行の危険が高い村を割り出し、電話の音声で手洗いを呼びかけたLifebuoyの施策。",
+    "client": "HINDUSTAN UNILEVER LIMITED",
+    "agency": "MINDSHARE, Mumbai",
+    "categories": [
+      "Creative Data",
+      "Media"
+    ],
+    "award": "Cannes Lions 2019 Creative Data Lions Bronze / Cannes Lions 2019 Media Lions Silver",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Creative Data",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Media",
+        "level": "Silver"
+      }
+    ],
+    "regions": [
+      "アジア"
+    ],
+    "link": "https://www.campaignindia.in/article/cannes-contenders-2019-mindshare/451930",
+    "videoId": "",
+    "overview": "Hindustan Unileverの石けんブランドLifebuoyとMindshareによる「The Infection Alert System」。インド農村部で、感染症の流行が予測される地域に絞って携帯電話へ注意喚起を届けた。",
+    "background": "インドでは下痢や肺炎など予防できる病気による子どもの死亡が多く、その多くが農村部で起きている。石けんでの手洗いは費用対効果の高い予防策だが、農村部には従来のメディアが届きにくく、普及している携帯電話が接点に選ばれた。",
+    "execution": "Campaign Indiaによれば、農村部の3万4,000の地域保健センターから集まる政府の疾病データを使った。紙に現地語で記録されたデータをデジタル化し、21の感染症の動向を週単位で追って流行を予測した。危険が高いと判定した村には自動音声の電話をかけ、その地域で警戒すべき病気と、石けんでの手洗いが予防に役立つことを伝えた。",
+    "evaluationImpact": "行政の保健データを、必要な場所と時期に絞った衛生啓発とブランド接触に結びつけた点が特徴。カンヌライオンズ2019ではMedia部門でSilver、Creative Data部門でBronzeを受賞した。",
+    "tags": [
+      "Theme/Health",
+      "Theme/SocialGood",
+      "Tech/Data",
+      "Tech/Audio"
+    ],
+    "thumbnail": "/thumbnails/hindustan-unilever-limited-the-infection-alert-system.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Cannes 2019"
+    ],
+    "id": "carrefour-black-supermarket",
+    "title": "BLACK SUPERMARKET",
+    "summary": "公式カタログにない種子から育った在来品種の野菜を店頭で売り、種子の販売規制の見直しを訴えたCarrefourの施策。",
+    "client": "CARREFOUR",
+    "agency": "MARCEL, Paris",
+    "categories": [
+      "Creative Effectiveness"
+    ],
+    "award": "Cannes Lions 2019 Creative Effectiveness Lions Grand Prix",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Creative Effectiveness",
+        "level": "Grand Prix"
+      }
+    ],
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://www.cbnews.fr/node/44348",
+    "videoId": "_jLFolQIzMs",
+    "overview": "フランスの小売大手CarrefourがMarcelと組んで実施した「Black Supermarket」（仏語名「Le Marché interdit＝禁じられた市場」）。流通が制限されてきた在来種子由来の作物をあえて売り場に並べ、法改正を求めた。",
+    "background": "フランスでは1981年の政令などにより、公式カタログに登録されていない種子の販売が制限されていた。Carrefourは作物の多様性が失われていると問題提起した。なおQue Choisirは、禁じられているのは野菜そのものではなく種子の販売だと指摘している。",
+    "execution": "2017年9月20日、ブルターニュとイル＝ド＝フランスの38店舗で、在来品種のカボチャ、インゲン豆、エシャロット、アーティチョークなどの販売を開始した。Change.orgで規制の見直しを求める署名を募り、ポスターや映像、Le FigaroとLe Parisienへの意見広告も展開した。生産者とは5年間の契約を結んだ。",
+    "evaluationImpact": "署名には数万人が参加した。2018年4月には欧州議会が有機農業の新規則を承認し、有機農家向けの在来種子の販売が2021年から認められることになった。一方で、扱う品種の少なさや話題づくりの側面を批判する声もあった。カンヌライオンズ2019のCreative Effectiveness部門でGrand Prixを受賞した。",
+    "tags": [
+      "Theme/Food",
+      "Theme/Retail",
+      "Theme/Sustainability",
+      "Theme/SocialGood",
+      "Form/Stunt"
+    ],
+    "thumbnail": "/thumbnails/carrefour-black-supermarket.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Cannes 2019"
+    ],
+    "id": "microsoft-xbox-design-lab-originals-the-fanchise-model-turning-fans-into-fanchisees",
+    "title": "'XBOX DESIGN LAB ORIGINALS: THE FANCHISE MODEL' – TURNING FANS INTO FANCHISEES",
+    "summary": "自分で配色したXboxコントローラーを登録し、他の人が買うと作者に還元される仕組みで、ファンを売り手に変えた施策。",
+    "client": "MICROSOFT",
+    "agency": "McCANN LONDON",
+    "categories": [
+      "Creative Effectiveness"
+    ],
+    "award": "Cannes Lions 2019 Creative Effectiveness Lions Gold / Cannes Lions 2019 Creative Effectiveness Lions Bronze",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Creative Effectiveness",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Creative Effectiveness",
+        "level": "Bronze"
+      }
+    ],
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://mcvuk.com/business-news/xbox-design-lab-how-to-sell-xbox-custom-controllers-give-creators-a-cut/",
+    "videoId": "0Shjt2Ae68s",
+    "overview": "MicrosoftがMcCann Londonと展開した「Xbox Design Lab Originals」。コントローラーをカスタマイズできるXbox Design Labに、デザインの所有権と報酬の仕組みを加えた「Fanchise Model」である。",
+    "background": "MCV/DEVELOPによると、Design Labでは多くの人がコントローラーをデザインしていたものの、購入に至る人は少なかった。そこで利用者に自分のデザインの持ち主になってもらい、自ら売り込む動機をつくった。",
+    "execution": "2017年、利用者は専用サイトでコントローラーをデザインし、最初に登録した人がその組み合わせの作者になれるようにした。他の人が同じデザインを購入すると、作者は売上の一部やXbox Liveのクレジットを受け取れる。作者には宣伝用の広告素材も用意され、映画、スポーツチーム、ネットミームなどを題材にしたデザインがSNSなどで宣伝された。",
+    "evaluationImpact": "ファン自身が起業家のように戦略を立ててデザインを売り込む動きが生まれた。カンヌライオンズ2018のCreative eCommerce部門でGrand Prixを受賞し、2019年にはCreative Effectiveness部門でGoldとBronzeを受賞した。",
+    "tags": [
+      "Tech/Game",
+      "Form/Website",
+      "Form/Product",
+      "Theme/Entertainment"
+    ],
+    "thumbnail": "/thumbnails/microsoft-xbox-design-lab-originals-the-fanchise-model-turning-fans-into-fanchisees.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Cannes 2019"
+    ],
+    "id": "newsan-the-all-in-promo",
+    "title": "THE ALL-IN PROMO",
+    "summary": "アルゼンチン代表がW杯出場を逃したらテレビ代を全額返金すると約束した、Noblexの期間限定プロモーション。",
+    "client": "NEWSAN",
+    "agency": "DAVID, Buenos Aires",
+    "categories": [
+      "Creative Effectiveness"
+    ],
+    "award": "Cannes Lions 2019 Creative Effectiveness Lions Gold",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Creative Effectiveness",
+        "level": "Gold"
+      }
+    ],
+    "regions": [
+      "南米"
+    ],
+    "link": "https://www.lanacion.com.ar/deportes/futbol/la-historia-detras-de-la-promocion-de-televisores-de-noblex-que-te-devuelve-el-dinero-si-la-seleccion-no-llega-al-mundial-nid2060618/",
+    "videoId": "SbF2Uc22fh0",
+    "overview": "Newsan傘下の家電ブランドNoblexが、DAVID Buenos Airesと実施した販促施策。対象のテレビを買い、代表が2018年ロシアW杯の出場権を逃せば代金が戻るという、サッカーファンの不安を逆手に取った企画である。",
+    "background": "2017年当時、アルゼンチン代表は南米予選で苦戦し、残り2節の時点で直接出場圏の外にいた。W杯はテレビの買い替え需要が高まる機会だが、出場そのものが危ぶまれる状況だった。",
+    "execution": "La Naciónによると、受付は2017年8月24日から31日まで、台数は上限300台だった。NoblexはTwitterや限られた屋外広告で告知した。代表が予選敗退した場合の返金には保険をかけ、会社の負担を抑える設計にした。",
+    "evaluationImpact": "La Naciónは、対象の300台がすぐに売り切れたと報じた。ベネズエラ戦の引き分け後にはSNSで話題が再燃し、アクセスが集中してサイトがダウンした。代表はその後出場権を獲得し、返金は発生しなかった。カンヌライオンズ2019のCreative Effectiveness部門でGoldを受賞した。",
+    "tags": [
+      "Theme/Sports",
+      "Theme/Retail",
+      "Form/SNS",
+      "Form/OOH"
+    ],
+    "thumbnail": "/thumbnails/newsan-the-all-in-promo.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Cannes 2019"
+    ],
+    "id": "national-safety-council-prescribed-to-death",
+    "title": "PRESCRIBED TO DEATH",
+    "summary": "オピオイド過剰摂取で亡くなった人の顔を2万2,000粒の錠剤に彫り、危機を身近な問題として伝えた追悼展示。",
+    "client": "NATIONAL SAFETY COUNCIL",
+    "agency": "ENERGY BBDO, Chicago",
+    "categories": [
+      "Creative Effectiveness"
+    ],
+    "award": "Cannes Lions 2019 Creative Effectiveness Lions Silver",
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Creative Effectiveness",
+        "level": "Silver"
+      }
+    ],
+    "regions": [
+      "北米"
+    ],
+    "link": "https://www.commarts.com/project/28555/prescribed-to-death",
+    "videoId": "h0fZ5zoVIP0",
+    "overview": "米国のNational Safety Council（NSC）がEnergy BBDOと制作した巡回型の追悼施設「Prescribed to Death」。顔を彫った錠剤を壁一面に並べ、数字では実感しにくい犠牲を一人ひとりの存在として見せた。",
+    "background": "NSCの調査では、米国人の多くがオピオイドの過剰摂取を国の危機と考える一方、自分のリスクとして心配する人は少なかった。処方されたオピオイドを、そうと知らずに服用している人がいることも課題だった。",
+    "execution": "2017年11月にシカゴで公開した。壁には前年の犠牲者数にあたる2万2,000粒の錠剤を並べ、会場の機械が過剰摂取死の発生頻度に合わせて24分ごとに新たな顔を彫った。保険証などに貼る「Opioids: Warn Me」ラベルや、余った薬を安全に処分するための封筒も用意し、具体的な行動につなげた。",
+    "evaluationImpact": "展示はピッツバーグ、アトランタなど各地を巡回し、2018年4月にはワシントンD.C.のホワイトハウス前のエリプス広場でも公開された。カンヌライオンズ2019のCreative Effectiveness部門でSilverを受賞した。",
+    "tags": [
+      "Theme/Health",
+      "Theme/SocialGood",
+      "Form/Installation",
+      "Form/Exhibition"
+    ],
+    "thumbnail": "/thumbnails/national-safety-council-prescribed-to-death.jpg"
   }
 ]
