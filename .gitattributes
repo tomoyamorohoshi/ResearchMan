@@ -1,0 +1,2 @@
+# new .mjs are committed as LF; text=auto leaves files already CRLF in the index alone
+*.mjs text=auto eol=lf

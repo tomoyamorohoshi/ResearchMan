@@ -41,10 +41,11 @@ import os from "os";
 import path from "path";
 import { saveThumbnailFromPage } from "./save-thumbnail.mjs";
 import { youtubeHotlinkUrl } from "./lib/image-source-policy.mjs";
+import { rescueThumbnail, listDueRetries, discardRescueArtifacts, enqueuePending, settleQueueEntry, releaseQueueEntry, shouldSkipRediscovery, rescueSlotAvailable, expiredRejection } from "./lib/thumbnail-rescue.mjs";
 import { isUrlAlive, fetchYouTubeInfo, videoMatchesCase } from "./verify-video.mjs";
 import { resolveClaudeBin, runClaudeJson } from "./lib/claude-cli.mjs";
 import { localDayIndex } from "./lib/day-index.mjs";
-import { logRejection } from "./lib/rejection-log.mjs";
+import { logRejection, recentPermanentRejectionTitles } from "./lib/rejection-log.mjs";
 import { buildExistingTitlesText } from "./lib/existing-titles.mjs";
 import { normLink, isBlockedLinkHost } from "./lib/norm-link.mjs";
 import {
@@ -91,6 +92,12 @@ const VOCAB_PATH = path.join(__dirname, "../data/tag-vocabulary.json");
 const TUNING_PATH = path.join(__dirname, "../data/research-tuning.json");
 const SOURCES_PATH = path.join(__dirname, "../data/sources.json");
 const ROOT = path.join(__dirname, "..");
+const THUMB_PENDING_PATH = path.join(ROOT, "data/inbox/thumbnail-pending.json"); // サムネ救済の保留キュー（翌日以降に再挑戦）
+const THUMB_LAST_RESORT_PATH = path.join(ROOT, "data/thumbnail-last-resort.json"); // 文字カード（最後の手段）にした事例と試した手の記録
+const lastResortIds = new Set();
+const MAX_RETRIES_PER_RUN = 5; // 保留からの再挑戦として取り出す件数の上限（救済枠とは別に、ループ自体を打ち切る）
+const MAX_RESCUES_PER_RUN = 3; // 1回の実行で救済（公式画像探索）に使う件数の上限。超えた分は保留キューへ（記事生成の枠と時間を食わせない）
+const DEFAULT_TITLECARD_ARCHIVE = path.resolve(ROOT, "../ResearchMan_archive/thumbnails"); // rehost-thumbnails と同じ退避先（タイトルカードの manifest/state もここ）
 const DRY_RUN = process.argv.includes("--dry-run");
 // 検証用の短縮モード（週次見直しの検証専用。--dry-run との併用時のみ有効。詳細は lib/case-lenses.mjs）
 const VERIFY = isVerifyMode();
@@ -321,7 +328,7 @@ const jaDate = (ymd) => {
  *   - 言語: 英語・日本語は常に、加えて日替わりで2言語（lensLanguagePlan）。検索語の例を提示
  *   - 鮮度: 作品の公開・発表が直近14日（固定。前回調査日は使わない。lastRunDate は後方互換のため受け取るだけで無視）
  */
-export function buildDiscoveryPrompt({ existingTitles, seenThisRun, round, roundFoci, sourcesRegistry, now = new Date(), lensIndex, langs, extraVariant = 0 }) {
+export function buildDiscoveryPrompt({ existingTitles, seenThisRun, rememberedRejects = [], round, roundFoci, sourcesRegistry, now = new Date(), lensIndex, langs, extraVariant = 0 }) {
   const dayIdx = localDayIndex(now);
   const win = freshnessWindow(now);
   const lensCount = roundFoci.length;
@@ -331,7 +338,9 @@ export function buildDiscoveryPrompt({ existingTitles, seenThisRun, round, round
   const langIds = Array.isArray(langs) ? langs : lensLanguagePlan(dayIdx, lensCount)[lens];
   const yardstick = LENS_YARDSTICKS[lens] || "";
 
-  const seenNote = seenThisRun.length ? `\n今回すでに見た候補（出さない）: ${seenThisRun.slice(-30).join(" / ")}\n` : "";
+  // 日をまたぐ恒久落選（直近14日）は切り詰めず全件。今回の実行中に見た候補だけ末尾60件に絞る
+  const rememberedNote = rememberedRejects.length ? `\n直近14日に基準外・重複などで落選済み（出さない）: ${rememberedRejects.join(" / ")}\n` : "";
+  const seenNote = rememberedNote + (seenThisRun.length ? `\n今回すでに見た候補（出さない）: ${seenThisRun.slice(-60).join(" / ")}\n` : "");
   const extraNote = isExtra
     ? `\n## 追加ラウンド（このレンズの${extraVariant}回目）
 今日のここまでの採用（accept）が${MIN_ACCEPT_BEFORE_EXTRA}件に届いていない。このレンズを、通常ラウンドとは**別の検索語・別の切り口**（ロングテール、個人・学生・小規模スタジオ、地域の専門メディア、上の検索言語）で追加探索する。**採用基準は緩めない**（基準を満たすものが無ければ found は空でよい）。\n`
@@ -595,6 +604,8 @@ async function main() {
 
   const pool = []; // 記事化・最終関門（関門2）を通過した候補 { tier, gateScore, lens, entry }。最後に採用枠を適用する
   const borderlinePending = []; // 関門1で borderline の候補。全ラウンド後に gate1 スコア上位から記事化へ進める
+  // 日をまたいで同じ落選候補を再提案しない: 直近14日の恒久的な却下タイトルで初期化（ログ読み出しのみ・dry-runでも安全）
+  const rememberedRejects = await recentPermanentRejectionTitles({ pipeline: "cc" }).catch(() => []);
   const seenThisRun = [];
   const today = todayJst();
   const stats = { candidates: 0, dup: 0, rejected: 0, gateRejected: 0, routed: 0 };
@@ -607,19 +618,28 @@ async function main() {
   let acceptAttempts = 0; // 関門1 accept 由来で記事化を試みた件数
   let borderlineAttempts = 0; // 関門1 borderline 由来で記事化を試みた件数
   const countPool = (tier) => pool.filter((p) => p.tier === tier).length;
+  let rescueCount = 0; // 今回の実行で救済を試みた新規候補の件数（再挑戦と合わせて MAX_RESCUES_PER_RUN。配分は rescueSlotAvailable）
+  let retryRescueCount = 0; // 同・保留からの再挑戦の件数
+  let rescueElapsedMs = 0; // 救済に使った時間（記事化の予算 articleElapsedMs には入れない）
+  // 採用されなかった候補の後始末: サムネ jpg と、救済が作った派生物・タイトルカードの manifest/run-state/last-resort 記録も消す
   const removeOrphanThumb = async (id) => {
     try {
       await fs.unlink(path.join(__dirname, `../public/thumbnails/${id}.jpg`));
     } catch {}
+    lastResortIds.delete(id);
+    await discardRescueArtifacts(id, { publicDir: path.join(ROOT, "public"), archiveDir: DEFAULT_TITLECARD_ARCHIVE, lastResortPath: THUMB_LAST_RESORT_PATH });
   };
   const rejectLog = async (cand, reason, detail = "") => {
-    if (!DRY_RUN) await logRejection({ pipeline: "cc", title: cand.title, reason, detail, link: cand.link || "" });
+    if (DRY_RUN) return;
+    await logRejection({ pipeline: "cc", title: cand.title, reason, detail, link: cand.link || "" });
+    // 救済保留中の候補が救済に届かず終わった時: 恒久的な理由なら保留から外し、一時的な理由なら試行回数を消費せず残す
+    await settleQueueEntry(THUMB_PENDING_PATH, cand, reason, detail).catch(() => {});
   };
 
   // ── 1候補の処理（重複判定 → Exhibition振り分け → 関門1 → link/サムネ検証 → 記事化 → 関門2 → pool）──
   // phase "stream": 発見直後。関門1 borderline は borderlinePending へ回す（記事化は全ラウンド後に gate スコア上位から）
   // phase "deferred": borderlinePending から取り出した候補の記事化
-  const processCand = async (cand, lens, phase) => {
+  const processCand = async (cand, lens, phase, fromRetry = false) => {
     if (!cand?.title || !cand?.year) return;
     if (phase === "stream") seenThisRun.push(cand.title);
 
@@ -629,6 +649,7 @@ async function main() {
     if (existingTitleKeys.has(normTitle(cand.title))) {
       console.log(`スキップ（重複）: ${cand.title}`);
       stats.dup++;
+      if (!DRY_RUN) await settleQueueEntry(THUMB_PENDING_PATH, cand, "duplicate").catch(() => {});
       return;
     }
     const rawId = toId(cand.title, cand.year, cand.client, cand.link);
@@ -675,7 +696,7 @@ async function main() {
     if (phase === "stream") {
       if (gate1.gateVerdict === "borderline") {
         console.log(`惜しい候補（borderline・後で gateScore 上位から記事化）: ${cand.title} [score ${gate1.gateScore} / ${gate1.gateCriterion}:${gate1.gateReason}]`);
-        borderlinePending.push({ cand, gate1, lens });
+        borderlinePending.push({ cand, gate1, lens, fromRetry });
         return;
       }
       if (countPool("accept") >= MAX_ACCEPT) {
@@ -685,17 +706,27 @@ async function main() {
       }
     }
 
+    // 同じ日にLLMが同じ候補を再発見した場合（当日試した/当日保留した分）は、救済枠も記事化枠も使わずスキップ
+    if (!fromRetry && !DRY_RUN && (await shouldSkipRediscovery(THUMB_PENDING_PATH, cand, new Date()).catch(() => false))) {
+      console.log(`スキップ（本日すでに救済対象・再発見）: ${cand.title}`);
+      return;
+    }
+
     // ── 記事化フェーズの上限（累積時間・試行件数）。超えたら新しい記事化を始めず、理由つきで却下ログへ ──
+    // 保留からの再挑戦は新規候補の記事化枠（acceptAttempts / borderlineAttempts）を食わない
     const kind = phase === "deferred" ? "borderline" : "accept";
-    const overBudget = articleBudgetCheck({ kind, acceptAttempts, borderlineAttempts, elapsedMs: articleElapsedMs, verify: VERIFY });
+    const overBudget = articleBudgetCheck({ kind, acceptAttempts: fromRetry ? 0 : acceptAttempts, borderlineAttempts: fromRetry ? 0 : borderlineAttempts, elapsedMs: articleElapsedMs, verify: VERIFY });
     if (overBudget) {
       console.log(`スキップ（記事化の上限 ${overBudget}）: ${cand.title}`);
       await rejectLog(cand, "article-budget", `${overBudget} lens=${lens + 1} gate1=${gate1.gateVerdict} score=${gate1.gateScore}`);
       return;
     }
-    if (kind === "borderline") borderlineAttempts++;
-    else acceptAttempts++;
+    if (!fromRetry) {
+      if (kind === "borderline") borderlineAttempts++;
+      else acceptAttempts++;
+    }
     const articleStart = Date.now();
+    let rescueMsThisCand = 0;
 
     try {
       // ── link 実在検証（誤リンクの根絶）──
@@ -714,7 +745,43 @@ async function main() {
 
       // ── 検証済みサムネイル取得（取れなければ記事化前に却下）──
       console.log(`検証中: ${cand.title}`);
-      const thumb = await acquireVerifiedThumbnail(id, cand, claudeBin);
+      let thumb = await acquireVerifiedThumbnail(id, cand, claudeBin);
+      if ((!thumb || thumb.error) && !DRY_RUN) {
+        // 救済: 公式画像（全段・YouTubeホットリンク含む）→ 見つからなければ保留して翌日以降に再挑戦 → 使い切った時だけタイトルカード（last-resort）
+        if (!rescueSlotAvailable({ fromRetry, retryUsed: retryRescueCount, newUsed: rescueCount, max: MAX_RESCUES_PER_RUN })) {
+          console.log(`保留（救済は1回${MAX_RESCUES_PER_RUN}件まで・翌日以降に再挑戦）: ${cand.title}`);
+          stats.rejected++;
+          if (!fromRetry) await enqueuePending(THUMB_PENDING_PATH, cand, { lens }).catch(() => {});
+          await rejectLog(cand, "thumbnail-pending", `rescue-cap: 1回${MAX_RESCUES_PER_RUN}件の上限`);
+          await removeOrphanThumb(id);
+          return;
+        }
+        if (fromRetry) retryRescueCount++;
+        else rescueCount++;
+        console.log(`  [5] サムネ救済（公式画像の全段 → 保留・再挑戦 → 最後の手段でタイトルカード）...`);
+        const rescueStart = Date.now();
+        const rescued = await rescueThumbnail(id, cand, {
+          publicDir: path.join(ROOT, "public"),
+          archiveDir: DEFAULT_TITLECARD_ARCHIVE,
+          pendingPath: THUMB_PENDING_PATH,
+          lastResortPath: THUMB_LAST_RESORT_PATH,
+          lens,
+        }).finally(() => { const ms = Date.now() - rescueStart; rescueElapsedMs += ms; rescueMsThisCand += ms; });
+        if (rescued.pending) {
+          console.log(`保留（サムネ未取得・翌日以降に再挑戦）: ${cand.title} [${rescued.error}]`);
+          stats.rejected++;
+          await rejectLog(cand, "thumbnail-pending", rescued.error);
+          await removeOrphanThumb(id);
+          return;
+        }
+        if (!rescued.error) {
+          console.log(`  ✓ 救済: ${rescued.kind}${rescued.lastResort ? "（last-resort: 最後の手段）" : ""}`);
+          if (rescued.lastResort) lastResortIds.add(id);
+          thumb = rescued;
+        } else {
+          thumb = { error: `${thumb?.error || "unknown"} | ${rescued.error}` };
+        }
+      }
       if (!thumb || thumb.error) {
         const detail = thumb?.error || "unknown";
         console.log(`却下（検証済みサムネイル取得不可）: ${cand.title} [${detail}]`);
@@ -814,7 +881,7 @@ async function main() {
       await rejectLog(cand, "exception", err.message);
       await removeOrphanThumb(id);
     } finally {
-      articleElapsedMs += Date.now() - articleStart;
+      articleElapsedMs += Math.max(0, Date.now() - articleStart - rescueMsThisCand); // 救済の時間は別枠
     }
   };
 
@@ -827,7 +894,7 @@ async function main() {
     borderlinePending.push(...rest);
     for (const p of take) {
       console.log(`惜しい候補を記事化: ${p.cand.title} [gate1 score ${p.gate1.gateScore}]`);
-      await processCand(p.cand, p.lens, "deferred");
+      await processCand(p.cand, p.lens, "deferred", p.fromRetry);
     }
   };
 
@@ -840,6 +907,14 @@ async function main() {
   let makeupAdded = false;
   let extraDone = 0;
   let discoveryElapsedMs = 0;
+
+  // 保留中のサムネ救済（前日までに公式画像が見つからなかった候補）を、通常候補と同じ流れで再挑戦する
+  let pendingExpired = 0; // 期限切れで保留から消した件数（日次サマリー用）
+  if (!DRY_RUN) {
+    const due = await listDueRetries({ pendingPath: THUMB_PENDING_PATH, existingCases, limit: MAX_RETRIES_PER_RUN, onExpire: async (list) => { pendingExpired += list.length; for (const x of list) await logRejection({ pipeline: "cc", ...expiredRejection(x) }); } }).catch(() => []);
+    if (due.length) console.log(`サムネ救済の再挑戦: ${due.length}件`);
+    for (const e of due) await processCand(e.cand, Number.isInteger(e.lens) ? e.lens : 0, "stream", true);
+  }
 
   for (;;) {
     let item = queue.shift();
@@ -869,6 +944,7 @@ async function main() {
         buildDiscoveryPrompt({
           existingTitles,
           seenThisRun,
+          rememberedRejects,
           round: item.round,
           roundFoci,
           sourcesRegistry,
@@ -933,6 +1009,7 @@ async function main() {
   // レンズ別・tier別のサマリー（ログと通知サマリーの両方に出す）
   console.log(`── 実行サマリー（レンズ別・tier別）──`);
   console.log(formatLensTierSummary(lensStats, roundFoci.map((f) => f.label)));
+  if (rescueElapsedMs) console.log(`サムネ救済の所要: ${Math.round(rescueElapsedMs / 1000)}秒（再挑戦 ${retryRescueCount}件 / 新規 ${rescueCount}件）`);
   console.log(`採用: accept ${byTier.accept} + borderline ${byTier.borderline}（枠外 ${dropped.length + borderlinePending.length}）/ 追加ラウンド${extraDone}回 / 発見所要${Math.round(discoveryElapsedMs / 60000)}分\n`);
   const addSummary = {
     count: toAdd.length,
@@ -940,6 +1017,10 @@ async function main() {
     byTier,
     byLens: lensStats.map((s, i) => ({ lens: i + 1, candidates: s.candidates, gate1: s.gate1, adopted: s.adopted })),
     extraRounds: extraDone,
+    rescueElapsedMs,
+    thumbnailPendingExpired: pendingExpired,
+    // 文字カード（最後の手段）にした事例。オーナーが後で見直せるよう id を通知に出す（記録: data/thumbnail-last-resort.json）
+    lastResort: adopted.filter((a) => lastResortIds.has(a.entry.id)).map((a) => ({ id: a.entry.id, title: a.entry.title })),
   };
 
   // 全ラウンドがエラーで候補ゼロ＝「0件」ではなく「収集失敗」。
@@ -976,6 +1057,8 @@ async function main() {
   const updated = [...toAdd, ...existingCases];
   await fs.writeFile(CASES_PATH, JSON.stringify(updated, null, 2));
   await saveLastRunDate();
+  // 採用が確定したので、救済保留からここで初めて外す（それまでは後段の却下に備えて履歴ごと残している）
+  for (const c of toAdd) await releaseQueueEntry(THUMB_PENDING_PATH, { link: c.link, title: c.title }).catch(() => {});
   console.log(`\n✅ ${toAdd.length}件追加 → 合計${updated.length}件`);
 
   // 反映後の通知メール/LINE用サマリー（send-mail.mjs / notify-line.mjs が読む。count/cases は従来どおり、byTier/byLens は追加）

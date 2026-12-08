@@ -270,12 +270,19 @@ const GENERIC_WORDS = [
 ];
 const stripGeneric = (tk) => GENERIC_WORDS.reduce((acc, g) => acc.split(g).join(""), tk);
 
+const GENERIC_HEAD_WORDS = ["東京都", "都内", "全国", "国内", "その", "各所", "各地", "市内", "県内", "都心", "関東", "関西"];
+const stripGenericHead = (h) => GENERIC_HEAD_WORDS.reduce((acc, g) => acc.split(g).join(""), h.normalize("NFKC")).replace(/[\s、,・]/g, "");
+
 /** 会場名が text に現れるか（空白除去の全体一致、または汎用語を除いた最長トークン(3字以上)の一致）。汎用語だけの一致は無効。 */
 export function venueAppearsInText(text, venue) {
   const collapse = (s) => String(s || "").normalize("NFKC").toLowerCase().replace(/\s+/g, "");
   const hay = collapse(text);
   const whole = collapse(venue);
   if (!whole) return false;
+  // 「アーツ前橋 ほか前橋市内各所」のような「主会場 ほか〜」は、主会場名だけの一致でも通す（ほか以降だけでは通さない）
+  // 区切りは「ほか」のみ（「他」は「その他」「他館」等で誤爆する）。主会場部分は4字以上で、「都内」「全国」等の汎用語を除いて固有名が残ること
+  const head = String(venue || "").split("ほか")[0].replace(/[\s、,・]+$/, "").trim();
+  if (head.length >= 4 && head !== String(venue).trim() && stripGenericHead(head).length >= 2 && venueAppearsInText(text, head)) return true;
   // 汎用語のみの会場名は照合不能。残りが CJK を含めば1文字でも可（森美術館 → 森）、ラテン等は2文字以上
   const core = stripGeneric(whole).replace(/[^\p{L}\p{N}]/gu, "");
   const hasCjk = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(core);
