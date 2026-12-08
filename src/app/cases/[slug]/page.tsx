@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import VideoPlayer from "@/components/VideoPlayer";
+import TrashedRedirect from "@/components/TrashedRedirect";
 import { tagLabel } from "@/lib/tags";
 import { pickThumbnailSrc } from "@/lib/thumbSm";
 
@@ -38,6 +39,7 @@ export default async function CasePage({
 
   return (
     <div data-flip-hero className="min-h-screen bg-[#eeece7]">
+      <TrashedRedirect id={c.id} to="/" />
       {/* ヘッダー */}
       <header className="border-b border-gray-300 px-4 py-4 flex items-center gap-6">
         <Link href="/" data-flip-back className="text-xl font-black tracking-tight text-gray-900 leading-none">

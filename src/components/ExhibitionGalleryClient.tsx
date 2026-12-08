@@ -6,6 +6,7 @@ import { sortExhibitions, visibleExhibitions } from "@/lib/exhibition";
 import { todayJst } from "../../scripts/lib/exhibition-status.mjs";
 import ExhibitionCard from "./ExhibitionCard";
 import { useFavorites } from "@/hooks/useFavorites";
+import { useAdmin } from "@/hooks/useAdmin";
 import { useTrash } from "@/hooks/useTrash";
 import { useWantToGo } from "@/hooks/useWantToGo";
 
@@ -37,6 +38,7 @@ export default function ExhibitionGalleryClient({ items, initialToday, tagVocabu
   const [urlReady, setUrlReady] = useState(false);
   // 絞り込みパネルの開閉
   const [filterOpen, setFilterOpen] = useState(false);
+  const { isAdmin } = useAdmin();
   const { favorites, toggle, mounted } = useFavorites();
   const { trashed, toggle: toggleTrash, mounted: trashMounted } = useTrash();
   const { wantToGo, toggle: toggleWantToGo, mounted: wantMounted } = useWantToGo();
@@ -145,43 +147,47 @@ export default function ExhibitionGalleryClient({ items, initialToday, tagVocabu
 
           <span className="text-gray-300 hidden sm:inline">|</span>
 
-          <button
-            onClick={() =>
-              setShowFavoritesOnly((v) => {
-                const next = !v;
-                if (next) setShowTrashOnly(false);
-                return next;
-              })
-            }
-            aria-pressed={showFavoritesOnly}
-            className={`flex items-center gap-1 min-h-10 sm:min-h-0 text-[10px] tracking-[0.2em] uppercase font-bold transition-colors ${
-              showFavoritesOnly ? "text-yellow-500" : "text-gray-400 hover:text-gray-900"
-            }`}
-          >
-            <svg viewBox="0 0 24 24" fill={showFavoritesOnly ? "currentColor" : "none"} stroke="currentColor" strokeWidth={2.5} className="w-3 h-3" aria-hidden="true">
-              <path strokeLinecap="round" strokeLinejoin="round" d="M11.48 3.499a.562.562 0 011.04 0l2.125 5.111a.563.563 0 00.475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 00-.182.557l1.285 5.385a.562.562 0 01-.84.61l-4.725-2.885a.563.563 0 00-.586 0L6.982 20.54a.562.562 0 01-.84-.61l1.285-5.386a.562.562 0 00-.182-.557l-4.204-3.602a.562.562 0 01.321-.988l5.518-.442a.563.563 0 00.475-.345L11.48 3.5z" />
-            </svg>
-            Saved{favoriteCount > 0 ? ` ${favoriteCount}` : ""}
-          </button>
-
-          <button
-            onClick={() =>
-              setShowTrashOnly((v) => {
-                const next = !v;
-                if (next) setShowFavoritesOnly(false);
-                return next;
-              })
-            }
-            aria-pressed={showTrashOnly}
-            className={`flex items-center gap-1 min-h-10 sm:min-h-0 text-[10px] tracking-[0.2em] uppercase font-bold transition-colors ${
-              showTrashOnly ? "text-red-500" : "text-gray-400 hover:text-gray-900"
-            }`}
-          >
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.5} className="w-3 h-3" aria-hidden="true">
-              <path strokeLinecap="round" strokeLinejoin="round" d="M6 7h12M9 7V5a1 1 0 011-1h4a1 1 0 011 1v2m2 0l-.867 12.142A2 2 0 0115.138 21H8.862a2 2 0 01-1.995-1.858L6 7z" />
-            </svg>
-            Trash{trashCount > 0 ? ` ${trashCount}` : ""}
-          </button>
+  {isAdmin && (
+            <>
+            <button
+              onClick={() =>
+                setShowFavoritesOnly((v) => {
+                  const next = !v;
+                  if (next) setShowTrashOnly(false);
+                  return next;
+                })
+              }
+              aria-pressed={showFavoritesOnly}
+              className={`flex items-center gap-1 min-h-10 sm:min-h-0 text-[10px] tracking-[0.2em] uppercase font-bold transition-colors ${
+                showFavoritesOnly ? "text-yellow-500" : "text-gray-400 hover:text-gray-900"
+              }`}
+            >
+              <svg viewBox="0 0 24 24" fill={showFavoritesOnly ? "currentColor" : "none"} stroke="currentColor" strokeWidth={2.5} className="w-3 h-3" aria-hidden="true">
+                <path strokeLinecap="round" strokeLinejoin="round" d="M11.48 3.499a.562.562 0 011.04 0l2.125 5.111a.563.563 0 00.475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 00-.182.557l1.285 5.385a.562.562 0 01-.84.61l-4.725-2.885a.563.563 0 00-.586 0L6.982 20.54a.562.562 0 01-.84-.61l1.285-5.386a.562.562 0 00-.182-.557l-4.204-3.602a.562.562 0 01.321-.988l5.518-.442a.563.563 0 00.475-.345L11.48 3.5z" />
+              </svg>
+              Saved{favoriteCount > 0 ? ` ${favoriteCount}` : ""}
+            </button>
+  
+            <button
+              onClick={() =>
+                setShowTrashOnly((v) => {
+                  const next = !v;
+                  if (next) setShowFavoritesOnly(false);
+                  return next;
+                })
+              }
+              aria-pressed={showTrashOnly}
+              className={`flex items-center gap-1 min-h-10 sm:min-h-0 text-[10px] tracking-[0.2em] uppercase font-bold transition-colors ${
+                showTrashOnly ? "text-red-500" : "text-gray-400 hover:text-gray-900"
+              }`}
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.5} className="w-3 h-3" aria-hidden="true">
+                <path strokeLinecap="round" strokeLinejoin="round" d="M6 7h12M9 7V5a1 1 0 011-1h4a1 1 0 011 1v2m2 0l-.867 12.142A2 2 0 0115.138 21H8.862a2 2 0 01-1.995-1.858L6 7z" />
+              </svg>
+              Trash{trashCount > 0 ? ` ${trashCount}` : ""}
+            </button>
+            </>
+          )}
 
           <span className="ml-auto text-[10px] text-gray-400 tabular-nums tracking-wider" data-exhibition-count>
             {filtered.length} items
@@ -199,12 +205,12 @@ export default function ExhibitionGalleryClient({ items, initialToday, tagVocabu
               e={e}
               today={today}
               isFavorite={mounted && favorites.has(e.id)}
-              onToggleFavorite={toggle}
+              onToggleFavorite={isAdmin ? toggle : undefined}
               isTrashed={trashMounted && trashed.has(e.id)}
-              onToggleTrash={toggleTrash}
+              onToggleTrash={isAdmin ? toggleTrash : undefined}
               trashMode={showTrashOnly}
               isWantToGo={wantMounted && wantToGo.has(e.id)}
-              onToggleWantToGo={toggleWantToGo}
+              onToggleWantToGo={isAdmin ? toggleWantToGo : undefined}
             />
           ))}
         </div>

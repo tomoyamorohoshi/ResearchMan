@@ -1,6 +1,7 @@
 import { exhibitionItems, visibleExhibitions, todayJst, EXHIBITION_TAGS } from "@/lib/exhibition";
 import ExhibitionGalleryClient from "@/components/ExhibitionGalleryClient";
 import ExhibitionIntakeBox from "@/components/ExhibitionIntakeBox";
+import AdminOnly from "@/components/AdminOnly";
 import TopTabs from "@/components/TopTabs";
 
 export const metadata = {
@@ -28,7 +29,9 @@ export default function ExhibitionPage() {
         <TopTabs active="exhibition" />
       </div>
 
-      <ExhibitionIntakeBox />
+      <AdminOnly>
+        <ExhibitionIntakeBox />
+      </AdminOnly>
 
       <ExhibitionGalleryClient items={items} initialToday={initialToday} tagVocabulary={EXHIBITION_TAGS} />
     </main>

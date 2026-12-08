@@ -29,7 +29,7 @@ function assert(cond, message) {
 async function postFavorites(body, { rawBody } = {}) {
   return fetch(`${BASE_URL}/api/favorites`, {
     method: "POST",
-    headers: { "Content-Type": "application/json" },
+    headers: { "Content-Type": "application/json", Authorization: `Bearer ${SYNC_TOKEN}` },
     body: rawBody !== undefined ? rawBody : JSON.stringify(body),
   });
 }
@@ -39,6 +39,16 @@ async function getFavorites(headers = {}) {
 }
 
 async function main() {
+  // --- POST: 認証なし(Cookie/Bearerなし)は検証より前に401 ---
+  {
+    const res = await fetch(`${BASE_URL}/api/favorites`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ items: {} }),
+    });
+    assert(res.status === 401, `認証なしのPOSTは401を返す (got ${res.status})`);
+  }
+
   // --- POST: 検証エラー(400) ---
   {
     const res = await postFavorites(undefined, { rawBody: "{not valid json" });
