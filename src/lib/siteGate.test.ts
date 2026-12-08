@@ -4,7 +4,7 @@ import { decideGate, gateCookieValue, GATE_COOKIE, safeNextPath, passphraseMatch
 
 const PASS = "test-pass-phrase-word-12";
 const TOKEN = "sync-token-xyz";
-const base = { method: "GET", passphrase: PASS, syncToken: TOKEN, nodeEnv: "production" };
+const base = { method: "GET", gate: "on", passphrase: PASS, syncToken: TOKEN, nodeEnv: "production" };
 
 test("cookieなしのページ遷移は /unlock へリダイレクト（元パス付き）", async () => {
   const d = await decideGate({ ...base, pathname: "/cases/foo", search: "?a=1" });
@@ -64,8 +64,8 @@ test("本番で SITE_PASSPHRASE 未設定なら除外以外すべて拒否（fai
   assert.equal((await decideGate({ ...b, pathname: "/", cookieHeader: `${GATE_COOKIE}=` })).action, "redirect");
 });
 
-test("開発環境で合言葉未設定ならゲート無効、設定済みなら有効", async () => {
-  assert.deepEqual(await decideGate({ pathname: "/api/favorites", method: "POST", nodeEnv: "development" }), { action: "allow", reason: "dev" });
+test("開発環境で合言葉未設定ならゲート無効、設定済みなら有効（gate=on のとき）", async () => {
+  assert.deepEqual(await decideGate({ pathname: "/api/favorites", method: "POST", gate: "on", nodeEnv: "development" }), { action: "allow", reason: "dev" });
   assert.equal((await decideGate({ ...base, nodeEnv: "development", pathname: "/" })).action, "redirect");
 });
 
@@ -139,4 +139,34 @@ test("拡張子付きでも、ページ遷移（Sec-Fetch-Mode=navigate / Accept
 test("画像・JSON取得（<img>・fetch）は拡張子なしでも 401", async () => {
   assert.equal((await decideGate({ ...base, pathname: "/thumbnails/a", accept: "image/avif,image/webp,*/*", secFetchMode: "no-cors" })).action, "deny");
   assert.equal((await decideGate({ ...base, pathname: "/cases/foo", accept: "application/json", secFetchMode: "cors" })).action, "deny");
+});
+
+// ── SITE_GATE オプトイン（既定はゲート無し） ──
+test("SITE_GATE が on 以外（未設定・空・off・他の値）なら全リクエスト allow（gate-off）", async () => {
+  for (const gate of [undefined, null, "", "off", "1", "true", "ON "]) {
+    for (const [method, pathname] of [["GET", "/"], ["POST", "/api/favorites"], ["GET", "/thumbnails/a.jpg"], ["GET", "/cases/foo"]] as const) {
+      const d = await decideGate({ ...base, gate, passphrase: "", method, pathname });
+      assert.deepEqual(d, { action: "allow", reason: "gate-off" }, `${String(gate)} ${method} ${pathname}`);
+    }
+  }
+  // 合言葉が設定されていても gate が on でなければ通る
+  assert.deepEqual(await decideGate({ ...base, gate: undefined, pathname: "/api/trash", method: "POST" }), { action: "allow", reason: "gate-off" });
+});
+
+test("SITE_GATE=on のとき従来どおり（未設定の合言葉は fail closed、cookie/Bearer/署名は有効）", async () => {
+  const b = { ...base, gate: "on", passphrase: "" };
+  assert.equal((await decideGate({ ...b, pathname: "/api/favorites", method: "POST" })).action, "deny");
+  assert.equal((await decideGate({ ...b, pathname: "/" })).action, "redirect");
+  assert.deepEqual(await decideGate({ ...base, pathname: "/api/favorites", authorization: `Bearer ${TOKEN}` }), { action: "allow", reason: "bearer" });
+  assert.equal((await decideGate({ ...base, gate: " on\n", pathname: "/" })).action, "redirect"); // 前後空白は無視
+});
+
+test("gate-off で /unlock に来たら next（safeNextPath）か / へリダイレクト", async () => {
+  const off = { ...base, gate: undefined };
+  assert.deepEqual(await decideGate({ ...off, pathname: "/unlock" }), { action: "redirect", to: "/" });
+  assert.deepEqual(await decideGate({ ...off, pathname: "/unlock", search: "?next=%2Fcases%2Ffoo%3Fa%3D1" }), { action: "redirect", to: "/cases/foo?a=1" });
+  assert.deepEqual(await decideGate({ ...off, pathname: "/unlock", search: "?next=https%3A%2F%2Fevil.com" }), { action: "redirect", to: "/" });
+  assert.deepEqual(await decideGate({ ...off, pathname: "/unlock", search: "?error=1&next=%2F%2Fevil.com" }), { action: "redirect", to: "/" });
+  // gate on の /unlock は従来どおり表示（allow）
+  assert.deepEqual(await decideGate({ ...base, pathname: "/unlock" }), { action: "allow", reason: "exempt" });
 });

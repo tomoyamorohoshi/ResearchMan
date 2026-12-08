@@ -11,6 +11,7 @@ export async function proxy(request: NextRequest) {
     method: request.method,
     cookieHeader: request.headers.get("cookie"),
     authorization: request.headers.get("authorization"),
+    gate: process.env.SITE_GATE,
     passphrase: process.env.SITE_PASSPHRASE,
     syncToken: process.env.FAVORITES_SYNC_TOKEN,
     nodeEnv: process.env.NODE_ENV,
