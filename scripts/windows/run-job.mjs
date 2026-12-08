@@ -245,7 +245,9 @@ async function runAutoresearch() {
     const heal = runNode("scripts/self-heal-thumbnails.mjs");
     if (heal.status !== 0) log(`self-heal失敗（続行）: ${unixDateString()}`);
 
-    runGit(["add", "--", "data/cases.json", "public/thumbnails", ":(exclude)public/thumbnails/tech", ":(exclude)public/thumbnails/exhibition"]);
+    // 文字カード(最後の手段)の記録。無い日に pathspec エラーで add 全体が落ちないよう、存在する時だけ足す
+    const lastResortRec = fs.existsSync(path.join(ROOT, "data/thumbnail-last-resort.json")) ? ["data/thumbnail-last-resort.json"] : [];
+    runGit(["add", "--", "data/cases.json", ...lastResortRec, "public/thumbnails", ":(exclude)public/thumbnails/tech", ":(exclude)public/thumbnails/exhibition"]);
     if (gitDiffCachedIsEmpty()) {
       log(`変更なし（新規事例なし）: ${unixDateString()}`);
       runNode("scripts/notify-line.mjs", ["--kind", "share", "--priority", "routine"]);

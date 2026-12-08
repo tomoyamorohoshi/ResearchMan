@@ -45,6 +45,16 @@ test("発見プロンプト: 鮮度は固定14日。前回調査日ベースの�
   assert.match(p, /過去の名作の掘り起こしは禁止/);
 });
 
+test("発見プロンプト: 記憶した落選タイトルは切り詰めず全件・実行中候補とは別枠（実行中は末尾60のみ）", () => {
+  const remembered = Array.from({ length: 99 }, (_, i) => `記憶タイトル${i}`);
+  const seen = Array.from({ length: 80 }, (_, i) => `実行中${i}`);
+  const p = buildDiscoveryPrompt({ ...base, round: 1, seenThisRun: seen, rememberedRejects: remembered });
+  for (const t of remembered) assert.ok(p.includes(t), t);
+  assert.ok(p.includes("実行中79"));
+  assert.ok(!p.includes("実行中19 /"), "実行中候補は末尾60に絞る");
+  assert.ok(!buildDiscoveryPrompt({ ...base, round: 1 }).includes("落選済み"));
+});
+
 test("発見プロンプト: lastRunDate を渡されても鮮度に影響しない（後方互換）", () => {
   const a = buildDiscoveryPrompt({ ...base, round: 1, lastRunDate: new Date("2026-10-19T00:00:00+09:00") });
   const b = buildDiscoveryPrompt({ ...base, round: 1, lastRunDate: new Date("2026-09-01T00:00:00+09:00") });

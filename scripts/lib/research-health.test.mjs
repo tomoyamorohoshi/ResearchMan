@@ -103,6 +103,7 @@ function buildFixture(opts = {}) {
   const mk = (file, startMarker, tail) => {
     let s = "";
     for (let n = 34; n >= 0; n--) {
+      if (opts.skipLogDays?.(n)) continue; // ジョブ停止日（実行ログ無し）
       s += `===== ${startMarker} start: ${logDate(day(n))} =====\n候補: ${cand(n)}件\n${tail}\n`;
     }
     fs.writeFileSync(path.join(logDir, file), s);
@@ -306,4 +307,42 @@ test("v3統合: logs/case-gate-stats.json の borderline が trash 偏重なら 
   const { root, logDir } = buildFixture({ gateStats });
   const r = await runResearchHealthReview({ root, now: NOW, logDir, dryRun: true });
   assert.ok(codes(r).includes("cc:borderline-trash-heavy"), codes(r).join());
+});
+
+test("追加ペース: ジョブ停止日(実行ログ無し)の0件は直近・基準から除き稼働日数で正規化する(誤検知しない)", async () => {
+  // 2〜4日前はNode.js消失等でジョブ停止(追加0・ログ無し)。稼働日は毎日3件。
+  const stopped = (n) => n >= 2 && n <= 4;
+  const { root, logDir } = buildFixture({ ccAddsPerDay: (n) => (stopped(n) ? 0 : 3), skipLogDays: stopped });
+  const r = await runResearchHealthReview({ root, now: NOW, logDir, dryRun: true });
+  assert.ok(!codes(r).includes("cc:pace-drop"), codes(r).join());
+  assert.ok(!codes(r).includes("cc:pace-floor"), codes(r).join());
+});
+
+test("追加ペース: 停止日が無ければ従来どおり激減を検知し、停止日があれば根拠に出す", async () => {
+  const stopped = (n) => n === 3;
+  const { root, logDir } = buildFixture({ ccAddsPerDay: (n) => (n >= 7 ? 3 : 0), skipLogDays: stopped });
+  const r = await runResearchHealthReview({ root, now: NOW, logDir, dryRun: true });
+  const f = r.findings.find((x) => x.code === "pace-drop" && x.pipeline === "cc");
+  assert.ok(f, codes(r).join());
+  assert.deepEqual(f.evidence.stoppedDaysRecent, [day(3)]);
+  assert.match(f.detail, /停止/);
+});
+
+test("adds-stalled: ジョブ停止日は連続0件に数えず、連続も途切れさせない", async () => {
+  // 昨日(1)〜6日前が0件、うち2〜4日前はジョブ停止。稼働して0件だったのは 1,5,6 の3日だけ(しきい値4日未満) → 出ない
+  const stopped = (n) => n >= 2 && n <= 4;
+  const a = buildFixture({ ccAddsPerDay: (n) => (n >= 7 ? 3 : 0), skipLogDays: stopped });
+  const ra = await runResearchHealthReview({ root: a.root, now: NOW, logDir: a.logDir, dryRun: true });
+  assert.ok(!ra.findings.some((f) => f.pipeline === "cc" && f.code === "adds-stalled"), codes(ra).join());
+  // 対照: 停止日が無く全日稼働で0件なら従来どおり出る
+  const b = buildFixture({ ccAddsPerDay: (n) => (n >= 7 ? 3 : 0) });
+  const rb = await runResearchHealthReview({ root: b.root, now: NOW, logDir: b.logDir, dryRun: true });
+  assert.ok(rb.findings.some((f) => f.pipeline === "cc" && f.code === "adds-stalled"), codes(rb).join());
+  // 停止日をまたいでも、稼働日の0件が4日(1,5,6,7)続けば出る(停止日が連続を途切れさせない)
+  const c = buildFixture({ ccAddsPerDay: (n) => (n >= 8 ? 3 : 0), skipLogDays: stopped });
+  const rc = await runResearchHealthReview({ root: c.root, now: NOW, logDir: c.logDir, dryRun: true });
+  const f = rc.findings.find((x) => x.pipeline === "cc" && x.code === "adds-stalled");
+  assert.ok(f, codes(rc).join());
+  assert.equal(f.evidence.zeroDaysUntilYesterday, 4);
+  assert.deepEqual(f.evidence.stoppedDaysSkipped, [day(4), day(3), day(2)].sort().reverse());
 });

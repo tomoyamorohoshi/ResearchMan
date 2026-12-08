@@ -87,6 +87,11 @@ function buildMail(summary, git) {
   } else {
     lines.push("  （詳細情報なし）");
   }
+  if (Array.isArray(summary.lastResort) && summary.lastResort.length) {
+    lines.push("");
+    lines.push(`■ 文字カード（最後の手段）にした事例 ${summary.lastResort.length} 件（公式画像が見つからず・要見直し。記録: data/thumbnail-last-resort.json）`);
+    for (const c of summary.lastResort) lines.push(`  ・${c.id}  ${c.title}`);
+  }
   lines.push("");
   lines.push(`■ サイト: ${SITE}/`);
   lines.push(`■ コミット: ${git.head}${git.commitUrl ? "  " + git.commitUrl : ""}`);
