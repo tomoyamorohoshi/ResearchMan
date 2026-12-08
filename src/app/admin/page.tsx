@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import AdminOnly from "@/components/AdminOnly";
+import { cookies } from "next/headers";
+import { isAdminFromCookieJar } from "@/lib/adminAuth";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "ResearchMan — 管理者", robots: { index: false, follow: false } };
@@ -11,11 +12,13 @@ export default async function AdminPage({
   searchParams: Promise<{ error?: string }>;
 }) {
   const { error } = await searchParams;
+  // 判定はサーバ側（Cookie の HMAC 検証）。初回描画から確定するのでチラつかない
+  const isAdmin = await isAdminFromCookieJar(await cookies(), process.env.SITE_PASSPHRASE);
   return (
     <main className="mx-auto flex min-h-screen w-full max-w-sm flex-col justify-center gap-4 px-4">
       <h1 className="text-xl font-bold">ResearchMan 管理者</h1>
 
-      <AdminOnly>
+      {isAdmin ? (
         <section className="flex flex-col gap-3" aria-label="管理者メニュー">
           <p className="text-sm">この端末は管理者モードです。</p>
           <ul className="list-disc pl-5 text-sm">
@@ -46,10 +49,8 @@ export default async function AdminPage({
             </button>
           </form>
         </section>
-      </AdminOnly>
+      ) : (
 
-      {/* 未ログイン時のログインフォーム。管理者モードの端末では下のフォームは不要だが、
-          別の合言葉での再ログイン用に残しても害はないため常時表示する */}
       <form method="post" action="/api/admin/login" className="flex flex-col gap-3">
         <label htmlFor="passphrase" className="text-sm">
           合言葉
@@ -77,6 +78,7 @@ export default async function AdminPage({
           管理者モードに入る
         </button>
       </form>
+      )}
     </main>
   );
 }
