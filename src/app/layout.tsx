@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import FlipBridge from "@/components/FlipBridge";
+import AdminBadge from "@/components/AdminBadge";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://research-man.vercel.app"),
   title: "ResearchMan — Creative Case Archive",
   description: "Cannes Lions / D&AD / Clio / ACC — 世界と国内のクリエイティブ事例アーカイブ",
-  // 合言葉で閉じた非公開サイト。検索エンジンには載せない
+  // 公開サイト（閲覧のみ）。検索エンジンには載せない（noindex維持）
   robots: { index: false, follow: false },
   icons: {
     icon: "/icon.svg",
@@ -36,7 +37,7 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}<FlipBridge /></body>
+      <body className="min-h-full flex flex-col">{children}<FlipBridge /><AdminBadge /></body>
     </html>
   );
 }

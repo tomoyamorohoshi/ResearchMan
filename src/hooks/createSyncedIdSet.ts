@@ -7,7 +7,8 @@
 //
 // createSyncedIdSet() の呼び出しごとに、listeners/cachedItems等のモジュールレベル状態は
 // 完全に独立したクロージャとして生成される（お気に入りとごみ箱が互いの状態を汚染しない）。
-import { useSyncExternalStore, useCallback } from "react";
+import { useSyncExternalStore, useCallback, useEffect } from "react";
+import { getAdminState, useAdmin } from "./useAdmin";
 import { mergeFavoritesItems, type FavoritesItems } from "@/lib/favoritesMerge";
 
 // 連続トグル（複数枚を素早く操作等）をまとめて1回のPOSTにするデバウンス幅
@@ -128,6 +129,8 @@ export function createSyncedIdSet({ storageKey, endpoint }: SyncedIdSetConfig) {
   let syncPendingAfterInFlight = false;
 
   function scheduleSync() {
+    // 一般訪問者は書き込みAPIを叩かない（管理者モードの端末だけが同期する）
+    if (!getAdminState().isAdmin) return;
     if (syncTimer) clearTimeout(syncTimer);
     syncTimer = setTimeout(() => {
       syncTimer = null;
@@ -180,7 +183,14 @@ export function createSyncedIdSet({ storageKey, endpoint }: SyncedIdSetConfig) {
     // サーバでは false、クライアントのハイドレーション後に true（従来の mounted と同じ意味）
     const mounted = useSyncExternalStore(subscribe, () => true, () => false);
 
+    const { isAdmin } = useAdmin();
+    // 管理者と確認できたら1回同期する（端末のlocalStorageをサーバへ送り、サーバ側も取り込む＝既存の記録を失わない）
+    useEffect(() => {
+      if (isAdmin) scheduleSync();
+    }, [isAdmin]);
+
     const toggle = useCallback((id: string) => {
+      if (!getAdminState().isAdmin) return; // 操作UIは管理者のみ
       readStore(); // cachedItemsを最新化（他タブでの変更・旧形式マイグレーションを取り込む）
       const current = cachedItems[id];
       const next: FavoritesItems = {

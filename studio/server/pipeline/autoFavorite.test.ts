@@ -5,7 +5,7 @@
  */
 import assert from "node:assert/strict";
 import test from "node:test";
-import { buildFavoritePayload, classifyFavoriteResponse } from "./autoFavorite.js";
+import { buildFavoriteHeaders, buildFavoritePayload, classifyFavoriteResponse, isAuthFailure } from "./autoFavorite.js";
 
 // ── buildFavoritePayload ──────────────────────────────────────────
 
@@ -35,4 +35,22 @@ test("classifyFavoriteResponse: 400/401/500等、200以外はすべてskip", () 
   for (const status of [400, 401, 404, 500, 502, 503]) {
     assert.equal(classifyFavoriteResponse(status), "skip");
   }
+});
+
+// ── isAuthFailure / buildFavoriteHeaders（POSTは管理者cookie/Bearer必須） ──
+
+test("isAuthFailure: 401/403のみtrue", () => {
+  assert.equal(isAuthFailure(401), true);
+  assert.equal(isAuthFailure(403), true);
+  for (const status of [200, 400, 404, 500, 503]) assert.equal(isAuthFailure(status), false);
+});
+
+test("buildFavoriteHeaders: tokenがあればAuthorization: Bearerを付ける", () => {
+  const h = buildFavoriteHeaders("tok123", 10);
+  assert.equal(h.Authorization, "Bearer tok123");
+  assert.equal(h["Content-Length"], 10);
+});
+
+test("buildFavoriteHeaders: tokenが空ならAuthorizationを付けない", () => {
+  assert.equal("Authorization" in buildFavoriteHeaders("", 10), false);
 });
