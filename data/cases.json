@@ -33009,43 +33009,6 @@
     ]
   },
   {
-    "id": "the-tampon-book-2019",
-    "title": "The Tampon Book",
-    "summary": "生理用品への高い税率に抗議し、ドイツで税率の低い『本』としてタンポンを販売したThe Female CompanyのPRキャンペーン。",
-    "client": "The Female Company",
-    "agency": "Scholz & Friends Berlin",
-    "categories": [
-      "社会包摂"
-    ],
-    "award": "Cannes Lions 2019 PR Lions Grand Prix",
-    "year": "2019",
-    "regions": [
-      "欧州"
-    ],
-    "link": "https://www.adweek.com/creativity/the-tampon-book-which-protests-taxes-on-menstrual-products-wins-pr-grand-prix-at-cannes/",
-    "thumbnail": "/thumbnails/the-tampon-book-2019.jpg",
-    "videoId": "",
-    "overview": "The Female Companyは、ドイツで生理用品に贅沢品と同等の高い付加価値税（19%）が課される一方、書籍は7%という軽減税率が適用される矛盾に着目。タンポンを本のパッケージに封入し『The Tampon Book』として販売することで、税制の不公平さを可視化し議論を喚起した。",
-    "background": "ドイツでは生理用品が生活必需品でありながら贅沢品扱いの高税率区分に置かれ、一方で書籍などは軽減税率の対象となっていた。The Female Companyはこの矛盾を単なる主張ではなく、実際に購入・体験できる商品の形で提示することで、社会的議論と法改正への機運を高めようとした。",
-    "execution": "Scholz & Friends Berlinとともに、タンポンを本のカバーで包み『The Tampon Book』として正規に書籍流通ルートで販売。購入者は書籍扱いの軽減税率でタンポンを手にすることになり、パッケージ自体が税制の不合理さを訴えるメッセージとなった。売上の一部は税制改正を求める署名活動にも連動した。",
-    "evaluationImpact": "ユーモアと実利を兼ねた発想が国内外のメディアで大きく取り上げられ、ドイツ国内での生理用品への課税議論を後押し。カンヌライオンズ2019でPR Lions Grand Prixを受賞し、税制という社会制度そのものにクリエイティブで切り込んだ事例として評価された。",
-    "relatedWorks": [
-      {
-        "title": "Adweek「The Tampon Book」",
-        "description": "The Tampon BookのPR Lions Grand Prix受賞を伝える記事",
-        "url": "https://www.adweek.com/creativity/the-tampon-book-which-protests-taxes-on-menstrual-products-wins-pr-grand-prix-at-cannes/"
-      }
-    ],
-    "sources": [
-      "Dignity"
-    ],
-    "tags": [
-      "Form/Product",
-      "Theme/SocialGood",
-      "Theme/Health"
-    ]
-  },
-  {
     "id": "thisables-2019",
     "title": "ThisAbles",
     "summary": "障がいのある人がIKEAの家具をスティグマなく使えるよう、無料で3Dプリントできるアタッチメントを開発したIKEA IsraelのHealth & Wellnessキャンペーン。",
@@ -33081,6 +33044,68 @@
       "Form/Product",
       "Theme/Health",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Creative Strategy",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Direct",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Direct",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Direct",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Innovation",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "PR",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Brand Experience & Activation",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Brand Experience & Activation",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Health & Wellness",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Health & Wellness",
+        "level": "Gold"
+      }
     ]
   },
   {
@@ -34775,7 +34800,7 @@
     "categories": [
       "メディア発明"
     ],
-    "award": "Good Design Award 2019 Best-in-Class（Communication Design部門／Branding and Identityカテゴリー）",
+    "award": "Good Design Award 2019 Best-in-Class（Communication Design部門／Branding and Identityカテゴリー） / Cannes Lions 2019 Direct Lions Bronze / Cannes Lions 2019 Industry Craft Lions Bronze / Cannes Lions 2019 PR Lions Silver / Cannes Lions 2019 Design Lions Bronze",
     "year": "2018",
     "regions": [
       "オセアニア"
@@ -34794,6 +34819,32 @@
     "tags": [
       "Form/Print",
       "Theme/Education"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Direct",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Industry Craft",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "PR",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Design",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -45565,6 +45616,26 @@
     "tags": [
       "Form/Print",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Media",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Print & Publishing",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Brand Experience & Activation",
+        "level": "Bronze"
+      }
     ]
   },
   {
@@ -57754,47 +57825,6 @@
     ]
   },
   {
-    "id": "spotify-fc-barcelona-motomami",
-    "title": "Spotify × FC Barcelona: MOTOMAMI Jersey",
-    "summary": "エルクラシコの胸スポンサー枠をROSALÍAのアルバム『MOTOMAMI』ロゴに差し替え、グローバルスポーツ中継を音楽プロモーションの舞台に転換したメディアアクティベーション。",
-    "client": "Spotify / FC Barcelona",
-    "agency": "Spotify In-House",
-    "categories": [
-      "メディア発明",
-      "ブランドエクスペリエンス"
-    ],
-    "award": "Cannes Lions 2023 Bronze (Entertainment Lions for Music)",
-    "year": "2023",
-    "regions": [
-      "欧州",
-      "グローバル"
-    ],
-    "link": "https://www.youtube.com/watch?v=fPivYigzHt4",
-    "thumbnail": "https://i.ytimg.com/vi/fPivYigzHt4/hqdefault.jpg",
-    "videoId": "fPivYigzHt4",
-    "overview": "SpotifyがFCバルセロナの胸スポンサー権を活用し、エルクラシコ当日にROSALÍAのアルバム『MOTOMAMI』ロゴをユニフォームに掲出。スポーツの世界最大級の中継メディアを音楽プロモーションに転用した革新的なメディアアクティベーション。男女チーム両方でエルクラシコに起用し、デジタルコンテンツ累計6億6900万ビューを達成した。",
-    "background": "ROSALÍAのアルバム『MOTOMAMI』（2022年）はスペイン語圏を超えた世界的な話題作となり、SpotifyはFCバルセロナのシャツスポンサーとして単なるロゴ掲出を超えた活用法を模索していた。SpotifyとFCバルセロナは2022年シーズンからパートナーシップを開始。その枠組みを使って音楽プロモーションとスポーツマーケティングを融合させるという前例のない試みに踏み切った。",
-    "execution": "2023年3月のエルクラシコ（FCバルセロナ対レアル・マドリード）で、Spotifyのロゴの代わりにROSALÍAの『MOTOMAMI』ロゴを胸部に掲出。男子チームは3月19日、女子チームは3月25日に着用。試合は全世界数億人が視聴するグローバルイベントで、限定蛍光ロゴジャージ22枚が即完売。試合後もデジタルコンテンツが急拡散し、SpotifyでのROSALÍA検索数はスペイン国内で約200%増加した。",
-    "evaluationImpact": "デジタルコンテンツ累計6億6900万ビュー、5600万インタラクションを記録。スポーツメディアをアーティストプロモーションに転用するという斬新な発想がカンヌライオンズ2023でブロンズを受賞。胸スポンサー枠を「広告看板」から「アーティストとのコラボスペース」へと再定義し、スポーツ×音楽×ブランドの三位一体を実現したメディアイノベーションとして高く評価された。",
-    "relatedWorks": [
-      {
-        "title": "Gorillaz Skinny Ape AR OOH",
-        "description": "OOHメディアを音楽アクティベーションに転用した事例",
-        "url": ""
-      },
-      {
-        "title": "Spotify Wrapped",
-        "description": "Spotifyの年次大型キャンペーン",
-        "url": ""
-      }
-    ],
-    "tags": [
-      "Form/Stunt",
-      "Theme/Music",
-      "Theme/Sports"
-    ]
-  },
-  {
     "id": "spotify-wrapped-dooh-2018",
     "title": "Spotify Wrapped DOOH – Real-Time Personalized Outdoor",
     "summary": "ユーザー個人のストリーミングデータをタイムズスクエアやピカデリーサーカスなど5か国の主要OOH面にリアルタイム表示した、世界初のマルチマーケット・パーソナライズドDOOHキャンペーン。",
@@ -57875,47 +57905,6 @@
       "Form/Website",
       "Form/Stunt",
       "Theme/Music"
-    ]
-  },
-  {
-    "id": "budweiser-this-stage-is-yours",
-    "title": "This Stage is Yours (Budweiser × BRITs)",
-    "summary": "BRITs授賞式での女性アーティスト軽視に対抗し、OOH広告看板をライブコンサートステージに転用して女性・ノンバイナリーのライジングアーティストにパフォーマンス機会を提供した社会派OOHアクティベーション。",
-    "client": "Budweiser / AB InBev",
-    "agency": "FCB New York / Grand Visual",
-    "categories": [
-      "OOH革新",
-      "社会包摂"
-    ],
-    "award": "Cannes Lions 2023 Bronze Media Lion",
-    "year": "2023",
-    "regions": [
-      "欧州"
-    ],
-    "link": "https://www.youtube.com/watch?v=TCB4EwWByyo",
-    "thumbnail": "https://i.ytimg.com/vi/TCB4EwWByyo/hqdefault.jpg",
-    "videoId": "TCB4EwWByyo",
-    "overview": "2023年のBRITs授賞式がジェンダーニュートラル賞に統合しながら男性アーティストのみをノミネートしたことを受け、BudweiserがロンドンのOOH広告看板をコンサートステージに転用。女性・ノンバイナリーのライジングアーティストがビルボード上でライブパフォーマンスを行い、SNSで生配信した。",
-    "background": "2023年のBRIT Awardsは主要カテゴリーをジェンダーニュートラル化したものの、最終ノミネートが男性一色となり業界から批判を浴びた。Budweiserは音楽シーンの不平等に対してブランドとして積極的に声を上げるため、単なる広告出稿を超えた行動型キャンペーンを発案した。",
-    "execution": "BRITsの開催週にロンドン市内のOOH看板をライブパフォーマンスステージとして設営。女性・ノンバイナリーのアーティストMychelle、Flo、Olivia Deanらが実際の屋外ビルボード上でパフォーマンスを実施し、その様子をSNSでライブ配信。アーティストMychelleはキャンペーンがきっかけとなりKobalt Musicとのレコード契約を獲得した。",
-    "evaluationImpact": "SNS視聴数がキャンペーン期間中に1,300%増加。参加アーティストMychelleのメジャーデビューという具体的な成果を生み出し、OOHを単なる広告媒体から社会変革の実行装置として機能させた。Cannes Lions 2023 Media Lion Bronze受賞。広告空間のアクティベーション用途としての可能性を証明した先進事例。",
-    "relatedWorks": [
-      {
-        "title": "1 Second Ads Budweiser",
-        "description": "Budweiserの音楽活用型キャンペーン",
-        "url": ""
-      },
-      {
-        "title": "Fearless Girl",
-        "description": "社会的メッセージをOOHで発信した事例",
-        "url": ""
-      }
-    ],
-    "tags": [
-      "Form/OOH",
-      "Form/Event",
-      "Theme/Music",
-      "Theme/SocialGood"
     ]
   },
   {
@@ -58426,47 +58415,6 @@
     ]
   },
   {
-    "id": "pharrell-cash-in-cash-out",
-    "title": "CASH IN CASH OUT (Pharrell Williams ft. 21 Savage & Tyler, The Creator)",
-    "summary": "ゾートロープ（回転のぞき絵）にインスパイアされた完全CGアニメーションMV——1年以上かけて手作業で制作された3Dキャラクターが無限回転ステージでパフォーマンス。D&AD Black Pencil受賞。",
-    "client": "Pharrell Williams / Columbia Records",
-    "agency": "DIVISION / Electric Theatre Collective — Director: François Rousselet",
-    "categories": [
-      "テクノロジー×アイデア",
-      "コンテンツ革新",
-      "AIクリエイティブ"
-    ],
-    "award": "D&AD 2023 Black Pencil + Yellow Pencil ×5 (計10 Pencils) / Cannes Lions 2023 Entertainment Lions for Music Gold Lion",
-    "year": "2023",
-    "regions": [
-      "グローバル"
-    ],
-    "link": "https://www.dandad.org/awards/professional/2023/237575/pharrell-21-savage-and-tyler-the-creator-cash-in-cash-out/",
-    "thumbnail": "https://i.ytimg.com/vi/cKEwnhc8ItY/hqdefault.jpg",
-    "videoId": "cKEwnhc8ItY",
-    "overview": "Pharrell Williams、21 Savage、Tyler, The Creatorが出演するこのMVは、実写撮影を一切使わずにフルCGIで制作された。ゾートロープにインスパイアされた無限回転する3D空間で3人のフォトリアルなCGキャラクターがパフォーマンスを繰り広げる。",
-    "background": "COVID-19による撮影停止期間中に開発が始まった。DivisionのFrançois RouseletとElectric Theatre Collectiveがアーティストのライブ映像を徹底研究し、1年以上をかけてフォトリアルな3Dアバターを手作業でアニメーション化した。",
-    "execution": "Pharrell、Tyler, The Creator、21 SavageのフォトリアルなCGアバターが、金とスーパーカーに囲まれた無限に回転するゾートロープ空間でパフォーマンス。DivisionとElectric Theatre Collectiveが1年以上かけて3Dキャラクターを手作業でアニメーション化。4分間の映像で実写と見紛うほどの完成度を実現。",
-    "evaluationImpact": "D&AD 2023でBlack Pencil 1本・Yellow Pencil 5本・Graphite Pencil 2本・Wood Pencil 2本（計10本）を受賞。Cannes Lions 2023 Entertainment Lions for Music部門ゴールドライオンも獲得。「本当に実写で撮影したのではないか」と審査員に思わせるほどの完成度が評価された。",
-    "relatedWorks": [
-      {
-        "title": "ASAP Ferg「Green Juice」(2022年）",
-        "description": "同じく先進的CG技術を用いた音楽ビデオ。フォトグラメトリー×リアルタイムエンジンで現実/仮想の境界を溶かす表現はCash In Cash Outのゾートロープ手法と共鳴する。",
-        "url": "https://www.youtube.com/watch?v=jEZ6wAuMMl0"
-      },
-      {
-        "title": "Gorillaz「Skinny Ape」AR体験",
-        "description": "CGキャラクターと音楽の融合という共通テーマ。バーチャルアーティストが現実世界に登場するという発想はPharrellのCGアバターMVと同じ系譜。",
-        "url": "https://www.gorillaz.com/"
-      }
-    ],
-    "tags": [
-      "Tech/3D",
-      "Form/MV",
-      "Theme/Music"
-    ]
-  },
-  {
     "id": "little-simz-flood",
     "title": "FLOOD (Little Simz)",
     "summary": "マクベス・市民ケーンなどの古典映画からインスパイアされた「ネオ寓話」——16mmフィルム的映像美と力強いビジュアルストーリーテリングでCannes Lions 2025 Silver Lion受賞。",
@@ -58846,6 +58794,14 @@
       "Form/MV",
       "Theme/Music",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Entertainment Lions for Music",
+        "level": "Grand Prix"
+      }
     ]
   },
   {
@@ -59344,6 +59300,14 @@
       "Form/MV",
       "Theme/Music",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Entertainment Lions for Music",
+        "level": "Grand Prix"
+      }
     ]
   },
   {
@@ -63368,7 +63332,7 @@
       "カルチャーインサイト",
       "コンテンツ革新"
     ],
-    "award": "Cannes Lions 2019 Titanium Grand Prix / Emmy Award",
+    "award": "Cannes Lions 2019 Titanium Grand Prix / Emmy Award / Cannes Lions 2021 Creative Effectiveness Lions Grand Prix / Cannes Lions 2021 Creative Effectiveness Lions Gold / Cannes Lions 2021 Creative Effectiveness Lions Silver",
     "year": "2018",
     "regions": [
       "グローバル"
@@ -63404,6 +63368,80 @@
       "Form/Film",
       "Theme/Sports",
       "Theme/SocialGood"
+    ],
+    "awardEntries": [
+      {
+        "org": "cannes",
+        "year": 2021,
+        "category": "Creative Effectiveness",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2021,
+        "category": "Creative Effectiveness",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2021,
+        "category": "Creative Effectiveness",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Creative Strategy",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Entertainment Lions for Sport",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Entertainment Lions for Sport",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Film Craft",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Film",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Social & Influencer",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Titanium",
+        "level": "Titanium"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Film",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Outdoor",
+        "level": "Grand Prix"
+      }
     ]
   },
   {
@@ -108099,7 +108137,7 @@
       "Entertainment Lions for Music",
       "Film Craft"
     ],
-    "award": "Cannes Lions 2023 Entertainment Lions for Music Gold / Cannes Lions 2023 Film Craft Lions Gold",
+    "award": "Cannes Lions 2023 Entertainment Lions for Music Gold / Cannes Lions 2023 Film Craft Lions Gold / D&AD 2023 Black Pencil + Yellow Pencil ×5 (計10 Pencils)",
     "awardEntries": [
       {
         "org": "cannes",
@@ -130954,7 +130992,7 @@
     "categories": [
       "Creative Effectiveness"
     ],
-    "award": "Cannes Lions 2022 Creative Effectiveness Lions Gold / Cannes Lions 2022 Creative Effectiveness Lions Silver / Cannes Lions 2021 Creative Strategy Lions Bronze / Cannes Lions 2021 Health & Wellness Lions Silver / Cannes Lions 2021 Health & Wellness Lions Bronze / Cannes Lions 2021 Print & Publishing Lions Gold / Cannes Lions 2021 Print & Publishing Lions Silver / Cannes Lions 2021 Print & Publishing Lions Bronze",
+    "award": "Cannes Lions 2022 Creative Effectiveness Lions Gold / Cannes Lions 2022 Creative Effectiveness Lions Silver / Cannes Lions 2021 Creative Strategy Lions Bronze / Cannes Lions 2021 Health & Wellness Lions Silver / Cannes Lions 2021 Health & Wellness Lions Bronze / Cannes Lions 2021 Print & Publishing Lions Gold / Cannes Lions 2021 Print & Publishing Lions Silver / Cannes Lions 2021 Print & Publishing Lions Bronze / Cannes Lions 2019 Direct Lions Bronze / Cannes Lions 2019 Media Lions Bronze / Cannes Lions 2019 PR Lions Grand Prix / Cannes Lions 2019 PR Lions Silver / Cannes Lions 2019 Design Lions Silver",
     "awardEntries": [
       {
         "org": "cannes",
@@ -131003,6 +131041,36 @@
         "year": 2021,
         "category": "Print & Publishing",
         "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Direct",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Media",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "PR",
+        "level": "Grand Prix"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "PR",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Design",
+        "level": "Silver"
       }
     ],
     "regions": [
@@ -131564,12 +131632,18 @@
     "categories": [
       "Creative Effectiveness"
     ],
-    "award": "Cannes Lions 2022 Creative Effectiveness Lions Bronze",
+    "award": "Cannes Lions 2022 Creative Effectiveness Lions Bronze / Cannes Lions 2019 Sustainable Development Goals Lions Bronze",
     "awardEntries": [
       {
         "org": "cannes",
         "year": 2022,
         "category": "Creative Effectiveness",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Sustainable Development Goals",
         "level": "Bronze"
       }
     ],
@@ -131998,7 +132072,7 @@
       "Industry Craft",
       "Social & Influencer"
     ],
-    "award": "Cannes Lions 2022 Industry Craft Lions Silver / Cannes Lions 2022 Social & Influencer Lions Bronze",
+    "award": "Cannes Lions 2022 Industry Craft Lions Silver / Cannes Lions 2022 Social & Influencer Lions Bronze / Cannes Lions 2019 Social & Influencer Lions Bronze",
     "awardEntries": [
       {
         "org": "cannes",
@@ -132009,6 +132083,12 @@
       {
         "org": "cannes",
         "year": 2022,
+        "category": "Social & Influencer",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
         "category": "Social & Influencer",
         "level": "Bronze"
       }
@@ -142865,13 +142945,19 @@
     "categories": [
       "Creative Business Transformation"
     ],
-    "award": "Cannes Lions 2021 Creative Business Transformation Lions Bronze",
+    "award": "Cannes Lions 2021 Creative Business Transformation Lions Bronze / Cannes Lions 2019 Creative Strategy Lions Silver",
     "awardEntries": [
       {
         "org": "cannes",
         "year": 2021,
         "category": "Creative Business Transformation",
         "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Creative Strategy",
+        "level": "Silver"
       }
     ],
     "regions": [
@@ -142937,57 +143023,6 @@
     "sources": [
       "Cannes 2021"
     ],
-    "id": "nike-crazy-dreams",
-    "title": "Nike Crazy Dreams",
-    "summary": "Colin Kaepernickを起用した2018年の「Dream Crazy」を中心とするNikeのキャンペーンを、事業成果の面から評価した応募。",
-    "client": "Nike",
-    "agency": "WIEDEN+KENNEDY, Portland",
-    "categories": [
-      "Creative Effectiveness"
-    ],
-    "award": "Cannes Lions 2021 Creative Effectiveness Lions Grand Prix / Cannes Lions 2021 Creative Effectiveness Lions Gold / Cannes Lions 2021 Creative Effectiveness Lions Silver",
-    "awardEntries": [
-      {
-        "org": "cannes",
-        "year": 2021,
-        "category": "Creative Effectiveness",
-        "level": "Grand Prix"
-      },
-      {
-        "org": "cannes",
-        "year": 2021,
-        "category": "Creative Effectiveness",
-        "level": "Gold"
-      },
-      {
-        "org": "cannes",
-        "year": 2021,
-        "category": "Creative Effectiveness",
-        "level": "Silver"
-      }
-    ],
-    "regions": [
-      "北米"
-    ],
-    "link": "https://www.youtube.com/watch?v=WW2yKSt2C_A",
-    "videoId": "WW2yKSt2C_A",
-    "overview": "NikeとWieden+Kennedy Portlandによる「Just Do It」30周年キャンペーン。スポーツを通じて世界を前に進める選手たちの物語を集め、「夢がクレイジーかではなく、十分にクレイジーかを問え」と呼びかけた。2021年のCreative Effectiveness部門には「Nike Crazy Dreams」として応募された。",
-    "background": "Kaepernickは2016年、警察の暴力に抗議して米国国歌の斉唱中に片膝をついた元NFL選手である（CB News）。Nikeは「Just Do It」の30周年に、論争の中心にいた彼を物語の語り手に据えた。",
-    "execution": "2018年9月5日に約2分のフィルム「Dream Crazy」を公開し、Kaepernick自身がナレーションを担当した。困難を乗り越えた様々なアスリートの姿を描き、「Believe in something. Even if it means sacrificing everything.」のメッセージを打ち出した。",
-    "evaluationImpact": "公開直後は#JustBurnItのハッシュタグによる不買の呼びかけや、Trump大統領（当時）の批判、株価の一時下落を招いた（CB News、Fortune）。一方、Edison Trendsが約300万人の米国消費者の電子レシートを分析したところ、レイバー・デーの週末（日曜〜火曜）のNikeのオンライン売上は31%増え、前年同期の17%増を上回った（Fortune）。2019年のカンヌではOutdoor部門とEntertainment Lions for Sport部門でGrand Prixを受賞している。カンヌライオンズ2021のCreative Effectiveness部門でGrand Prixを受賞し、同部門でGoldとSilverも獲得した。",
-    "tags": [
-      "Form/Film",
-      "Theme/Sports",
-      "Theme/SocialGood"
-    ],
-    "thumbnail": "https://i.ytimg.com/vi/WW2yKSt2C_A/hqdefault.jpg"
-  },
-  {
-    "year": "2021",
-    "relatedWorks": [],
-    "sources": [
-      "Cannes 2021"
-    ],
     "id": "pernod-ricard-the-time-we-have-left",
     "title": "The Time We Have Left",
     "summary": "大切な人と残りの人生であと何時間会えるかを計算するWebツールと、その結果を実在の人々に伝える映像で「もっと会おう」と呼びかけた、スペインのリキュールRuaviejaのクリスマス施策。",
@@ -142996,13 +143031,25 @@
     "categories": [
       "Creative Effectiveness"
     ],
-    "award": "Cannes Lions 2021 Creative Effectiveness Lions Gold",
+    "award": "Cannes Lions 2021 Creative Effectiveness Lions Gold / Cannes Lions 2019 Creative Strategy Lions Gold / Cannes Lions 2019 Direct Lions Bronze",
     "awardEntries": [
       {
         "org": "cannes",
         "year": 2021,
         "category": "Creative Effectiveness",
         "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Creative Strategy",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Direct",
+        "level": "Bronze"
       }
     ],
     "regions": [
@@ -143035,12 +143082,36 @@
     "categories": [
       "Creative Effectiveness"
     ],
-    "award": "Cannes Lions 2021 Creative Effectiveness Lions Silver",
+    "award": "Cannes Lions 2021 Creative Effectiveness Lions Silver / Cannes Lions 2019 Creative Data Lions Silver / Cannes Lions 2019 Direct Lions Bronze / Cannes Lions 2019 Media Lions Bronze / Cannes Lions 2019 Mobile Lions Silver",
     "awardEntries": [
       {
         "org": "cannes",
         "year": 2021,
         "category": "Creative Effectiveness",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Creative Data",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Direct",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Media",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Mobile",
         "level": "Silver"
       }
     ],
@@ -143075,12 +143146,30 @@
     "categories": [
       "Creative Effectiveness"
     ],
-    "award": "Cannes Lions 2021 Creative Effectiveness Lions Silver",
+    "award": "Cannes Lions 2021 Creative Effectiveness Lions Silver / Cannes Lions 2019 Outdoor Lions Bronze / Cannes Lions 2019 PR Lions Silver / Cannes Lions 2019 Brand Experience & Activation Lions Silver",
     "awardEntries": [
       {
         "org": "cannes",
         "year": 2021,
         "category": "Creative Effectiveness",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Outdoor",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "PR",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Brand Experience & Activation",
         "level": "Silver"
       }
     ],
@@ -143154,12 +143243,24 @@
     "categories": [
       "Creative Effectiveness"
     ],
-    "award": "Cannes Lions 2021 Creative Effectiveness Lions Bronze",
+    "award": "Cannes Lions 2021 Creative Effectiveness Lions Bronze / Cannes Lions 2019 PR Lions Silver / Cannes Lions 2019 PR Lions Bronze",
     "awardEntries": [
       {
         "org": "cannes",
         "year": 2021,
         "category": "Creative Effectiveness",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "PR",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "PR",
         "level": "Bronze"
       }
     ],
@@ -152480,12 +152581,18 @@
     "categories": [
       "Health & Wellness"
     ],
-    "award": "Cannes Lions 2021 Health & Wellness Lions Bronze",
+    "award": "Cannes Lions 2021 Health & Wellness Lions Bronze / Cannes Lions 2019 Media Lions Bronze",
     "awardEntries": [
       {
         "org": "cannes",
         "year": 2021,
         "category": "Health & Wellness",
+        "level": "Bronze"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "Media",
         "level": "Bronze"
       }
     ],
@@ -156958,12 +157065,24 @@
     "categories": [
       "Outdoor"
     ],
-    "award": "Cannes Lions 2021 Outdoor Lions Silver",
+    "award": "Cannes Lions 2021 Outdoor Lions Silver / Cannes Lions 2019 PR Lions Gold / Cannes Lions 2019 PR Lions Silver",
     "awardEntries": [
       {
         "org": "cannes",
         "year": 2021,
         "category": "Outdoor",
+        "level": "Silver"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "PR",
+        "level": "Gold"
+      },
+      {
+        "org": "cannes",
+        "year": 2019,
+        "category": "PR",
         "level": "Silver"
       }
     ],
