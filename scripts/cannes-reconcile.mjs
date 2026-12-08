@@ -88,7 +88,7 @@ export function buildPlan({ year, winners, cases, aliases = {}, generatedAt = ne
   const works = collapseWinners(winners, year);
   const yearAlias = aliases[String(year)] || {};
   const byId = new Map(cases.map((c) => [c.id, c]));
-  const aliasMissing = Object.entries(yearAlias).filter(([, id]) => !byId.has(id)).map(([key, caseId]) => ({ key, caseId }));
+  const aliasMissing = Object.entries(yearAlias).filter(([, id]) => id !== null && !byId.has(id)).map(([key, caseId]) => ({ key, caseId }));
   const idx = cases.map((c) => ({ c, f: flat(c.title), t: toks(c.title), cl: flat(c.client) }));
 
   const matched = [], ambiguous = [], fresh = [];
@@ -97,7 +97,8 @@ export function buildPlan({ year, winners, cases, aliases = {}, generatedAt = ne
     const f = flat(wk.title);
     const aliasId = f && yearAlias[f];
     let hits;
-    if (aliasId && byId.has(aliasId)) hits = [byId.get(aliasId)];
+    if (f && yearAlias[f] === null) hits = []; // alias が null: どの既存事例にも付けない（new 扱い）
+    else if (aliasId && byId.has(aliasId)) hits = [byId.get(aliasId)];
     else {
       const rt = toks(wk.title), rb = flat(wk.brand);
       hits = [];

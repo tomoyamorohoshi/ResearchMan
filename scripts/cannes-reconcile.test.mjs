@@ -39,6 +39,16 @@ test("alias が最優先（通常照合では一致しない作品も指定事�
   assert.equal(p.counts.ambiguous, 0);
 });
 
+test("alias が null のとき既存事例には付けず new として扱う（候補がどれも別作品の曖昧一致を断つ）", () => {
+  const cs = [C("c1", "Alpha Beta", "Brand"), C("c2", "Alpha Beta Delta", "Brand")];
+  assert.equal(plan([W("Film", "Gold", "Alpha Beta Gamma")], cs).counts.ambiguous, 1);
+  const p = plan([W("Film", "Gold", "Alpha Beta Gamma")], cs, { 2025: { alphabetagamma: null } });
+  assert.equal(p.counts.ambiguous, 0);
+  assert.equal(p.counts.matched, 0);
+  assert.equal(p.counts.new, 1);
+  assert.equal(p.counts.aliasMissing, 0);
+});
+
 test("unmatchedExisting: 当該年の Cannes 記載があるのに一致しなかった事例（他年は対象外）", () => {
   const p = plan(
     [W("Film", "Gold", "Alpha")],
