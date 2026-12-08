@@ -32209,5 +32209,203 @@
         "desc": "一度作ったキャラを、構図や表情を変えて大量に生成するComfyUI拡張。"
       }
     ]
+  },
+  {
+    "id": "2026-12-08-1",
+    "date": "2026-12-08",
+    "title": "推し曲で発音練習",
+    "pattern": "文脈×技術",
+    "seed": "Saylistsは練習向きの曲を「探す」施策だったが、MuLaCoverで子どもの推し曲のメロディを残し、苦手な音だらけの歌詞に差し替えれば、一人ひとり専用の言語療法ソングを「作れる」かも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "saylists-warner-music-apple",
+        "title": "Saylists",
+        "desc": "歌詞を分析し、発音の練習に役立つ音が多いヒット曲をプレイリストにした取り組み。"
+      },
+      {
+        "type": "tech",
+        "id": "mulacover",
+        "title": "MuLaCover",
+        "desc": "元の曲のメロディやコードの骨組みを残し、歌詞や曲調を差し替えたカバー曲を作るAI。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-2",
+    "date": "2026-12-08",
+    "title": "家族動画の撮影地探し",
+    "pattern": "転用",
+    "seed": "録音地点を割り出すDOPPLERGEISTを、撮影場所を忘れた昔の家族動画に使ったら、背後の飛行機の音から「あの公園」を探し当てて再訪する、航空会社の里帰り企画ができるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "dopplergeist",
+        "title": "DOPPLERGEIST",
+        "desc": "録音に入った飛行機の通過音と過去の飛行記録を照らし合わせ、録音場所を推定するツール。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-3",
+    "date": "2026-12-08",
+    "title": "世界一軽いユニフォーム発表",
+    "pattern": "文脈×技術",
+    "seed": "The Heaviest Jerseyの真逆を狙い、LeviFabで磁石入り3Dプリントのユニフォームを宙に浮かせたら、新素材の軽さを「重さゼロの10分間」として見せる発表会ができそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "new-balance-the-heaviest-jersey",
+        "title": "The Heaviest Jersey",
+        "desc": "新ユニフォーム画像にクラブの歴史を詰め込み、極端に重いデータにして発表した施策。"
+      },
+      {
+        "type": "tech",
+        "id": "levifab",
+        "title": "LeviFab",
+        "desc": "冷やした超伝導体を使い、磁石を埋めた3Dプリント物を空中に浮かせて操作する研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-4",
+    "date": "2026-12-08",
+    "title": "ゴミの掲出料請求書",
+    "pattern": "文脈×技術",
+    "seed": "街や浜辺の3DスキャンからComfyUI-SpEdEでブランドゴミだけを切り出して並べ、Reverse Media Schedules式に「御社の無断広告枠」の面積と撤去プランを企業へ届けられるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "sea-cleaners-jcdecaux-reverse-media-schedule",
+        "title": "Reverse Media Schedules",
+        "desc": "ブランド名入りのゴミを最悪の屋外広告と捉え、企業が自社ゴミの除去を買える商品にした施策。"
+      },
+      {
+        "type": "tech",
+        "id": "comfyui-spede",
+        "title": "ComfyUI-SpEdE (Splat Edit Engine)",
+        "desc": "3Dスキャンした空間の中の物をクリックして、消したり差し替えたり切り出したりできる道具。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-5",
+    "date": "2026-12-08",
+    "title": "郵便番号が奏でる寿命",
+    "pattern": "文脈×技術",
+    "seed": "Zip Code Examの地域ごとの健康格差を、JAS-I Khorloの8本の弦の鳴り方に割り当てたら、郵便番号を入れるだけで自分の街と隣町の差が「不協和音」として聞こえるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "equality-health-foundation-zip-code-exam",
+        "title": "Zip Code Exam",
+        "desc": "郵便番号を健康診断に見立て、住む場所で寿命が左右される不平等を見える化した施策。"
+      },
+      {
+        "type": "tech",
+        "id": "jas-i-khorlo",
+        "title": "JAS-I Khorlo",
+        "desc": "円形に並べた最大8本の弦を、回るリングが弾いて音を出す仕組みを再現した無料シンセ。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-6",
+    "date": "2026-12-08",
+    "title": "空席から見る食卓",
+    "pattern": "文脈×技術",
+    "seed": "It's Up To Youの「また会いたい」を、FlashRenderで昔の食卓動画を今は来られない祖父母の席の目線に撮り直して描けば、再会のためにできる行動を促す広告になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "ad-council-it-s-up-to-you",
+        "title": "It's Up To You",
+        "desc": "会いたい人や日常を名曲に乗せて描き、ワクチンの正確な情報を調べるよう促した公共広告。"
+      },
+      {
+        "type": "tech",
+        "id": "flashrender",
+        "title": "FlashRender",
+        "desc": "撮り終えた動画を、後から別のカメラアングルで撮り直したような映像にできる技術。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-7",
+    "date": "2026-12-08",
+    "title": "夜空を歩く巨大生物",
+    "pattern": "文脈×技術",
+    "seed": "Coca-Cola Holiday Drone Showの絵を静止ロゴから生き物へ。anymoveでAI動画から蜘蛛やドラゴンの骨格の動きを取り出し、ドローンの配置に写せば、夜空を本物らしく歩かせられそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "coca-cola-holiday-drone-show-2024",
+        "title": "Coca-Cola Holiday Drone Show",
+        "desc": "千機前後のドローンでロゴやサンタを夜空に描き、世界5都市を巡ったショー。"
+      },
+      {
+        "type": "tech",
+        "id": "anymove",
+        "title": "anymove",
+        "desc": "AIで作った動画1本から、人間以外のキャラクターの動くアニメーションを作る道具。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-8",
+    "date": "2026-12-08",
+    "title": "終点のない全方位車窓",
+    "pattern": "技術×技術",
+    "seed": "SpheRoPEの継ぎ目のない360°映像を、HR Endless Samplerの台本を書き続ける長尺生成につなげたら、二度と同じ景色が来ない「終点のない夜行列車」の部屋が作れるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "spherope",
+        "title": "SpheRoPE",
+        "desc": "追加の学習なしで、既存の生成AIから継ぎ目のない360度の画像や動画を作る手法。"
+      },
+      {
+        "type": "tech",
+        "id": "hr-endless-sampler",
+        "title": "HR Endless Sampler (ComfyUI-HR-Endless-Sampler)",
+        "desc": "AIに台本を書かせ続け、人物や背景のズレを抑えながら長い動画を作る仕組み。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-9",
+    "date": "2026-12-08",
+    "title": "鼻歌で踊るロボット",
+    "pattern": "技術×技術",
+    "seed": "tsovで鼻歌を楽譜にし、音の高低や間を動きの指示文に変えてTextOpへ流せば、口ずさむ調子を変えるたびにヒューマノイドの踊りがその場で変わる「鼻歌振付」ができるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "tsov",
+        "title": "tsov (the shape of voice)",
+        "desc": "鼻歌を録音すると楽譜データに起こし、AIとの会話で編曲まで進められる音楽制作ツール。"
+      },
+      {
+        "type": "tech",
+        "id": "textop",
+        "title": "TextOp",
+        "desc": "文章で指示すると、人型ロボットがその場で全身の動きを作って実行する技術。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08-10",
+    "date": "2026-12-08",
+    "title": "通勤路のゲーム化予習",
+    "pattern": "転用",
+    "seed": "ゲーム風映像を作るMinimax-h3_Third_person_view LoRAを不安の予習に転用し、初めての通院や通学を三人称視点とHUD付きの「攻略映像」にすれば、当日の緊張を減らせるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "minimax-h3-third-person-view-lora",
+        "title": "Minimax-h3_Third_person_view LoRA",
+        "desc": "動画生成AIで、ゲームのような視点のカメラワークや画面表示を出しやすくする追加部品。"
+      }
+    ]
   }
 ]
