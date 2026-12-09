@@ -32407,5 +32407,209 @@
         "desc": "動画生成AIで、ゲームのような視点のカメラワークや画面表示を出しやすくする追加部品。"
       }
     ]
+  },
+  {
+    "id": "2026-12-09-1",
+    "date": "2026-12-09",
+    "title": "納豆菌が開く日陰",
+    "pattern": "文脈×技術",
+    "seed": "Coronaの「Sun Reserve」が守った日差しを、今度は分け合うかも。bioLogicの納豆菌生地で浜の屋根を作れば、湿度に応じて窓が開閉し、天気が形を決める公共の日陰になりそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "corona-sun-reserve",
+        "title": "Sun Reserve",
+        "desc": "高層ビルに日差しを奪われないよう、ビールブランドが上空の権利を借りて砂浜を守った施策。"
+      },
+      {
+        "type": "tech",
+        "id": "biologic",
+        "title": "bioLogic",
+        "desc": "納豆菌が湿り気で伸び縮みする性質を使い、汗や体温で生地の小窓が開閉するウェアの研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-2",
+    "date": "2026-12-09",
+    "title": "手さばきが回る履歴書",
+    "pattern": "文脈×技術",
+    "seed": "Beco.の「#Stealourstaff.」の履歴書を、動く職歴にできるかも。C1連続 in-loop-out モーション生成ツールで社員の熟練の手さばきを途切れないループにし、文章より先に腕前で口説く。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "beco-stealourstaff",
+        "title": "Beco. #Stealourstaff.",
+        "desc": "障害のある社員の履歴書を商品の包装に印刷し、他社に引き抜きを呼びかけた採用施策。"
+      },
+      {
+        "type": "tech",
+        "id": "akasaki-c1-loop-motion-tool",
+        "title": "C1連続 in-loop-out モーション生成ツール",
+        "desc": "体の動きの記録の一部から、つなぎ目がなめらかな繰り返しアニメを自動で作る道具。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-3",
+    "date": "2026-12-09",
+    "title": "第1回映画祭の別カメラ",
+    "pattern": "文脈×技術",
+    "seed": "Film Fest Gent 2023の「開幕を再現したい男」を観客にも広げるかも。ComfyUI-OrbitSheetsで古い1場面を別角度に展開し、全員の記憶が食い違う「自分の席から見た第1回」を上映する。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "film-fest-gent-2023",
+        "title": "Film Fest Gent 2023",
+        "desc": "映画祭50周年に、第1回の開幕を再現しようとする男を不条理な調子で描いた映像。"
+      },
+      {
+        "type": "tech",
+        "id": "comfyui-orbitsheets",
+        "title": "ComfyUI-OrbitSheets",
+        "desc": "同じ人物や場所の見た目を保ったまま、複数の角度から見た参考画像一覧を作る拡張機能。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-4",
+    "date": "2026-12-09",
+    "title": "触れずに教える検診の先生",
+    "pattern": "文脈×技術",
+    "seed": "Eva Clinicの「Untouchables.」の検診ブースにProActを積めば、誰にも触れられず見られないまま、ロボットが身ぶりで姿勢を示し、ためらいを察して先に声をかける案内役になれるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "eva-clinic-untouchables",
+        "title": "Untouchables.",
+        "desc": "他人に触れられず見られずに乳がん検査ができる移動式ブースを地域に届けた施策。"
+      },
+      {
+        "type": "tech",
+        "id": "proact",
+        "title": "ProAct",
+        "desc": "人型ロボットが記憶や状況をもとに自分から話しかけ、声と身ぶりで対話する仕組み。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-5",
+    "date": "2026-12-09",
+    "title": "オリーブに宿る島の所作",
+    "pattern": "文脈×技術",
+    "seed": "「オリーブのリーゼント」にMoCapAnything V2で島の人の仕事の所作を移したら、手足の形が違う彫刻キャラが収穫や網の手入れを受け継ぐ、動く郷土資料になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "setouchi-2013-085",
+        "title": "オリーブのリーゼント",
+        "desc": "オリーブの実にリーゼントの髪型をつけた、小豆島にある清水久和の彫刻作品。"
+      },
+      {
+        "type": "tech",
+        "id": "mocapanything-v2",
+        "title": "MoCapAnything V2",
+        "desc": "カメラ1台の映像から、どんな骨格の3Dキャラにも使える動きのデータを作る研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-6",
+    "date": "2026-12-09",
+    "title": "歌って覚える人権条項",
+    "pattern": "文脈×技術",
+    "seed": "Illinois Department of Human Rights identityの等号を主役に、Vocaloid-Style MV Pipelineで差別の相談事例を手書きリリックMV化。読まれない権利の条文が、口ずさまれる歌になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "illinois-department-of-human-rights-identity-2026",
+        "title": "Illinois Department of Human Rights identity",
+        "desc": "組織名の2行で等号の形を作り、公平さを目に見える形にした州の人権局のデザイン。"
+      },
+      {
+        "type": "tech",
+        "id": "vocaloid-style-mv-pipeline",
+        "title": "Vocaloid-Style MV Pipeline",
+        "desc": "曲と歌詞から、手書き風の歌詞が動くミュージックビデオを自動で作る制作ひな形。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-7",
+    "date": "2026-12-09",
+    "title": "楽器が踊る分身バンド",
+    "pattern": "技術×技術",
+    "seed": "StemDeckで1曲を最大6パートに分け、それぞれの音をFlashMotionに聞かせれば、ベース担当は腰で、ドラム担当は足で踊るような「耳で聴こえない人にも編成が見える」ダンス群舞ができるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "stemdeck",
+        "title": "StemDeck",
+        "desc": "1つの曲を歌、ドラム、ベースなど最大6パートに自分のPC内で分ける無料アプリ。"
+      },
+      {
+        "type": "tech",
+        "id": "flashmotion",
+        "title": "FlashMotion",
+        "desc": "文章や音声、音楽から、長い3Dの人の動きを少ない計算でまとめて作る研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-8",
+    "date": "2026-12-09",
+    "title": "野次で進む街頭紙芝居",
+    "pattern": "技術×技術",
+    "seed": "DGX MonarchとPTD for MiniMax-H3の高速化を重ねれば、観客の野次を受けて次の場面を音つきで描く街頭紙芝居ができるかも。生成の待ち時間は、演者が引っ張る「間」の芸にする。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "dgx-monarch",
+        "title": "DGX Monarch",
+        "desc": "小型AI計算機2台をつなぎ、画像や動画の生成を分担して速くする追加部品集。"
+      },
+      {
+        "type": "tech",
+        "id": "ptdfor-minimax-h3",
+        "title": "PTD（Parametric Trajectory Distillation）for MiniMax-H3",
+        "desc": "映像と音を同時に作るAIの手順を減らし、元より約7〜11倍速く生成する手法。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-9",
+    "date": "2026-12-09",
+    "title": "閉店後も踊る常連席",
+    "pattern": "技術×技術",
+    "seed": "閉店する店をFreeGaussianで実寸の3D空間に残し、EchoAvatarの全身アバターを立たせる。思い出話をすれば身ぶりで応じ、十八番の曲をかければ踊る「また行ける店」になるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "freegaussian",
+        "title": "FreeGaussian",
+        "desc": "360度カメラの生データから、ブラウザだけで実寸のリアルな3D空間を作るツール。"
+      },
+      {
+        "type": "tech",
+        "id": "echoavatar",
+        "title": "EchoAvatar",
+        "desc": "話し声や音楽を聞きながら、全身が自然に動く3Dキャラをその場で作る研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-09-10",
+    "date": "2026-12-09",
+    "title": "勇気が出る拡声ボックス",
+    "pattern": "転用",
+    "seed": "歌の録音用のThis Is The Voiceを、告白や謝罪の本番に転用。遅れの少なさを生かして自分の声をつやのある歌手風に整えて返せば、言いにくい一言を最後まで言える電話ボックスになるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "this-is-the-voice",
+        "title": "This Is The Voice",
+        "desc": "歌声の録音から仕上げまでをまとめた無料の音声処理ソフトで、報告上の遅延がゼロ。"
+      }
+    ]
   }
 ]
