@@ -1,5 +1,191 @@
 [
   {
+    "id": "feito-por-ia-made-by-ai-2026",
+    "title": "Feito por IA（Made by AI）",
+    "summary": "AI生成を示す「Feito por IA」を干ばつの実写に添え、AIが現実の風景を作るという告発に反転した。",
+    "client": "Greenpeace Brasil",
+    "agency": "Artplan",
+    "categories": [
+      "カルチャーインサイト",
+      "メディア発明",
+      "社会包摂"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "中南米"
+    ],
+    "link": "https://www.greenpeace.org/brasil/imprensa/greenpeace-brasil-provoca-reflexao-sobre-os-impactos-ambientais-dos-data-centers-em-nova-campanha/",
+    "thumbnail": "/thumbnails/feito-por-ia-made-by-ai-2026.jpg",
+    "videoId": "",
+    "overview": "Greenpeace BrasilがArtplanと2026年12月に始めた環境キャンペーン。AI生成物の表示として使われる「Feito por IA（AI製）」を、大規模データセンターに近い干ばつ地域の実写に添えた。AIが作ったのは画像ではなく、その光景を悪化させる現実の方だと示す。雑誌、音声スポット、屋外広告、インフルエンサーで展開し、規制を求める署名への参加を呼びかける。",
+    "background": "AIは大規模データセンターという物理インフラに支えられ、水と電力を大量に使う。Greenpeaceは、電気料金の上昇や騒音など周辺住民への影響を指摘し、米国で住民の訴えが増える中、ブラジルが次の進出先になりつつあると警告する。厳格な環境許認可、影響を受ける地域住民の参加と同意、大型デジタル事業への税優遇の廃止などを求めている。",
+    "execution": "スペインのレオン、メキシコのケレタロ、米国のラスベガスとサンアントニオの風景写真を使用。特殊効果に頼らず実景に「Feito por IA」の言葉を重ね、見慣れた表示の意味を反転させた。制作陣は、現実そのものに十分な衝撃があり作り足す必要はなかったと説明する。AIへの反対ではなく、データセンターのより良い規制を求める立場をとる。",
+    "evaluationImpact": "生成画像を見分けるための言葉を、AIが現実の環境に及ぼす影響の表示へと転用した点が核。少ない要素で意味が反転し、画面の中のサービスと考えられがちなAIを、水や電力を使う土地の問題として捉え直させる。既存の表示ラベルの読み替えは他の社会課題にも応用できる手法である。公開直後で、署名数などの成果は確認できていない。",
+    "relatedWorks": [
+      {
+        "title": "Polaroid 反データセンター屋外広告",
+        "description": "データセンターの水使用への懸念を取り込み、水に飛び込むなら今のうちと呼びかける屋外広告を展開した事例。",
+        "url": "https://www.datacenterdynamics.com/en/news/polaroid-ads-attack-data-centers-for-water-use/"
+      },
+      {
+        "title": "Bottle It Back（Planet Water Foundation / TBWA\\SMP）",
+        "description": "生成AI利用に伴う水の消費量を相殺する行動を促すChrome拡張機能。AIの水使用を題材にした施策。",
+        "url": "https://marketech-apac.com/tbwasmp-planet-water-foundation-launch-chrome-extension-to-offset-water-footprint-from-genai-use/"
+      },
+      {
+        "title": "メガデータセンターに反対する世界行動日（ブラジル各都市）",
+        "description": "AI向け大型データセンターの拡大に対し、ブラジルの都市も参加した行動を伝えるGreenpeace Brasilの発表。",
+        "url": "https://www.greenpeace.org/brasil/imprensa/cidades-brasileiras-integram-dia-de-acao-global-contra-o-avanco-de-mega-data-centers/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Print",
+      "Form/OOH",
+      "Tech/AI",
+      "Theme/Sustainability",
+      "Theme/SocialGood"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "adsofbrands",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "the-treasure-collection-2026",
+    "title": "The Treasure Collection",
+    "summary": "海底から回収した電子機器を自社技術者が修理して販売し、「まだ直せる」を商品そのもので実証した。",
+    "client": "Elgiganten",
+    "agency": "Wenderfalck",
+    "categories": [
+      "ブランドエクスペリエンス",
+      "コンテンツ革新"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://www.adsofbrands.net/en/news/groundbreaking-initiative-in-sweden-electronics-rescued-from-the-seabed-are-back-on-sale/11235",
+    "thumbnail": "https://i.ytimg.com/vi/oyffEqw6yN4/hqdefault.jpg",
+    "videoId": "oyffEqw6yN4",
+    "overview": "スウェーデンの家電量販店Elgigantenが、環境団体Hands2Oceanと組んだ「The Treasure Collection」。国内の水域の底から引き揚げられた電子機器を自社の技術者が安全性と機能を点検し、直せる物は修理・再生して自社ECで販売した。商品にはiPhone 11や12、1980年頃のPhilips製ラジカセなどが含まれる。直せない物は素材リサイクルに回された。",
+    "background": "Elgigantenの依頼でVerianが実施した調査では、スウェーデン人の78%が古い電子機器を適切に扱っていると答える一方、85%は使っていない古い機器が自宅にあると認めた。同社は北欧で年間約28万点の電子製品を自社系サービス拠点Elcareで修理しているとされる。一見ごみに見える機器にも次の命を与えられると示し、不要な廃棄の多さに目を向けさせる狙いがあった。",
+    "execution": "制作はストックホルムのWenderfalck。Hands2Oceanが水底から回収した機器をElgigantenの修理技術者に引き渡し、点検・修理を経て「コレクション」として専用ページで販売した。海に沈んでいた痕跡が見える品もそのまま商品化。この回収品の売上はHands2Oceanによるスウェーデンの水域の清掃活動に充てられる。修理サービスの力を、説明ではなく再生した実物で示す設計である。",
+    "evaluationImpact": "「海に沈んでいた物が直るなら、家の故障品も直せるかもしれない」と思わせる、極端な条件を使った実証が核。修理という地味なサービスを、宝探しの物語をまとう商品に読み替えた。水域の清掃支援と廃棄削減の訴求が、小売の本業である販売と修理に直結している点も強い。広告事例サイトによれば、コレクションは完売した。",
+    "relatedWorks": [],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Stunt",
+      "Form/Product",
+      "Theme/Sustainability",
+      "Theme/Retail"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "adsofbrands",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "spotify-wrapped-2026-visual-identity-2026",
+    "title": "Spotify Wrapped 2026 visual identity",
+    "summary": "地形図の等高線を着想源に、聴く曲のBPMで脈打つ形が集まり地球を描くWrappedのブランドID。",
+    "client": "Spotify",
+    "agency": "Spotify Brand Design / Vucko（モーション）",
+    "categories": [
+      "ブランドエクスペリエンス",
+      "データクリエイティブ"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://the-brandidentity.com/project/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity",
+    "thumbnail": "https://i.ytimg.com/vi/K3s3l3LMP68/hqdefault.jpg",
+    "videoId": "K3s3l3LMP68",
+    "overview": "Spotifyの年間振り返り企画「Wrapped 2026」のビジュアルID。地球儀と地形図の等高線に着想を得た有機的な形が、動きの中で組み合わさって地球を描き、個人の聴き方と世界全体の聴き方を一つの視覚言語で表す。アプリ内では一部のビジュアルが音に直接反応する。社内ブランドデザインチームが設計し、トロントのVuckoがモーションを担った。",
+    "background": "Wrappedは利用者が見る前から思い入れを持つ企画で、チームは毎年新しい表現を作っている。今年は「一人ひとりの聴き方」と「世界が一緒に聴く姿」を両立する表現を探り、流れる形が集まって大きな全体になる地形図を出発点にした。さらに、目を閉じて音を聴くと何が見えるかという問いから、共感覚も手がかりに、見えない音に形を与えることを目指した。",
+    "execution": "黒地に緑・青・ピンク・ライラックの玉虫色のグラデーションと粒子感を重ね、広がる輪や重なって消える弧で音を表現。アプリではRiveで構築した形の一部が、聴いた曲のBPMに合わせて動き、拍の頭で脈打つ。Vuckoはモーションの体系とツールキットを整え、多言語・多市場への展開を支えた。同じ動きの言語を屋外デジタル広告やSNS素材にも使っている。",
+    "evaluationImpact": "具象的すぎれば陳腐に、抽象的すぎればノイズになる音の可視化を、試作を重ねて両立させた点が核。静止画では凍って見える形を、音に合わせた動きで生きたものにしている。スマホ画面から街頭の大型広告まで一つのモーション言語で貫く設計は、利用者ごとに変わる表現と大規模なブランド展開を両立させる手法として、他の仕事にも参考になる。",
+    "relatedWorks": [
+      {
+        "title": "Spotify 2025 Wrapped",
+        "description": "前年のWrapped。ミックステープやCDなどのアナログ文化に着想を得た「ビジュアル・ミックステープ」を掲げた。",
+        "url": "https://marketech-apac.com/spotify-turns-2025-wrapped-into-a-worldwide-visual-mixtape/"
+      },
+      {
+        "title": "Spotify 2026 Wrapped identity in motion（Mindsparkle Mag）",
+        "description": "今回のIDのモーション設計、音への反応、屋外展開、クレジットを紹介する記事。",
+        "url": "https://mindsparklemag.com/designs/rippling-contour-shapes-form-a-globe-in-spotifys-2026-wrapped-identity"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/Audio",
+      "Form/App",
+      "Form/OOH",
+      "Theme/Music"
+    ],
+    "gateCriterion": "B",
+    "sourceId": "the-brandidentity",
+    "gateTier": "accept",
+    "discoveryLens": 2
+  },
+  {
+    "id": "sunday-morning-2026",
+    "title": "Sunday Morning",
+    "summary": "廃車のLadaタクシーを半分に切り、窓に沿う曲面OLEDで前後から別の景色を見せる両面シネマにした。",
+    "client": "Yatreda ያጥሬዳ",
+    "agency": "Load Gallery（制作・技術開発）",
+    "categories": [
+      "テクノロジー×アイデア",
+      "カルチャーインサイト",
+      "空間体験"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "中東・アフリカ",
+      "北米"
+    ],
+    "link": "https://www.designboom.com/art/salvaged-ethiopian-taxi-becomes-a-double-sided-cinema-at-art-basel-miami-beach/",
+    "thumbnail": "/thumbnails/sunday-morning-2026.jpg",
+    "videoId": "",
+    "overview": "エチオピアのアート集団Yatredaによる2026年の映像インスタレーション。1970年代の青いLadaタクシーを半分に切り、フロントガラスの形に合わせた曲面OLEDを組み込んだ。正面側には白い服の家族の日曜のドライブ、開いた後部側には流れる街路が映る。Art Basel Miami BeachのデジタルアートセクションZero 10で、バルセロナのLoadが出展した。",
+    "background": "着想は、クリエイティブディレクターのKiya Tadeleが幼少期に家族と過ごした日曜の習慣。アディスアベバの青いLadaタクシーは街の風景の一部だったが、エチオピアは2024年にガソリン車・ディーゼル車の輸入を禁止し、車の電動化が進む。作品は郷愁や追憶を意味するエチオピアの概念「tizita」にも通じ、消えゆく移動の記憶を実物の車体に残そうとした。",
+    "execution": "車両はアディスアベバ郊外の廃車置き場で入手。機械部品を外して半分に切断し、切り口の粗い鉄、青い車体、元のハンドルを残した。登録抹消して彫刻に区分し直した後、パリへ運んでデジタル部分を組み込んだ。窓の形状に沿う特注の曲面OLED2面で別々の映像を再生する。近くには窓を画面に替えた後部ドア2枚を吊るし、別の映像作品として展示した。制作・技術開発はLoad Gallery。",
+    "evaluationImpact": "映像を平らな画面で見せるのではなく、記憶の舞台だった車の窓そのものを画面にした点が核。見る側は回り込むことで、車内の家族を眺める視点と、車内から街を眺める視点を行き来できる。廃車の傷や質感と特注ディスプレイを組み合わせる手法は、乗り物や建具など実物の窓を持つ素材に物語を宿す展示へ応用できる。",
+    "relatedWorks": [
+      {
+        "title": "Kingdoms of Ethiopia",
+        "description": "Yatredaがエチオピアの王や王国、戦士の物語を白黒の映像ポートレートで描いたシリーズ。",
+        "url": "https://thisispaper.com/mag/kingdoms-of-ethiopia-yatreda"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Installation",
+      "Form/Exhibition",
+      "Tech/Device",
+      "Theme/Art",
+      "Theme/Mobility"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "designboom",
+    "gateTier": "accept",
+    "discoveryLens": 3
+  },
+  {
     "id": "dear-santa-2026",
     "title": "dear santa",
     "summary": "サンタ宛ての手紙52,109通を、子どもの願いや暮らしの困難を読み解くデータに変えた記事。",
