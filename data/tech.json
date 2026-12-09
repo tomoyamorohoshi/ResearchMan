@@ -1,5 +1,148 @@
 [
   {
+    "id": "harmony",
+    "title": "Harmony",
+    "org": "Restless Pixels",
+    "type": "Tool",
+    "domains": [
+      "Spatial/3D",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "ゲームエンジンのUnreal Engine内で、3D空間の撮影、Gaussian Splatting（写真のようにリアルな点の集まりで空間を表す技術）の学習、表示までを行える無料プラグイン。",
+    "point": "何がすごいかというと、これまで別々のソフトを行き来していた「撮る・学習する・表示する」の作業が、Unreal Engineの画面の中で完結する点です。カメラを置きたい範囲を描くと自動で多方向から撮影し、そのままGPUで学習します。出来上がった点の集まりは、普通の3Dモデルと前後関係が正しく重なり、被写界深度（背景ボケ）も効きます。照明や素材の違うバリエーションを1つのデータにまとめ、アニメーション付きで切り替えることもできます。広告や体験づくりでは、重い高品質シーンを軽く見せる展示コンテンツ、昼と夜や内装の色違いをその場で切り替える住宅・自動車のシミュレーター、実写から起こした店舗や会場の中に3Dの商品やキャラクターを置くバーチャル撮影などが考えられます。",
+    "detail": "仕組みは、Unreal内の空間を「たくさんの写真に撮ってから、半透明の小さな粒の集まりに作り直す」というものです。撮影では色に加えて奥行きや面の向き、表面のざらつきも保存し、データはCOLMAPという一般的な形式で書き出されるため、他の学習ソフトにも渡せます。自分で撮影してCOLMAP形式にした写真から学習することも可能です。\n\n従来のSplat用プラグインは、外で作ったデータを読み込んで表示するものが中心でした。Harmonyは学習までエディタ内で行い、CUDA（NVIDIA製GPU向けの開発基盤）を別途入れる必要がありません。ply・spz・sog・splatなど主要形式の読み込みと、ply・spz・glbなどへの書き出しに対応し、Splatが重すぎる端末向けの代替メッシュも自動で作れます。\n\n利用にはUnreal Engine 5.9.0（この版に限定）と、WindowsまたはMacが必要です。GitHubのリリースからzipを入手し、プロジェクトのPluginsフォルダに展開すれば、ビルド作業なしで使えます。費用は無料ですが、素材の作成には無料アカウントが必要です。アルファ版のため、設定やデータ形式は今後変わる可能性があります。",
+    "license": {
+      "spdx": null,
+      "commercial": "conditional",
+      "note": "無料だがソース非公開のアルファ版。素材の作成には無料アカウントでのサインインが必要で、表示と完成ゲームの実行にはアカウント不要。商用利用の条件は確認した資料に明記がないため、利用前に要確認。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/restlesspixels/Harmony"
+      },
+      {
+        "kind": "product",
+        "url": "https://github.com/restlesspixels/Harmony/releases/tag/v0.0.5-ue5.9"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/harmony.jpg",
+    "relatedWorks": [
+      {
+        "title": "XScene-UEPlugin",
+        "description": "Gaussian SplattingをUnreal Engine 5でリアルタイム表示・編集するオープンソースプラグイン",
+        "url": "https://github.com/xverse-engine/XScene-UEPlugin"
+      },
+      {
+        "title": "SuperSplat",
+        "description": "ブラウザでSplatの閲覧・編集・公開ができる無料ツール",
+        "url": "https://github.com/playcanvas/supersplat"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "mono-4dgs",
+    "title": "mono-4dgs",
+    "org": "itsmetamike（brutus labs）",
+    "type": "Tool",
+    "domains": [
+      "Spatial/3D",
+      "Motion/Body",
+      "GenVideo"
+    ],
+    "date": "2026-11",
+    "year": "2026",
+    "summary": "1人の人物を撮った約4秒の動画1本から、再生中に好きな角度へ回り込める4D Gaussian Splat（動く立体映像）を作る一括処理ツール。",
+    "point": "何がすごいかというと、本来は何十台ものカメラを並べたスタジオが必要な「動く人物の立体撮影」を、普通の動画1本から試せる点です。AIが人物を切り抜き、48方向から見たような映像を生成し、それをもとに1コマずつ立体データを作ります。結果は360度回り込む映像と、ブラウザで操作できる閲覧ページになります。開発者の説明では、レンタルGPUで約3.5時間、費用は1本あたり約1.5ドルです。広告や体験づくりでは、ダンサーやアスリートの決め技を自由な角度で見せるSNS動画、スマホで触って回せるキャンペーンページ、時間を進めながらカメラが回り込む演出の事前検証などに使えそうです。背面や側面はAIの推測なので、本人そっくりの正確さが必要な用途には注意が必要です。",
+    "detail": "仕組みは流れ作業にたとえられます。まず動画の最初の121コマを切り出し、SAM 3などで人物だけを抜き出します。次に4DAnyoneというAIで48台分のカメラ映像を作り、体の形と姿勢を推定します。最後に、半透明の粒の集まり（Gaussian Splat）を1コマごとに学習します。前のコマの結果を引き継いで次を作ることで、粒が増えすぎて残像のようになるのを抑えています。\n\n個々の部品は既存の研究やOSSですが、それらをつなぎ、GPUを借りて結果を受け取るまでを一本のスクリプトにまとめた点が実用上の価値です。制約もはっきりしています。扱えるのは1人だけで約4秒、全身が常に画面内に映っている必要があります。服の光沢が一部失われることもあります。\n\n使うには、Vast.ai（GPUの時間貸しサービス）のアカウントと残高、SSH鍵、bashやpythonが動く手元の環境が必要です。24GBのGPU（RTX 3090や4090）を借りる前提で、SMPL-Xのモデルファイルは自分で登録して入手します。コマンド操作に慣れた人向けです。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "conditional",
+      "note": "リポジトリのコードはMIT。ただし利用する各モデルには個別のライセンスがあり、特に人体モデルSMPL-Xは非商用かつ利用者ごとの登録が必要。商用利用の前に全構成要素の確認が必須。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/itsmetamike/mono-4dgs"
+      },
+      {
+        "kind": "project",
+        "url": "https://itsmetamike.github.io/mono-4dgs/"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/mono-4dgs.jpg",
+    "relatedWorks": [
+      {
+        "title": "gsplat",
+        "description": "Gaussian Splattingの描画を高速化するオープンソースライブラリ",
+        "url": "https://github.com/nerfstudio-project/gsplat"
+      },
+      {
+        "title": "Nerfstudio",
+        "description": "写真や動画から立体シーンを学習・書き出しできるオープンソース基盤",
+        "url": "https://github.com/nerfstudio-project/nerfstudio"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "animated-sog",
+    "title": "Animated SOG",
+    "org": "Arrival.Space",
+    "type": "Tool",
+    "domains": [
+      "Spatial/3D",
+      "CreatorTools"
+    ],
+    "date": "2026-11",
+    "year": "2026",
+    "summary": "動く立体映像（4D Gaussian Splat）を小さな1ファイル（.asog）にまとめ、Webブラウザで再生するためのオープンな形式とツール一式。",
+    "point": "何がすごいかというと、重すぎてWebに載せにくかった「動く立体映像」を大幅に軽くできる点です。開発元の測定では、6秒の素材がコマごとの圧縮データ202MBから8.6MBになり、約90万粒の映像がデスクトップで1秒未満で読み込めたとされています。音声も同じファイルに入れられ、ダウンロードの途中から展開を始める仕組みもあります。専用アプリを入れてもらわなくても、URLを開くだけで視点を動かせる映像を届けられる可能性があります。広告や体験づくりでは、出演者に回り込めるキャンペーンサイト、好きな角度から見られるダンスや演奏の配信、商品の動きを立体で確かめるECページ、WebARやバーチャル展示の素材などに向いています。スマホでの快適さは、実機で確かめてから企画するのが安全です。",
+    "detail": "仕組みは、パラパラ漫画のようにコマごとの立体データを丸ごと持つ代わりに、「粒ひとつひとつがどう動くか」を記録するというものです。色や形など変わらない情報は、静止Splat向けの圧縮形式SOGと同じ並べ方を使います。そのため、すでにSOGを表示できるソフトは、動きの処理を足せば対応できます。動きの計算は、画像処理を担うGPU側で行います。\n\n従来はコマごとのファイルを大量に読み込む方式が多く、容量と通信が大きな壁でした。この公開物には、仕様書、Pythonの変換ツール、JavaScriptの展開プログラム、PlayCanvas用とthree.js用の再生プレイヤーが含まれます。\n\n再生するだけなら、リポジトリを静的サーバーに置き、サンプルのページを開く形で試せます。コマごとのPLYファイル（立体の点データ）から.asogを作るには、CUDA対応のNVIDIA製GPUと外部の学習ツールOpen4DGSが必要です。形式はまだ第1版で、PlayCanvas版は同エンジン2.22の内部機能に依存しています。紹介記事の時点ではPyPIやnpmに未登録とされているため、GitHubから導入するのが確実です。Webと3Dの基礎知識がある人向けです。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "ok",
+      "note": "形式とツールキットはMIT。連番データから変換する場合に使う外部の学習ツールOpen4DGSはAGPL-3.0で、同梱されていない。サンプルデータの利用は提供元の引用条件を要確認。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/arrival-space/animated-sog"
+      },
+      {
+        "kind": "project",
+        "url": "https://arrival-space.github.io/animated-sog/examples/playcanvas/"
+      },
+      {
+        "kind": "post",
+        "url": "https://radiancefields.com/arrival-space-publishes-animated-sog-for-4d-gaussian-splats"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/animated-sog.jpg",
+    "relatedWorks": [
+      {
+        "title": "Spark",
+        "description": "three.jsに組み込めるGaussian Splatting描画エンジン",
+        "url": "https://github.com/sparkjsdev/spark"
+      },
+      {
+        "title": "SuperSplat",
+        "description": "ブラウザでSplatの編集・最適化・公開ができる無料ツール",
+        "url": "https://github.com/playcanvas/supersplat"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "emr",
     "title": "EMR (Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands)",
     "org": "Southeast University / MBZUAI",
