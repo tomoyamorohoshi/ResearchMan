@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "statusAsOf": "2026-12-08",
+  "statusAsOf": "2026-12-09",
   "items": [
     {
       "id": "2026-komaba-museum-ai-for-all-asia",
@@ -1068,9 +1068,9 @@
       "venueType": "gallery",
       "prefecture": "東京都",
       "city": "港区",
-      "startDate": "2026-10-30",
-      "endDate": "2026-11-28",
-      "status": "ended",
+      "startDate": "2026-12-05",
+      "endDate": "2027-01-23",
+      "status": "ongoing",
       "admission": "無料",
       "tags": [
         "installation",
