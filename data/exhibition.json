@@ -1,7 +1,178 @@
 {
   "version": 1,
-  "statusAsOf": "2026-12-09",
+  "statusAsOf": "2026-12-10",
   "items": [
+    {
+      "id": "2026-towada-art-center-steve-bishop-three-films-about-buildi",
+      "slug": "2026-towada-art-center-steve-bishop-three-films-about-buildi",
+      "title": "スティーヴ・ビショップ 建物をめぐる3つのフィルム",
+      "artists": [
+        "スティーヴ・ビショップ"
+      ],
+      "venue": "十和田市現代美術館",
+      "venueType": "museum",
+      "prefecture": "青森県",
+      "city": "十和田市",
+      "startDate": "2026-12-05",
+      "endDate": "2027-03-31",
+      "status": "ongoing",
+      "admission": "一般1800円（常設展含む）",
+      "tags": [
+        "video_art",
+        "sound",
+        "installation"
+      ],
+      "score": 75,
+      "matchReason": "ロンドン拠点の作家による建物をめぐる3つの映像作品で構成され、公式ページは映像と音を通して没入できる空間と紹介している。",
+      "sources": [
+        {
+          "name": "十和田市現代美術館",
+          "url": "https://towadaartcenter.com/exhibitions/steve_bishop/",
+          "kind": "official"
+        },
+        {
+          "name": "Tokyo Art Beat 12月スタートのおすすめ展覧会",
+          "url": "https://www.tokyoartbeat.com/articles/-/best-exhibitions-starting-in-december-2026-202611",
+          "kind": "news"
+        }
+      ],
+      "link": "https://towadaartcenter.com/exhibitions/steve_bishop/",
+      "thumbnail": "/thumbnails/exhibition/2026-towada-art-center-steve-bishop-three-films-about-buildi.jpg",
+      "addedAt": "2026-12-10T01:44:47.438Z",
+      "origin": "auto",
+      "highlight": false
+    },
+    {
+      "id": "2027-moerenuma-park-siaf2027-planet-snow-pyramid",
+      "slug": "2027-moerenuma-park-siaf2027-planet-snow-pyramid",
+      "title": "札幌国際芸術祭2027 モエレ沼公園会場「プラネット・スノーのピラミッド」",
+      "artists": [
+        "fragmentin",
+        "中里唯馬"
+      ],
+      "venue": "モエレ沼公園",
+      "venueType": "other",
+      "prefecture": "北海道",
+      "city": "札幌市",
+      "startDate": "2027-01-16",
+      "endDate": "2027-02-21",
+      "status": "upcoming",
+      "admission": "無料",
+      "tags": [
+        "media_art",
+        "installation"
+      ],
+      "score": 65,
+      "matchReason": "スイスのメディアアートコレクティブfragmentinが札幌の雪景色に着想を得た新作を発表し、アート＆テクノロジー分野の国際プロジェクトもガラスのピラミッドを舞台に参加する。",
+      "sources": [
+        {
+          "name": "モエレ沼公園｜札幌国際芸術祭2027",
+          "url": "https://siaf.jp/2027/venue/moerenuma-park/",
+          "kind": "official"
+        },
+        {
+          "name": "SIAF プレスリリース",
+          "url": "https://siaf.jp/press/25174/",
+          "kind": "news"
+        }
+      ],
+      "link": "https://siaf.jp/2027/venue/moerenuma-park/",
+      "thumbnail": "/thumbnails/exhibition/2027-moerenuma-park-siaf2027-planet-snow-pyramid.jpg",
+      "addedAt": "2026-12-10T01:42:18.134Z",
+      "origin": "auto",
+      "highlight": false
+    },
+    {
+      "id": "2026-mie-prefectural-art-museum-mizuno-katsunori-y2-project",
+      "slug": "2026-mie-prefectural-art-museum-mizuno-katsunori-y2-project",
+      "title": "Y² project 水野勝規「刻まれるとき、揺らぐかたち」",
+      "artists": [
+        "水野勝規",
+        "柳原義達"
+      ],
+      "venue": "三重県立美術館 柳原義達記念館",
+      "venueType": "museum",
+      "prefecture": "三重県",
+      "city": "津市",
+      "startDate": "2026-09-01",
+      "endDate": "2026-12-27",
+      "status": "ongoing",
+      "admission": "一般310円",
+      "tags": [
+        "video_art",
+        "media_art",
+        "sculpture",
+        "light"
+      ],
+      "score": 70,
+      "matchReason": "映像作家・水野勝規の《view - light》《shade》などのシングルチャンネルビデオを、作家が選んだ柳原義達の彫刻と並べて展示し、時間の移ろいや揺らぎを扱う。",
+      "sources": [
+        {
+          "name": "三重県立美術館",
+          "url": "https://www.bunka.pref.mie.lg.jp/art-museum/000314158.htm",
+          "kind": "official"
+        },
+        {
+          "name": "三重県",
+          "url": "https://www.pref.mie.lg.jp/TOPICS/m0013900130.htm",
+          "kind": "news"
+        },
+        {
+          "name": "美術手帖",
+          "url": "https://bijutsutecho.com/exhibitions/18754",
+          "kind": "listing"
+        }
+      ],
+      "link": "https://www.bunka.pref.mie.lg.jp/art-museum/000314158.htm",
+      "thumbnail": "/thumbnails/exhibition/2026-mie-prefectural-art-museum-mizuno-katsunori-y2-project.jpg",
+      "addedAt": "2026-12-10T01:42:14.702Z",
+      "origin": "auto",
+      "highlight": false
+    },
+    {
+      "id": "2027-sapporo-science-center-siaf2027-planet-snow-science-cen",
+      "slug": "2027-sapporo-science-center-siaf2027-planet-snow-science-cen",
+      "title": "札幌国際芸術祭2027 札幌市青少年科学館会場「プラネット・スノーの科学館」",
+      "artists": [
+        "保手濱拓",
+        "栗林隆",
+        "Boris Labbé",
+        "内海昭子",
+        "和田ながら"
+      ],
+      "venue": "札幌市青少年科学館",
+      "venueType": "museum",
+      "prefecture": "北海道",
+      "city": "札幌市",
+      "startDate": "2027-01-05",
+      "endDate": "2027-02-21",
+      "status": "upcoming",
+      "admission": "有料",
+      "tags": [
+        "media_art",
+        "installation",
+        "video_art"
+      ],
+      "score": 75,
+      "matchReason": "札幌国際芸術祭2027の科学館会場で、Boris Labbéの映像作品《Orogenesis》や栗林隆の体験型作品《元気炉》などが展示される。",
+      "sources": [
+        {
+          "name": "札幌市青少年科学館｜札幌国際芸術祭2027",
+          "url": "https://siaf.jp/2027/venue/sapporo-science-center/",
+          "kind": "official"
+        },
+        {
+          "name": "ADF Web Magazine",
+          "url": "https://www.adfwebmagazine.jp/art/sapporo-international-art-festival-2027-planet-snow-venues-artists/",
+          "kind": "news"
+        }
+      ],
+      "link": "https://siaf.jp/2027/venue/sapporo-science-center/",
+      "thumbnail": "/thumbnails/exhibition/2027-sapporo-science-center-siaf2027-planet-snow-science-cen.jpg",
+      "addedAt": "2026-12-10T01:42:11.686Z",
+      "origin": "auto",
+      "highlight": false
+    },
     {
       "id": "2026-komaba-museum-ai-for-all-asia",
       "slug": "2026-komaba-museum-ai-for-all-asia",
