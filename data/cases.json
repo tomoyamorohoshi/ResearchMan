@@ -1,5 +1,141 @@
 [
   {
+    "id": "gym-fit-with-art-2026",
+    "title": "GYM. Fit with Art",
+    "summary": "美術館の常設展示室を稼働ジムに読み替え、名画の前で入館券のまま筋トレできる来館体験を作った。",
+    "client": "Kunstpalast Düsseldorf",
+    "agency": "",
+    "categories": [
+      "空間体験",
+      "コンテンツ革新",
+      "カルチャーインサイト"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://www.artnews.com/art-news/news/german-museum-transforms-collection-galleries-into-gym-1234808112/",
+    "thumbnail": "https://i.ytimg.com/vi/P-BvP0GaG2Q/hqdefault.jpg",
+    "videoId": "P-BvP0GaG2Q",
+    "overview": "独デュッセルドルフのKunstpalastが、常設コレクションの展示室をフィットネスサーキットに変えた企画。会期は2026年11月5日から2027年2月21日まで。Technogymの協力で20以上のトレーニングステーションを作品の間に配置し、来館者は入館券で器具を利用できる。Urban Sports Clubの会員資格でもチェックイン可能で、ヨガやピラティス、HIITなどのクラスも開く。",
+    "background": "同館のある建築群Ehrenhofは、健康やスポーツなどを扱った1926年の大博覧会GeSoLeiの会場で、本企画はその100周年にあたる。当時が人間の最高のパフォーマンスという理想を打ち出したのに対し、今回は体を動かす喜びに焦点を置く。教育部門副責任者のAlina Fuchteが企画を率い、週末は美術館よりジムを選ぶような層に届けることを狙った。",
+    "execution": "有酸素マシンや筋力トレーニング機器を所蔵作品の並ぶ展示室に設置し、各ステーションには使い方の説明を掲示。週末はトレーナーが常駐する。腹筋のステーションはルーベンス《ヴィーナスとアドニス》の前に置くなど、鑑賞と運動を同じ場で行う構成。バレエ要素を取り入れたバーなどのクラスや、木曜夜のAfterWorkOutも実施する。協賛はTARGOBANK。",
+    "evaluationImpact": "静かに鑑賞する場という美術館の前提を、既存の所蔵品と入館券の仕組みを生かして反転させた点が秀逸。ジム通いという日常習慣を来館の入口にする手法は、他の文化施設にも転用できる。CNNやSmithsonian誌、ARTnewsなどが報道。担当者はCNNに、通うジムの広告で初めて同館を知った地元の人に会ったと語る一方、美術館にジムは不要とする来館者の声もある。",
+    "relatedWorks": [
+      {
+        "title": "The Museum Workout（The Met / Monica Bill Barnes & Company、Maira Kalman）",
+        "description": "2017年、開館前のメトロポリタン美術館の展示室を、ダンサーの先導で運動しながら巡る企画。美術鑑賞とエクササイズを掛け合わせた先行例。",
+        "url": "https://www.metmuseum.org/events/programs/met-live-arts/museum-workout"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Exhibition",
+      "Form/Event",
+      "Theme/Art",
+      "Theme/Health"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "creapills",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "the-heinz-trim-2026",
+    "title": "The Heinz Trim",
+    "summary": "Heinzのロゴの形を、バーガーのソースが付きにくい髭型に読み替え、理髪店で実際に剃れるようにした。",
+    "client": "Heinz（Kraft Heinz Brazil）",
+    "agency": "Africa Creative",
+    "categories": [
+      "ブランドエクスペリエンス",
+      "カルチャーインサイト"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "中南米"
+    ],
+    "link": "https://www.creativeboom.com/news/why-are-brazilians-wearing-beards-inspired-by-the-heinz-logo/",
+    "thumbnail": "https://i.ytimg.com/vi/MDI8Xe2Aqjg/hqdefault.jpg",
+    "videoId": "MDI8Xe2Aqjg",
+    "overview": "Kraft Heinz BrazilとAfrica Creativeが、髭を汚さずにバーガーを食べるための髭型「Heinz Trim」（ポルトガル語名Cavanheinz）を考案。口と顎の周りを剃り、残した口ひげともみあげをHeinzロゴのキーストーン形に整える。SNSや屋外広告で展開し、サンパウロの理髪店では無料の施術も実施した。",
+    "background": "ケチャップをたっぷりかけたバーガーを食べると、髭が汚れやすい。Africa Creativeの共同CCO、Angerson Vieiraは、髭が汚れることもおいしいバーガーを食べる体験の一部だと着眼点を語っている。この身近な悩みに、ブランドを象徴するロゴの形で応える企画とした。",
+    "execution": "クリエイターのLucas Guedezが、食事中に髭を清潔に保つ難しさを見せる投稿で開始。12月5日にはサンパウロの理髪店で、理髪師Arielによる無料の施術を予約制で実施し、参加者にHeinzのソースや提携バーガー店のフードを提供した。屋外広告、エンタメ系SNSアカウントとの連携、Amazonのクーポンも組み合わせた。",
+    "evaluationImpact": "パッケージで見慣れたキーストーン形を、顔に実装できる実用の形へ転用した点が新しい。「汚さず食べる」という機能の理由があるため、ロゴを体に取り入れる行為が自然な話題になる。ブランドの図形資産を生活の困りごとの解決策に読み替える手法は他ブランドにも応用でき、B&TやCreative Bloqなど各国の媒体が取り上げた。",
+    "relatedWorks": [
+      {
+        "title": "Heinz Sponsors the Apostrophe（Apóstrofo Heinz）",
+        "description": "同じAfrica CreativeによるHeinzの施策。飲食店の外観にあるアポストロフィを、Heinzのケチャップを提供する店の目印に変えた。",
+        "url": "https://www.thestable.com.au/africa-creative-heinz-sponsors-the-apostrophe/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Stunt",
+      "Form/SNS",
+      "Form/OOH",
+      "Theme/Food",
+      "Theme/Fashion"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "creativeboom",
+    "gateTier": "accept",
+    "discoveryLens": 2
+  },
+  {
+    "id": "burger-king-goes-color-free-2026",
+    "title": "Burger King Goes Color-Free",
+    "summary": "合成着色料の不使用を伝えるため、食欲の要である色を広告写真から丸ごと抜いたモノクロ施策。",
+    "client": "Burger King Brasil",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新",
+      "OOH革新"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "中南米"
+    ],
+    "link": "https://lbbonline.com/news/burger-king-goes-colour-free-to-show-off-its-absence-of-artificial-food-colouring",
+    "thumbnail": "https://i.ytimg.com/vi/iyNV8JeSrjg/hqdefault.jpg",
+    "videoId": "iyNV8JeSrjg",
+    "overview": "Burger King Brasilが、自社開発商品の合成着色料ゼロを伝えるキャンペーンを展開。ワッパーやオニオンリングなどをモノクロの接写で見せ、「色を足す人もいる。私たちは抜くほうを選ぶ」という趣旨のコピーを添えた。制作はAlmapBBDO、撮影はファッション分野の写真家Paulo Vainer。屋外広告とSNSで展開された。",
+    "background": "食品広告は、鮮やかな色で食欲を刺激するのが定石とされる。同社はここ数年、商品の原材料の簡素化と人工的な成分の除去を進めてきた。今回の「合成着色料100%不使用」は、ブラジルで開発・販売する自社のサンド、サイド、ソース、デザートが対象。他社ブランドの飲料などや、他社とのコラボによる限定デザートは含まれない。",
+    "execution": "商品写真から色を完全に取り去り、肉の焼き目や具材の質感をモノクロの接写で表現した。コピーは「Alguns adicionam cor. Nós preferimos tirar.」で、競合への当てこすりも盛り込んでいる。サンパウロのパウリスタ通りをはじめ、各州都の人通りの多い場所に屋外広告を掲出し、SNS向けの専用コンテンツも用意した。",
+    "evaluationImpact": "「着色料を使わない」という目に見えにくい事実を、広告そのものから色を抜くことで一目で理解できる形にした点が秀逸。シズル感を色に頼るフード広告の常識を逆手に取り、表現の制約をそのまま商品の証明に変えている。成分の不在を訴える際に、表現側からも対応する要素を取り除くという手法は、他の商材にも応用できる。",
+    "relatedWorks": [
+      {
+        "title": "Moldy Whopper（Burger King）",
+        "description": "カビていくワッパーを見せ、人工保存料の除去を訴えた同ブランドの過去キャンペーン。",
+        "url": "https://www.nbcnews.com/news/us-news/burger-king-announces-move-be-preservative-free-moldy-whopper-ad-n1138566"
+      },
+      {
+        "title": "No LaBK（Burger King Brazil）",
+        "description": "競合の食品に含まれる添加物を、意外な用途の例を引いて指摘したブラジルの施策。",
+        "url": "https://www.adsoftheworld.com/campaigns/no-labk"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/OOH",
+      "Form/Print",
+      "Form/SNS",
+      "Theme/Food"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "adsofbrands",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
     "id": "feito-por-ia-made-by-ai-2026",
     "title": "Feito por IA（Made by AI）",
     "summary": "AI生成を示す「Feito por IA」を干ばつの実写に添え、AIが現実の風景を作るという告発に反転した。",
@@ -157083,7 +157219,7 @@
       "アジア"
     ],
     "link": "https://www.macrumors.com/2021/01/29/shot-on-iphone-film-chinese-new-year/",
-    "videoId": "t-9YuIg7R1I",
+    "videoId": "v6b-fD5X3Jg",
     "overview": "Appleが中国の春節に合わせて毎年公開している「Shot on iPhone」短編映画シリーズの2021年作。『フェアウェル』のルル・ワン監督が手がけ、iPhone 12 Pro Maxだけで撮影した約11分の作品。",
     "background": "AppleはiPhone Xで撮った『三分鐘』（2018年）以降、毎年の春節に中国の監督と組んで最新iPhoneで撮影した短編を公開してきた。本作はその4作目にあたる。新型コロナの渡航制限のため、ワン監督は米国から遠隔で撮影を指揮した（iMore、AppleInsider報道）。",
     "execution": "子どもを食べると親に聞かされていた森の怪物「年」に、少女が自ら会いに行き、怪物は話ほど恐ろしい存在ではないと知る物語（MacRumors）。怪物は実物の造形物で表現し、Dolby Vision撮影や超広角・望遠レンズ、手ぶれ補正などiPhone 12 Pro Maxの機能を使って撮った。音楽は『フェアウェル』も担当したアレックス・ウェストンが手がけた。2021年1月29日に本編とメイキング映像を公開した。",
@@ -157093,7 +157229,7 @@
       "Tech/Device",
       "Theme/Entertainment"
     ],
-    "thumbnail": "https://i.ytimg.com/vi/t-9YuIg7R1I/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/v6b-fD5X3Jg/hqdefault.jpg"
   },
   {
     "year": "2021",
@@ -166192,7 +166328,7 @@
       "北米"
     ],
     "link": "https://www.marketingdive.com/news/starburst-debuts-best-enjoyed-vertically-video-ads/580313/",
-    "videoId": "vNpkBfFMers",
+    "videoId": "mO_yzgjl0q4",
     "overview": "Mars Wrigley傘下のStarburstが、DDB Chicagoと組んで新商品Swirlersの発売時に展開したキャンペーン。スマートフォンを縦に持って見たときだけ正しく見えるように作った動画広告シリーズ。",
     "background": "Marketing Diveによれば、SwirlersはStarburst初の「縦長の形をした」キャンディ。ターゲットの若年層は動画の多くをモバイルで見ているため、商品の「縦」という特徴と、縦型動画の視聴スタイルを結びつけた。",
     "execution": "セットを90度傾けて撮影し、横向きの画面で見ると人や物が奇妙な方向に引っ張られているように見える映像を作った。代表作の「Salon」編では、美容室の客が不思議な重力に振り回されているように見えるが、画面を縦にすると普通の場面だと分かる。尺は6〜30秒で、YouTubeなどで配信し、傾けたセットを見せるメイキング映像も公開した（Marketing Dive、MediaPost）。監督はSmugglerのGuy Shelmerdine（SHOOT）。",
@@ -166203,7 +166339,7 @@
       "Theme/Food",
       "Tech/Device"
     ],
-    "thumbnail": "https://i.ytimg.com/vi/vNpkBfFMers/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/mO_yzgjl0q4/hqdefault.jpg"
   },
   {
     "year": "2021",
