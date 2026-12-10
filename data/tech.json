@@ -1,5 +1,165 @@
 [
   {
+    "id": "worldrender",
+    "title": "WorldRender",
+    "org": "Tencent ARC Lab",
+    "type": "Research",
+    "domains": [
+      "GenVideo",
+      "Spatial/3D",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "簡単な3Dの下書きとカメラの動きを与えると、その通りに写実的な映像を生成する技術。同じ場所に戻ってきたとき、景色が別物にならないよう過去の映像を参照する。",
+    "point": "何がすごいかというと、AI映像の弱点である「カメラを振って戻ると、さっきの看板や建物が別のものに変わっている」問題に正面から取り組んだ点です。箱を並べた程度の粗い3D模型とカメラの通り道を渡すと、AIがその骨組みに沿って映像を描き、一度通った場所に戻るときは以前に生成した場面を探し出して手本にします。いわば、設計図を持ち、過去のスナップ写真も見返しながら絵を描くイメージです。広告・体験づくりでは、まだ建っていない店舗やイベント会場の歩き回り映像、同じ街並みを何度も行き来するブランドムービー、ゲーム風の仮想空間ツアーなどに使えそうです。レイアウトとカメラワークは3D側で決められるため、「もう少し右から」「この順路で」といったクライアントの修正にも、言葉の指示だけで作る場合より対応しやすくなります。",
+    "detail": "仕組みは、公開されている動画生成モデル MiniMax-H3 に、小さな追加学習ファイル（LoRA。約4GB）を組み合わせるものです。入力は「プロキシ」と呼ぶ簡略化した3Dの映像で、形だけの白い模型でも色付きでも扱えます。カメラが以前の場所に戻る場面では、3Dの形状を手がかりに過去の生成フレームから役立つ視点を取り出し、参考画像としてモデルに渡します。\n\n従来の多くの映像AIは直前の数秒しか覚えておらず、長い移動撮影では景色がだんだん別物になりがちでした。本技術は3Dの位置関係を使って「どの記憶を思い出すべきか」を選ぶのが違いです。研究チームは再訪時の一貫性で主要な非公開モデルを上回ったと報告しており、それを測るテスト一式も公開しています。学習に使ったUnreal Engine製のデータセットは近日公開予定です。\n\n使うにはLinuxとNVIDIAの業務用クラスGPU（本体だけで66GBのモデルを載せる必要があります）、約150GBの空き容量、コマンド操作の知識が必要です。コードはGitHubで、重みはHugging Faceで利用申請して入手します。手元のPCよりもクラウドGPU向きです。",
+    "license": {
+      "spdx": null,
+      "commercial": "conditional",
+      "note": "GitHubのREADMEではコードはApache-2.0（Hugging Face側には推論コードは別の学術ライセンスとの記載があり、表記が食い違う）。LoRAの重みはMiniMax H3 Community Licenseに従い、EU・英国・米国・韓国は対象外。商用利用前に原文の確認が必要"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/TencentARC/WorldRender"
+      },
+      {
+        "kind": "project",
+        "url": "https://luocfprime.github.io/WorldRender/"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.11702"
+      },
+      {
+        "kind": "product",
+        "url": "https://huggingface.co/TencentARC/WorldRender"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/worldrender.jpg",
+    "relatedWorks": [
+      {
+        "title": "LTX-2.5 IC-LoRA Layout To Render",
+        "description": "BlenderやUnrealの粗いプレイブラストと最初の1枚の絵から、完成映像を作るLoRA",
+        "url": "https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Layout-To-Render"
+      },
+      {
+        "title": "PrevisForge",
+        "description": "文章や場面の計画からBlenderの白模型シーンと下書き映像を作り、映像AIの手本にするアルファ版ツール",
+        "url": "https://github.com/Pluviobyte/previsforge"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "vidu-s3",
+    "title": "Vidu S3",
+    "org": "生数科技（ShengShu Technology）",
+    "type": "Research",
+    "domains": [
+      "GenVideo",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "カメラの生映像の服装や背景を言葉でその場で描き替えたり、1枚の顔写真を会話できるキャラクターとして動かしたりできるリアルタイム映像AI。重みとコードが公開された。",
+    "point": "何がすごいかというと、これまで「指示して数分待つ」ものだった映像の加工が、配信しながらその場でできることです。カメラに映る人に「服を着物にして」「背景を宇宙に」「アニメ調に」と指示すると、流れている映像がそのまま変わっていきます。もう一つの機能では、人物やキャラクターの画像が音声に合わせて口や体を動かし、配信中に「その小道具を持って」と演出することもできます。開発元は1080pの高画質でリアルタイムに動くとしており、その中身のモデルを自分のサーバーで動かせる形で公開しました。広告・体験づくりでは、来場者が一瞬で映画の世界の住人になる大型ビジョン、視聴者のコメントで衣装や舞台が変わるライブ配信、店頭で会話に応じるブランドキャラクターなどが考えられます。ただし本番投入には複数枚のGPUを積んだサーバーが必要です。",
+    "detail": "仕組みとしては、映像を短いかたまりに区切り、すでに加工し終えた部分を覚えておきながら、届いた分を順に描き替えていきます。同時通訳が、これまでの訳の流れを踏まえて次の一文を訳すのに似ています。元の映像からは動きや内容を引き継ぎ、文章の指示と参考画像で「何をどう変えるか」を決めます。仕上げには専用の高画質化モデルが解像度を引き上げ、音声は元のものがそのまま残ります。\n\n従来の映像編集AIは、動画全体を受け取ってからまとめて処理するものが主流でした。本モデルは自分が直前に作った映像を手本に続きを作る訓練をしていて、流れ続ける映像に対応します。軽量版のMiniと高品質版のProがあり、ブラウザで操作する画面も同梱されています。\n\n使うにはLinuxサーバーとNVIDIAのGPUが、付属の操作画面では8枚（各32GB以上を推奨）、コマンド実行でも4枚必要です。ディスクは70〜150GB。重みはHugging Faceにログインして入手し、操作画面の利用にはAlibaba CloudのAPIキーも求められます。自前で用意できない場合は、開発元の有料APIという選択肢があります。",
+    "license": {
+      "spdx": null,
+      "commercial": "conditional",
+      "note": "独自のVidu S3 Community Model License。EU・英国・米国・韓国は対象外。本モデルを使う製品の年間売上が100万米ドルを超える場合は別途許諾が必要。商用製品は画面上に「Vidu S3」の表示が必要で、出力を他のAIの学習に使うことは禁止"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/shengshu-ai/Vidu-S3"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.05429"
+      },
+      {
+        "kind": "product",
+        "url": "https://huggingface.co/GensPI/Vidu-S3"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/vidu-s3.jpg",
+    "relatedWorks": [
+      {
+        "title": "F²Edit",
+        "description": "MiniMax-H3を土台に、流れてくる映像を文章の指示で逐次編集する研究",
+        "url": "https://github.com/pacer12321/F2Edit"
+      },
+      {
+        "title": "JoyAI-Video-Edit",
+        "description": "生映像や動画を自然な言葉の指示でリアルタイム編集するApache-2.0のシステム",
+        "url": "https://huggingface.co/jdopensource/JoyAI-Video-Edit"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "wearact",
+    "title": "WearAct",
+    "org": "Alibaba 淘天グループ（TaobaoTmall Algorithm）",
+    "type": "Research",
+    "domains": [
+      "GenVideo",
+      "Motion/Body",
+      "HCI/MediaArt"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "服の画像を1枚渡すと、カメラ映像の中の自分がその服を着た姿になるリアルタイム試着AI。上着の前を開ける、フードをかぶるといった服を触る動作にも反応する。",
+    "point": "何がすごいかというと、バーチャル試着で「着ている服を触れる」ようになったことです。これまでの試着は服の画像を体に貼り付けたような見え方になりやすく、上着の前を開けたりフードを持ち上げたりすると破綻しがちでした。WearActは文章で指示しなくても、手の動きと服の形から「いまジャケットを開こうとしている」と読み取り、それに合った見た目を描きます。しかも映像を撮りながら遅れ約0.5秒で変換し続けます。公式サイトにはその場で試せるデモも用意されています。広告・体験づくりでは、着替えずに全コレクションを試せる店頭の鏡型サイネージ、視聴者のリクエストで配信者の衣装が変わるライブコマース、映画やゲームの衣装を着て動き回れるイベントブースなどが考えられます。公開版は非商用ライセンスのため、まずは社内の試作や企画検証向きです。",
+    "detail": "仕組みは、カメラ映像を数フレームずつの小さなかたまりに分け、先の映像を見ずに順番に描き替えていくものです。公開モデルは動画生成AI「Wan2.2」の小型版（50億パラメータ）をもとに、少ない計算回数で絵が仕上がるように圧縮しています。さらに、服に手をかける瞬間の前後を重点的に練習させ、その後の展開まで含めて採点する訓練をすることで、動作への反応を高めています。\n\n従来との違いは、速さ・服の再現度・服との触れ合いの3つを同時に狙った点です。開発チームは独自のテストで、他社のリアルタイム試着サービスを上回る点数を報告しています（自社評価である点は割り引いて見る必要があります）。テスト用データとブラウザで使える操作画面も公開されています。\n\n使うにはNVIDIA GPUを積んだPCやサーバーと、Pythonの環境構築の知識が必要です。毎秒約35コマ（480p）の最高速度はGPU 5枚での値で、GPU 1枚で動かす軽量モードもあります。重みは約9GBで、Hugging Faceから無料でダウンロードできます。土台となるWan2.2のファイルも別途必要です。",
+    "license": {
+      "spdx": "CC-BY-NC-ND-4.0",
+      "commercial": "research-only",
+      "note": "公開されている重みはCC BY-NC-ND 4.0（非商用・改変物の配布不可）。コードのライセンスはREADMEで確認できず。土台のWan2.2はApache-2.0"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/TaobaoTmall-AlgorithmProducts/WearAct"
+      },
+      {
+        "kind": "project",
+        "url": "https://taobaotmall-algorithmproducts.github.io/wearact/"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.13700"
+      },
+      {
+        "kind": "product",
+        "url": "https://huggingface.co/TaobaoTmall-AlgorithmProducts/WearAct-480p"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/wearact.jpg",
+    "relatedWorks": [
+      {
+        "title": "JoyAI-Video-Edit",
+        "description": "生映像を言葉の指示でリアルタイム編集するシステム。WearActの比較対象の一つ",
+        "url": "https://huggingface.co/jdopensource/JoyAI-Video-Edit"
+      },
+      {
+        "title": "F²Edit",
+        "description": "流れてくる映像を文章の指示で逐次編集する研究",
+        "url": "https://github.com/pacer12321/F2Edit"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "harmony",
     "title": "Harmony",
     "org": "Restless Pixels",
