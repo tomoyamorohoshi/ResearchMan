@@ -32611,5 +32611,203 @@
         "desc": "歌声の録音から仕上げまでをまとめた無料の音声処理ソフトで、報告上の遅延がゼロ。"
       }
     ]
+  },
+  {
+    "id": "2026-12-10-1",
+    "date": "2026-12-10",
+    "title": "心臓音が弾くギター",
+    "pattern": "文脈×技術",
+    "seed": "ボルタンスキー「Lifetime」の心臓音を、Ctrl-LFM Guitar Synthの音量曲線に流し込むかも。亡くなった人の鼓動の強弱がそのまま爪弾きになる、聴く形見ができそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "lifetime-2019",
+        "title": "クリスチャン・ボルタンスキー −Lifetime",
+        "desc": "心臓の音や写真の記録を使い、生と死や人の記憶を表現した美術家ボルタンスキーの大規模な回顧展。"
+      },
+      {
+        "type": "tech",
+        "id": "ctrl-lfm-guitar-synth",
+        "title": "Ctrl-LFM Guitar Synth (Expressive Guitar Synthesis via Controllable Latent Flow Matching)",
+        "desc": "楽譜データからギターの演奏音を作るAIで、弦ごとの音の高さや大きさの変化を後から編集できる。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-2",
+    "date": "2026-12-10",
+    "title": "寝かしつけ中の無音映画",
+    "pattern": "文脈×技術",
+    "seed": "IKEAの「Baby Proof Spotify Ads」を映画に広げ、WorldSonusで再生中に「赤ちゃんが寝た」と打つと、爆発も怒鳴り声も衣ずれのような音に作り替わる配信モードができるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "ikea-baby-proof-spotify-ads",
+        "title": "Baby Proof Spotify Ads",
+        "desc": "赤ちゃん向け睡眠プレイリストに、起こさないほど静かな広告を流して親に寝室用品を宣伝した施策。"
+      },
+      {
+        "type": "tech",
+        "id": "worldsonus",
+        "title": "WorldSonus",
+        "desc": "映像に合わせた音をその場で作るAIで、再生中に文字の指示を書き換えると音も変えられる。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-3",
+    "date": "2026-12-10",
+    "title": "一つ星の家で育つロボット",
+    "pattern": "文脈×技術",
+    "seed": "Deliveroo「One Star Cookbook」にならい、HALOの仮想住宅を住宅レビューの不満だけで建てるかも。狭すぎる廊下や低すぎる梁をロボットがくぐる姿が、住みにくさの告発映像になりそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "deliveroo-one-star-cookbook",
+        "title": "One Star Cookbook",
+        "desc": "料理が潰れた、遅れたなど配達への実際の低評価レビューを、レシピに変えて本にした企画。"
+      },
+      {
+        "type": "tech",
+        "id": "halo",
+        "title": "HALO (Perceptive Humanoid Motion from Simulation)",
+        "desc": "仮想の家1000軒で練習した人型ロボットが、本物の家で座る、くぐる、押すを自分で行う研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-4",
+    "date": "2026-12-10",
+    "title": "配達の達人が残す身のこなし",
+    "pattern": "文脈×技術",
+    "seed": "Viが通信テストを託した弁当配達人ダッバーワーラーに、今度はロボットの先生を頼むかも。満員の街で荷を運ぶ身のこなしをEMRで人型ロボットに移せば、職人技の使用料が本人に入る仕組みもできそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "vodafone-idea-ltd-vi-human-network-testing-network",
+        "title": "Vi Human Network Testing Network",
+        "desc": "街中を回る弁当配達人に電波の状態を調べてもらい、つながりにくい場所を改善した通信会社の施策。"
+      },
+      {
+        "type": "tech",
+        "id": "emr",
+        "title": "EMR (Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands)",
+        "desc": "人の動きを、体型の違う人型ロボットや指の多いロボットの手へ素早く移し替える技術。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-5",
+    "date": "2026-12-10",
+    "title": "切り取られていく自画像",
+    "pattern": "文脈×技術",
+    "seed": "オノ・ヨーコ《Cut Piece》を3D空間で再演し、自分の全身スキャンからVCARで観客が一部ずつ切り出して持ち帰るかも。欠けていく自分を本人が眺めることで、ネットで切り抜かれる痛みが体感できそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "cut-piece-22-2026",
+        "title": "オノ・ヨーコ《Cut Piece》菊池宏子による22年ぶり再演",
+        "desc": "舞台に座る演者の服を観客がはさみで切っていく参加型作品を、22年ぶりに東京で再び上演したもの。"
+      },
+      {
+        "type": "tech",
+        "id": "vcar",
+        "title": "VCAR",
+        "desc": "完成した3Dの場面データから、追加の学習なしで狙った物だけをきれいに切り出せる技術。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-6",
+    "date": "2026-12-10",
+    "title": "割れないグラスをAIに落とさせる",
+    "pattern": "文脈×技術",
+    "seed": "Strahlの割れないグラスを、物理的な正しさを重視するLingBot-Videoに落とさせるかも。AIが何度やっても粉々に描く横で実物は無傷、という「AIの常識を裏切る耐久実演」ができそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "strahl-handle-with-i-don-t-care",
+        "title": "Handle With I Don´T Care",
+        "desc": "割れない樹脂製グラスの丈夫さを示すため、梱包せず宛名と切手だけを付けて郵送した施策。"
+      },
+      {
+        "type": "tech",
+        "id": "lingbot-video",
+        "title": "LingBot-Video",
+        "desc": "ロボットの学習教材にも使える動画生成AIで、見た目だけでなく物理的な正しさも重視している。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-7",
+    "date": "2026-12-10",
+    "title": "今の部屋に影を落とす思い出",
+    "pattern": "技術×技術",
+    "seed": "4DAnyoneでスマホ動画の中の幼い子を立体に起こし、spark-shadowで撮影した今の子ども部屋に影ごと立たせるかも。成長した本人が、昔の自分の影を踏んで遊べるアルバムになりそう。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "4danyone",
+        "title": "4DAnyone",
+        "desc": "スマホ1台で撮った動画から人物を動く立体データにして、好きな角度から見返せる技術。"
+      },
+      {
+        "type": "tech",
+        "id": "spark-shadow",
+        "title": "spark-shadow",
+        "desc": "ブラウザで表示する実写の立体空間に、光を当ててリアルタイムに影を落とせる追加ソフト。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-8",
+    "date": "2026-12-10",
+    "title": "歌を抜いた声で踊るロボット",
+    "pattern": "技術×技術",
+    "seed": "Ultimate Vocal Removerで名曲から歌声だけを抜き、Context-Aware Generationの表情豊かな動きでロボットに身ぶりをさせるかも。伴奏なしで歌手の息づかいを「演じる」無音のライブができそう。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "ultimate-vocal-remover",
+        "title": "Ultimate Vocal Remover (UVR)",
+        "desc": "AIを使って曲を歌声と楽器の音に分けられる、無料のパソコン用アプリ。"
+      },
+      {
+        "type": "tech",
+        "id": "context-aware-generation-and-modulation-of-expressive-motion",
+        "title": "Context-Aware Generation and Modulation of Expressive Motion Behavior (gen-mod-expressive-motion-behavior)",
+        "desc": "文章や画像、音声から状況に合う身ぶりをロボットに作らせ、感情の強さも調整できる仕組み。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-9",
+    "date": "2026-12-10",
+    "title": "いつもと違う瞬間だけの日記",
+    "pattern": "転用",
+    "seed": "映像生成を速くするCodecOPSDの「重複を捨てる」仕組みを、見守りカメラに転用するかも。毎日同じ部分を全部捨てて残った映像だけをつなげば、親の暮らしの小さな異変が1分で読める日記になりそう。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "codecopsd",
+        "title": "CodecOPSD (On-Policy Codec Distillation)",
+        "desc": "映像生成AIに渡す素材の重複部分を動画圧縮の仕組みで見つけて捨て、生成を速くする研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-10-10",
+    "date": "2026-12-10",
+    "title": "会議の力関係を耳で聞く",
+    "pattern": "転用",
+    "seed": "目の見えない人向けのSonic Stageを会議の録画に転用し、発言を遮られがちな人ほど遠く小さく聞こえる配置にするかも。誰が部屋の中心を占めているかを、役員が耳で思い知る研修になりそう。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "sonic-stage",
+        "title": "Sonic Stage",
+        "desc": "会話中心の動画を、目が不自由な人にも場面がわかるよう立体的に聞こえる音へ自動で変える仕組み。"
+      }
+    ]
   }
 ]
