@@ -32809,5 +32809,209 @@
         "desc": "会話中心の動画を、目が不自由な人にも場面がわかるよう立体的に聞こえる音へ自動で変える仕組み。"
       }
     ]
+  },
+  {
+    "id": "2026-12-11-1",
+    "date": "2026-12-11",
+    "title": "粘菌が決めるトイレの場所",
+    "pattern": "文脈×技術",
+    "seed": "THE TOKYO TOILETの次の設置場所を、Physarum polycephalumに決めてもらうかも。人が困る場所に餌を置き、粘菌が伸ばした道を「急に行きたくなった人の命綱マップ」にする。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "the-tokyo-toilet-2020",
+        "title": "THE TOKYO TOILET",
+        "desc": "誰もが尊厳を持って使える公共トイレを、建築家たちと渋谷区内につくった都市プロジェクト。"
+      },
+      {
+        "type": "tech",
+        "id": "physarum-polycephalumによる東京鉄道網再現実験",
+        "title": "Physarum polycephalum（真正粘菌）による東京鉄道網再現実験",
+        "desc": "脳のない生き物の粘菌が、餌を結んで実際の東京の鉄道網に似た効率的な道を作った実験。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-2",
+    "date": "2026-12-11",
+    "title": "祖父に合わせて変わるゲーム",
+    "pattern": "文脈×技術",
+    "seed": "EDEKA Weihnachtshaseが描いた認知症の入り口に、LLMConを掛けるかも。祖父がボタンを忘れるたび孫が「一個で遊べるように」と話しかけ、去年と同じ対戦を今年のクリスマスも続けられる。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "edeka-weihnachtshase-2023",
+        "title": "EDEKA Weihnachtshase",
+        "desc": "認知症の初期症状を映像で描き、チョコの売上の一部を研究団体へ寄付したキャンペーン。"
+      },
+      {
+        "type": "tech",
+        "id": "llmcon",
+        "title": "LLMCon",
+        "desc": "ゲームを改造せず、言葉で頼むとAIがコントローラの操作方法を作り替えてくれる道具。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-3",
+    "date": "2026-12-11",
+    "title": "台所の鼻歌を継ぐレシピ本",
+    "pattern": "文脈×技術",
+    "seed": "The Family Cookvaultに「料理中の鼻歌」のページを足せるかも。祖母の節回しをMuLaCoverで骨格だけ残し、孫の世代の好きなジャンルに着せ替えて、同じ献立の日に流す家の曲にする。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "iga-sobey-s-the-family-cookvault",
+        "title": "The Family Cookvault",
+        "desc": "家族の祝日のレシピを、手書き文字や食卓の風景ごと本に残そうとしたスーパーの企画。"
+      },
+      {
+        "type": "tech",
+        "id": "mulacover",
+        "title": "MuLaCover",
+        "desc": "曲のメロディの骨組みを保ったまま、歌詞やジャンルを差し替えてカバー曲を作るAI。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-4",
+    "date": "2026-12-11",
+    "title": "花嫁の声だけがない披露宴",
+    "pattern": "文脈×技術",
+    "seed": "#Stopchildmarriageの「目を閉じて聞く」体験を、祝宴の音でやるかも。python-audio-separatorで音を分け、拍手、音楽、親の笑い声を一つずつ消すと、最後に少女の泣き声だけが残る。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "perkumpulan-keluarga-berencana-indonesia-stopchildmarriage",
+        "title": "#Stopchildmarriage",
+        "desc": "目を閉じると同じ音が不穏に聞こえる体験で、児童婚の問題を意識させた啓発映像。"
+      },
+      {
+        "type": "tech",
+        "id": "python-audio-separator",
+        "title": "python-audio-separator (audio-separator)",
+        "desc": "混ざった音源を、声や楽器などのパートにプログラムから分けられる開発者向けの道具。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-5",
+    "date": "2026-12-11",
+    "title": "未着工の家で過ごす四分間",
+    "pattern": "文脈×技術",
+    "seed": "ERA Residenceのようなまだ建っていない家を、Self Gradient Forcingで切れ目のない約4分の暮らしにできるかも。朝のコーヒーから夕暮れまで一度も暗転せず、内見ではなく「先に住む」広告。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "era-residence-2026",
+        "title": "ERA Residence",
+        "desc": "まだ着工していない高級住宅の魅力を、動きのある没入型サイトで伝えた事例。"
+      },
+      {
+        "type": "tech",
+        "id": "self-gradient-forcing",
+        "title": "Self Gradient Forcing (SGF)",
+        "desc": "5秒の動画で学んだAIが、最長約4分まで一貫した動画を作れるようにする学習方法。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-6",
+    "date": "2026-12-11",
+    "title": "粘菌に振り付ける舞踏",
+    "pattern": "技術×技術",
+    "seed": "Physarumのような枝分かれした形を骨格ファイルにしてTopXに渡せば、「照れながら挨拶して」で粘菌型の生き物が動き出すかも。人体でない体の感情表現を競うダンス大会ができそう。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "physarum-polycephalumによる東京鉄道網再現実験",
+        "title": "Physarum polycephalum（真正粘菌）による東京鉄道網再現実験",
+        "desc": "単細胞の粘菌が枝のように体を伸ばし、鉄道網に似た形の道を作った実験。"
+      },
+      {
+        "type": "tech",
+        "id": "topx",
+        "title": "TopX",
+        "desc": "骨組みのデータを渡すと、見たことのないキャラでも文章の指示で動かせるAI。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-7",
+    "date": "2026-12-11",
+    "title": "舌で指揮する無言のバンド",
+    "pattern": "技術×技術",
+    "seed": "MouthPad / VOXとMagenta RealTime 3をつなげば、手も大きな声も使わず、舌で展開を指揮し、喉元の小さな鼻歌に伴奏がついてくるかも。口を閉じたまま出演するフェスのステージ。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "mouthpad-vox",
+        "title": "MouthPad (第2世代) / VOX",
+        "desc": "舌で操作するマウスピース型の機器と、肌に貼って使う音声入力の機器。"
+      },
+      {
+        "type": "tech",
+        "id": "magenta-realtime-3",
+        "title": "Magenta RealTime 3 (MRT3)",
+        "desc": "楽器や鼻歌をマイクで聴きながら、その場で合わせて伴奏してくれる音楽AI。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-8",
+    "date": "2026-12-11",
+    "title": "菌が着付ける展開図なしの服",
+    "pattern": "技術×技術",
+    "seed": "aléa workの菌が染料を食べて描く模様と、型紙のような下準備なしで3Dに絵柄を乗せるHKTexを組めば、椅子や人の体の上で模様が育っていく様子を、継ぎ目ゼロで事前に試着できるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "al-a-work-mycelial-patterns-dirty-chairs-back-to-dirt-2026",
+        "title": "aléa work: Mycelial Patterns / Dirty Chairs / Back to Dirt",
+        "desc": "土を型にして菌で椅子を育てたり、菌に染料を分解させて布に模様を出したりする素材実験。"
+      },
+      {
+        "type": "tech",
+        "id": "hktex",
+        "title": "HKTex (Heat Kernel Textures)",
+        "desc": "立体モデルを平面に開く下準備をせずに、表面へ絵柄を付けられる新しい手法。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-9",
+    "date": "2026-12-11",
+    "title": "食い違う記憶でつくる実家",
+    "pattern": "転用",
+    "seed": "測量向きのPoint Cloud Merger for Blenderで、家族が別々の年に撮った実家の点群をあえて重ねるかも。ぴったり合う柱は変わらないもの、ずれて二重になる所は暮らしが動いた跡として展示する。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "point-cloud-merger-for-blender",
+        "title": "Point Cloud Merger for Blender (PCM)",
+        "desc": "別々に作った立体の点データを、クリックで位置合わせして一つにまとめる追加機能。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-11-10",
+    "date": "2026-12-11",
+    "title": "砕けたギアが再演する一瞬",
+    "pattern": "文脈×技術",
+    "seed": "GatoradeのFragmental Medalに、壊れた瞬間のフォームも刻めるかも。AdaPTで本人らしい打ち方をロボットに移し、ラケットが砕けたあの一球を、メダル授与の場で相棒のようにもう一度振る。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "gatorade-fragmental-medal",
+        "title": "Fragmental Medal",
+        "desc": "競技中に砕けた道具の破片をメダルにして、選手の努力を形に残したキャンペーン。"
+      },
+      {
+        "type": "tech",
+        "id": "adapt",
+        "title": "AdaPT",
+        "desc": "有名テニス選手らしいフォームを保ったまま、人型ロボットにサーブやラリーをさせる技術。"
+      }
+    ]
   }
 ]
