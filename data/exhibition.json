@@ -1,7 +1,92 @@
 {
   "version": 1,
-  "statusAsOf": "2026-12-10",
+  "statusAsOf": "2026-12-11",
   "items": [
+    {
+      "id": "2026-gallery-alpham-yuki-hayashi-light-place-time-and-touch",
+      "slug": "2026-gallery-alpham-yuki-hayashi-light-place-time-and-touch",
+      "title": "林勇気｜光、場所、時間、それから手ざわり",
+      "artists": [
+        "林勇気"
+      ],
+      "venue": "gallery αM",
+      "venueType": "gallery",
+      "prefecture": "東京都",
+      "city": "新宿区",
+      "startDate": "2026-12-05",
+      "endDate": "2027-02-20",
+      "status": "ongoing",
+      "admission": "無料",
+      "tags": [
+        "media_art",
+        "video_art"
+      ],
+      "score": 60,
+      "matchReason": "映像作家・林勇気の個展で、新作の4Kビデオ《牛込館の軌跡をなぞる》を出品し、上映されなかった映画と失われた映画館を扱う。作家は過去にビデオインスタレーションや研究機関との共作映像を制作している。冬期休廊は12/20～1/11。",
+      "sources": [
+        {
+          "name": "gallery αM",
+          "url": "https://gallery-alpham.com/exhibition/project_2025-2026/vol8/",
+          "kind": "official"
+        },
+        {
+          "name": "美術手帖",
+          "url": "https://bijutsutecho.com/exhibitions/19227",
+          "kind": "listing"
+        }
+      ],
+      "link": "https://gallery-alpham.com/exhibition/project_2025-2026/vol8/",
+      "thumbnail": "/thumbnails/exhibition/2026-gallery-alpham-yuki-hayashi-light-place-time-and-touch.jpg",
+      "addedAt": "2026-12-11T01:52:32.008Z",
+      "origin": "auto",
+      "highlight": false
+    },
+    {
+      "id": "2026-forest-hills-west-enrico-isamu-oyama-kan-izumi-aero-cos",
+      "slug": "2026-forest-hills-west-enrico-isamu-oyama-kan-izumi-aero-cos",
+      "title": "大山エンリコイサム、和泉侃｜Aero Cosmesi",
+      "artists": [
+        "大山エンリコイサム",
+        "和泉侃"
+      ],
+      "venue": "フォレストヒルズ WEST棟 1F",
+      "venueType": "other",
+      "prefecture": "東京都",
+      "city": "港区",
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-26",
+      "status": "ongoing",
+      "admission": "UNKNOWN",
+      "tags": [
+        "sound",
+        "installation"
+      ],
+      "score": 62,
+      "matchReason": "エアロゾルの噴射を音にした大山のサウンド作品《エアロミュラル》と和泉の香りが同じ空間に置かれ、瓶から周囲の空気や浮遊する粒子へと知覚を広げる構成。",
+      "sources": [
+        {
+          "name": "Takuro Someya Contemporary Art",
+          "url": "https://tsca.jp/ja/exhibition/enrico-isamu-oyama-kan-izumi%ef%bd%9caero-cosmesi/",
+          "kind": "official"
+        },
+        {
+          "name": "美術手帖",
+          "url": "https://bijutsutecho.com/exhibitions/19207",
+          "kind": "listing"
+        },
+        {
+          "name": "Tokyo Art Beat",
+          "url": "https://www.tokyoartbeat.com/events/-/Enrico-Isamu-Oyama-Kan-Izumi-Aero-Cosmesi/forest-hills-west/2026-12-05",
+          "kind": "listing"
+        }
+      ],
+      "link": "https://tsca.jp/ja/exhibition/enrico-isamu-oyama-kan-izumi%ef%bd%9caero-cosmesi/",
+      "thumbnail": "/thumbnails/exhibition/2026-forest-hills-west-enrico-isamu-oyama-kan-izumi-aero-cos.jpg",
+      "addedAt": "2026-12-11T01:52:31.048Z",
+      "origin": "auto",
+      "highlight": false,
+      "boostedBy": "userPick"
+    },
     {
       "id": "2026-towada-art-center-steve-bishop-three-films-about-buildi",
       "slug": "2026-towada-art-center-steve-bishop-three-films-about-buildi",
@@ -327,7 +412,7 @@
       "city": "中央区",
       "startDate": "2026-12-11",
       "endDate": "2026-12-20",
-      "status": "upcoming",
+      "status": "ongoing",
       "admission": "UNKNOWN",
       "tags": [
         "media_art",
