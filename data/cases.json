@@ -1,5 +1,253 @@
 [
   {
+    "id": "mschf-monobloc-chair-with-swivel-wheels-design-miami-2026-20",
+    "title": "MSCHF monobloc chair with swivel wheels（Design Miami 2026）",
+    "summary": "世界中にある量産樹脂椅子モノブロックにキャスターを付け、座る道具を乗って遊ぶ道具に読み替えた。",
+    "client": "MSCHF",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新",
+      "カルチャーインサイト"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "北米"
+    ],
+    "link": "https://www.designboom.com/design/mschf-iconic-monobloc-chair-swivel-wheels-design-miami/",
+    "thumbnail": "/thumbnails/mschf-monobloc-chair-with-swivel-wheels-design-miami-2026-20.jpg",
+    "videoId": "",
+    "overview": "ニューヨークのアート集団MSCHFが、Design Miami 2026（12月1〜6日、マイアミビーチ）でBasic Spaceと組み発表した家具コレクション「On Wheels」。量産プラスチック家具のモノブロックにスチール部材と回転キャスターを加えた、Wheel Chair、Wheel Stool、Wheel Tableの3種で構成される。来場者はブースで実際に座り、乗り回すことが推奨された。",
+    "background": "モノブロックは一体成形の安価なプラスチック椅子で、特定の一人のデザイナーに帰属しないまま世界中に普及した日用品。designboomの記事は、1972年のアンリ・マソネによる、2分未満で1脚を作る成形プロセスに触れている。また、椅子にキャスターを付ける先例として、1840年代にチャールズ・ダーウィンが使った車輪付きの肘掛け椅子も紹介されている。",
+    "execution": "見慣れた樹脂製の本体は残し、脚の先にスチール部材と回転キャスターを取り付けた。椅子だけでなくスツールとテーブルにも同じ改造を施し、シリーズとして展開している。自転車やスケートボードの乗り手も起用し、citybikeboysのJerome Peelが街中で改造椅子を乗りこなした。Casey Neistatは東京の中銀カプセルタワーのカプセル内でWheel Chairを撮影している。",
+    "evaluationImpact": "誰もが知る無名の量産品は、車輪を足すだけで、屋外に置いて座る椅子から、移動して遊べる道具へと意味が変わる。形をほぼ保つため、改変点とその効果がひと目で伝わるのが強み。コレクターズデザインの見本市に安価な日用品を持ち込み、来場者が乗って体験できる展示にした点も特徴で、既製品に一要素を足して用途を読み替える手法として他の企画にも応用できる。",
+    "relatedWorks": [
+      {
+        "title": "MSCHF「Not for Automotive Use」",
+        "description": "Mercedes-AMGのスポーツカー部品を家具に作り替えたMSCHFの展示。既存の工業製品の用途を読み替える点が共通する。",
+        "url": "https://www.designboom.com/design/not-for-automotive-use-mschf-recycle-mercedes-amg-sports-car-furniture-exhibition-05-15-2025/"
+      },
+      {
+        "title": "MSCHF「Motomorphosis」",
+        "description": "LEXUSの車体を曲げ、ねじって彫刻にしたMSCHFの作品。量産品の形や役割を変える試み。",
+        "url": "https://www.designboom.com/design/mschf-bends-twists-lexus-cars-surreal-sculptures-new-york-motomorphosis/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Product",
+      "Form/Exhibition",
+      "Theme/Art"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "designboom",
+    "gateTier": "accept",
+    "discoveryLens": 3
+  },
+  {
+    "id": "ugly_sweater-8bit-2026",
+    "title": "ugly_sweater（手織りの8bitコアロープメモリ基板）",
+    "summary": "セーター型基板を小さな織機にし、毛糸を織り込みながら導線の通し方で8bitを書く自作メモリキット。",
+    "client": "bitshiftcrazy",
+    "agency": "",
+    "categories": [
+      "テクノロジー×アイデア",
+      "コンテンツ革新"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://github.com/bitshiftcrazy/ugly_sweater",
+    "thumbnail": "/thumbnails/ugly_sweater-8bit-2026.jpg",
+    "videoId": "",
+    "overview": "ugly_sweaterは、ダサいクリスマスセーターの形をした基板に8bitのコアロープメモリを手作りするオープンソースのキット。共通の導線をフェライトのリングに通せば1、迂回させれば0になり、結果を8個のLEDで読み出す。基板は小型の織機を兼ね、毛糸の織り地がリングを固定する。マイコンもファームウェアも使わず、単3電池3本で動き、4bit構成でも組める。",
+    "background": "着想源はアポロ誘導コンピュータのコアロープメモリ。配線の経路そのものが情報になる読み出し専用メモリで、工場の女性労働者の手で織られ、「Little Old Lady（LOL）メモリ」とも呼ばれた。作者のmiss.molerat氏は、月への道を織った女性たちに本作を捧げ、テキスタイルの手仕事とコンピュータ史の探究を組み合わせた、友人に贈れる初心者向けキットを目指した。",
+    "execution": "各リングに巻いたピックアップコイルと共通の書き込み線が小さなトランスとして働く。発振回路とMOSFETで線に流す電流を切り替え、生じた信号をダイオードとコンパレータで判定してLEDを点灯させる。部品はすべてスルーホールで手はんだできる。セーターを組み上げた状態のまま線を通し直して書き換えられる。回路データはCERN-OHL-S v2、マニュアルはCC BY 4.0で公開。",
+    "evaluationImpact": "「織る」という手作業がそのままデータの書き込みになり、目に見えないメモリの仕組みを手で理解できる点が秀逸。歴史上の手仕事と担い手の女性たちを、季節の定番であるダサセーターの遊びに重ね、学習教材と贈り物を兼ねる形にした。情報を素材の通し方に置き換える手法は、ワークショップや展示、体験型ノベルティにも応用できると考えられる。",
+    "relatedWorks": [
+      {
+        "title": "Core rope memory（アポロ誘導コンピュータ）",
+        "description": "本作の着想源。導線をコアに通すか迂回させるかで情報を記録する読み出し専用メモリ。",
+        "url": "https://en.wikipedia.org/wiki/Core_rope_memory"
+      },
+      {
+        "title": "CoreRopeMemoryBlinker（Nicola Cimmino）",
+        "description": "手配線の32bitコアロープROMをArduino系マイコンで読み出し、LEDを点滅させる個人プロジェクト。",
+        "url": "https://github.com/nicolacimmino/CoreRopeMemoryBlinker"
+      },
+      {
+        "title": "core-rope-memory（luizferreira-io）",
+        "description": "12アドレス×8bitのコアロープメモリ基板。ロータリースイッチで番地を選び、LEDで内容を表示する。",
+        "url": "https://github.com/luizferreira-io/core-rope-memory"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Product",
+      "Tech/Device",
+      "Theme/Education",
+      "Theme/Art"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "",
+    "gateTier": "accept",
+    "discoveryLens": 4
+  },
+  {
+    "id": "quitting-candy-2026",
+    "title": "Quitting Candy",
+    "summary": "子ども向け「禁煙用ニコチン飴」を試作し、その怒りを市販の甘いフレーバーのベイプへ向け直した。",
+    "client": "Vape-Free Kids NZ",
+    "agency": "Special New Zealand",
+    "categories": [
+      "カルチャーインサイト",
+      "社会包摂"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "オセアニア"
+    ],
+    "link": "https://creapills.com/bonbon-nicotine-enfants-vape-20261210",
+    "thumbnail": "/thumbnails/quitting-candy-2026.jpg",
+    "videoId": "",
+    "overview": "ニュージーランドの保護者らの団体Vape-Free Kids NZがSpecialと展開した施策。ベイプに依存する子どもの禁煙補助と称し、カラフルな箱入りのニコチンキャンディの試作品「Quitting Candy」を発表した。市販品でも承認された禁煙治療薬でもない。誰もが抱く「ありえない」という怒りを、甘い味のベイプが現に売られている状況へ向けさせ、フレーバー規制を求める公開書簡への署名を募った。",
+    "background": "団体側によると、ニュージーランドではベイプに依存する子どもが2万7000人いる。一般の小売店で売れるベイプの味はタバコ・ミント・メンソールに限られる一方、専門店では甘い味やフルーツ味を販売できる。2026年の研究では、小売店が人気商品とした製品の許可フレーバー表記のうち、甘味・果実系が約84%を占めた。団体はこの制限を専門店にも広げるよう政府に求めている。",
+    "execution": "ベリーメロンなどの味とカラフルな箱をそろえ、菓子のスタイリストも起用して、実在の商品のような試作品を制作した。まずニュースサイトStuffに先行公開し、調査報道ジャーナリストのPaddy Gower氏が開発現場に入って取材。続いて研究データや専門家の見解、若者や家族の体験を添えて全国メディアへ展開した。屋外広告とWebサイトも使い、公開書簡への署名につなげた。",
+    "evaluationImpact": "「子ども向けのニコチン飴」という誰も容認しない商品を先に見せ、同じ要素を持つ甘いベイプが許されている矛盾に気づかせる構造が秀逸。抽象的な規制論を、手に取れる一つの商品に置き換えた点は他の社会課題にも転用できる。制作側の発表では、1NewsやRNZ、NZ Heraldなど140件超の報道で潜在リーチは約1400万に迫り、公開書簡には約2000人が署名した。",
+    "relatedWorks": [
+      {
+        "title": "Depression Stick（Truth Initiative）",
+        "description": "架空のベイプブランドを立ち上げ、ニコチンが不安や抑うつを悪化させることを風刺で訴えた米国の施策。",
+        "url": "https://lbbonline.com/news/truth-launches-fake-vape-company-depression-stick-to-make-a-point"
+      },
+      {
+        "title": "Flavors Hook Kids（カリフォルニア州公衆衛生局 / Duncan Channon）",
+        "description": "菓子などを思わせるフレーバーたばこ製品が子どもを引き込む実態を訴えたキャンペーン。",
+        "url": "https://www.thedrum.com/creative-works/project/duncan-channon-california-department-public-health-flavors-hook-kids"
+      },
+      {
+        "title": "ニコチン入りアイスクリーム（カナダの健康団体 / Publicis）",
+        "description": "ベイプの味を模した名前のニコチン入りアイスを提示し、凝ったフレーバー展開の異常さを訴えた施策。",
+        "url": "https://www.campaigncanada.ca/article/nicotine-infused-ice-cream-raises-awareness-of-flavoured-vapes/48f72q9c7efav5a6y656t2dbnv"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Stunt",
+      "Form/Product",
+      "Form/OOH",
+      "Theme/Health",
+      "Theme/SocialGood"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "creapills",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "denfaminicogamer-2612043n-2026",
+    "title": "トミカ 新ブランドロゴ（カタカナ「ト」を90度回転させて「T」に見立てるロゴ）",
+    "summary": "トミカがカタカナ「ト」を90度回して英字「T」に読み替え、日本語名の面影を残す世界共通ロゴに刷新。",
+    "client": "タカラトミー",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新",
+      "ブランドエクスペリエンス"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "国内",
+      "グローバル"
+    ],
+    "link": "https://news.denfaminicogamer.jp/news/2612043n",
+    "thumbnail": "https://i.ytimg.com/vi/swXS3q9c8p4/hqdefault.jpg",
+    "videoId": "swXS3q9c8p4",
+    "overview": "タカラトミーは2026年12月4日、「トミカ」の新ブランドロゴを発表した。刷新は43年ぶり。カタカナの「ト」を90度回転させて英字の「T」に見立てたデザインで、従来のロゴの赤い四角形は引き継いだ。2027年3月から世界共通ロゴとして、公式サイトや店頭、販促物、商品パッケージなどに順次導入する。ファンイベント「TOMICA OWNERS MEETING」で披露された。",
+    "background": "トミカは1970年に誕生し、2026年3月時点の累計販売台数は10億9000万台を超える。旧ロゴは1984年から使われ、国や地域によってカタカナ、英語、中国語などの表記が分かれていた。報道によると売上の9割以上は日本を含む東アジアが占める。北米や未販売地域への展開を見据え、どこでも「TOMICA」と認識される共通ロゴが必要になった。",
+    "execution": "「トミカ」の頭文字「ト」を90度回し、海外でも読める「T」へ変換した。回転の途中に現れる「人」の形にはファンとのつながりを、交差点の形には車が走る道を重ねている。赤い四角形は“ときめき”の象徴として継承し、赤を「トミカパッションレッド」、白を「トミカピュアホワイト」と命名した。ブランドメッセージは「本物は、ときめく。」。",
+    "evaluationImpact": "日本語の文字を捨てて英字に置き換えるのではなく、回転という一操作で両者をつないだ点が秀逸。ローカルな名前の資産を残したままグローバル化する手法として、他の国内ブランドにも応用できる。発表は複数のメディアが報じ、J-CASTニュースは、旧ロゴの「ト」が生かされている点やシンプルさを評価するSNSの声を紹介した。",
+    "relatedWorks": [
+      {
+        "title": "タカラトミー 新企業ロゴ",
+        "description": "2026年11月10日に発表された、カタカナの「アソビ」をモチーフにした企業ロゴ。同じくカタカナを造形の起点にしている。",
+        "url": "https://www.j-cast.com/2026/12/04519602.html?p=all"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Product",
+      "Form/Print",
+      "Theme/Mobility",
+      "Theme/Entertainment"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "",
+    "gateTier": "accept",
+    "discoveryLens": 2
+  },
+  {
+    "id": "rubble-becomes-facade-brick-cured-at-200-c-200-c-2026",
+    "title": "Rubble Becomes Facade Brick Cured at 200°C（解体がれきを200°Cで硬化させる外装レンガ）",
+    "summary": "解体がれきが6割超のセメント不使用レンガを200°C以下で硬化させ、モルタルなしで組んで解体できる。",
+    "client": "不明（MaterialDistrict掲載の素材開発）",
+    "agency": "",
+    "categories": [
+      "テクノロジー×アイデア"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://materialdistrict.com/article/rubble-becomes-facade-brick-cured-at-200c/",
+    "thumbnail": "/thumbnails/rubble-becomes-facade-brick-cured-at-200-c-200-c-2026.jpg",
+    "videoId": "",
+    "overview": "ベルギーのDWELLプロジェクトが開発した外装レンガ。原料の60%超が砕いた解体がれきで、セメントを使わない。約1000°Cで焼く従来の粘土レンガに対し、電気式の蒸気オーブンを使い最高200°Cで硬化させる。KU Leuven、廃材処理会社ABR De Meuter、Facadeclickが協働し、モルタルや接着剤なしで積める仕組みも備える。市販はまだ。",
+    "background": "フランドル地域では建設・解体廃棄物が年間約3600万トン発生し、その約40%を占めるがれきは多くが低付加価値の用途に回されている。一方、従来の粘土レンガは天然の粘土を原料に約1000°Cで焼成するため、資源とエネルギーを多く使う。DWELLはがれきを高付加価値の建材へ戻すことを目指し、フラームス＝ブラバント州が2024年に11万7142ユーロを助成した。",
+    "execution": "ABR De Meuterがリサイクル拠点で処理したがれきを供給し、KU LeuvenのSREMat研究グループが材料と製法を開発、実験室とパイロット規模で試験した。ガス窯の代わりに電気式蒸気オーブンで硬化させ、見た目は手成形レンガ風に仕上げる。上面の四角いくぼみにFacadeclickの連結システムをはめ、モルタルなしで壁を組み、解体して再利用できる。",
+    "evaluationImpact": "廃材の再利用、低温での製造、解体して再び使える施工法を、一つの外装レンガにまとめた点が特徴。開発側は、ベルギーの厳しい強度・耐久性基準を満たし、価格も既存のレンガに対抗できると説明している。ただし強度やCO2削減量の具体的な数値は公表されていない。今後はさらなる製品開発と、メーカーによる量産化を経た市場投入が課題となる。",
+    "relatedWorks": [
+      {
+        "title": "Van steenpuin tot baksteen（フラームス＝ブラバント州の公式発表）",
+        "description": "DWELLのレンガの原料、製法、参加機関、開発状況を伝える2026年4月27日付のプレスリリース。",
+        "url": "https://pers.vlaamsbrabant.be/van-steenpuin-tot-baksteen"
+      },
+      {
+        "title": "Gent Waste Brick",
+        "description": "砕いたコンクリートやガラスなどの建設廃材を石灰と混ぜ、焼かずに養生するレンガで美術館の新しい外壁を作った事例。",
+        "url": "https://www.fastcompany.com/90804676/this-museums-new-facade-is-built-from-bricks-made-of-city-waste"
+      },
+      {
+        "title": "3D printed clay facade bricks",
+        "description": "リサイクルセラミックを含む粘土を3Dプリントし、モルタルなしで組んで解体できる形状にした外装レンガ。こちらは1220°Cで焼成する。",
+        "url": "https://materialdistrict.com/article/3d-printed-clay-facade-bricks/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Product",
+      "Theme/Sustainability"
+    ],
+    "gateCriterion": "C",
+    "sourceId": "materialdistrict",
+    "gateTier": "accept",
+    "discoveryLens": 3
+  },
+  {
     "id": "gym-fit-with-art-2026",
     "title": "GYM. Fit with Art",
     "summary": "美術館の常設展示室を稼働ジムに読み替え、名画の前で入館券のまま筋トレできる来館体験を作った。",
@@ -165457,7 +165705,7 @@
       "中南米"
     ],
     "link": "https://www.nbcbayarea.com/entertainment/entertainment-news/gorgeous-doritos-ad-featuring-sweet-coming-out-story-goes-viral/2442834/",
-    "videoId": "1evuibCr_5g",
+    "videoId": "skoI2DsKC2g",
     "overview": "Doritos México向けの2分間のフィルム『El mejor regalo（The Best Gift）』。企画はブエノスアイレスのSlap、監督はPrimo MéxicoのNico Perez Veiga。同ブランドのLGBTQ+支援の取り組み「#PrideAllYear（#OrgulloTodoElAño）」の第1弾と位置づけられた。",
     "background": "Doritosは2016年から「Doritos Rainbow」としてLGBTQ+支援を続けてきた（Out.com）。物語は、息子がゲイだと気づいた離婚経験のある父親が、どう向き合えばよいかをRedditで相談したという実話に基づく。",
     "execution": "大学の友人マヌエルを連れて帰省した息子ハビエル。二人が恋人同士だと察した父親は問い詰めず、ネットで静かに助言を探す。最後に父親は「愛している」と伝え、息子の「ありのままの僕を？」という問いにうなずいて抱き合う。結びに「この休暇の一番の贈り物は、すべての人をありのまま受け入れること」というメッセージを出す。2020年12月14日にメキシコ向けに公開した。",
@@ -165467,7 +165715,7 @@
       "Theme/SocialGood",
       "Theme/Food"
     ],
-    "thumbnail": "https://i.ytimg.com/vi/1evuibCr_5g/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/skoI2DsKC2g/hqdefault.jpg"
   },
   {
     "year": "2021",
