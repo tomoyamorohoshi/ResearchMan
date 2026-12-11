@@ -1,5 +1,170 @@
 [
   {
+    "id": "cipherflute",
+    "title": "CipherFlute",
+    "org": "津田塾大学（栗原一貴）",
+    "type": "Research",
+    "domains": [
+      "HCI/MediaArt",
+      "Audio/Music"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "3Dプリントした小さな笛の「音の高さ」に秘密の情報を書き込み、日用品に埋め込む技術。吹けば読み出せて、電池も電子部品も要りません。",
+    "point": "面白いのは、情報を「笛の長さ」という形そのものに記録する点です。管の長さで音の高さが変わるので、高さの違う笛を並べて順に吹けば、その音の列が暗号になります。読み取りはマイクで音を聞くブラウザアプリのほか、見本の笛と聞き比べれば電子機器なしでも可能です。カード、ペン立て、本立てなどに仕込めて、複数の品がそろわないと答えが出ない仕掛けも作例にあります。広告や体験づくりでは、ノベルティを吹くと合言葉が現れるキャンペーン、2人のカードを合わせて初めて特典が開くペア企画、会場に散らばった笛を集めて吹く謎解きイベントなどが考えられます。QRコードと違って「吹く」という動作と音が体験になるため、その場で人が集まり、動画で共有したくなる仕掛けにしやすいのが魅力です。",
+    "detail": "仕組みは、半音ずつ違う12段階の高さの笛を使う「音の暗号」です。隣り合う笛は必ず違う音にするルールで並べます。高さの分かっている基準の笛を1本混ぜるので、気温で全体の音程がずれても、基準との差を比べれば正しく読めます。読み間違いを自動で直す誤り訂正（QRコードが少し汚れても読めるのと同じ考え方）も入っています。論文の作例では、クレジットカード大に笛8本で約20ビット（短い暗証番号程度）、円盤2枚に49本で128ビットを記録しています。\n\nQRコードやICタグと違い、印刷した樹脂の形だけで成立し、画面も電源も不要です。一方で記録できる量は少なく、読み出しには時間がかかります。形をスキャンされたり、吹いた音を録音されたりすれば中身が分かるため、本物の重要な秘密を守る用途には注意が必要です。\n\n使うには一般的な家庭用の積層式（FDM）3Dプリンタと、PLAなどの樹脂があれば足ります。笛のCADデータ、埋め込み用の道具、ブラウザの読み取りアプリはGitHubで無料公開されています。日用品の形に組み込むには、3Dモデリングの基本的な知識があると安心です。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "ok",
+      "note": "コードはMIT、3Dデータと写真はCC BY 4.0（クレジット表記が必要）。第三者の権利はNOTICE.mdを参照"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/qurihara/cipherflute"
+      },
+      {
+        "kind": "paper",
+        "url": "https://www.wiss.org/WISS2026Proceedings/data/paper/016.pdf"
+      },
+      {
+        "kind": "video",
+        "url": "https://www.wiss.org/WISS2026Proceedings/data/paper/016.mp4"
+      },
+      {
+        "kind": "project",
+        "url": "https://unryu.org/cipherflute/cipher/"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/cipherflute.jpg",
+    "relatedWorks": [
+      {
+        "title": "Acoustic Barcodes",
+        "description": "溝を刻んだ表面を爪でなぞり、その音でIDを読み取るカーネギーメロン大学の研究",
+        "url": "https://www.chrisharrison.net/index.php/Research/AcousticBarcodes"
+      },
+      {
+        "title": "SonoFold",
+        "description": "音の響き方を調整できる折り紙構造の設計・製造手法（WISS 2026）",
+        "url": "https://www.wiss.org/WISS2026Proceedings/data/paper/017.pdf"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "llmcon",
+    "title": "LLMCon",
+    "org": "津田塾大学（栗原一貴・丸山礼華）",
+    "type": "Tool",
+    "domains": [
+      "HCI/MediaArt",
+      "AI/Agents",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "ゲーム本体に手を加えず、コントローラの入力をAIが組み替えて「遊び方」を作り替える仮想ゲームコントローラ。「片手で遊べるようにして」のように言葉で指示できます。",
+    "point": "すごいのは、ゲームの中身を一切いじらずに、遊びのルールを後から足せることです。コントローラとゲームの間に「通訳」を挟み、そこで入力を遅らせたり、止めたり、別の操作に置き換えたりします。論文では、上手な人の反応をわざと少し遅らせて対戦を互角にする、片手用の操作画面を作る、計算問題に正解すると弾が撃てるようにする、あるゲームで技を決めると別のゲームのボタンが一時的に効かなくなる、といった例を実演しています。広告や体験づくりでは、観客の声援や投票でプレイヤーの操作が変わる参加型ステージ、商品クイズに答えると必殺技が使える店頭ゲーム、初心者と上級者が一緒に楽しめる展示などを、ゲームを開発し直さずに試作できそうです。手や体の状態に合わせた操作を用意するアクセシビリティ施策にも向いています。",
+    "detail": "パソコン上で動くソフトが「仮想のコントローラ」になります。ゲーム側からは普通のコントローラに見えるため、改造は不要です。役割は2段に分かれていて、ボタン入力の処理は毎秒1000回動く専用プログラムが担当し、ClaudeなどのAIは「どんなルールにするか」を決める役に回ります。審判がAI、手を動かすのは高速な機械、というイメージです。AIとの接続にはMCP（AIに外部の道具を使わせる共通規格）を使います。追加される遅れは条件が良ければ約1.5ミリ秒です。\n\n従来こうした仕掛けを作るには、ゲーム自体を改造するか、専用の機器やプログラムを一から用意する必要がありました。LLMConは言葉で頼むだけでルールを追加・変更でき、ソースコードが手に入らない市販の格闘ゲームでも動作を確認しています。ただしAIが画面を見て判断する場合は数秒以上かかり、体力ゲージの変化に瞬時に反応するような使い方は苦手です。\n\n利用にはWindows PC（仮想コントローラ用ドライバViGEmBusの導入が必要。同ドライバは開発終了済み）と、MCP対応のAIツールが要ります。Mac・Linuxはブラウザゲーム向けの構成で使えます。ソフトは無料で、AIの利用料は別です。コマンド操作に慣れた人向けです。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "ok",
+      "note": "本体はMIT。第三者の権利はNOTICE.mdを参照。遊ぶゲーム側の利用規約（特にオンライン対戦での入力改変禁止）は別途確認が必要"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/qurihara/LLMCon"
+      },
+      {
+        "kind": "paper",
+        "url": "https://www.wiss.org/WISS2026Proceedings/data/paper/029.pdf"
+      },
+      {
+        "kind": "video",
+        "url": "https://unryu.org/LLMCon/video/llmcon_wiss2026.mp4"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/llmcon.jpg",
+    "relatedWorks": [
+      {
+        "title": "Xbox Adaptive Controller",
+        "description": "外部スイッチやボタンをつないで自分に合った操作環境を組めるMicrosoftの支援向けコントローラ",
+        "url": "https://www.xbox.com/en-US/accessories/controllers/xbox-adaptive-controller"
+      },
+      {
+        "title": "ViGEmBus",
+        "description": "Windows上でゲームコントローラを仮想的に再現するドライバ（開発終了・公開は継続）",
+        "url": "https://github.com/nefarius/ViGEmBus"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "magenta-realtime-3",
+    "title": "Magenta RealTime 3 (MRT3)",
+    "org": "Google DeepMind（Magentaチーム）",
+    "type": "Tool",
+    "domains": [
+      "Audio/Music",
+      "CreatorTools",
+      "AI/Agents"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "楽器や鼻歌をマイクで聴きながら、その場で合わせて伴奏してくれる音楽AI。Googleが2026年12月8日にモデルとMac用アプリを無料公開し、手元のMacだけで動く。",
+    "point": "すごいのは、AIが「相手の演奏を聴きながら、同時に自分も弾く」ことです。楽器の音、鼻歌、音楽制作ソフトの出力をそのまま入力すると、コードやリズムの変化についていきながら伴奏を返します。約0.3秒（320ミリ秒）先を予想して音を作るため、メトロノームのような合図がなくてもテンポが合います。クラウドに音を送らず、手元のMacの中で動くのも特徴です。広告や体験づくりでは、来場者が口ずさんだメロディに即席のバンドが付くブース、店頭の楽器を触ると世界に一つの伴奏が鳴り出す展示、ライブ配信で演奏者とAIが掛け合う企画、イベントMCの鼻歌からその場でジングル風の演奏を作る演出などが考えられます。通信が不安定な会場でも動かせる点は、イベント現場では大きな安心材料です。",
+    "detail": "仕組みは、耳のいいセッション仲間に近いものです。入ってくる音を40ミリ秒ごとに区切って聴き取り、「相手は次にこう来るはず」と少し先を読みながら、自分のパートを途切れなく作り続けます。ベースやドラムなど担当する役割を選べるほか、言葉やお手本の音で曲の雰囲気も指定できます。開発チームがモデルの内部を調べたところ、自分の拍と相手の拍を別々に数える「時計」のような働きが自然に身についていたそうです。\n\n前の版（Magenta RealTime 2）は、鍵盤などの演奏データ（MIDI）や文章で指示して音を出す方式でした。今回は生の音そのものが操作手段になったので、鍵盤が弾けない人でも声や手持ちの楽器で参加できます。一方で、イントロからサビへといった曲全体の構成を前もって組み立てる機能はまだなく、学習データはほぼ楽器演奏のため、歌詞のある歌は作れません。\n\n試すにはApple Silicon搭載のMacが必要で、公式案内ではM2以降のMaxチップか、M3以降のProチップが対象です。公式サイトから「HelloA2A」というアプリをダウンロードし、マイクやオーディオ機器をつないで弾き始めるだけで使えます。費用は無料で、自作アプリに組み込む場合はPythonやC++のコードがGitHubで公開されています。DAW用プラグインは近日公開予定です。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "ok",
+      "note": "コードはApache 2.0、モデルの重みはCC BY 4.0（クレジット表記が必要）。Googleは生成物の権利を主張しないが、他者の権利を侵害しない責任は利用者側にある。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/magenta/magenta-realtime"
+      },
+      {
+        "kind": "project",
+        "url": "https://magenta.withgoogle.com/magenta-realtime-3"
+      },
+      {
+        "kind": "product",
+        "url": "https://magenta.withgoogle.com/mrt3"
+      },
+      {
+        "kind": "video",
+        "url": "https://www.youtube.com/watch?v=2xl2aTaBdPA"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/magenta-realtime-3.jpg",
+    "relatedWorks": [
+      {
+        "title": "Magenta RealTime（GitHubドキュメント）",
+        "description": "前世代を含むリアルタイム音楽生成モデル群のインストール方法とアプリの解説",
+        "url": "https://magenta.github.io/magenta-realtime/"
+      },
+      {
+        "title": "Live Music Models",
+        "description": "演奏中に操作し続けられる音楽生成AIの考え方をまとめた元論文",
+        "url": "https://arxiv.org/abs/2508.04651"
+      },
+      {
+        "title": "The Infinite Crate",
+        "description": "Googleの音楽生成AIを作曲ソフト内で使うオープンソースのプラグイン",
+        "url": "https://magenta.tensorflow.org/oss-infinite-crate"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "worldrender",
     "title": "WorldRender",
     "org": "Tencent ARC Lab",
