@@ -1,5 +1,157 @@
 [
   {
+    "id": "agentic-video-motion-editing-with-point-tracks",
+    "title": "Agentic Video Motion Editing with Point Tracks",
+    "org": "National Yang Ming Chiao Tung University / University of Waterloo / Adobe Research / University of Maryland",
+    "type": "Research",
+    "domains": [
+      "GenVideo",
+      "Motion/Body",
+      "AI/Agents"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "撮影済みの動画に「この人をこう動かして」と文章で頼むと、AI エージェントが動きの軌跡をコードで書き換え、その軌跡どおりに動く動画を生成し直す研究。見た目ではなく「何が起きるか」を編集できる。",
+    "point": "従来の動画編集 AI は、色や服装、背景など「見た目」の変更が得意でした。この研究が狙うのは、人物の動作、物の動き、ドミノや積み木の倒れ方といった「何が起きるか」を変えることです。仕組みは、動画内の無数の点の動きを「点の軌跡」として測り、Claude Code や Codex のようなコーディングエージェントが、その軌跡を文章の指示に合わせて書き換えるというものです。書き換えた軌跡を動画生成モデルに渡して、周囲はそのままに動きだけが変わった映像をつくります。ユーザーが「この点はここを通す」とピン留めして指示することも、別の動画のダンスを見本にして動きを移すこともできます。広告制作では、撮り直しなしで「商品を手に取る動作を逆にする」「別テイクのダンスの振りを移す」といった後処理の選択肢が増えます。ただし 1 本に約 25 分かかる研究用の実装なので、まずは社内の実験や参考映像づくりでの検討が現実的です。",
+    "detail": "仕組みは 3 段階です。まず SAM 3.1 と AllTracker という既存ツールで、動画の中の物体の輪郭と点の動き（点の軌跡）を測ります。次にコーディングエージェントが、その軌跡を「文章の指示に合う軌跡」へ書き換える Python コードを書いて実行します。動き方を数式で書き換える作業を AI に任せるイメージです。最後に、軌跡を条件に動画を作り直すモデル（Wan2.2 をベースにした Go-with-the-Track と、著者の LoRA）が映像を生成します。そのあと別のエージェントが結果をチェックして問題点を挙げ、ユーザーが承認すれば軌跡を直して再生成します。積み木の崩れ方のような物理が絡む編集では、Blender で場面を 3D 化して物理シミュレーションを使う経路もあります。\n\n従来の指示型の動画編集や動画生成は、「動きの結果」を指定すると、周りの映像まで一緒に変わってしまいがちでした。この方法は、動かしたくない部分の軌跡をそのまま残すので、変更したい動きだけを狙えます。著者らは、20 件の編集で既存のオープンな編集モデルや商用の動画生成よりも、編集の正確さと元映像の保持が優れていたと報告しています。\n\n使うには、Linux（x86-64）と NVIDIA GPU が必要です。CPU オフロードありで GPU メモリ約 48GB、CPU メモリ約 128GB、ディスク約 250GB を使い、48GB の L40S で 1 本約 25 分かかります。入力は 832×480・49 フレームに変換されます。エージェントは Codex か Claude Code の契約が別途必要です。コードは公開済みですが、コミットはまだ 2 件で、導入には Python と CUDA の知識が要ります。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "conditional",
+      "note": "コードと LoRA は Apache-2.0。4DCodeBench 由来のファイル（prompts/physics/ と physics_checker/）は対象外で、SAM 3.1 や Wan2.2 などの外部モデルは各自のライセンスに従う。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/cdfan0627/Agentic-Video-Motion-Editing"
+      },
+      {
+        "kind": "project",
+        "url": "https://agentic-video-motion-editing.github.io"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.17336"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/agentic-video-motion-editing-with-point-tracks.jpg",
+    "relatedWorks": [
+      {
+        "title": "AllTracker",
+        "description": "動画内のほぼ全画素を追跡して点の軌跡を出すモデル。この研究の「動きの測定」に使われている。",
+        "url": "https://github.com/aharley/alltracker"
+      },
+      {
+        "title": "Wan2.2",
+        "description": "オープンな動画生成モデル。この研究の動画生成部分のベース。",
+        "url": "https://github.com/Wan-Video/Wan2.2"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "huashu-motion",
+    "title": "huashu-motion",
+    "org": "花叔 Huashu（個人開発）",
+    "type": "Tool",
+    "domains": [
+      "AI/Agents",
+      "GenVideo",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "Claude Code や Codex に入れて使う「スキル」で、エージェントが商品ローンチ映像のモーショングラフィックスと音楽をコードで作る。ブラウザ上でフレームをクリックしてコメントすると、その部分だけを直してくれる。",
+    "point": "映像を HTML と GSAP（アニメーション用の JavaScript ライブラリ）のコードとして書き、Chrome でフレームごとに描画して動画にします。有料の動画生成 API は使いません。いちばんの特徴は「ポイントして直す」編集です。ブラウザ上でフレームをクリックして「ここの文字を大きく」とコメントすると、エージェントがその要素だけを書き換えます。音楽も、ABC 記譜法（楽譜をテキストで書く方式）で曲を書かせてローカルで鳴らすため、権利や課金の心配が小さくなります。広告・体験づくりでは、新機能の発表動画、SNS 向けの縦型 15 秒、イベント会場のオープニング映像のたたき台を、デザイナーなしで短時間に何本も作れます。README には、20 種類のモーションの文法、12 個のひな形、23 種類の効果音、27 種類のフォントが載っています。MP4 や、透過 MOV、WebM、GIF のほか、1080×1920 の縦型にも書き出せます。",
+    "detail": "仕組みは、エージェントが 1 本の index.html に全シーンをまとめて書く方式です。HTML の動きはコードで決まっているため、動きの曲線や文字のはみ出し、コマ飛びなどをコマンドで自動検査してから納品できます。映像は写真のように焼き付けるのではなく、設計図（コード）から毎回描き直されるので、「テンポをもう少し速く」といった修正も、設計図の数値を直すだけで済みます。音は、エージェントが ABC 記譜法の楽譜を書き、サンプル音源（ピアノ・弦・ドラム）で演奏します。映像のカット位置に効果音を合わせることも、手持ちの曲に合わせて山場やエンディングを拍の位置に置くこともできます。\n\n従来のコーディングエージェント向け動画ツールとの違いは、確認・修正の導線を最初から用意している点です。多くのツールは「一度作ったら作り直し」ですが、huashu-motion は画面上の位置を指して直せるため、非エンジニアの確認作業が回りやすくなります。ナレーションは OS の音声か自分の録音を使え、単語単位で字幕のタイミングが合います。\n\n使うには、Node 22 以上、Chrome か Chromium か Edge、FFmpeg が必要です。`npx skills add alchaincyf/huashu-motion` でスキルを入れ、Claude Code や Codex など Agent Skills 対応のエージェントから使います。動作確認は macOS のみと README に書かれています。エージェントの利用料は別にかかります。スキル自体は無料の MIT ライセンスで、任意の素材パック（約 55MB）を後から追加できます。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "ok",
+      "note": "コードとドキュメントは MIT。GSAP は GSAP 独自ライセンス、フォントは SIL OFL 1.1。標準の音楽ライブラリは AI 生成で CC0 相当。キャラクター「bean Huashu」は MIT の対象外。4 秒超の動画の末尾に「Made with huashu-motion」が出る場合があり、エージェントに指示すれば外せる（二次情報）。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/alchaincyf/huashu-motion"
+      },
+      {
+        "kind": "post",
+        "url": "https://explainx.ai/blog/huashu-motion-agent-skill-launch-films-click-frame-to-edit-composer-mode-mit-guide-2026"
+      },
+      {
+        "kind": "post",
+        "url": "https://alphasignal.ai/news/huashu-motion-turns-any-coding-agent-into-a-video-director-for-0-27"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/huashu-motion.jpg",
+    "relatedWorks": [
+      {
+        "title": "Scarlet",
+        "description": "撮影済みの映像をエージェントで編集する MIT ライセンスのデスクトップ編集アプリ。",
+        "url": "https://github.com/Forward-Future/scarlet"
+      },
+      {
+        "title": "Palmier Pro",
+        "description": "外部エージェントが MCP 経由で操作できる、AI 向けの macOS 動画エディタ。",
+        "url": "https://github.com/palmier-io/palmier-pro"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "scarlet",
+    "title": "Scarlet",
+    "org": "Forward Future",
+    "type": "Tool",
+    "domains": [
+      "AI/Agents",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "インタビューやポッドキャストなどの撮影素材を、文章や音声で頼むだけでエージェントが編集してくれるオープンソースのデスクトップ動画エディタ。元素材は書き換えず、カット指示を作ってから書き出す。",
+    "point": "Scarlet は、話し言葉の動画で面倒な「カット編集」をエージェントに任せるアプリです。「ここの言い淀みを消して」「カメラ 2 に切り替えて」と文章か音声で頼むと、元の素材は触らずにカットの指示表（カットリスト）を作り、編集を進めます。判断が分かれる箇所は「要確認」の列にまとまり、前後比較で再生しながら承認できます。文字起こしは Whisper をローカルで動かし、素材や書き起こしは手元の PC に残ります。複数カメラの同期、話し声の整音、BGM を声の下で自動で下げる処理（ダッキング）、字幕、LUT による色調整、ログ素材の変換も入っています。広告・体験づくりでは、インタビュー映像や会場記録、ウェビナー、SNS 用の縦型ショートの粗編集を一気に済ませる用途に向きます。DaVinci Resolve や Final Cut、Premiere Pro へ渡せる形式でも書き出せるため、仕上げは慣れたソフトで行えます。",
+    "detail": "仕組みは、AI が動画ファイルを直接書き換えるのではなく、「どこからどこまでを使うか」という指示表を編集する点にあります。たとえるなら、原稿に赤ペンで直しを入れる編集者です。原稿（元素材）は汚れず、赤字（カットリスト）だけが変わります。そのため、いつでも元に戻せ、人が確認しやすくなります。内蔵の「スキル」には /podcast、/talking-head、/short、/dialogue-pass などがあり、中身を自分用に書き換えられます。外部のエージェントから操作できる MCP サーバも付いています。\n\n従来の AI 編集は、クラウドへ素材を上げて結果を待つ型が多くありました。Scarlet は編集の頭脳に自分の契約済みエージェントを使い、文字起こしや書き出しは手元で行うので、未公開素材を扱う現場でも使いやすい構成です。FCPXML や OTIO で他の編集ソフトへ引き継げる点も特徴です。\n\n使うには、macOS 13 以上、Windows x64、Ubuntu 24.04 のいずれかを使います。インストーラーは GitHub の Releases（2026-12-12 時点の最新は v0.1.1369）から入手できます。AI 側には Claude Code・Codex・Gemini の契約か、無料のローカルモデルが必要です。Windows 版のインストーラーは署名なしなので警告が出ます。記事には開発初期段階と書かれているため、重要案件で使う前に試すことをおすすめします。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "ok",
+      "note": "アプリ本体は MIT で無料。編集には、利用者が契約している Claude Code・Codex・Gemini の枠か、Ollama や LM Studio などのローカルモデルを接続する必要がある。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/Forward-Future/scarlet"
+      },
+      {
+        "kind": "product",
+        "url": "https://github.com/Forward-Future/scarlet/releases/latest"
+      },
+      {
+        "kind": "post",
+        "url": "https://explainx.ai/blog/scarlet-open-source-ai-video-editor-forward-future-claude-code-codex-december-2026"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/scarlet.jpg",
+    "relatedWorks": [
+      {
+        "title": "Palmier Pro",
+        "description": "外部エージェントが MCP 経由で操作できる、AI 向けの macOS 動画エディタ。",
+        "url": "https://github.com/palmier-io/palmier-pro"
+      },
+      {
+        "title": "huashu-motion",
+        "description": "コーディングエージェントでローンチ映像をコードとして作るスキル。",
+        "url": "https://github.com/alchaincyf/huashu-motion"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "cipherflute",
     "title": "CipherFlute",
     "org": "津田塾大学（栗原一貴）",
