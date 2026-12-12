@@ -33013,5 +33013,209 @@
         "desc": "有名テニス選手らしいフォームを保ったまま、人型ロボットにサーブやラリーをさせる技術。"
       }
     ]
+  },
+  {
+    "id": "2026-12-12-1",
+    "date": "2026-12-12",
+    "title": "人のいない病棟に刻む条文",
+    "pattern": "文脈×技術",
+    "seed": "ICRCのLaws Under Attackは攻撃された病院の壁に条約を刻んだ。MiniMax H3 Person Remover LoRAで病院映像から医療者だけを消し、人のいない病棟に条文を残せば、守られない世界を見せられるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "icrc-laws-under-attack",
+        "title": "Laws Under Attack",
+        "desc": "攻撃された病院の壁にジュネーブ条約を刻み、人道法を守るよう訴えたICRCの施策。"
+      },
+      {
+        "type": "tech",
+        "id": "minimax-h3-person-remover-lora",
+        "title": "MiniMax H3 Person Remover LoRA",
+        "desc": "動画の中で緑に塗った人物をAIで消し、背景を自然に補って復元する仕組み。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-12-2",
+    "date": "2026-12-12",
+    "title": "防弾ドレスのロボット・ランウェイ",
+    "pattern": "文脈×技術",
+    "seed": "Bride Armourの防弾・耐火の花嫁衣装を、Expressive Motionでランウェイ映像の歩き方を転写したヒューマノイドに着せてキャットウォークさせたら、誓いの重さを見せるショーになるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "abinbev-bride-armour",
+        "title": "Bride Armour",
+        "desc": "DV被害者の証言から、防弾・耐火の花嫁衣装を作って意識を変えようとした施策。"
+      },
+      {
+        "type": "tech",
+        "id": "expressive-motion",
+        "title": "Expressive Motion (Learning Expressive Humanoid Locomotion from Monocular Runway Videos for Robot Fashion Shows)",
+        "desc": "ランウェイ映像1本から歩き方の雰囲気をロボットに移し、実機で歩かせた研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-12-3",
+    "date": "2026-12-12",
+    "title": "灯台の観客が歩く映画の中",
+    "pattern": "文脈×技術",
+    "seed": "The Isolated Cinemaで灯台に1人きりの観客が、HY-World 1.5 / WorldPlayで映画の一場面から歩ける世界を生成し、作品の中を自分の足で歩く、孤独な映画祭にできるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "goteborg-film-festival-the-isolated-cinema",
+        "title": "The Isolated Cinema",
+        "desc": "灯台の孤島に1人だけを1週間隔離し、映画祭の作品を独りで観てもらった企画。"
+      },
+      {
+        "type": "tech",
+        "id": "hy-world-1-5-worldplay",
+        "title": "HY-World 1.5 / WorldPlay",
+        "desc": "1枚の画像やテキストから、操作に合わせて歩き回れる映像世界をその場で作るAI。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-12-4",
+    "date": "2026-12-12",
+    "title": "Hに見える稜線の立ち位置",
+    "pattern": "文脈×技術",
+    "seed": "Highlands visual identityは山の稜線にHを隠した。360 Gaussian Proで町を歩いて撮った映像を立体化すれば、Hに見える稜線が成り立つ唯一の立ち位置を探して看板にできそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "highlands-visual-identity-matey-visit-highlands-2026",
+        "title": "Highlands visual identity（Matey × Visit Highlands）",
+        "desc": "町名のHに山の稜線を隠し、風景由来の書体を作った町のブランド。"
+      },
+      {
+        "type": "tech",
+        "id": "360-gaussian-pro",
+        "title": "360 Gaussian Pro",
+        "desc": "360度カメラの映像から、自動で立体の点群（ガウシアンスプラット）を作るアプリ。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-12-5",
+    "date": "2026-12-12",
+    "title": "祖母の盆踊りをロボットへ",
+    "pattern": "技術×技術",
+    "seed": "Motion2MixamoRigで祖母の盆踊り動画を骨格データにし、MotionBricksでゲームキャラとUnitree G1に同時に踊らせたら、画面とロボットが同じ所作で踊る継承の儀式になるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "motion2mixamorig",
+        "title": "Motion2MixamoRig",
+        "desc": "1人が映った動画から3Dの動きを推定し、キャラクターに自動で移し替えるツール。"
+      },
+      {
+        "type": "tech",
+        "id": "motionbricks",
+        "title": "MotionBricks",
+        "desc": "1つのモデルでゲームキャラと実在のロボットをリアルタイムに動かす生成システム。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-12-6",
+    "date": "2026-12-12",
+    "title": "演奏で伸び続ける即興映像",
+    "pattern": "技術×技術",
+    "seed": "RAVEN Streaming LoRAの見せながら作る映像を、TiXLの音とMIDIの解析値で次の一区切りごとに方向づければ、演奏のたびに映像が即興で伸び続けるライブが作れそう。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "raven-streaming-lora-for-minimax-h3",
+        "title": "RAVEN Streaming LoRA for MiniMax-H3 (MiniMax-H3-RAVEN-Streaming-LoRA)",
+        "desc": "直前の映像を見ながら次の区切りを作り続ける、ストリーミング型の動画生成。"
+      },
+      {
+        "type": "tech",
+        "id": "tixl",
+        "title": "TiXL（旧称 Tooll3）",
+        "desc": "音楽やMIDIに反応して映像がその場で変わる、無料のモーショングラフィックスツール。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-12-7",
+    "date": "2026-12-12",
+    "title": "劣化しない編集で伝言ゲーム",
+    "pattern": "転用",
+    "seed": "MTVEdit-H3は編集を重ねても劣化しにくい。これを逆手に、同じ一言を50人で伝言する映像を何度も編集し、技術は劣化しないのに言葉だけが歪む様子を見せる啓発に転用できるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "mtvedit-h3-h3-mt-vae",
+        "title": "MTVEdit-H3 ＋ H3-MT-VAE（多段編集での劣化を抑える MiniMax-H3 用アダプター）",
+        "desc": "動画を何度編集しても画質・音質が落ちにくくなる、MiniMax-H3用の補助モデル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-12-8",
+    "date": "2026-12-12",
+    "title": "島全体を合奏にする空き家",
+    "pattern": "文脈×技術",
+    "seed": "アキノリウムの家全体で鳴る音の録音をStemDeckでパートに分け、各パートを島の別の空き家に戻して再生すれば、男木島全体が1つの合奏になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "setouchi-2016-058",
+        "title": "アキノリウム",
+        "desc": "竹や木の自作音具が家全体で鳴り続ける、男木島の音響作品。"
+      },
+      {
+        "type": "tech",
+        "id": "stemdeck",
+        "title": "StemDeck",
+        "desc": "1つの音楽ファイルを最大6パートに分けられる、ローカルで動く無料アプリ。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-12-9",
+    "date": "2026-12-12",
+    "title": "曲の一部に聞こえる広告音",
+    "pattern": "文脈×技術",
+    "seed": "Uninterruptadは歌詞に社名がある曲を邪魔しない広告にした。CA-72の70年代モノシンセ音色で歌の隙間にだけ数秒のブランド音を挿せば、曲の一部に聞こえる広告になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "budweiser-uninterruptad",
+        "title": "Uninterruptad",
+        "desc": "歌詞にBudweiserが出る曲を、聴き手を邪魔しない広告に変えたブラジルの施策。"
+      },
+      {
+        "type": "tech",
+        "id": "ca-72",
+        "title": "CA-72",
+        "desc": "1970年代のアナログ・モノシンセを回路レベルで再現した無料のプラグイン。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-12-10",
+    "date": "2026-12-12",
+    "title": "登る前に幹を3D下見",
+    "pattern": "文脈×技術",
+    "seed": "HondaのVertical Bikeは木を倒さず幹を登る。FlexSplatで登る前に幹を数枚撮るだけで立体化すれば、位置測定なしで登攀ルートを下見でき、採取する人の安全を守れそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "honda-vertical-bike",
+        "title": "Vertical Bike",
+        "desc": "チェーンソーのエンジンを転用し、木を切らずに幹を登れるようにしたバイク。"
+      },
+      {
+        "type": "tech",
+        "id": "flexsplat",
+        "title": "FlexSplat",
+        "desc": "カメラ位置を測らずに、複数枚の写真から一度で3Dを組み立てる手法。"
+      }
+    ]
   }
 ]
