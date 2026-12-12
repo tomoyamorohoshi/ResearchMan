@@ -1,5 +1,215 @@
 [
   {
+    "id": "the-vow-2026",
+    "title": "The Vow",
+    "summary": "児童婚の合法性を、児童花嫁専用の架空ウェディングプランナーの軽い口調で見せ、不条理を際立たせた啓発施策",
+    "client": "Unchained At Last",
+    "agency": "Impact BBDO",
+    "categories": [
+      "社会包摂",
+      "カルチャーインサイト"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "北米"
+    ],
+    "link": "https://www.adsoftheworld.com/campaigns/the-vow",
+    "thumbnail": "https://i.ytimg.com/vi/WhoDnxhJM6M/hqdefault.jpg",
+    "videoId": "WhoDnxhJM6M",
+    "overview": "米国の非営利団体Unchained At Lastのために、Impact BBDOが制作した啓発キャンペーン。児童花嫁向けの架空のウェディングプランニングサービス「The Vow」を、通常の事業のように見せて展開した。サービスは架空だが、その背景にある児童婚は現実だという構図で、サイト(makethevow.org)とSNSで展開された。(Adsoftheworld、Campaign Middle East)",
+    "background": "Unchainedの調査では、2000〜2021年に米国で約31万5千人の未成年が法的に結婚していて、10歳の例もあった。同団体は18州とワシントンD.C.などで児童婚を禁止させてきた。2026年9月30日にはカリフォルニア州で禁止法が成立した。一方で、多くの州では今も児童婚が合法のままで、全50州での禁止を求める運動が続いている。(Adsoftheworld)",
+    "execution": "結婚式業界の見せ方と約束事を借りて、児童花嫁専用のウェディングプランニング事業をまるごと架空で作った。「事業はフィクションだが、法律と結婚は現実」というのが企画の枠組みである。サイトとSNSで展開し、閲覧者を米国の児童婚について学ぶページと寄付へ誘導した。制作はImpact BBDO(Campaign Middle Eastは同Dubaiと記載)。(Adsoftheworld、Campaign Middle East)",
+    "evaluationImpact": "軽やかなウェディング産業の語り口と、扱う内容の重さを対比させて、法律が許している現実の不条理を感じさせる。統計や訴えではなく、実在の商品らしさで見せる点が特徴である。誰でも触れられるサイトとSNSで広がりやすい。一方、受賞や成果の数値は公式ソースでは確認できていない。",
+    "relatedWorks": [
+      {
+        "title": "Child Wedding Cards(UN Women / Impact BBDO)",
+        "description": "児童婚の問題を結婚式の招待状という形式で見せたUN Womenの施策。Cannes Lions 2024でHealth Grand Prix for Goodなどを受賞(Ad Age、LBB等の報道)。",
+        "url": "https://adage.com/article/special-report-cannes-lions/un-womens-child-wedding-cards-wins-cannes-health-grand-prix-good/2565831"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Website",
+      "Form/SNS",
+      "Theme/SocialGood"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "adsoftheworld",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "nyc-forever-dropbox-big-spaceship-2026",
+    "title": "nyc forever（Dropbox × Big Spaceship）",
+    "summary": "ニューヨークの消えゆく街の音をクリエイターが録音し、DJが1曲のダンストラックに仕立て、制作過程を6話の社会シリーズにした。",
+    "client": "Dropbox",
+    "agency": "Big Spaceship",
+    "categories": [
+      "コンテンツ革新",
+      "カルチャーインサイト"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "北米"
+    ],
+    "link": "https://musebyclios.com/music/this-dropbox-project-turned-nycs-vanishing-street-sounds-into-a-dance-track/",
+    "thumbnail": "https://i.ytimg.com/vi/jr-96Q34ofU/hqdefault.jpg",
+    "videoId": "jr-96Q34ofU",
+    "overview": "Dropboxと代理店Big Spaceshipによる、ニューヨークの街の音を題材にした企画。クリエイターのLiz Banks Campagnaが街の音を録音し、DJ/プロデューサーのbad tunerがそれらを素材に楽曲「nyc forever」を制作した。制作の過程は「The Collab Chronicles: A Song of Disappearing Sounds」という6話のドキュメンタリー風ソーシャルシリーズとして、TikTok、Instagram、YouTubeで12月に公開された。",
+    "background": "Dropboxは2025年にBig Spaceshipへプロジェクト単位で仕事を依頼し、2026年4月にソーシャルのエージェンシー・オブ・レコードに指名した。今回のシリーズは、その契約範囲を広げる形で始まった企画とされる。街から失われつつある音を記録するという着眼を、複数の人が関わって作る共同制作というブランドの文脈につなげている。",
+    "execution": "録音した音には、バスケットボールのバウンドやボデガの猫の鳴き声などが含まれる。チームは録音素材をbad tunerに渡し、楽曲づくりは基本的に彼に任せた。Dropboxは「ブランドソングではない」と説明し、共作として位置づけている。曲はHellbender Vinyl Record Pressと組んでレコード化される予定で、ブルックリンでリリースパーティも告知された。",
+    "evaluationImpact": "消えゆく街の音という誰のものでもない素材を音楽にするという核が、一文で説明できる。ブランドソングにせず、アーティストに任せる姿勢も評価点になる。一方で、制作の過程をそのままコンテンツにしており、技術面の新規性は確認できていない。受賞や成果は公式には確認できず、Big Spaceshipは投稿あたりのエンゲージメントが平均36%増えたと主張しているが、第三者の検証はない。",
+    "relatedWorks": [
+      {
+        "title": "Big Spaceship, Campagna Celebrate The 'Sounds' Of New York",
+        "description": "本企画を報じたトレード記事",
+        "url": "https://www.yahoo.com/entertainment/music/articles/big-spaceship-campagna-celebrate-sounds-160000142.html"
+      },
+      {
+        "title": "Dropbox Expands Its Big Spaceship Remit With 6-Part NYC Social Series",
+        "description": "契約範囲の拡大と6話シリーズの概要を伝える記事",
+        "url": "https://news.designrush.com/dropbox-big-spaceship-nyc-docuseries-vinyl"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Theme/Music",
+      "Form/SNS",
+      "Form/Product",
+      "Tech/Audio"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "muse-by-clio",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "house-doris-salcedo-white-cube-new-york-2026",
+    "title": "House（Doris Salcedo, White Cube New York）",
+    "summary": "太さ0.006mmのステンレス線に人毛を織り込み、骨組みなしで宙に浮くように見える実物大の家を作り、家の破壊を素材で語った。",
+    "client": "Doris Salcedo",
+    "agency": "White Cube",
+    "categories": [
+      "空間体験",
+      "カルチャーインサイト"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "北米"
+    ],
+    "link": "https://thisiscolossal.com/2026/12/doris-salcedo-hair-wire-house-installation",
+    "thumbnail": "/thumbnails/house-doris-salcedo-white-cube-new-york-2026.jpg",
+    "videoId": "",
+    "overview": "コロンビア出身の美術家ドリス・サルセド(Doris Salcedo)の《House》(2023–26)は、人毛を太さ0.006mmのステンレス線に織り込んで作った切妻屋根の実物大の家。White Cube New York(1002 Madison Avenue)で2026年11月13日に始まった個展で展示され、重い骨組みや基礎が見えず、ギャラリーの床から浮いているように見える。",
+    "background": "サルセドは、暴力や喪失の記憶を素材に宿す作家として知られる。W Magazineは本作を、気候変動に伴う移住を扱った2023年シャルジャ・ビエンナーレのインスタレーション《Uprooted》の延長線上に位置づけている。Frieze掲載のインタビューで作家は、ガザでの「家の破壊(domicide)」を考える作品だと述べ、戦争が始まったときに結び目のイメージが浮かんだと語っている。",
+    "execution": "髪の毛の一本一本を極細のステンレス線に織り込み、家の輪郭を描く。Colossalによれば、角を支えるのは太さ1mmの鋼線で、全体は軽くて透けて見える。寸法は約165×138×324インチ(2023–26年制作)。重さや堅牢さという「家」の通念を、髪と細線という脆い素材に置き換えた。",
+    "evaluationImpact": "「髪の毛で家を織る」と一文で言え、素材の脆さと身体性が、住まいを奪われる人々の痛みという主題と直結している点が評価できる。新しい技術の発表ではなく、素材と手仕事による造形の説得力が核。ガザの現状や移住問題とつながる文脈を持ち、海外メディアの紹介も広がっている。受賞は確認できていない。",
+    "relatedWorks": [
+      {
+        "title": "Uprooted (Doris Salcedo)",
+        "description": "2023年のシャルジャ・ビエンナーレで発表されたサルセドのインスタレーション。W Magazineが本作《House》の前段にあたる、気候変動に伴う移住を扱った作品として紹介している。",
+        "url": "https://www.thisiscolossal.com/2023/02/doris-salcedo-uprooted/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Installation",
+      "Form/Exhibition",
+      "Theme/Art"
+    ],
+    "gateCriterion": "B",
+    "sourceId": "colossal",
+    "gateTier": "accept",
+    "discoveryLens": 3
+  },
+  {
+    "id": "advent-calendar-of-good-news-2026",
+    "title": "Advent Calendar of Good News",
+    "summary": "アドベントカレンダーを村に見立て、家の形そのものがデータ属性を表すグッドニュースの可視化サイト",
+    "client": "Anne-Marie Dufour（個人プロジェクト）",
+    "agency": "",
+    "categories": [
+      "データクリエイティブ",
+      "コンテンツ革新"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://advent-2026.annemariedufour.com/day/4",
+    "thumbnail": "/thumbnails/advent-calendar-of-good-news-2026.jpg",
+    "videoId": "",
+    "overview": "Anne-Marie Dufourによる個人プロジェクト「An Advent Calendar of Good News」。クリスマスイブまで毎日1軒ずつ家の扉が開き、世界の良いニュースを1つずつ紹介する。テーマは気候、自然、健康、女性と少女、食料、平和、権利と正義の7つ。村はSVGで描かれている。",
+    "background": "サイト冒頭には「2026年はひどい年だった。せめて前向きな話で締めくくろう」と書かれている。悪いニュースが続く年の終わりに、データの裏付けがあるグッドニュースだけを集める発想だ。一方で、制作者は「人間がAIの助けを借りて作った」と明記し、工程ごとのAI利用度を表で公開している。",
+    "execution": "家の見た目が情報を持つ。色はテーマ、幅は報道範囲（国・地域・世界）、高さはデータの遡る期間、屋根は勝利の種類（記録・改善傾向・法や条約）、窓は測定対象、壁は情報源、花箱は変化の大きさを表す。未開封の家は暗く、開いた家は灯る。ホバーで家が起き、クリックで物語が開く。家には映画の場面を模したイースターエッグも隠されている。",
+    "evaluationImpact": "日替わりの扉というアドベントの形式を、データ分類の凡例に置き換えた点が核だ。村全体を眺めるだけで、どの分野の、どんな種類の前進かが分かる。ただし、各日のチャートの題材や出典は今回取得したページ本文では確認できていない。受賞は確認できない。人間とAIの役割分担を公開した点も、制作手法の参考になる。",
+    "relatedWorks": [],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/Data",
+      "Form/Website",
+      "Theme/SocialGood"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "",
+    "gateTier": "accept",
+    "discoveryLens": 2
+  },
+  {
+    "id": "goldfish-music-box-an-instrument-played-by-movement-2026",
+    "title": "Goldfish Music Box – An instrument played by movement",
+    "summary": "iPhoneカメラの映像の色を音楽に変換し、金魚など動くものを楽器にするアプリ",
+    "client": "Francis Lam（db-db）",
+    "agency": "",
+    "categories": [
+      "テクノロジー×アイデア",
+      "コンテンツ革新"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "アジア"
+    ],
+    "link": "https://www.creativeapplications.net/news/goldfish-music-box-an-instrument-played-by-movement/",
+    "thumbnail": "https://i.ytimg.com/vi/uSMEZJsraHg/hqdefault.jpg",
+    "videoId": "uSMEZJsraHg",
+    "overview": "Francis LamによるiPhoneアプリ。内蔵カメラで取り込んだ映像の色を音楽に変換し、金魚などの動くものを対話型のミュージックボックスにする。カーネギーメロン大学の2010年のブログ記事で紹介されている。",
+    "background": "確認できた情報源は2010年春のCMUブログ記事のみ。制作の動機や、指定の参考記事（creativeapplications.net）の内容は検索で確認できなかった。「db-db」との関係も確認できていない。",
+    "execution": "確認できた範囲では、端末の内蔵カメラで映像を取り込み、色を音に変換する仕組み。金魚のほか動くものなら何でも入力にできる。メモにあるグリッドへの音符割り当て、スケールでの音の制限、色トラッキングによる楽器の切り替えは、今回の検索では裏付けが取れなかった。",
+    "evaluationImpact": "動きや色を楽器の入力にする発想は、他の仕事にも転用できる。ただし確認できた情報は2010年のアプリ紹介までで、現時点での新規性や反響、受賞歴は確認できなかった。",
+    "relatedWorks": [
+      {
+        "title": "Fish Harp（Henry Chu）",
+        "description": "金魚がグラスの下を泳ぐと、モーションセンサーが反応して、グラスの縁を濡れた指でなぞったような音を合成する作品。",
+        "url": "https://neatorama.com/2012/12/17/The-Fish-Harp"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/Audio",
+      "Form/App",
+      "Theme/Music"
+    ],
+    "gateCriterion": "D",
+    "sourceId": "creativeapplications",
+    "gateTier": "borderline",
+    "discoveryLens": 4
+  },
+  {
     "id": "mschf-monobloc-chair-with-swivel-wheels-design-miami-2026-20",
     "title": "MSCHF monobloc chair with swivel wheels（Design Miami 2026）",
     "summary": "世界中にある量産樹脂椅子モノブロックにキャスターを付け、座る道具を乗って遊ぶ道具に読み替えた。",
@@ -132158,7 +132368,7 @@
       "国内"
     ],
     "link": "https://www.gematsu.com/2022/01/playstation-japan-a-world-without-play-tv-commercial-featuring-kenshi-yonezu",
-    "videoId": "xhOobsomWnI",
+    "videoId": "xxFg8ZX5fL4",
     "overview": "ソニー・インタラクティブエンタテインメントのPlayStationが、米津玄師を起用して2022年1月に公開した「遊びのない世界なんて｜Play Has No Limits」のCM。新曲「POP SONG」を軸に、PlayStationが掲げる遊びの可能性を表現した。",
     "background": "キャンペーンのスローガン「1-2-3」は、初代PlayStationが日本で発売された12月3日にちなむ（PlayStation Japan公式Twitterの説明、Gematsu報道）。米津玄師は楽曲だけでなく、変身というアイデアやキャラクターデザインなど企画段階から参加した（GameWatch報道）。",
     "execution": "2022年1月24日に30秒版を公式YouTubeで公開し、同日から地上波で放映した。映像は、整然と並ぶ兵士たちの中の一人が変身し、歌いながら兵士たちを翻弄し、最後に巨大な扉が開いて兵士たちが遊びの世界へ歩み出す内容。公開前日の23日にはPS5/PS4ユーザー向けに先行配信を行い、アーティストの新曲がPlayStationプラットフォームで解禁されるのは国内初とされる。SHIBUYA109渋谷店の壁面にも米津玄師の全身広告を1月28日まで掲出した。2月17日には123秒版も公開した（ファミ通報道）。",
@@ -132169,7 +132379,7 @@
       "Theme/Entertainment",
       "Tech/Game"
     ],
-    "thumbnail": "https://i.ytimg.com/vi/xhOobsomWnI/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/xxFg8ZX5fL4/hqdefault.jpg"
   },
   {
     "year": "2022",
