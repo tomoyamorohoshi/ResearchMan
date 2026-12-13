@@ -23447,7 +23447,10 @@
     "tags": [
       "Form/Exhibition",
       "Theme/Art"
-    ]
+    ],
+    "quarantined": true,
+    "quarantineReason": "link-dead(二重確認済): 到達不能（Jina救済も失敗）: https://www.artpr.jp/nakka-art/osakadirectory2026",
+    "quarantineTs": "2026-12-13T09:41:30.968Z"
   },
   {
     "id": "field-of-light-uluru-tili-wiru-tjuta-nyakutjaku-2016",
@@ -63153,7 +63156,10 @@
       "Tech/3D",
       "Form/Product",
       "Theme/Fashion"
-    ]
+    ],
+    "quarantined": true,
+    "quarantineReason": "link-dead(二重確認済): 到達不能（Jina救済も失敗）: https://rtfkt.com/",
+    "quarantineTs": "2026-12-13T09:41:30.968Z"
   },
   {
     "id": "louis-vuitton-pharrell-ss2024",
@@ -124410,7 +124416,10 @@
       "Theme/Sports",
       "Theme/Retail"
     ],
-    "thumbnail": "/thumbnails/flash-cashback-for-your-jersey-s-back.jpg"
+    "thumbnail": "/thumbnails/flash-cashback-for-your-jersey-s-back.jpg",
+    "quarantined": true,
+    "quarantineReason": "link-dead(二重確認済): 404: https://flashapp.com.br/blog/institucional/flash-festival-cannes-lions",
+    "quarantineTs": "2026-12-13T09:41:30.968Z"
   },
   {
     "year": "2023",
