@@ -33217,5 +33217,203 @@
         "desc": "カメラ位置を測らずに、複数枚の写真から一度で3Dを組み立てる手法。"
       }
     ]
+  },
+  {
+    "id": "2026-12-13-1",
+    "date": "2026-12-13",
+    "title": "試合が奏でる部族の応援歌",
+    "pattern": "文脈×技術",
+    "seed": "Kyikatejêの中継画面の端にFreeRock式の白黒の帯を出し、攻守や盛り上がりに応じて部族の歌の録音パートを混ぜ替えれば、蔑称だった「先住民のチーム」が唯一の音を持つ誇りになるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "gaviao-kyikateje-football-club-kyikateje",
+        "title": "Kyikatejê",
+        "desc": "ブラジル初の先住民プロサッカークラブを描き、差別的な呼び方の意味を捉え直した短編映画。"
+      },
+      {
+        "type": "tech",
+        "id": "freerock",
+        "title": "FreeRock",
+        "desc": "ゲーム画面の端の白黒の帯から状況を読み、録音済みの5パートを混ぜ替えて音楽を変える仕組み。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-13-2",
+    "date": "2026-12-13",
+    "title": "飛行機が覚えている実家",
+    "pattern": "転用",
+    "seed": "録音地点を割り出すDOPPLERGEISTを思い出探しに使い、古いホームビデオの奥で鳴る飛行機の音から「この日、家族はここにいた」と撮影場所を突き止める航空会社の企画ができそう。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "dopplergeist",
+        "title": "DOPPLERGEIST",
+        "desc": "録音に入った飛行機の通過音を過去の飛行記録と照らし合わせ、録った場所を推定するツール。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-13-3",
+    "date": "2026-12-13",
+    "title": "きのこと組む即興セッション",
+    "pattern": "技術×技術",
+    "seed": "JIT-MPEが演奏中の音程を瞬時に聞き取り、電気刺激に変えてFungal Computerの菌糸に渡す。返る電位を次の伴奏にすれば、機嫌も間合いも読めないきのことのジャムが成立するかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "jit-mpe",
+        "title": "JIT-MPE (Just-in-Time Multi-Pitch Estimation)",
+        "desc": "生演奏の音から、いま鳴っている音の高さを0.02秒刻みですばやく推定する軽いAI。"
+      },
+      {
+        "type": "tech",
+        "id": "fungal-computer",
+        "title": "Fungal Computer（菌糸体メムリスタ／きのこコンピューティング）",
+        "desc": "きのこの根のような菌糸に電極を刺し、電気信号を記録・刺激して計算に使う研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-13-4",
+    "date": "2026-12-13",
+    "title": "一粒だけが浮くパビリオン",
+    "pattern": "文脈×技術",
+    "seed": "史上「最も軽い」をうたったSwiss Pavilionの続きとして、片側音響浮揚で国の発明の素材を一粒だけ宙に浮かせて見せる。建物も展示台もほぼ無い「重さゼロの万博館」ができそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "swiss-pavilion-expo2025-osaka-if-2026",
+        "title": "Swiss Pavilion at Expo 2025 Osaka",
+        "desc": "5つの球体をめぐって感覚で体験する、とても軽く造られた大阪万博のスイス館。"
+      },
+      {
+        "type": "tech",
+        "id": "single-sided-bessel-beam-acoustic-levitation",
+        "title": "Single-Sided Bessel-Beam Acoustic Levitation(ゼロ次ベッセルビームによる片側音響浮揚)",
+        "desc": "片側の装置から出す超音波で、約40cm先の軽い物を触れずに浮かせて動かす技術。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-13-5",
+    "date": "2026-12-13",
+    "title": "耳で見上げるドローンショー",
+    "pattern": "文脈×技術",
+    "seed": "Jack Daniel'sのドローンショーの語りと場面をSonic Stageの立体音響に載せ、光の絵が現れる方角から音が降るようにすれば、目の見えない人も同じ夜空を指させるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "jack-daniel-s-drone-show-nashville-broadway-2023",
+        "title": "Jack Daniel's Drone Show (Nashville Broadway)",
+        "desc": "街の上空にドローンの光で州とブランドの歴史を描いた、お酒の会社の屋外ショー。"
+      },
+      {
+        "type": "tech",
+        "id": "sonic-stage",
+        "title": "Sonic Stage",
+        "desc": "セリフ中心の動画を、目が不自由な人にも場面がわかる立体的な音に自動で変えるシステム。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-13-6",
+    "date": "2026-12-13",
+    "title": "旅人の写真に残す公共の落書き",
+    "pattern": "技術×技術",
+    "seed": "Wild3Rで旅人たちのバラバラな写真から名所を3Dに起こし、HKTexで展開図なしに壁へ直接描き込めば、実物を一切汚さず世界中が落書きできる「もう一つの遺跡」が作れそう。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "wild3r",
+        "title": "Wild3R",
+        "desc": "いろんな人が別々の時に撮った写真を集めるだけで、場所を立体的に再現するAI技術。"
+      },
+      {
+        "type": "tech",
+        "id": "hktex",
+        "title": "HKTex (Heat Kernel Textures)",
+        "desc": "3Dモデルに絵柄を貼る前の面倒な展開図づくりを不要にした新しい手法。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-13-7",
+    "date": "2026-12-13",
+    "title": "当選の瞬間を客席が撮る",
+    "pattern": "文脈×技術",
+    "seed": "Lay's Chip Camで選ばれた瞬間、周りの8人のスマホがTuttiCamで一斉にシャッターを切る。歓喜の親子を丸ごと立体で残せば、大型ビジョンの数秒が一生歩き回れる記念品になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "pepsico-purchase-lay-s-chip-cam",
+        "title": "Lay's Chip Cam",
+        "desc": "サッカーの試合中に大型画面でポテトチップスを持つファンを探し、観戦に招いた企画。"
+      },
+      {
+        "type": "tech",
+        "id": "tutticam",
+        "title": "TuttiCam",
+        "desc": "最大8台のスマホやカメラで同じ瞬間を連続撮影し、立体化の素材を集めるアプリ。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-13-8",
+    "date": "2026-12-13",
+    "title": "ロボも読めない名人の一手",
+    "pattern": "転用",
+    "seed": "Long-WAMの未来映像予測を、ロボを動かすためでなく「予想を裏切る瞬間」の検出器にする。職人やスター選手の手元で予測が外れた所だけを集めれば、技の凄さを可視化できそう。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "long-wam",
+        "title": "Long-WAM",
+        "desc": "過去の映像を覚えたロボットが、次に起こる映像を予測しながら素早く動きを決めるAI。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-13-9",
+    "date": "2026-12-13",
+    "title": "子どもが名づけた敵と戦う",
+    "pattern": "文脈×技術",
+    "seed": "The Battle Insideの敵を、闘病中の子どもが描いた「病気の姿」にしてみる。脚が7本でも魚みたいでもUniMateなら言葉で動かせるので、自分の敵を自分で倒すゲームになるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "cris-cancer-foundatio-n-the-battle-inside",
+        "title": "The Battle Inside",
+        "desc": "人気ゲームを改造し、体内で白血病と戦う内容にして研究への寄付を呼びかけた施策。"
+      },
+      {
+        "type": "tech",
+        "id": "unimate",
+        "title": "UniMate",
+        "desc": "人や鳥や虫など体の形が違うキャラを、文章の指示だけで動かせる1つのAI。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-13-10",
+    "date": "2026-12-13",
+    "title": "通知音だけを吸う編み物宿",
+    "pattern": "文脈×技術",
+    "seed": "AI Knittakersの会議離れ訴求を宿にまで広げ、SonoFoldで通知音の高さだけを吸う折りフェルトの部屋を作る。波の音は聞こえるのに呼び出しは消える旅を、アイスランドが売れるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "ai-knittakers-authentic-icelandic-knittakers-2026",
+        "title": "AI Knittakers（Authentic Icelandic Knittakers）",
+        "desc": "AI議事録係の代わりに、本物の編み手が会議に出て要点を一語編むアイスランドの観光企画。"
+      },
+      {
+        "type": "tech",
+        "id": "sonofold",
+        "title": "SonoFold",
+        "desc": "フェルトを切って折り、狙った高さの音を吸ったり遮ったりするパネルを作るシステム。"
+      }
+    ]
   }
 ]
