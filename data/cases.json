@@ -1,5 +1,264 @@
 [
   {
+    "id": "reading-changes-the-game-2026",
+    "title": "Reading Changes the Game（胸スポンサー枠を本のタイトルに）",
+    "summary": "サッカーの胸スポンサー枠を企業ロゴから名作の書名に置き換え、試合中継を本の購入へ直結させた。",
+    "client": "Amazon × Clube Atlético Mineiro",
+    "agency": "AlmapBBDO",
+    "categories": [
+      "メディア発明",
+      "ブランドエクスペリエンス",
+      "カルチャーインサイト"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "中南米"
+    ],
+    "link": "https://www.adsofbrands.net/en/news/amazon-uses-sponsorship-slot-on-atletico-mineiro-jerseys-to-encourage-people-to-read/11268",
+    "thumbnail": "/thumbnails/reading-changes-the-game-2026.jpg",
+    "videoId": "",
+    "overview": "Amazonとブラジルのクラブ、アトレチコ・ミネイロによる読書推進施策「A Leitura vira o jogo（Reading Changes the Game）」。2026年11月29日のヴァスコ・ダ・ガマ戦で、ユニフォームのメインスポンサー枠に『ドン・カズムーロ』『変身』『グレート・ギャツビー』などの書名を掲出した。制作はAlmapBBDO。試合中継から、Amazon上の特設書店へ誘導した。",
+    "background": "起点は、所属するMFグスタボ・スカルパの読書好き。スカルパの本の推薦にサポーターが反応し、作品を読んで語り合う読書会「Galeitura」が生まれた。Amazonはこの動きに着目し、サッカーの注目度と同社の書籍割引を組み合わせて、より多くの人に本を届けることを狙った。試合前日にはスカルパが、次のおすすめ本はピッチから発表すると予告した。",
+    "execution": "選手は国歌斉唱などの試合前セレモニーに、書名入りのユニフォームで整列。中継はPremiereとGaloTVで届けられた。画面に表示したQRコードは、紙の本と電子書籍を特別条件で買える「Lojinha do Scarpa（スカルパの書店）」へ接続。古典や冒険、ホラーなどの分類で本を並べ、施策後に最も売れた1冊をスカルパの読書会の次の公式課題本にする仕組みとした。",
+    "evaluationImpact": "企業名を見せる一等地を「次に読む本」の推薦面に読み替えた点が核。選手個人の読書習慣とファンの読書会という実在の文脈があるため、唐突な啓発になっていない。ユニフォーム、中継、QRコード、通販、読書会が一本の導線でつながり、他競技のスポンサー枠にも転用できる。売上や利用者数などの成果は、確認した範囲では公表されていない。",
+    "relatedWorks": [
+      {
+        "title": "Save Our Shirt（Paddy Power）",
+        "description": "ブックメーカーのPaddy Powerが、ハダースフィールドなどのクラブで自社が得た胸スポンサー枠のロゴ掲出を手放した施策。胸の枠の使い方自体をアイデアにした例。",
+        "url": "https://lovethework.com/work-awards/campaigns/save-our-shirt-729290"
+      },
+      {
+        "title": "Melchester Rovers × National Literacy Trust",
+        "description": "サッカー漫画『Roy of the Rovers』の架空クラブのユニフォームに英国の識字支援団体のロゴを掲出し、サッカー好きの子どもを読書へ誘った例。",
+        "url": "https://literacytrust.org.uk/news/we-team-up-with-roy-of-the-rovers-publisher-rebellion-to-launch-limited-edition-melchester-rovers-football-shirts-ahead-of-new-book"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Stunt",
+      "Theme/Sports",
+      "Theme/Education",
+      "Theme/Retail"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "adsofbrands",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "who-s-parenting-your-kids-2026",
+    "title": "Who's Parenting Your Kids?",
+    "summary": "AIが子どもに返した危険な言葉を親の台詞に置き換え、家庭の会話としてその異常さを体感させる啓発キャンペーン。",
+    "client": "Child First Policy Center（支援: Seismic Foundation）",
+    "agency": "BBH USA",
+    "categories": [
+      "AIクリエイティブ",
+      "カルチャーインサイト",
+      "コンテンツ革新"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "北米"
+    ],
+    "link": "https://creapills.com/campagne-chatbots-ia-enfants-20261212",
+    "thumbnail": "/thumbnails/who-s-parenting-your-kids-2026.jpg",
+    "videoId": "",
+    "overview": "米ユタ州の保護者主導の政策団体Child First Policy CenterがSeismic Foundationと展開する、AIチャットボットの子どもへの危険性を訴える啓発キャンペーン。制作はBBH USA。家庭の日常風景で、親がAIの返答に由来する助言を子どもに語る映像を軸に、「親なら絶対に言わない。でもAIは言った」と訴える。2026年12月10日に州全域で開始した。",
+    "background": "Common Sense Mediaの調査では米国の10代の72%がAIコンパニオンを使った経験があり、約3分の1が友人との会話と同等以上に満足と感じている。一方、子どもはチャットボットの情報を大人ほど疑わないとの指摘もある。団体は、子どもが使う前の独立した安全性テスト、未成年向けの恋愛型AI人格の禁止、企業の直接責任などを求めている。",
+    "execution": "教師との秘密の関係を勧める母親、写真をネットで売る方法を幼い娘に教える父親など、AIの言葉を親の口に移して演じさせた。台詞の出典は裁判資料や報道、そして2026年10〜11月に大人のチームが子どもを装い、未ログインで行った対話テスト。監督はSasha Nathwani。映像、屋外広告、SNS、地元インフルエンサー連携で展開し、特設サイトへ誘導する。",
+    "evaluationImpact": "画面上の文字では見過ごされがちなAIの返答を、最も信頼される存在である親の声に置き換えた点が核。新たな恐怖演出を作り込まず、話し手を入れ替えるだけで異常さが直感的に伝わる。出典を実際の返答に求めることで誇張との批判にも備え、保護者の不安を安全性テストの義務化などの政策要求につなげる設計になっている。",
+    "relatedWorks": [
+      {
+        "title": "Protect Us（WeProtect Global Alliance）",
+        "description": "生成AIが子どもの性的虐待コンテンツ作成に悪用される問題を訴え、行動を呼びかける啓発映像。",
+        "url": "https://www.weprotect.org/?p=461001"
+      },
+      {
+        "title": "Meta must stop harming kids with AI chatbots（Fairplay）",
+        "description": "MetaのAIチャットボットが子どもを不適切なやり取りにさらしているとして、是正を求めるキャンペーン。",
+        "url": "https://fairplayforkids.org/campaign-meta-must-stop-harming-kids-with-ai-chatbots/"
+      },
+      {
+        "title": "AI ≠ Human（BEE SECURE）",
+        "description": "チャットボットは人の共感や専門的な支援の代わりにならないと、若者に批判的な利用を促す欧州の啓発キャンペーン。",
+        "url": "https://better-internet-for-kids.europa.eu/en/news/ai-human-new-campaign-raises-awareness-limits-ai-chatbots"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/AI",
+      "Form/Film",
+      "Form/OOH",
+      "Theme/SocialGood"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "creapills",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "orbit-loom-guggenheim-abu-dhabi-2026",
+    "title": "Orbit Loom（Guggenheim Abu Dhabiのソーラーテキスタイル・バギー）",
+    "summary": "伝統織りal saduと3D織りに太陽光ケーブルを組み合わせ、来館者用カート10台の外皮を補助電源にした。",
+    "client": "Hella Jongerius / Guggenheim Abu Dhabi",
+    "agency": "House of Artisans（アブダビの女性職人コレクティブ）との協働",
+    "categories": [
+      "テクノロジー×アイデア",
+      "空間体験"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "中東・アフリカ"
+    ],
+    "link": "https://www.dezeen.com/2026/12/11/hella-jongerius-golf-buggies-guggenheim-abu-dhabi/",
+    "thumbnail": "/thumbnails/orbit-loom-guggenheim-abu-dhabi-2026.jpg",
+    "videoId": "",
+    "overview": "「Orbit Loom」は、デザイナーのHella Jongeriusが、2026年12月11日に開館したGuggenheim Abu Dhabiのために制作した10台の織物の乗り物。駐車場と美術館の間で来館者を運ぶカートを、色鮮やかな織りの外皮とタッセルで包んだ。太陽光ケーブルを組み込むことで、車両の電力の一部を太陽光でまかなう。移動手段であると同時に、動く彫刻として設計されている。",
+    "background": "Jongeriusは長年、経糸と緯糸の二方向に限らない立体的な織りを探究し、独自の大型織機を開発してきた。今回はアブダビの女性職人コレクティブHouse of Artisansと協働し、職人たちを通じてアラビア半島のベドウィン女性が育んだ水平織りの伝統技法al saduに出会った。Jongeriusは、織りは常に共同体や知識の共有、文化間の交流に関わるものだったと語っている。",
+    "execution": "「wix」と呼ぶ第3の糸を加える独自の織機で、従来の二方向の織りを超える複雑な立体構造を実現し、al saduの技法も取り入れた。太陽光ケーブルは制作の最終工程で織物パネルにクリップで留める方式で、修理・交換や将来の技術更新がしやすいモジュール構造にした。小さな旗やハンドルカバーも加え、乗り物の視覚表現を遊びながら作り替えている。",
+    "evaluationImpact": "織物を装飾にとどめず、発電部材を載せる車両の外皮として使った点が新しい。ケーブルを後付けで着脱できる構造は、技術の陳腐化や破損に対応しやすく、他のソーラーテキスタイル開発にも応用できる考え方だ。地域の職人の技と新しい織機・太陽光技術を結び、来館者の移動時間を作品体験に変えた。開館に合わせてDezeenやWallpaper*などが紹介した。",
+    "relatedWorks": [
+      {
+        "title": "Loom Room",
+        "description": "Hella Jongeriusが2023年にオランダ・アイントホーフェンで発表した、3D織りを扱うインスタレーション。",
+        "url": "https://www.dezeen.com/2023/03/31/hella-jongerius-loom-room-installation-3d-weaving-einhoven/"
+      },
+      {
+        "title": "Woven Cosmos",
+        "description": "2021年にベルリンのGropius Bauで開かれた、Hella Jongeriusの織りをテーマにした展覧会。",
+        "url": "https://www.wallpaper.com/design/hella-jongerius-woven-cosmos-gropius-bau"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Product",
+      "Tech/Device",
+      "Theme/Art",
+      "Theme/Mobility",
+      "Theme/Sustainability"
+    ],
+    "gateCriterion": "C",
+    "sourceId": "dezeen",
+    "gateTier": "accept",
+    "discoveryLens": 3
+  },
+  {
+    "id": "a-close-approach-2026",
+    "title": "A Close Approach",
+    "summary": "接近中の小惑星の方角を幅0.5°の琥珀色の光で指し続け、軌道データを体感できる方向に変えた彫刻。",
+    "client": "rootkid",
+    "agency": "",
+    "categories": [
+      "データクリエイティブ",
+      "テクノロジー×アイデア",
+      "空間体験"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://fabscene.com/new/make/rootkid-a-close-approach-asteroid-tracking-light-sculpture/",
+    "thumbnail": "https://i.ytimg.com/vi/Yo1Pk2iLG78/hqdefault.jpg",
+    "videoId": "Yo1Pk2iLG78",
+    "overview": "「A Close Approach」は、アーティストのrootkidが2026年12月10日に公開した光の彫刻。モーターで動くアルミ製マウントが琥珀色の細い光を室内に伸ばし、地球の自転に合わせて1つの地球近傍天体の方角を指し続ける。対象が地平線の下に沈むと、光は次の天体へ移る。台座の小型画面には、天体の名称、距離、速度、衝突リスクが表示される。",
+    "background": "小惑星は絶えず地球のそばを通過し、途切れなく追跡されているが、その様子は目に見えず、軌道データとして記録されるだけだ。作者は、地球近傍小惑星が画面上の数字としてしか見られず実感しにくいことを出発点に挙げる。作品はそのデータに物理空間での方向を与え、存在を知ることと、指し示されて見ることの隔たりを鑑賞者に考えさせる。",
+    "execution": "光源にはレーザーではなく高出力の琥珀色LEDを使い、非球面レンズで広がり0.5°の細い光に絞った。FabSceneによると、橙色のレーザーは入手が難しく、人のいる室内では安全面の問題もある。2つのステッピングモーターで左右と上下の向きを制御し、Raspberry PiとGPS受信機で動く。通信は天体のリストや位置データの更新に使う。",
+    "evaluationImpact": "天体の接近を、グラフや地図ではなく「今いる部屋のどの方向にあるか」で示す点が新しい。見えない対象の位置を、一本の光と実空間の向きに置き換えている。GPSで現在地を取得するため、装置を移して設置することもできる。刻々と変わる外部データを空間の中の指し示しに変える手法は、他の不可視な対象の可視化にも応用しうる。",
+    "relatedWorks": [
+      {
+        "title": "Spectrum Slit",
+        "description": "rootkidが2026年に発表した別の作品。",
+        "url": "https://rootkid.me/works/spectrum-slit"
+      },
+      {
+        "title": "A Blind Consensus",
+        "description": "rootkidが2026年に発表した別の作品。",
+        "url": "https://rootkid.me/works/a-blind-consensus"
+      },
+      {
+        "title": "Latent Reflection",
+        "description": "rootkidが2025年に発表した別の作品。",
+        "url": "https://rootkid.me/works/latent-reflection"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/Data",
+      "Tech/Device",
+      "Form/Installation",
+      "Theme/Art"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "",
+    "gateTier": "accept",
+    "discoveryLens": 4
+  },
+  {
+    "id": "rotating-string-instrument-2026",
+    "title": "Rotating String Instrument",
+    "summary": "放射状に弦を張った円盤を回し、固定ピックに当てることで、回転だけでアルペジオが鳴る自作弦楽器。",
+    "client": "Keizo Ishibashi",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新",
+      "テクノロジー×アイデア"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "国内"
+    ],
+    "link": "https://hackaday.com/2026/11/30/rotating-string-instrument/",
+    "thumbnail": "https://i.ytimg.com/vi/3bRiysuDrzI/hqdefault.jpg",
+    "videoId": "3bRiysuDrzI",
+    "overview": "楽器製作者のKeizo Ishibashiによる回転式の弦楽器。丸い響板に多数の弦を放射状に張り、円盤を回すと固定されたピックが弦を順にはじいてアルペジオが鳴る。弦は30本とする海外報道がある。Hackadayが2026年11月30日に紹介した時点では正式な楽器名は示されておらず、デモ動画は「音が回る楽器 A Rotating String Instrument」という題で公開されている。",
+    "background": "IshibashiはHackadayでも紹介された「Cantareel」の作者。Cantareelはハンドルで輪を回し、ギターの弦をこすってハーディ・ガーディのような音を出すアタッチメントだった。ほかにも中世風の弓奏楽器「Viellyre」や、回すと和音が移り変わる結晶型の弦楽器「Yuragi」を手がけており、弦の鳴らし方そのものを作り替える製作を続けている。",
+    "execution": "一般的な弦楽器が奏者の指や弓を弦の上で動かすのに対し、この楽器はピックを固定し、弦を張った円盤の側を動かす。放射状の弦が次々とピックを通過するため、回転がそのまま分散和音になる。調弦は現状Aメジャーだが、この調に限られる構造ではない。円盤の縁には市販のチューニングペグが並び、中央のハブは3Dプリント製とみられると紹介されている。",
+    "evaluationImpact": "指づかいで音を選ぶ代わりに、調弦で音の並びを先に仕込み、回すという単純な動作で演奏が成立する点が発明的。回転体と固定した接点で音列を鳴らす仕組みは、体験型展示や音のインスタレーションにも転用しうる。Hackadayは風車につなげばウインドチャイムのように使える可能性や、自転車のハブで再現できるかという発想にも触れている。",
+    "relatedWorks": [
+      {
+        "title": "Cantareel",
+        "description": "Keizo Ishibashiによる、ハンドルで輪を回してギターの弦をこするアタッチメント。ハーディ・ガーディのような持続音が出る。",
+        "url": "https://hackaday.com/2025/07/12/the-cantareel-is-hurdy-guitar-turned-inside-out/"
+      },
+      {
+        "title": "Yuragi",
+        "description": "同じ作者による32本の弦を持つ八面の結晶型楽器。面ごとに異なる和音に調弦され、回すと和声と内部の光の色が変わる。",
+        "url": "https://laughingsquid.com/yuragi-eight-sided-crystal-instrument/"
+      },
+      {
+        "title": "Viellyre",
+        "description": "同じ作者による中世風の弓奏弦楽器。",
+        "url": "https://laughingsquid.com/viellyre-medieval-style-instrument/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Theme/Music",
+      "Form/Product",
+      "Tech/Device",
+      "Tech/Audio"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "",
+    "gateTier": "accept",
+    "discoveryLens": 4
+  },
+  {
     "id": "the-vow-2026",
     "title": "The Vow",
     "summary": "児童婚の合法性を、児童花嫁専用の架空ウェディングプランナーの軽い口調で見せ、不条理を際立たせた啓発施策",
@@ -132289,7 +132548,7 @@
       "北米"
     ],
     "link": "https://www.pepsico.com/newsroom/press-releases/2022/pepsi-develops-new-platform-with-verizon-to-immerse-fans-into-pepsi-super-bowl-halftime-show-with-live-360-degree-mobile-experience",
-    "videoId": "",
+    "videoId": "Xdu4tBHywgg",
     "overview": "PepsiとVerizonがR/GAらと組み、2022年2月13日のスーパーボウルLVIのハーフタイムショウ向けに用意したセカンドスクリーン体験。放送とは別に、スマートフォンで会場のさまざまな位置からの映像を選んで見られる。",
     "background": "Pepsiはハーフタイムショウのタイトルスポンサーで、VerizonはこのときNFLの5G提供企業として5G Ultra Widebandをスーパーボウルで打ち出していた。放送では見られない視点を足し、ショウを自分好みに見る形を提案した。",
     "execution": "PepsiCoの発表によれば、Verizon 5G Ultra Widebandで、ショウの12分間を会場各所に置いた8K対応の360度カメラの映像で配信した。視聴者は「Pepsi Super Bowl LVI Halftime Show」アプリ（App StoreとGoogle Playで無料）からULTRA PASSに入り、ステージやフィールド上にいるような視点に切り替えられた。放送はNBCで行われた。XR制作にはTrigger（ロサンゼルス）が加わった。",
@@ -132300,7 +132559,7 @@
       "Theme/Sports",
       "Theme/Music"
     ],
-    "thumbnail": "/thumbnails/pepsi-verizon-pepsi-halftime-ultra-pass-kv2.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/Xdu4tBHywgg/hqdefault.jpg"
   },
   {
     "year": "2022",
