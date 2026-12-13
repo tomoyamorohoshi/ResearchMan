@@ -1,7 +1,98 @@
 {
   "version": 1,
-  "statusAsOf": "2026-12-12",
+  "statusAsOf": "2026-12-13",
   "items": [
+    {
+      "id": "2027-nakajima-park-siaf2027-eness-snowfish",
+      "slug": "2027-nakajima-park-siaf2027-eness-snowfish",
+      "title": "札幌国際芸術祭2027 特別連携会場 さっぽろホワイトイルミネーション中島公園会場 ENESS《SNOWFISH》",
+      "artists": [
+        "ENESS"
+      ],
+      "venue": "中島公園（南9条広場）",
+      "venueType": "other",
+      "prefecture": "北海道",
+      "city": "札幌市中央区",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-28",
+      "status": "upcoming",
+      "admission": "無料",
+      "tags": [
+        "media_art",
+        "installation",
+        "light",
+        "kinetic",
+        "sound"
+      ],
+      "score": 75,
+      "matchReason": "ENESSの新作《SNOWFISH》を世界初公開する屋外展示。札幌市の公式観光サイトによると、人の動きに合わせて光と音が変化する。",
+      "sources": [
+        {
+          "name": "【特別連携会場】さっぽろホワイトイルミネーション中島公園会場",
+          "url": "https://siaf.jp/event/28842/",
+          "kind": "official"
+        },
+        {
+          "name": "SIAF2027 会場一覧",
+          "url": "https://siaf.jp/2027/venue/",
+          "kind": "listing"
+        },
+        {
+          "name": "さっぽろホワイトイルミネーション 中島公園会場",
+          "url": "https://www.sapporo.travel/white-illumination/event/illumination/nakajima/",
+          "kind": "news"
+        }
+      ],
+      "link": "https://siaf.jp/event/28842/",
+      "thumbnail": "/thumbnails/exhibition/2027-nakajima-park-siaf2027-eness-snowfish.jpg",
+      "addedAt": "2026-12-13T01:39:28.141Z",
+      "origin": "auto",
+      "highlight": false
+    },
+    {
+      "id": "2027-mot-brian-eno",
+      "slug": "2027-mot-brian-eno",
+      "title": "ブライアン・イーノ展（仮称）",
+      "artists": [
+        "ブライアン・イーノ"
+      ],
+      "venue": "東京都現代美術館",
+      "venueType": "museum",
+      "prefecture": "東京都",
+      "city": "江東区",
+      "startDate": "2027-11-03",
+      "endDate": "2028-03-05",
+      "status": "upcoming",
+      "admission": "UNKNOWN",
+      "tags": [
+        "media_art",
+        "generative",
+        "installation",
+        "light",
+        "sound",
+        "video_art",
+        "retrospective"
+      ],
+      "score": 90,
+      "matchReason": "公式ページによると、音楽・光・映像・空間・生成的システムに共通する創造の原理として「アンビエント」の思想を捉え直す回顧展。会場は東京都現代美術館。",
+      "sources": [
+        {
+          "name": "ブライアン・イーノ展（仮称）",
+          "url": "https://www.mot-art-museum.jp/exhibitions/ENO/",
+          "kind": "official"
+        },
+        {
+          "name": "museum.or.jp",
+          "url": "https://www.museum.or.jp/event/127445",
+          "kind": "listing"
+        }
+      ],
+      "link": "https://www.mot-art-museum.jp/exhibitions/ENO/",
+      "thumbnail": "/thumbnails/exhibition/2027-mot-brian-eno.jpg",
+      "addedAt": "2026-12-13T01:39:27.173Z",
+      "origin": "auto",
+      "highlight": true
+    },
     {
       "id": "2026-gallery-alpham-yuki-hayashi-light-place-time-and-touch",
       "slug": "2026-gallery-alpham-yuki-hayashi-light-place-time-and-touch",
@@ -2189,7 +2280,7 @@
       "city": "中央区",
       "startDate": "2026-11-04",
       "endDate": "2026-12-12",
-      "status": "ongoing",
+      "status": "ended",
       "admission": "UNKNOWN",
       "tags": [
         "installation",
