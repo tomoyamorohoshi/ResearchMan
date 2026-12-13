@@ -1,5 +1,162 @@
 [
   {
+    "id": "sam3-splat-segmentation",
+    "title": "SAM3 Splat Segmentation",
+    "org": "Chris Rogers",
+    "type": "Tool",
+    "domains": [
+      "Spatial/3D",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "写真から作った3D空間（Gaussian Splat）の中の物を、「excavator（ショベルカー）」のような言葉やクリックで指定して切り分けるBlender用の無料アドオン。",
+    "point": "Gaussian Splat（写真や動画から、ぼんやりした色の粒を大量に並べて実写そっくりの3D空間を作る技術）は、撮った空間が丸ごと一つの塊になり、「この車だけ動かしたい」が難しいのが弱点でした。このアドオンは言葉やクリックで物を指定すると、その部分の粒だけを別の物体として取り出せます。物をどかした跡の地面を周囲の粒で埋める機能や、Blenderの照明で影を落とす機能も実験的に備えています。広告や体験づくりでは、実在の店舗や街角を撮影してから邪魔な物を消す、商品や車だけを抜き出して別の背景に置く、抜き出した物を分解・飛行させる演出を作る、といった使い方が考えられます。書き出したデータはUnreal Engineへ持ち込めるので、撮影現場を素材化してゲーム風の体験やバーチャルプロダクション（CG背景を使う撮影）に回す流れも作れそうです。",
+    "detail": "仕組みはこうです。まずアドオンが3D空間の周りをぐるりと回りながら何枚もの画像を描き出し、1枚ずつMetaの画像切り抜きAI「SAM 3」に見せます。多くの角度で「これは対象だ」と判定された粒に目印を付け、最後に取り残しや飛び散ったゴミを掃除します。いわば、いろいろな方向から撮った写真に蛍光ペンを引いてもらい、多数決で立体のどこを切るか決めるやり方です。\n\nこれまでは専用の編集ソフトで粒を手で囲んで選ぶ作業が中心で、入り組んだ形では手間がかかりました。言葉で「同じ種類の物を全部」まとめて分けられ、切り出し後もBlenderの中でそのまま編集できるのが違いです。一方で、接している同じ種類の物は1つにまとまることがあり、地面の穴埋めは平らか緩い斜面に限られます。撮影時の光や影は消えないため、新しい影は元の影と並んで現れます。\n\n必要なのはBlender 5.3以降、画像生成ツールのComfyUI 0.37以降、約1.75GBのSAM 3モデルと、それを動かせるパソコンです。アドオンはGitHubのReleasesから無料で入手できます。3Dソフトの基本操作が分かる人なら試せる難度です。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "conditional",
+      "note": "アドオン本体はMIT。切り抜きに使うMetaのSAM 3モデルはSAM Licenseの条件に従う必要がある。付属のサンプル3DデータはCC BY、CC BY-NC-ND、MITが混在するので個別に確認が必要"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/chrisrogers3d/sam3_3d_blender53_splat"
+      },
+      {
+        "kind": "video",
+        "url": "https://chrisrogers3d.graphics/sam3_splat/excavator_speed_run_v3.mp4"
+      },
+      {
+        "kind": "post",
+        "url": "https://radiancefields.com/blender-add-on-uses-sam-3-to-cut-splats-into-objects"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/sam3-splat-segmentation.jpg",
+    "relatedWorks": [
+      {
+        "title": "SAM 3 (Segment Anything Model 3)",
+        "description": "このアドオンが切り抜き判定に使うMetaの画像・映像セグメンテーションAI",
+        "url": "https://github.com/facebookresearch/sam3"
+      },
+      {
+        "title": "SuperSplat",
+        "description": "ブラウザで使える定番の無料Gaussian Splat編集ソフト",
+        "url": "https://github.com/playcanvas/supersplat"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "4danything",
+    "title": "4DAnything",
+    "org": "Carnegie Mellon University",
+    "type": "Research",
+    "domains": [
+      "Spatial/3D",
+      "Motion/Body"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "スマホなどで撮った1本の普通の動画から、動く人や動物を「時間とともに形が変わる立体」として丸ごと再現するAI。",
+    "point": "4D（立体に時間の流れを加えたもの）の再現には、これまで多数のカメラで囲んで撮るか、1本の動画を何十分も何時間もかけて計算し直す方法が必要でした。4DAnythingは1台のカメラの動画を入力すると、途中で何度もやり直さずに一気に立体の動きを出力します。走る馬や跳ねるカンガルーのように大きく動く被写体や、一部が物陰に隠れる場面でも、別のコマで見えた情報を使って裏側を補うのが特徴です。広告や体験づくりでは、ペットや出演者の手持ち映像を立体化して好きな角度から回り込む映像にする、撮影済みの素材に後からカメラワークを足す、来場者の動きを立体化してARや空間ディスプレイに登場させる、といった企画の試作に向きそうです。多カメラのスタジオを組まずに立体の動きを試せるので、絵コンテ段階の検証が軽くなります。",
+    "detail": "仕組みは、1枚の写真から立体を作るMetaのAI「SAM 3D」を動画向けに作り替えたものです。コマ同士がお互いを参照しながら形を推定し、出発点となるノイズも全コマで共通にして、ガタつきを抑えます。出来上がるのは基準となる1つの立体（色の粒の集まり）と、それがコマごとにどう変形するかの情報です。粘土の人形を1体作り、各コマのポーズを記録するイメージです。\n\n従来の「動画に合わせて少しずつ調整する」方式との違いは速さで、論文では8コマあたり約2.7分、調整型のLift4Dは約30分とされています。ただし全指標で勝つわけではなく、比較条件によっては他手法が上回る項目もあります。一度に扱うのは1つの対象で、体が分裂するような大きな形の変化は苦手です。\n\n使うにはLinuxとNVIDIA製GPUが必要で、目安は32コマで約24GB、50コマで約48GBのGPUメモリです。コードと重みはGitHubとHugging Faceで公開されていますが、土台のSAM 3D Objectsは利用申請が必要です。Pythonでの環境構築ができるエンジニア向けです。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "research-only",
+      "note": "コードはMIT。公開された重みはSAM License。実行時に使うカメラ・奥行き推定モデルVGGT-Ωが非商用研究ライセンスのため、そのままの構成では商用利用できない"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/nathalie000/4DAnything"
+      },
+      {
+        "kind": "project",
+        "url": "https://4danything.github.io"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.02443"
+      },
+      {
+        "kind": "product",
+        "url": "https://huggingface.co/ncc2/4DAnything"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/4danything.jpg",
+    "relatedWorks": [
+      {
+        "title": "SAM 3D Objects",
+        "description": "4DAnythingの土台となった、1枚の画像から物体の立体を作るMetaのモデル",
+        "url": "https://github.com/facebookresearch/sam-3d-objects"
+      },
+      {
+        "title": "VGGT-Ω",
+        "description": "対象を空間内に配置するためのカメラ位置と奥行きの推定に使われるモデル",
+        "url": "https://github.com/facebookresearch/vggt-omega"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "loopmap",
+    "title": "LoopMap",
+    "org": "Meta Reality Labs / Carnegie Mellon University",
+    "type": "Research",
+    "domains": [
+      "Spatial/3D"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "大量の写真や動画から「どこから撮ったか」と空間の立体形状を割り出すAI。答えを何度も見直すことで、難しい撮影でも崩れにくくした。",
+    "point": "写真から3D空間を作るときは、まず1枚ごとの撮影位置と向きを正確に割り出す必要があり、ここがずれると仕上がり全体が歪みます。最近のAIは一瞬で答えを出せる反面、長い道のりや広い場所では地図がつぶれることがありました。LoopMapは同じAIに自分の答えを繰り返し見直させ、落ち着いたところで自動的に止めます。公開された例では、1000枚を超える車載映像で1回だけの推定だと崩れる街路の形が、繰り返すことで復元されています。広告や体験づくりでは、商店街や会場、建物をまるごと歩いて撮影して3D化する、イベント会場の下見データを作る、撮影場所を立体で保存して後からカメラワークを設計する、といった土台づくりに効きそうです。Gaussian Splat（実写のような3D表現）制作の前処理にも使えます。",
+    "detail": "仕組みは、Metaの立体推定モデルVGGT-Ωを輪のように繰り返し通すものです。各写真の特徴は最初に一度だけ読み取り、毎回それを「原本」として見せ直しながら、前回の推定を手がかりに修正します。下書きを原本と見比べて何度も清書するイメージです。簡単な撮影は少ない回数で終わり、難しい撮影ほど多く回ります。\n\n従来の定番であるCOLMAPなどは、写真同士の対応点を探して少しずつ計算を積み上げる方式です。LoopMapは論文の評価で、撮影位置の正確さを示す点数が78.3と、繰り返さないVGGT-Ωの57.3、従来型の最良値66.4を上回りました。結果はCOLMAP形式で書き出せるため、既存の3D制作の流れにつなげられます。\n\n使うにはPython環境とGPUが必要です。開発側の計測（NVIDIA H200、4回繰り返し）では100枚で約11秒、省メモリ設定では1000枚で約18GBのGPUメモリを使います。ブラウザで操作するデモ画面も同梱されています。非商用ライセンスなので、当面は研究や社内検証向けです。",
+    "license": {
+      "spdx": null,
+      "commercial": "research-only",
+      "note": "FAIR Noncommercial Research License。出力結果も商用目的には使えない。重みの取得にはHugging Faceで氏名・生年月日・所属の入力と同意が必要"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/facebookresearch/loopmap"
+      },
+      {
+        "kind": "project",
+        "url": "https://facebookresearch.github.io/loopmap/"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.10865"
+      },
+      {
+        "kind": "product",
+        "url": "https://huggingface.co/facebook/loopmap"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/loopmap.jpg",
+    "relatedWorks": [
+      {
+        "title": "VGGT-Ω",
+        "description": "LoopMapが繰り返し処理の土台にしているMetaの立体推定モデル",
+        "url": "https://github.com/facebookresearch/vggt-omega"
+      },
+      {
+        "title": "COLMAP",
+        "description": "写真からカメラ位置と3D形状を復元する定番のオープンソースソフト",
+        "url": "https://github.com/colmap/colmap"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "agentic-video-motion-editing-with-point-tracks",
     "title": "Agentic Video Motion Editing with Point Tracks",
     "org": "National Yang Ming Chiao Tung University / University of Waterloo / Adobe Research / University of Maryland",
