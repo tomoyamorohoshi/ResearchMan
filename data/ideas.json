@@ -33415,5 +33415,203 @@
         "desc": "フェルトを切って折り、狙った高さの音を吸ったり遮ったりするパネルを作るシステム。"
       }
     ]
+  },
+  {
+    "id": "2026-12-14-1",
+    "date": "2026-12-14",
+    "title": "弱音で必殺技が出る格闘ゲーム",
+    "pattern": "文脈×技術",
+    "seed": "ShoutがボクシングでÉ描いた「男らしさ」の圧力に、LLMConを掛ける。市販の格闘ゲームを、相手を抱きしめる操作をしないと必殺技が出ない遊び方に組み替えられるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "telefonica-shout",
+        "title": "Shout",
+        "desc": "ボクシングを舞台に、同性愛への偏見と「男らしくあれ」という圧力を描いた映画。"
+      },
+      {
+        "type": "tech",
+        "id": "llmcon",
+        "title": "LLMCon",
+        "desc": "ゲーム本体は変えず、言葉で指示するとAIがコントローラの操作方法を作り替える道具。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-2",
+    "date": "2026-12-14",
+    "title": "海の日は曲から低音が消える",
+    "pattern": "文脈×技術",
+    "seed": "国旗を剥ぎ取ったNo Blue, No Greenの引き算を音でやる。HS-TasNetで生放送の曲をその場で分解し、海水温が上がるほど楽器が1つずつ消える「海なくして音楽なし」ができそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "sos-oceano-no-blue-no-green",
+        "title": "No Blue, No Green",
+        "desc": "ブラジル国旗を剥ぎ取る表現で「海がなければ緑もない」と訴えた環境広告。"
+      },
+      {
+        "type": "tech",
+        "id": "hs-tasnet",
+        "title": "HS-TasNet",
+        "desc": "流れている曲を、歌・ドラム・ベース・その他の音にほぼ同時に分けるAIの仕組み。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-3",
+    "date": "2026-12-14",
+    "title": "全次元でスパイクを走らせる実験",
+    "pattern": "文脈×技術",
+    "seed": "「あらゆる次元で速い」を言い切るX Speedportalを、GPCで本当に試すかも。重力や地面が違う仮想世界でキャラを走らせ、盛大に転ぶ次元まで含めて公開する耐久試験CM。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "adidas-x-speedportal-rick-morty",
+        "title": "X Speedportal Rick & Morty",
+        "desc": "人気アニメと組み、サッカースパイクを「どの次元でも速い」と宣伝した施策。"
+      },
+      {
+        "type": "tech",
+        "id": "gpc",
+        "title": "GPC (Generative Pretraining for Transferable Motor Control)",
+        "desc": "大量の人の動きを学んだAIが、物理法則のある仮想空間で次の動きを予測して体を動かす研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-4",
+    "date": "2026-12-14",
+    "title": "走った心拍が作る手書きMV",
+    "pattern": "文脈×技術",
+    "seed": "心拍や動きで曲が変わるFANTOMの続きを映像で。Vocaloid-Style MV Pipelineに走行中の心拍記録を渡し、苦しい坂で歌詞の文字が暴れる自分だけのMVがゴール直後に届くかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "massive-attack-fantom",
+        "title": "FANTOM（Massive Attack）",
+        "desc": "iPhoneが感じた位置や動き、心拍に合わせて曲のアレンジが毎回変わる作品。"
+      },
+      {
+        "type": "tech",
+        "id": "vocaloid-style-mv-pipeline",
+        "title": "Vocaloid-Style MV Pipeline",
+        "desc": "曲と歌詞から、手書き風の文字が動く歌詞ミュージックビデオを自動で作る仕組み。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-5",
+    "date": "2026-12-14",
+    "title": "常連に乾杯する同名の町の店主",
+    "pattern": "文脈×技術",
+    "seed": "同じ名前の町のバーをつないだTocayosに、talkinghead を掛ける。遠くの町の店主の写真と声を手元のPCで動かし、閉店した夜でも「同じ名の町へようこそ」と迎える窓ができそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "heineken-tocayos",
+        "title": "Tocayos",
+        "desc": "スペインで同じ名前を持つ町のバー同士をつなぎ、飲食業界を支えた施策。"
+      },
+      {
+        "type": "tech",
+        "id": "talkinghead",
+        "title": "talkinghead",
+        "desc": "写真1枚と音声から、口の動きが合った話す動画を手元のPCで作る軽いAI。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-6",
+    "date": "2026-12-14",
+    "title": "ロボが撮る粘土アニメの撮影所",
+    "pattern": "技術×技術",
+    "seed": "lemo-animiが考えた物語とコマ割りを、Masked Visual Actions for Unified World Modelingに渡すかも。人形の動きからロボの手つきを逆算し、本物の粘土を夜通しコマ撮りさせる。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "lemo-animi",
+        "title": "lemo-animi",
+        "desc": "一文を渡すと、AIが物語や人形画像を作り、コマ撮り風の短編に仕上げる道具。"
+      },
+      {
+        "type": "tech",
+        "id": "masked-visual-actions-for-unified-world-modeling",
+        "title": "Masked Visual Actions for Unified World Modeling (MVA)",
+        "desc": "物の動かしたい軌道を与えると、それに必要なロボットの動作まで作れる研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-7",
+    "date": "2026-12-14",
+    "title": "落書きの部屋の家具が歩き出す",
+    "pattern": "技術×技術",
+    "seed": "Recursive Code World Modelsで子どもの部屋の絵を編集できる3D世界にし、3AGameFactory-Motionで椅子や照明に骨を入れる。「脚の長い順に行進して」で絵が芝居を始めるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "recursive-code-world-models",
+        "title": "Recursive Code World Models (RCWM)",
+        "desc": "1枚の絵から、AIがプログラムを書いて部品まで編集できる3D空間を組み立てる研究。"
+      },
+      {
+        "type": "tech",
+        "id": "3agamefactory-motion",
+        "title": "3AGameFactory-Motion（Agentic Motion Framework）",
+        "desc": "人や動物、機械などの3Dモデルに骨組みを入れ、文章の指示で動かす仕組み。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-8",
+    "date": "2026-12-14",
+    "title": "他人の視線を耳で追体験する旅",
+    "pattern": "技術×技術",
+    "seed": "ReViVで一人称の旅行動画から撮影者の視線と周りの奥行きを復元し、Sonic Stageで立体音響に変える。目が見えにくい家族が「あなたが振り向いた方向」を耳でたどれるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "reviv",
+        "title": "ReViV (Reconstructing the Viewer and the View in 4D from Monocular Egocentric Video)",
+        "desc": "自分目線の動画1本から、撮影者の体や視線の動きと周囲の奥行きを復元する研究。"
+      },
+      {
+        "type": "tech",
+        "id": "sonic-stage",
+        "title": "Sonic Stage",
+        "desc": "会話中心の動画を、目が見えにくい人にも場面がわかる立体的な音に変える仕組み。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-9",
+    "date": "2026-12-14",
+    "title": "沈黙だけをつなぐ予告編",
+    "pattern": "転用",
+    "seed": "Kerfの無音カットを裏返し、捨てられる沈黙だけを残すかも。社長会見や家族の電話から言いよどみと間だけをつなぎ、「言えなかった時間」を見せる相談窓口の広告ができそう。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "kerf",
+        "title": "Kerf",
+        "desc": "動画編集ソフトの中で、無音部分の削除や字幕づけなどを手伝う無料の道具集。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-14-10",
+    "date": "2026-12-14",
+    "title": "逃げ遅れる自分を見る防災訓練",
+    "pattern": "転用",
+    "seed": "Agentic Video Motion Editing with Point Tracksを映像の手直しでなく防災に使う。自分が映る避難訓練の動画を「30秒立ち止まった」に書き換え、起こりえた失敗を本人に見せられるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "agentic-video-motion-editing-with-point-tracks",
+        "title": "Agentic Video Motion Editing with Point Tracks",
+        "desc": "撮影済みの動画の人の動きを、文章の指示でAIが書き換えて作り直す研究。"
+      }
+    ]
   }
 ]
