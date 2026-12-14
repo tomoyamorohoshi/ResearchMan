@@ -1,7 +1,89 @@
 {
   "version": 1,
-  "statusAsOf": "2026-12-13",
+  "statusAsOf": "2026-12-14",
   "items": [
+    {
+      "id": "2026-hyogo-prefectural-museum-of-art-kurokawa-gaku-echolocat",
+      "slug": "2026-hyogo-prefectural-museum-of-art-kurokawa-gaku-echolocat",
+      "title": "注目作家紹介プログラム チャンネル17 黒川岳「エコーロケーション」",
+      "artists": [
+        "黒川岳"
+      ],
+      "venue": "兵庫県立美術館",
+      "venueType": "museum",
+      "prefecture": "兵庫県",
+      "city": "神戸市中央区",
+      "startDate": "2026-11-28",
+      "endDate": "2027-01-31",
+      "status": "ongoing",
+      "admission": "無料",
+      "tags": [
+        "sound",
+        "installation",
+        "sculpture",
+        "video_art"
+      ],
+      "score": 67,
+      "matchReason": "音を物質の振動として扱い、建築を彫刻や音器として捉える構成の個展。竜山石や鉄の新作とパフォーマンス映像が展示される（アトリエ1の公開は土曜のみ、作家の実演は中止）。",
+      "sources": [
+        {
+          "name": "黒川岳 エコーロケーション｜兵庫県立美術館",
+          "url": "https://www.artm.pref.hyogo.jp/exhibition/channel17_kurokawa/index.html",
+          "kind": "official"
+        },
+        {
+          "name": "ART iT",
+          "url": "https://www.art-it.asia/exhibitions/49288935/",
+          "kind": "listing"
+        }
+      ],
+      "link": "https://www.artm.pref.hyogo.jp/exhibition/channel17_kurokawa/index.html",
+      "thumbnail": "/thumbnails/exhibition/2026-hyogo-prefectural-museum-of-art-kurokawa-gaku-echolocat.jpg",
+      "addedAt": "2026-12-14T01:56:10.053Z",
+      "origin": "auto",
+      "highlight": false
+    },
+    {
+      "id": "2026-hr-izuokawa-tuomas-laitinen-oto-no-genei",
+      "slug": "2026-hr-izuokawa-tuomas-laitinen-oto-no-genei",
+      "title": "トゥオマス・A・ライティネン「Oto no Genei — 音の幻影」",
+      "artists": [
+        "Tuomas A. Laitinen（トゥオマス・A・ライティネン）"
+      ],
+      "venue": "HR（旧・ヒロ画廊伊豆大川）",
+      "venueType": "gallery",
+      "prefecture": "静岡県",
+      "city": "賀茂郡東伊豆町",
+      "startDate": "2026-11-28",
+      "endDate": "2027-01-17",
+      "status": "ongoing",
+      "admission": "無料",
+      "tags": [
+        "sound",
+        "installation",
+        "light",
+        "media_art"
+      ],
+      "score": 70,
+      "matchReason": "特殊なスピーカーによる立体音響と繊細な照明で、音に包まれる空間をつくるサウンドインスタレーション。開館は土・日・祝日で、2027年1月1日〜8日は休館。",
+      "sources": [
+        {
+          "name": "HR",
+          "url": "https://www.hr-izuokawa.com/",
+          "kind": "official"
+        },
+        {
+          "name": "ART iT",
+          "url": "https://www.art-it.asia/exhibitions/77330269/",
+          "kind": "listing"
+        }
+      ],
+      "link": "https://www.hr-izuokawa.com/",
+      "thumbnail": "/thumbnails/exhibition/2026-hr-izuokawa-tuomas-laitinen-oto-no-genei.jpg",
+      "addedAt": "2026-12-14T01:52:58.615Z",
+      "origin": "auto",
+      "highlight": false
+    },
     {
       "id": "2027-nakajima-park-siaf2027-eness-snowfish",
       "slug": "2027-nakajima-park-siaf2027-eness-snowfish",
