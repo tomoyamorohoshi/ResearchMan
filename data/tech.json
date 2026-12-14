@@ -1,5 +1,163 @@
 [
   {
+    "id": "surround",
+    "title": "Surround (Camera-Controllable 360° Video Generation from Sparse Views)",
+    "org": "Meta / Carnegie Mellon University",
+    "type": "Research",
+    "domains": [
+      "GenVideo",
+      "Spatial/3D"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "数枚の写真とカメラの通り道を指定すると、その場所を移動しながら撮ったような360°動画を生成する研究。推論コードとモデルを2026年12月に公開。",
+    "point": "何がすごいかというと、普通のカメラで撮った1〜8枚程度の写真から、前後左右すべてが映る360°動画を作れて、しかも「カメラをどう動かすか」を自分で指定できる点です。通常の動画生成AIは、カメラが向きを変えると写っていなかった場所がつじつまの合わない絵になりがちですが、Surroundは先に空間の大まかな立体データを作ってから描くため、場所の一貫性を保ちやすくなっています。広告や体験づくりでは、ロケハン写真数枚から「会場を歩き回る」VR下見映像を作る、店舗や展示空間の没入映像を試作する、ドーム型・LED空間向けの背景映像の当たりを付ける、といった使い方が考えられます。ただしライセンスは非商用の研究用なので、現状は社内検証や表現の研究までで、案件の納品物には使えません。",
+    "detail": "仕組みは2段階です。まず写真から3D復元AIで撮影位置と点群（空間を無数の点で表した、粗い立体模型のようなもの）を推定します。次に、指定したカメラの通り道に沿ってその点群を360°パノラマとして描き、それを下絵にして動画生成AI（NVIDIAのCosmos3 Nanoを追加学習したもの）が細部を仕上げます。元の写真も参照し続けるので、下絵の欠けや歪みを補正できます。\n\n従来の、パノラマ画像1枚から360°映像を作る手法では、元の視点から離れた場所に穴が残りやすいのが弱点でした。Surroundは複数の写真を手がかりにでき、公式ページではその穴を埋められる例が示されています。出力は最大2880×1440で、4ステップで描く高速版は1920×960を毎秒6.8コマ（データセンター向けGPU B200を1枚使用）で生成します。できた映像を3D Gaussian Splatting（写真のような3D空間表現）に変換してブラウザで歩き回るデモもあります。\n\n使うには、Python・PyTorch・CUDA環境を組めるエンジニアが必要です。1440p版は81コマの生成に約96GBのGPUメモリが必要で、それより小さいGPUでは960p版が推奨されています。コードはGitHub、モデルはHugging Faceで申請して入手します。",
+    "license": {
+      "spdx": null,
+      "commercial": "research-only",
+      "note": "大部分がFAIR Noncommercial Research License（非商用の研究用）。同梱のCosmos関連コードはOpenMDW-1.1。モデルの入手には、氏名・生年月日・所属の登録が必要"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/facebookresearch/surround"
+      },
+      {
+        "kind": "project",
+        "url": "https://facebookresearch.github.io/surround/"
+      },
+      {
+        "kind": "product",
+        "url": "https://huggingface.co/facebook/surround"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/surround.jpg",
+    "relatedWorks": [
+      {
+        "title": "Matrix-3D",
+        "description": "画像や文章からパノラマ動画を作り、歩ける3D空間に変換するSkyworkのオープンソース。公式ページの比較対象",
+        "url": "https://github.com/SkyworkAI/Matrix-3D"
+      },
+      {
+        "title": "MapAnything",
+        "description": "写真から空間の形とカメラ位置を推定するMetaとCMUの3D復元モデル。Surroundの導入手順でも使う",
+        "url": "https://github.com/facebookresearch/map-anything"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "loxi-edit",
+    "title": "Loxi-Edit",
+    "org": "Soul AI Lab（Loxinityチーム）",
+    "type": "Research",
+    "domains": [
+      "GenVideo",
+      "Motion/Body"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "映像の中の演者を、1枚の参照画像のキャラクターへリアルタイム級の速度で差し替えるモデル。動き・表情・背景は元の映像を保つ。",
+    "point": "何がすごいかというと、キャラクター1枚の絵や写真を渡すだけで、演者の動きと表情をそのまま引き継いだ「中身の入れ替え」映像を、ライブ配信を狙える速さで作れる点です。モーションキャプチャ用のスーツや3Dキャラのモデリングは要りません。差し替え先は実写の人物、アニメキャラ、動物に対応します。作者の測定では、高性能GPU4枚で毎秒41コマ、1コマあたりの遅れは約0.4秒です。広告や体験づくりでは、来場者の動きがそのままブランドキャラクターになる鏡型サイネージ、着ぐるみなしのキャラ生配信、1回の演技から複数キャラ版の動画を量産する企画などが考えられます。なお数値は作者の自己申告で、同梱のWebデモは「撮ってから送って生成する」方式なので、完全な生中継にするには追加の開発が必要です。",
+    "detail": "仕組みは、13億パラメータの小型の動画生成モデル（Wan2.1の1.3B版が土台）を、4回の描き直しで1コマ分が仕上がるように軽くしたものです。映像を先頭から順に処理し、直前までの出来上がりを覚えておいて次のコマに使うため、キャラの見た目が途中で崩れにくくなっています。さらに描く工程を分担させ、複数のGPUで流れ作業のように処理して速度を出しています。\n\n従来のキャラ差し替えAIの多くは、動画を撮り終えてから時間をかけて変換するものでした。Loxi-Editは入力が届くそばから変換する点が違います。作者の評価では、口の動きの一致などの指標で他のストリーミング手法を上回り、30本の映像を使った目隠し比較では3手法中64.4%で1位に選ばれています。\n\n使うには、CUDA対応のNVIDIA GPUとPython 3.10の環境、いくつかの高速化ライブラリを自分で組めるエンジニアが必要です。公表の速度はRTX PRO 6000を4枚使った構成のものです。コードはGitHub、モデルはHugging Faceから無料で入手でき、ブラウザでWebカメラを使うデモも同梱されています（処理は768×576・毎秒24コマ、録画は最長5分）。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "ok",
+      "note": "コードとモデルはApache-2.0表記。実在の人物の顔や姿を使う場合は、本人の許諾が別途必要"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/Soul-AILab/Loxi-Edit"
+      },
+      {
+        "kind": "project",
+        "url": "https://soul-ailab.github.io/loxi-edit/"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.12697"
+      },
+      {
+        "kind": "product",
+        "url": "https://huggingface.co/Soul-AILab/Loxi-Edit"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/loxi-edit.jpg",
+    "relatedWorks": [
+      {
+        "title": "Wan2.2（Wan-Animate）",
+        "description": "参照画像のキャラを動かす・動画内の人物を差し替える公開モデルを含むAlibabaの動画生成モデル群",
+        "url": "https://github.com/Wan-Video/Wan2.2"
+      },
+      {
+        "title": "PersonaLive",
+        "description": "1枚の顔写真をライブ配信向けにリアルタイムで動かす研究（学術研究用と明記）",
+        "url": "https://github.com/GVCLab/PersonaLive"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "sana-video-2-5",
+    "title": "SANA-Video 2.5",
+    "org": "NVIDIA（NVlabs）",
+    "type": "Research",
+    "domains": [
+      "GenVideo",
+      "Audio/Music"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "文章から、ステレオ音声つきの5〜15秒・768p動画を1枚のGPUで高速に生成する公開モデル。学習コードと追加学習の仕組みも公開。",
+    "point": "何がすごいかというと、映像とセリフ・音楽・効果音を一度にまとめて作れて、しかもとても速い点です。作者の測定では、4ステップ版はデータセンター向けGPU1枚で、5秒の音つき動画を2.9秒で生成します。つまり再生時間より短い時間で出来上がる計算です。広告づくりでは、絵コンテ代わりの音つきラフ動画をその場で何十案も出す、打ち合わせ中に演出やセリフを言い換えて見比べる、体験型の展示で来場者の言葉をすぐ映像にして返す、といった使い方が考えられます。追加学習の仕組みもあるので、商品やキャラクターの見た目、世界観の寄せ込みも試せます。公開モデルを自社の環境で動かせるため、未発表の商品情報を外部サービスに送らずに検証できるのも利点です。",
+    "detail": "仕組みは、映像を描く140億パラメータの本体の横に、音を作る約20億規模の小さな流れを並べ、時間の位置を合わせて情報をやり取りさせるものです。映像担当と音担当が同じ時間軸のメモを見せ合いながら作るイメージです。長い動画でもメモリの持ち方が膨らみにくい「線形アテンション」という省エネ型の計算を使い、さらに大型モデルを先生役にして、4回または8回の描き直しで仕上がる高速版を育てています。\n\n従来の高品質な音つき動画生成は、大きなモデルで時間がかかるのが普通でした。作者の比較では、先生役の50ステップ版より約45倍速く、8ステップ版は音と映像のタイミングの合い方でもLTX-2.5の高速版を上回ったとしています（いずれも自己申告の測定です）。\n\n使うには、NVIDIA GPUとコマンド操作の知識が必要です。解像度1344×768・毎秒24コマで、5秒の生成に約46GB、10〜15秒には80GB級のGPUメモリが要るため、一般的なゲーム用PCでは厳しく、業務用GPUかクラウドが現実的です。コードはGitHub、モデルはHugging Faceから入手できます。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "conditional",
+      "note": "モデルの重みはApache 2.0表記。ただし高速版（少ステップ版）と音声の変換部品にはMiniMax H3 Community License（利用ルールを含む）がかかるため、商用前に条件確認が必要"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/NVlabs/Sana"
+      },
+      {
+        "kind": "project",
+        "url": "https://nvlabs.github.io/Sana/Video25/"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2611.37711"
+      },
+      {
+        "kind": "product",
+        "url": "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/sana-video-2-5.jpg",
+    "relatedWorks": [
+      {
+        "title": "LTX-2",
+        "description": "映像と音声を同時に生成するLightricksの公開モデル。作者が比較対象にしている系列",
+        "url": "https://github.com/Lightricks/LTX-2"
+      },
+      {
+        "title": "Ovi",
+        "description": "文章や画像から音つき動画を生成するCharacter AIのオープンソースモデル",
+        "url": "https://github.com/character-ai/Ovi"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "sam3-splat-segmentation",
     "title": "SAM3 Splat Segmentation",
     "org": "Chris Rogers",
