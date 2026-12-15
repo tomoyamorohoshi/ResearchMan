@@ -1,6 +1,13 @@
 {
   "version": 1,
   "venues": {
+    "21_21 DESIGN SIGHT": {
+      "lat": 35.6674127,
+      "lng": 139.7301349,
+      "source": "nominatim",
+      "query": "21_21 DESIGN SIGHT 港区 東京都",
+      "checkedAt": "2026-12-15"
+    },
     "Art Center NEW": {
       "lat": 35.4619508,
       "lng": 139.6270915,
@@ -63,6 +70,13 @@
       "source": "nominatim",
       "query": "SOMPO美術館 新宿区 東京都",
       "checkedAt": "2026-11-29"
+    },
+    "WHAT MUSEUM": {
+      "lat": 35.6206847,
+      "lng": 139.7485642,
+      "source": "nominatim",
+      "query": "WHAT MUSEUM 品川区 東京都",
+      "checkedAt": "2026-12-15"
     },
     "gallery αM": {
       "lat": 35.6919295,

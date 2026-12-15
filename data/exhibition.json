@@ -1,7 +1,180 @@
 {
   "version": 1,
-  "statusAsOf": "2026-12-14",
+  "statusAsOf": "2026-12-15",
   "items": [
+    {
+      "id": "2027-what-museum-we-are-the-house",
+      "slug": "2027-what-museum-we-are-the-house",
+      "title": "WE ARE THE HOUSE―向井山朋子＋高田冬彦（居候）",
+      "artists": [
+        "向井山朋子",
+        "高田冬彦"
+      ],
+      "venue": "WHAT MUSEUM",
+      "venueType": "museum",
+      "prefecture": "東京都",
+      "city": "品川区",
+      "startDate": "2027-01-19",
+      "endDate": "2027-03-22",
+      "status": "upcoming",
+      "admission": "一般1,500円",
+      "tags": [
+        "installation",
+        "video_art",
+        "sound"
+      ],
+      "score": 60,
+      "matchReason": "向井山朋子が新作《Hammerklavier》などの大型インスタレーションで会場を「家」に変え、高田冬彦が映像作品で介入する空間型の展覧会。",
+      "sources": [
+        {
+          "name": "WE ARE THE HOUSE―向井山朋子＋高田冬彦（居候）",
+          "url": "https://what.warehouseofart.org/exhibitions/we_are_the_house",
+          "kind": "official"
+        },
+        {
+          "name": "artscape",
+          "url": "https://artscape.jp/exhibitions/81305/",
+          "kind": "listing"
+        }
+      ],
+      "link": "https://what.warehouseofart.org/exhibitions/we_are_the_house",
+      "thumbnail": "/thumbnails/exhibition/2027-what-museum-we-are-the-house.jpg",
+      "addedAt": "2026-12-15T01:51:47.124Z",
+      "origin": "auto",
+      "highlight": false
+    },
+    {
+      "id": "2026-2121-design-sight-learning-from-hojoki",
+      "slug": "2026-2121-design-sight-learning-from-hojoki",
+      "title": "企画展「方丈記に学ぶ –生きるを編み直す小さな建築–」",
+      "artists": [
+        "塚本由晴（展覧会ディレクター）",
+        "江頭慎",
+        "大室佑介+川長組",
+        "小渕祐介+中村純",
+        "正田智樹+竹中工務店+veig",
+        "須田悦弘",
+        "2m26",
+        "山口晃"
+      ],
+      "venue": "21_21 DESIGN SIGHT",
+      "venueType": "museum",
+      "prefecture": "東京都",
+      "city": "港区",
+      "startDate": "2026-08-28",
+      "endDate": "2027-01-11",
+      "status": "ongoing",
+      "admission": "一般1,700円",
+      "tags": [
+        "architecture",
+        "installation",
+        "video_art"
+      ],
+      "score": 65,
+      "matchReason": "複数の小さな庵とそれらを結ぶ小道を会場内に展開する、空間型の建築・デザイン展。江頭慎の出品作は、ピンホールカメラの装置で撮った映像を吊りスクリーンに投影する。",
+      "sources": [
+        {
+          "name": "企画展「方丈記に学ぶ –生きるを編み直す小さな建築–」",
+          "url": "https://www.2121designsight.jp/program/hojoki/",
+          "kind": "official"
+        },
+        {
+          "name": "美術手帖",
+          "url": "https://bijutsutecho.com/exhibitions/18494",
+          "kind": "listing"
+        }
+      ],
+      "link": "https://www.2121designsight.jp/program/hojoki/",
+      "thumbnail": "/thumbnails/exhibition/2026-2121-design-sight-learning-from-hojoki.jpg",
+      "addedAt": "2026-12-15T01:51:46.045Z",
+      "origin": "auto",
+      "highlight": false
+    },
+    {
+      "id": "2026-hirosaki-moca-taisho-reiwa-avant-garde",
+      "slug": "2026-hirosaki-moca-taisho-reiwa-avant-garde",
+      "title": "大正⇄令和アヴァンギャルド展",
+      "artists": [
+        "市原えつこ",
+        "笹本晃",
+        "泉田剛",
+        "おおだいらまこ",
+        "小森はるか+瀬尾夏美",
+        "雨宮庸介",
+        "畠山直哉",
+        "阿部合成",
+        "今和次郎",
+        "今純三",
+        "棟方志功",
+        "萬鐵五郎"
+      ],
+      "venue": "弘前れんが倉庫美術館",
+      "venueType": "museum",
+      "prefecture": "青森県",
+      "city": "弘前市",
+      "startDate": "2026-12-04",
+      "endDate": "2027-05-16",
+      "status": "ongoing",
+      "admission": "一般1,600円",
+      "tags": [
+        "media_art",
+        "installation",
+        "video_art"
+      ],
+      "score": 70,
+      "matchReason": "市原えつこの《デジタルシャーマン・プロジェクト》（人型ロボットを使う作品）と、笹本晃の大型インスタレーション《スピリッツの3乗》が出品作に含まれる。大正期の前衛作家と現代の作家を並べて紹介する美術館の企画展。",
+      "sources": [
+        {
+          "name": "大正⇄令和アヴァンギャルド展",
+          "url": "https://www.hirosaki-moca.jp/exhibitions/avant-garde/",
+          "kind": "official"
+        },
+        {
+          "name": "artscape",
+          "url": "https://artscape.jp/exhibitions/82995/",
+          "kind": "listing"
+        }
+      ],
+      "link": "https://www.hirosaki-moca.jp/exhibitions/avant-garde/",
+      "thumbnail": "/thumbnails/exhibition/2026-hirosaki-moca-taisho-reiwa-avant-garde.jpg",
+      "addedAt": "2026-12-15T01:51:45.150Z",
+      "origin": "auto",
+      "highlight": false
+    },
+    {
+      "id": "2026-gallery-10toh-wayatani-pocket-park",
+      "slug": "2026-gallery-10toh-wayatani-pocket-park",
+      "title": "わやたに個展「ポケットパーク」",
+      "artists": [
+        "わやたに"
+      ],
+      "venue": "Gallery 10[TOH]",
+      "venueType": "gallery",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-25",
+      "status": "ongoing",
+      "admission": "無料",
+      "tags": [
+        "media_art",
+        "installation"
+      ],
+      "score": 67,
+      "matchReason": "メディアアーティストが自ら開発したデバイスによるインタラクティブ作品を発表する個展。1990年代末〜2000年代初頭のビデオゲーム開発史へのオマージュを含む。",
+      "sources": [
+        {
+          "name": "「ポケットパーク」",
+          "url": "https://www.yoyogibroadway.com/post/%E3%80%8C%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%91%E3%83%BC%E3%82%AF%E3%80%8D",
+          "kind": "official"
+        }
+      ],
+      "link": "https://www.yoyogibroadway.com/post/%E3%80%8C%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%91%E3%83%BC%E3%82%AF%E3%80%8D",
+      "thumbnail": "/thumbnails/exhibition/2026-gallery-10toh-wayatani-pocket-park.jpg",
+      "addedAt": "2026-12-15T01:48:44.906Z",
+      "origin": "auto",
+      "highlight": false
+    },
     {
       "id": "2026-hyogo-prefectural-museum-of-art-kurokawa-gaku-echolocat",
       "slug": "2026-hyogo-prefectural-museum-of-art-kurokawa-gaku-echolocat",
