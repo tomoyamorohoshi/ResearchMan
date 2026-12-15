@@ -1,5 +1,209 @@
 [
   {
+    "id": "carton-clock-2026",
+    "title": "Carton Clock（飲料紙パックの振り子時計）",
+    "summary": "空の飲料紙パックを歯車などの部品に仕立て、1時間超動く振り子時計を自作。専用の治具と設計ツールで歯を成形する。",
+    "client": "Niklas Roy",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新",
+      "テクノロジー×アイデア"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://www.niklasroy.com/carton-clock/",
+    "thumbnail": "/thumbnails/carton-clock-2026.jpg",
+    "videoId": "",
+    "overview": "アーティストのNiklas Royがベルリンで制作した、空の飲料紙パックを主な材料とする機械式の振り子時計。歯車、側板、重りに紙パックを使い、竹串、紙ストロー、紐、ナット、ホットグルーで組み上げた。長さ1m超の振り子とアンカー式脱進機を備え、秒・分・時の針を重りの力で動かす。1回の巻き上げで1時間強動く。時計を支える三脚と、製作用の3Dプリント治具は紙パック製ではない。",
+    "background": "Royは先にドイツの時計産地グラスヒュッテで、廃材を使った振り子時計「Glashütte Trash Clock」を制作した。同作では車軸や軸受けに塩ビ管を使うなどしており、本人はこれを「ずる」と捉えていた。そこで次作として、材料をどこまで切り詰められるかに挑んだのが本作である。紙パック集めには近所の人も協力した。秒針だけを持つ試作機は7.5分の稼働にとどまり、そこから改良を重ねた。",
+    "execution": "歯車と脱進機は、AIのClaudeにコードを書かせた2つのブラウザツール「Cartongears」「Cartontick」で設計。型紙と3Dプリント用の治具データを出力し、歯を成形するプレス治具や接着治具で精度を確保した。3Dプリント品は道具に徹し、時計の部品には使わない。重りは紙パックにナットを詰めたもので、4個の滑車を介して約2.5m引き上げる。外観は事前に図面化せず、部品を動く位置に接着して作った。",
+    "evaluationImpact": "捨てられる紙パックを、精度が求められる時計の歯車にまで使えると実物で示した点が核。帯状の紙パックを治具で歯の形にする手法と、型紙や治具を生成するブラウザツールは、他の紙工作や機構づくりへの応用が見込める。デジタル設計とAIを道具づくりに使い、仕上げは手作業で行う制作アプローチも特徴。精度には課題が残り、時計はやや速く進むと本人が記している。",
+    "relatedWorks": [
+      {
+        "title": "Glashütte Trash Clock",
+        "description": "Niklas Royによる前作。グラスヒュッテで廃材から制作した、実際に動く振り子時計。",
+        "url": "https://niklasroy.com/gtc"
+      },
+      {
+        "title": "Cartongears",
+        "description": "飲料紙パックで歯車を作るための型紙と治具を生成するブラウザツール。",
+        "url": "https://www.niklasroy.com/carton-clock/tools/cartongears.html"
+      },
+      {
+        "title": "Cartontick",
+        "description": "紙パック時計の脱進機を設計し、型紙と接着治具のモデルを生成するブラウザツール。",
+        "url": "https://www.niklasroy.com/carton-clock/tools/cartontick.html"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Installation",
+      "Tech/3D",
+      "Theme/Art",
+      "Theme/Sustainability"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "",
+    "gateTier": "accept",
+    "discoveryLens": 4
+  },
+  {
+    "id": "casa-macha-identity-2026",
+    "title": "Casa Macha identity",
+    "summary": "商品の主役であるチリオイルを机に注いで文字を作り、不揃いな形を生かしてロゴにしたサルサ・マチャのID。",
+    "client": "Casa Macha",
+    "agency": "Saint-Urbain",
+    "categories": [
+      "コンテンツ革新",
+      "ブランドエクスペリエンス"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "北米"
+    ],
+    "link": "https://www.creativeboom.com/news/how-saint-urbain-made-a-logo-by-pouring-chilli-oil-onto-a-desk/",
+    "thumbnail": "/thumbnails/casa-macha-identity-2026.jpg",
+    "videoId": "",
+    "overview": "Casa Machaは、シェフのAlejandro SilvaとMelissa Cohnによる新しいサルサ・マチャ（油、ナッツ、乾燥唐辛子を使うメキシコの調味料）のブランド。Saint-Urbainがアイデンティティとパッケージを手がけた。机にチリオイルを注いで作った文字をワードマークにし、スプーンを持つチュパカブラをマスコットに据えた。展開は瓶のラベルからポスター、SNS、写真、グッズに及ぶ。",
+    "background": "当初は限定品の予定だったが、求める声が続き、定番ソースに加えて変わり種や限定品、シェフとのコラボを展開するブランドになった。クライアントが求めたのは、大手調味料ブランドと並んでも棚で目立つ、大胆で独創的かつ楽しい表現。サルサ・マチャがメキシコ料理だけのものではないと伝えることも望まれた。スタジオは、ありがちなメキシコ料理のイメージに頼らない方向を取った。",
+    "execution": "油っぽく流れるロゴという発想は早い段階で生まれ、実際にチリオイルを机に注いでワードマークを作った。手描きでは出ない不規則な形や揺らぎを残し、文字がラベルを滑り落ちるように見せる。商品名や原材料には小さくても読めるPerfektta、首元の封には手書き風のABC Stefanを使用。濃い文字と鮮やかな黄色を対比させ、味ごとの色分けやコラボ相手の名前を入れる欄も設けた。",
+    "evaluationImpact": "商品そのものを画材にすることで、ソースの粘りや流れがそのままロゴの個性になった点が特徴。Saint-UrbainのAlex Ostroffは、手触りがあり少し予測できない形が効いていると述べている。強いロゴと整った情報書体を組み合わせ、今後の味の追加にも対応できる仕組みにした。同氏によれば、クライアントは修正なしの初回案で承認した。",
+    "relatedWorks": [
+      {
+        "title": "Yoshi（Saint-Urbain）",
+        "description": "同じSaint-Urbainが手がけた抹茶リキュールブランドのデザイン。",
+        "url": "https://thedieline.com/forget-matcha-lattes-yoshi-is-a-premium-matcha-spirit/"
+      },
+      {
+        "title": "Massi's（Saint-Urbain）",
+        "description": "同じSaint-Urbainによる、昔ながらのイタリアらしい魅力を打ち出したブランドアイデンティティ。",
+        "url": "https://www.printmag.com/branding-identity-design/massis-identity-by-saint-urbain/"
+      },
+      {
+        "title": "Entrée（Saint-Urbain）",
+        "description": "テーブルセッティングから着想を得た、Saint-Urbainによるビジュアルアイデンティティ。",
+        "url": "https://thedieline.com/saint-urbain-takes-inspiration-from-table-settings-for-entres-visual-identity/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Product",
+      "Theme/Food",
+      "Theme/Art"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "creativeboom",
+    "gateTier": "accept",
+    "discoveryLens": 2
+  },
+  {
+    "id": "the-marathon-before-the-marathon-2026",
+    "title": "The marathon before the marathon",
+    "summary": "走者自身の自宅防犯カメラで撮り、大会当日を一切映さず練習の出発と帰宅でマラソンを描いた映像施策。",
+    "client": "Barfoot & Thompson（Auckland Marathonのスポンサー）",
+    "agency": "Pitchblack Partners / Jetblack",
+    "categories": [
+      "コンテンツ革新",
+      "カルチャーインサイト"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "オセアニア"
+    ],
+    "link": "https://campaignbrief.com/barfoot-thompson-uses-runners-security-cameras-to-film-the-marathon-nobody-sees-in-new-campaign-via-pitchblack-partners/",
+    "thumbnail": "/thumbnails/the-marathon-before-the-marathon-2026.jpg",
+    "videoId": "",
+    "overview": "ニュージーランドの不動産会社Barfoot & Thompsonが、タイトルパートナーを務めるAuckland Marathonに向けて展開した施策。ランナー自身の自宅防犯カメラ映像を使い、大会当日の場面は1コマも入れず、早朝や夜の出発と帰宅といった地道な準備の姿を「マラソンの前のマラソン」として描いた。制作はPitchblack PartnersとJetblack。",
+    "background": "同社はハーフマラソンとキッズマラソンの主要スポンサーを経て、2022年に本大会のタイトルパートナーとなった。本施策は、ランナーがレースより前に何百回も越えているのは自宅の玄関だという着眼に基づく。同社のブランド責任者Catherine Teohは「マラソンは当日ではなく家から始まる」と述べており、不動産会社の「家」と競技を結びつけている。",
+    "execution": "撮影にはランナーが自宅に設置している防犯カメラを使用。レース当日を完全に外し、玄関から走り出し、戻ってくる早朝や夜遅くの飾り気のない瞬間で構成した。Pitchblack PartnersのECD、Tom Paineは、練習で最も難しい距離はベッドから玄関までの数メートルかもしれないと語っている。クリエイティブはPitchblack、制作はJetblack、メディアはTogether。",
+    "evaluationImpact": "大会協賛の表現で定番になりがちな当日の高揚感を使わず、誰も見ていない練習の時間に主役を移した点が新しい。生活の場にある防犯カメラを撮影機材に読み替えることで、演出では出しにくい日常の実感を映像にし、玄関という起点を通じて住まいを扱う企業が協賛する理由にもつなげている。他の競技や継続的な習慣を描く企画にも転用できる手法。",
+    "relatedWorks": [
+      {
+        "title": "The Doorbell（United Way Halifax / Wunder）",
+        "description": "ドアベルカメラで撮影し、家の視点からホームレス問題を描いたホリデー期の映像。",
+        "url": "https://strategyonline.ca/?p=251499"
+      },
+      {
+        "title": "Burger King × Uber Eats ドアベル映像広告（MullenLowe）",
+        "description": "マスコットのKingが家々を訪ね、Ringのカメラに映った映像をつないで広告にした施策。",
+        "url": "https://www.restaurantdive.com/news/burger-king-splices-doorbell-footage-into-video-ad-for-uber-eats-delivery/565133/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Film",
+      "Theme/Sports",
+      "Tech/Device"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "campaignbrief",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "uber-courier-breakup-day-2026",
+    "title": "Uber Courier 元恋人の私物回収配送（Breakup Day施策）",
+    "summary": "荷物配送Uber Courierを、別れが多い日に元恋人と会わず私物を返す手段として打ち出した。",
+    "client": "Uber",
+    "agency": "",
+    "categories": [
+      "カルチャーインサイト",
+      "ブランドエクスペリエンス"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "北米"
+    ],
+    "link": "https://creapills.com/uber-courier-affaires-ex-breakup-day-20261214",
+    "thumbnail": "https://i.ytimg.com/vi/jACNN-86LHQ/hqdefault.jpg",
+    "videoId": "jACNN-86LHQ",
+    "overview": "Uberは2026年12月11日の「Breakup Day」に合わせ、荷物配送サービスUber Courierを元恋人への私物返送に使う米国向け施策を展開した。コードBREAKUPDAYで配送1回が最大26ドル割引になる。NFL選手のBraxton Berrios、俳優のChrishell Stause、Bronwyn Newportが起用され、気まずい受け渡しを避ける方法として訴求した。",
+    "background": "12月11日は、別れが最も多い日としてたびたび取り上げられる「Breakup Day」。別れた後も相手の家に私物が残ると、受け渡しのために顔を合わせたり連絡を取り直したりする必要が生じる。Uberはこの気まずさを配送の利用場面と捉えた。豪州でも2022年、National Singles' Dayに合わせUber Packageで同様の訴求をしている。",
+    "execution": "利用者は私物を梱包し、アプリでコードを入力してUber Courierを選び、受取先と届け先を指定する。12月4日公開の映像では、Berriosが「HER STUFF」と書いた箱に、元恋人のインフルエンサーAlix Earleを思わせる美容用品などを詰める。Stauseはヘッドホンや革ジャケットを返送し、Newportはマラスキーノチェリーを取り戻そうとする。",
+    "evaluationImpact": "汎用の配送機能を「元恋人と会わずに済む手段」という感情的な用途に言い換え、記念日と当事者性のある出演者で話題化した点が特徴。Creapillsによると、Berriosの映像にはEarle本人が、忘れ物のビューラーも送るよう求めるコメントを寄せた。割引は1人1回、12月12日までの期間限定。受賞や利用実績は確認できていない。",
+    "relatedWorks": [
+      {
+        "title": "Savvy Singles（Uber Package）",
+        "description": "2022年の豪州National Singles' Dayに合わせ、元恋人と会わずに私物を返せる非接触配送として割引を提供したUberの先行施策。",
+        "url": "https://www.uber.com/en-AU/newsroom/nationalsinglesday"
+      },
+      {
+        "title": "Tinder「fierro viejo」Ex Day施策",
+        "description": "2026年4月、メキシコシティで古物回収の呼び声になぞらえ、元恋人にまつわる品を手放すよう促したTinderの施策。",
+        "url": "https://mundoejecutivocdmx.com/lifestyle/tinder-transforma-el-fierro-viejo-de-tu-ex-en-un-ritual-para-soltar-el-pasado-en-cdmx/"
+      },
+      {
+        "title": "Postdates",
+        "description": "料金を払うと、元恋人のもとにある私物を代わりに回収してもらえるサービス。2021年にTechCrunchが紹介した。",
+        "url": "https://techcrunch.com/2021/06/29/if-you-pay-an-emotional-labor-fee-postdates-will-get-your-stuff-from-your-ex/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Film",
+      "Form/SNS",
+      "Theme/Mobility"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "creapills",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
     "id": "sumakshi-singh-thread-and-lace-architecture-art-basel-miami",
     "title": "Sumakshi Singh – thread and lace architecture（Art Basel Miami Beach 2026）",
     "summary": "水に溶ける布に刺繍して土台を消し、レンガ壁や階段など重い建築を、糸だけの透ける記憶として立ち上げた。",
@@ -68354,7 +68558,7 @@
       "欧州"
     ],
     "link": "https://www.vml.com/work/lucky-fan-index",
-    "thumbnail": "https://i.ytimg.com/vi/GL2E3f3mNeY/hqdefault.jpg",
+    "thumbnail": "/thumbnails/wisla-krakow-lucky-fan-index.jpg",
     "videoId": "EZNQm5UxyMQ",
     "overview": "ポーランドの名門サッカークラブ、ヴィスワ・クラクフのために、サッカーファンに根強い「特定のサポーターがチームに幸運をもたらす」という迷信を、測定可能でパーソナルな数値に変えるAIプラットフォーム。各ファンが「自分がスタジアムにいたこととチームの勝利との相関＝幸運度」を示す固有の指数を受け取る、サッカークラブとして世界初の試み。",
     "background": "トップリーグ（エクストラクラサ）からの降格後、歴史あるヴィスワ・クラクフは深刻な財政危機に直面した。スタジアムを満員にすることは士気の問題を超え、クラブ存続に関わる必須課題となっていた。従来型のロイヤルティプログラムではなく、ファンとの絆を深め来場を促す革新的な仕組みが求められた。",
