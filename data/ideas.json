@@ -33613,5 +33613,209 @@
         "desc": "撮影済みの動画の人の動きを、文章の指示でAIが書き換えて作り直す研究。"
       }
     ]
+  },
+  {
+    "id": "2026-12-15-1",
+    "date": "2026-12-15",
+    "title": "握って知る穀物の渋滞",
+    "pattern": "文脈×技術",
+    "seed": "Grain voyages as a networkの待機する穀物船を、FluidicSwarmの小型ロボット群に置き換えるかも。手を握ると群れが固まって詰まり、港の封鎖が食卓に届くまでを手触りで体験できる。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "grain-voyages-as-a-network-30daymapchallenge-2026",
+        "title": "Grain voyages as a network（#30DayMapChallenge）",
+        "desc": "ウクライナから出た穀物船の航海を線で結び、待たされた期間を色で表したネットワーク図。"
+      },
+      {
+        "type": "tech",
+        "id": "fluidicswarm",
+        "title": "FluidicSwarm",
+        "desc": "手を握ったり開いたりする動きで、たくさんの小型ロボットを水の生き物のように操るシステム。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-2",
+    "date": "2026-12-15",
+    "title": "走る車が集める日なた地図",
+    "pattern": "文脈×技術",
+    "seed": "Find Your Summerの日差し探しを街全体へ。dashsplatで車載カメラ映像から通りを3Dにすれば、冬の帰り道に「あと30m先のベンチは日なた」と案内できる地図が作れるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "find-your-summer-2024",
+        "title": "Find Your Summer",
+        "desc": "天気のデータを使い、冬のロンドンで日が差す場所を看板が見つけて割引券を配ったアイスの広告。"
+      },
+      {
+        "type": "tech",
+        "id": "dashsplat",
+        "title": "dashsplat",
+        "desc": "車に付いた6台のカメラの映像から、走った道と周りの景色を立体で再現する無料公開の仕組み。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-3",
+    "date": "2026-12-15",
+    "title": "魚と虫が法案を陳情する",
+    "pattern": "文脈×技術",
+    "seed": "Solar Impulseの議員向け50の法案冊子を開くと、各法案に影響を受ける鳥や魚や虫がUniMateで身ぶりを演じ始める。人間以外の当事者が国会に陳情する冊子になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "solar-impulse-pret-a-voter",
+        "title": "Solar Impulse - Pret À Voter",
+        "desc": "環境に役立つ技術を前提にした50の法律の案を、冊子にしてフランスの全国会議員へ届けた施策。"
+      },
+      {
+        "type": "tech",
+        "id": "unimate",
+        "title": "UniMate",
+        "desc": "文章で指示するだけで、人や鳥、魚、虫など体の形が違うキャラを1つのAIで動かせる技術。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-4",
+    "date": "2026-12-15",
+    "title": "向かいの席で乾杯する戦友",
+    "pattern": "文脈×技術",
+    "seed": "Legacy Lagerで1杯おごると、存命の戦友がスマホで撮った献杯の動画が4DAnyoneで立体になり、向かいの席でグラスを掲げる。募金が故人を語り継ぐ同席の時間になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "legacy-australia-legacy-lager",
+        "title": "Legacy Lager",
+        "desc": "パブの募金箱をビールサーバー型の端末にし、亡き退役軍人へ1杯おごる形で寄付できる施策。"
+      },
+      {
+        "type": "tech",
+        "id": "4danyone",
+        "title": "4DAnyone",
+        "desc": "スマホ1台で撮った普通の動画から、人物を時間とともに動く立体データにして好きな角度で見る技術。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-5",
+    "date": "2026-12-15",
+    "title": "残した仕事を曲にする栓抜き",
+    "pattern": "文脈×技術",
+    "seed": "The Closerで栓を抜くとPCが仕事を終え、AIエージェントがその日の打鍵や未返信の数をStratawrightで1曲にする。やり残しを音楽にして手放す退勤の儀式になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "heineken-the-closer",
+        "title": "The Closer",
+        "desc": "栓を開けると近くのパソコンの仕事モードが終わる栓抜きで、仕事から離れることを訴えた施策。"
+      },
+      {
+        "type": "tech",
+        "id": "stratawright",
+        "title": "Stratawright",
+        "desc": "AIエージェントに言葉で頼むと、直接操作して音楽を作ってくれる音楽制作ソフト。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-6",
+    "date": "2026-12-15",
+    "title": "避けた広告が走る道になる",
+    "pattern": "文脈×技術",
+    "seed": "Flipvertisingの「狙われるのを遊ぶ」発想をUnboundRunへ。自分を追う広告が白い箱の障害物になり、好きな1枚の画風で描き変わる街を飛び越えるほど景品に近づくかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "samsung-flipvertising",
+        "title": "Flipvertising",
+        "desc": "広告嫌いの若者に向け、広告に狙われること自体を景品付きのゲームにしたスマホの施策。"
+      },
+      {
+        "type": "tech",
+        "id": "unboundrun",
+        "title": "UnboundRun",
+        "desc": "白い箱だけの簡単なゲーム映像を、AIが見本の絵の画風に描き変えながら遊べる速さで映す研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-7",
+    "date": "2026-12-15",
+    "title": "手話で案内する駅のロボット",
+    "pattern": "技術×技術",
+    "seed": "Sign Language Mocap Archiveの約2,100語の動きをUMRで体格の違うロボットへ移すと、駅や病院の案内ロボがそれぞれの体のまま手話で話しかける存在になれるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "sign-language-mocap-archive",
+        "title": "Sign Language Mocap Archive",
+        "desc": "アメリカ手話の約2,100語を、人の体の動きとして記録し3Dソフトで使えるようにしたデータ集。"
+      },
+      {
+        "type": "tech",
+        "id": "umr",
+        "title": "UMR (Unified Motion Retargeting)",
+        "desc": "人の動きの記録を、体格や関節の数が違う人型ロボットへ手作業なしで移し替えるAI技術。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-8",
+    "date": "2026-12-15",
+    "title": "写真の家具が動き出す部屋",
+    "pattern": "技術×技術",
+    "seed": "Mira-Sceneで実家の写真1枚を家具ごとの3Dに分け、3AGameFactory-Motionで椅子やランプに骨を入れる。「帰ると駆け寄る座椅子」のいる帰省できない人の部屋が作れそう。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "mira-scene",
+        "title": "Mira-Scene",
+        "desc": "1枚の写真から、家具や物が別々の部品として並んだ、後で編集できる3Dの部屋を作る研究。"
+      },
+      {
+        "type": "tech",
+        "id": "3agamefactory-motion",
+        "title": "3AGameFactory-Motion（Agentic Motion Framework）",
+        "desc": "形がばらばらの3Dモデルに、AIが骨組みを入れて文章の指示どおりに動かす公開の仕組み。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-9",
+    "date": "2026-12-15",
+    "title": "稲穂を髪として結う棚田",
+    "pattern": "転用",
+    "seed": "髪を作るHairDeckに、小豆島の光が建った棚田の稲穂写真を「髪型」として読ませるかも。風で揺れる毛束の田んぼを街の画面に移し、秋の実りを誰かの後ろ姿のように見守れる。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "setouchi-2013-063",
+        "title": "小豆島の光",
+        "desc": "小豆島の棚田に竹を編んで大きなドームを建て、中に入って過ごせるようにした芸術祭の作品。"
+      },
+      {
+        "type": "tech",
+        "id": "hairdeck",
+        "title": "HairDeck",
+        "desc": "1枚の画像から、ゲームのキャラ用の髪の毛束と、それを揺らすための骨組みを同時に作る技術。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-15-10",
+    "date": "2026-12-15",
+    "title": "一筆が通りを変える陳情動画",
+    "pattern": "転用",
+    "seed": "映像修正用のH3 Rippleを住民の陳情に使う。通学路の動画の1コマに日陰や横断歩道を描き足すと全編に広がり、文章より伝わる「直った後の道」を役所に出せるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "h3-ripple",
+        "title": "H3 Ripple (ComfyUI-WepeNerd)",
+        "desc": "動画の中の1〜2枚の画像を手直しすると、その変更をショット全体に広げてくれる追加ツール。"
+      }
+    ]
   }
 ]
