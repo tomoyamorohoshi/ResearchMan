@@ -1,7 +1,92 @@
 {
   "version": 1,
-  "statusAsOf": "2026-12-15",
+  "statusAsOf": "2026-12-16",
   "items": [
+    {
+      "id": "2027-sapporo-shiryokan-siaf2027-school-of-planet-snow",
+      "slug": "2027-sapporo-shiryokan-siaf2027-school-of-planet-snow",
+      "title": "札幌国際芸術祭2027 札幌市資料館会場「プラネット・スノーの学校」",
+      "artists": [
+        "秋元さなえ",
+        "フジ森",
+        "ゴッドスコーピオン",
+        "佐竹真紀"
+      ],
+      "venue": "札幌市資料館（旧札幌控訴院庁舎）",
+      "venueType": "other",
+      "prefecture": "北海道",
+      "city": "札幌市",
+      "startDate": "2027-01-16",
+      "endDate": "2027-02-21",
+      "status": "upcoming",
+      "admission": "無料",
+      "tags": [
+        "media_art",
+        "installation",
+        "video_art"
+      ],
+      "score": 62,
+      "matchReason": "ARやプログラミングを活用した体験型作品の展示で、フジ森《みんなのコード[雪・木・星]》やゴッドスコーピオン《無始無終 (VR)》が出品される。夕方以降は外壁への屋外プロジェクションもある。",
+      "sources": [
+        {
+          "name": "札幌市資料館｜札幌国際芸術祭2027",
+          "url": "https://siaf.jp/2027/venue/shiryokan/",
+          "kind": "official"
+        },
+        {
+          "name": "SIAF2027 公式",
+          "url": "https://siaf.jp/en/2027/venue/",
+          "kind": "listing"
+        }
+      ],
+      "link": "https://siaf.jp/2027/venue/shiryokan/",
+      "thumbnail": "/thumbnails/exhibition/2027-sapporo-shiryokan-siaf2027-school-of-planet-snow.jpg",
+      "addedAt": "2026-12-16T01:46:32.628Z",
+      "origin": "auto",
+      "highlight": false
+    },
+    {
+      "id": "2027-shibuya-street-screens-screens-contextualized-dialog-20",
+      "slug": "2027-shibuya-street-screens-screens-contextualized-dialog-20",
+      "title": "SCREENS CONTEXTUALIZED: dialog() 2027",
+      "artists": [],
+      "venue": "渋谷周辺の街頭スクリーン",
+      "venueType": "other",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "startDate": "2027-02-11",
+      "endDate": "2027-02-14",
+      "status": "upcoming",
+      "admission": "UNKNOWN",
+      "tags": [
+        "generative",
+        "media_art"
+      ],
+      "score": 60,
+      "matchReason": "DIG SHIBUYA 2027内でNEORTが制作するプログラムで、東京を拠点とする作家6名が参加し、渋谷の街頭スクリーンと海外・国内の連携都市で作品を同時上映する。ジェネラティブアート展として全件収集の対象。",
+      "sources": [
+        {
+          "name": "SCREENS CONTEXTUALIZED: dialog() 2027（DIG SHIBUYA 2027）",
+          "url": "https://prtimes.jp/main/html/rd/p/000000021.000131142.html",
+          "kind": "official"
+        },
+        {
+          "name": "DIG SHIBUYA 公式サイト",
+          "url": "https://digshibuya.com/",
+          "kind": "news"
+        },
+        {
+          "name": "NEORT (X)",
+          "url": "https://x.com/neort_io/status/2123624917992132957",
+          "kind": "social"
+        }
+      ],
+      "link": "https://prtimes.jp/main/html/rd/p/000000021.000131142.html",
+      "thumbnail": "/thumbnails/exhibition/2027-shibuya-street-screens-screens-contextualized-dialog-20.jpg",
+      "addedAt": "2026-12-16T01:43:12.983Z",
+      "origin": "auto",
+      "highlight": false
+    },
     {
       "id": "2027-what-museum-we-are-the-house",
       "slug": "2027-what-museum-we-are-the-house",
