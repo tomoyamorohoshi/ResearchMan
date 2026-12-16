@@ -254,5 +254,101 @@
         "note": "official:needs_manual"
       }
     ]
+  },
+  {
+    "id": "sogen-handa-2026",
+    "title": "AI生成の架空個人情報6億件を意図的に流出させる作品（正式タイトル未確認・半田壮玄）",
+    "link": "https://mediadogs.jp/2026/12/01/sogen-handa-fake-personal-data-art/",
+    "date": "2026-12-16",
+    "attempts": 3,
+    "history": [
+      {
+        "date": "2026-12-09",
+        "tried": [],
+        "queries": [],
+        "note": "rescue-cap"
+      },
+      {
+        "date": "2026-12-14",
+        "tried": [],
+        "queries": [
+          "[standard] \"leakrash #2611\" 半田壮玄",
+          "[standard] 半田壮玄 東京藝術大学大学院 leakrash",
+          "[standard] Sogen Handa leakrash Tokyo University of the Arts 2026",
+          "[standard] 半田壮玄 ポートフォリオ メディアアーティスト 公式サイト 漏洩 偽の個人情報 作品",
+          "[standard] 半田壮玄 leakrash プレスリリース PR TIMES 展示 2027年1月 元町中華街",
+          "[standard] leakrash sogenhanda.com works",
+          "[standard] 半田壮玄 Sogen Handa YouTube チャンネル leakrash 動画",
+          "[standard] \"Media Practice 26-27\" 東京藝術大学大学院映像研究科メディア映像専攻",
+          "[standard] sogenhanda.com leakrash #2611 work page 2026 個人情報 インスタレーション 作品ページ",
+          "[hard] leakrash #2611 半田壮玄",
+          "[hard] 半田壮玄 東京藝術大学大学院 2026 作品 leakrash",
+          "[hard] Sogen Handa media artist portfolio official website leakrash",
+          "[hard] 東京藝術大学大学院映像研究科 メディア映像専攻 2027年1月15日-17日 元町中華街校舎 OPEN STUDIO 修了制作展 半田壮玄",
+          "[hard] 半田壮玄 メディアアーティスト 作品 ポートフォリオ 展示 プレスリリース",
+          "[hard] sogenhanda.com works leakrash",
+          "[hard] Sogen Handa leakrash YouTube demo video 半田壮玄 YouTube",
+          "[hard] \"Media Practice 26-27\" 東京藝術大学大学院映像研究科メディア映像専攻 修了制作展",
+          "[hard] 半田壮玄 sogen handa YouTube channel installation video leakrash OR Liquid Lithography",
+          "[hard] \"leakrash\" 2611",
+          "[youtube] leakrash #2611 半田壮玄 東京藝術大学大学院"
+        ],
+        "note": "official:needs_manual"
+      },
+      {
+        "date": "2026-12-15",
+        "tried": [],
+        "queries": [
+          "[standard] 半田壮玄 AI生成 架空の個人情報 6億件 流出 作品 東京藝術大学大学院メディア映像専攻",
+          "[standard] Sogen Handa artwork 600 million fake personal data AI leak Tokyo University of the Arts",
+          "[standard] leakrash #2611 Sogen Handa official website",
+          "[standard] 半田壮玄 ポートフォリオ 公式サイト leakrash",
+          "[standard] メディア映像専攻 「Media Practice 26-27」 東京藝術大学大学院映像研究科 2027年1月 元町中華街校舎 半田壮玄",
+          "[standard] 半田壮玄 leakrash YouTube 動画 sogen handa channel",
+          "[standard] leakrash site:sogenhanda.com OR 半田壮玄 works 個人情報",
+          "[standard] \"Sogen Handa\" youtube \"leakrash #2611\" video",
+          "[hard] 半田壮玄 AI 架空 個人情報 流出 作品 東京藝術大学 メディア映像専攻",
+          "[hard] Sogen Handa artwork AI-generated fake personal information leak 600 million",
+          "[hard] leakrash #2611 半田壮玄 Sogen Handa 公式サイト portfolio works",
+          "[hard] Media Practice 26-27 東京藝術大学大学院映像研究科 メディア映像専攻 年次成果発表会 元町中華街校舎 2027年1月",
+          "[hard] leakrash sogenhanda.com works (allowed_domains: sogenhanda.com, fm.geidai.ac.jp, geidai.ac.jp)",
+          "[hard] \"leakrash\" 半田壮玄 作品ページ OR YouTube OR プレスリリース",
+          "[hard] site:prtimes.jp 半田壮玄 個人情報 6億件 作品 OR Media Practice 26-27 メディア映像専攻 プレスリリース",
+          "[youtube] 半田壮玄 AI 架空個人情報 6億件 作品 YouTube",
+          "[youtube] Sogen Handa AI generated fake personal data leak artwork Tokyo University of the Arts",
+          "[youtube] 半田壮玄 東京藝術大学大学院メディア映像専攻 作品 個人情報 流出",
+          "[youtube] leakrash #2611 Sogen Handa (site:youtube.com)",
+          "[youtube] 半田壮玄 Sogen Handa 公式 YouTube チャンネル メディアアート 映像作品"
+        ],
+        "note": "official:needs_manual"
+      },
+      {
+        "date": "2026-12-16",
+        "tried": [],
+        "queries": [
+          "[standard] 半田壮玄 架空個人情報 6億件 流出 作品 東京藝術大学 メディア映像専攻",
+          "[standard] Sogen Handa artwork AI generated fake personal information leak 600 million",
+          "[standard] Sogen Handa portfolio website media artist leakrash",
+          "[standard] 半田壮玄 leakrash #2611 公式サイト ポートフォリオ",
+          "[standard] 半田壮玄 SOGEN HANDA YouTube leakrash 動画",
+          "[standard] \"leakrash\" sogenhanda.com works leakrash",
+          "[standard] Sogen Handa leakrash official video YouTube channel Sogen Handa 2026",
+          "[hard] 半田壮玄 AI生成 架空の個人情報 6億件 流出 作品 東京藝術大学大学院メディア映像専攻",
+          "[hard] Sogen Handa artist AI fake personal information leak 600 million",
+          "[hard] \"leakrash\" Sogen Handa",
+          "[hard] 半田壮玄 ポートフォリオ 公式サイト works メディアアーティスト sogen handa portfolio",
+          "[hard] leakrash site OR sogenhanda.com/works leakrash #2611",
+          "[hard] 東京藝術大学大学院映像研究科 メディア映像専攻 メディア・プラクティス 26-27 元町中華街校舎 2027年1月15日 修了制作展",
+          "[hard] \"leakrash\" 半田壮玄 サイト 公開 OR YouTube",
+          "[hard] leakrash #2611 Sogen Handa YouTube video demo",
+          "[hard] sogenhanda.com works leakrash OR \"Liquid Lithography\" Sogen Handa 2026 work page",
+          "[youtube] 半田壮玄 AI生成 架空個人情報 6億件 流出 作品 YouTube",
+          "[youtube] Sogen Handa artwork 600 million fake personal data leak AI generated video",
+          "[youtube] leakrash #2611 Sogen Handa",
+          "[youtube] 半田壮玄 leakrash 東京藝術大学 メディア映像 動画"
+        ],
+        "note": "official:needs_manual"
+      }
+    ]
   }
 ]

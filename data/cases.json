@@ -1,5 +1,220 @@
 [
   {
+    "id": "sogen-handa-2026",
+    "title": "AI生成の架空個人情報6億件を意図的に流出させる作品（正式タイトル未確認・半田壮玄）",
+    "summary": "AI生成の架空個人情報6億件をわざと流出させ、盗まれたデータの価値そのものを下げようとする作品。",
+    "client": "半田壮玄（Sogen Handa／東京藝術大学大学院メディア映像専攻）",
+    "agency": "",
+    "categories": [
+      "AIクリエイティブ",
+      "データクリエイティブ"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "国内"
+    ],
+    "link": "https://mediadogs.jp/2026/12/01/sogen-handa-fake-personal-data-art/",
+    "thumbnail": "/thumbnails/sogen-handa-2026.jpg",
+    "videoId": "",
+    "overview": "東京藝術大学大学院メディア映像専攻の半田壮玄が制作中の作品。脆弱性の高いWordPressをわざと設置したサーバーにAIで生成した架空の個人情報6億件を置いて流出させ、外部からの攻撃をリアルタイムで可視化する。2026年11月28日にXで公表した。一部の海外メディアは作品名を「leakrash #2611」と報じている。2027年1月に横浜の同大学院校舎で展示予定。",
+    "background": "不正アクセスによる個人情報流出が相次いでいることが出発点。6億件という数は、本人の説明では2026年1月から11月25日までに日本で起きた流出件数を参照したもの。半田は自身をホワイトハッカーやエンジニアではなくメディアアーティストだとし、個人の試みだけで直接の解決にはならず、対策には企業や政府の協力が必要だと述べている。",
+    "execution": "攻撃されやすいWordPressサイトを用意し、氏名・生年月日・住所・勤務先・銀行口座番号などを並べた架空の個人情報を格納。守るのではなく偽データを大量に流出させることで、盗む側が本物を見分けにくくする発想をとる。外部からのアクセスや攻撃は世界地図上の線などで画面に映し出し、流出の過程そのものを鑑賞対象にする。",
+    "evaluationImpact": "「情報を守る」から「盗んだ情報の価値を薄める」へと発想を反転させた点が核。Xの投稿は12月1日までに6万3000件超のいいね、600万回超の表示を集め、海外メディアも相次いで報じた。一方、偽データが実在の人物と偶然一致する危険を指摘する声もある。流出データの市場価格が実際に下がるかは実証されていない。",
+    "relatedWorks": [
+      {
+        "title": "Liquid Lithography（半田壮玄）",
+        "description": "落下する水滴にレーザーを当て、一瞬だけ現れる光の像と音を生むインスタレーション。2026年7月の大学院オープンスタジオで出品。",
+        "url": "https://mediadogs.jp/2026/12/01/sogen-handa-fake-personal-data-art/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/AI",
+      "Tech/Web",
+      "Tech/Data",
+      "Form/Installation",
+      "Theme/Art"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "",
+    "gateTier": "accept",
+    "discoveryLens": 4
+  },
+  {
+    "id": "multispecies-vectorial-garden-of-canelli-2026",
+    "title": "Multispecies Vectorial Garden of Canelli",
+    "summary": "100本の黄色い糸で引いた設計の線を現地に立ち上げ、植物や虫、鳥、土の微生物が育てる庭にしたランドアート。",
+    "client": "Castello di Rivoli Museo d'Arte Contemporanea",
+    "agency": "ecoLogicStudio / Synthetic Landscape Lab（インスブルック大学）",
+    "categories": [
+      "空間体験",
+      "テクノロジー×アイデア"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://www.designboom.com/art/ecologicstudio-living-multispecies-vectorial-garden-canelli-unesco-vineyard-landscape-piedmont/",
+    "thumbnail": "/thumbnails/multispecies-vectorial-garden-of-canelli-2026.jpg",
+    "videoId": "",
+    "overview": "イタリア・カネッリのUNESCO世界遺産のブドウ畑景観に、ecoLogicStudioが設計した多種共生の庭。細い黄色の糸を張った100本のベクトル線が交点や方向、勾配をつくり、約30種・1000株近い植物を周囲の植生やブドウ畑の畝と結ぶ。中心にはマリア・テレーザ・アルヴェスの彫刻作品が立つ。インスブルック大学Synthetic Landscape Labなどが協力した。",
+    "background": "Langhe-Roero and Monferratoのブドウ畑景観がUNESCO世界遺産に登録されて10周年を記念し、Castello di Rivoli美術館が委嘱した作品「Pluriversal Recapturings」の一環。作家アルヴェスがecoLogicStudioを招き、在来植物による多種の庭を共同で実現した。栽培されたブドウ畑と、既存の林縁や野生生物の生息地をつなぐことを狙う。",
+    "execution": "植物は開花期などの季節性、生息地としての価値、生態的機能で分類して選定し、残したプラムと柳の木の周りに配置。再生PETGと生分解性PETで3Dプリントした9つの座席は、クローバーを育てる植栽器を兼ねる。傾斜した集いの面や、根の高さまで降りる細い切り込みも設けた。来訪者はPl@ntNetやiNaturalistで生き物を記録できる。",
+    "evaluationImpact": "設計図の線を完成形の輪郭にせず、植物の生長や風で運ばれる種、昆虫・鳥・土壌微生物の活動で変わり続ける庭の骨格にした点が特徴。来訪者には「立ち止まる、観察する、余白を残す、再訪する、変化を受け入れる、分かち合う」の6原則を示し、鑑賞を生態の観察と記録へ広げる。作品はカネッリの公共空間に恒久設置される。",
+    "relatedWorks": [
+      {
+        "title": "Pluriversal Recapturings（Maria Thereza Alves、2026年）",
+        "description": "庭の中心に置かれた、石やレンガの壁状の彫刻作品。地域の動植物の生息環境や微気候への配慮を取り入れている。",
+        "url": "https://www.castellodirivoli.org/en/mostra/pluriversal-recapturings/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Installation",
+      "Tech/3D",
+      "Theme/Art",
+      "Theme/Sustainability"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "designboom",
+    "gateTier": "accept",
+    "discoveryLens": 3
+  },
+  {
+    "id": "slop-sans-2026",
+    "title": "Slop Sans",
+    "summary": "生成AI画像にありがちな不格好な文字を人が1字ずつ描き、誰でも打てる無料の欧文フォントにした。",
+    "client": "Mixfont",
+    "agency": "",
+    "categories": [
+      "AIクリエイティブ",
+      "カルチャーインサイト",
+      "コンテンツ革新"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "北米"
+    ],
+    "link": "https://internet.watch.impress.co.jp/docs/yajiuma/2164786.html",
+    "thumbnail": "/thumbnails/slop-sans-2026.jpg",
+    "videoId": "",
+    "overview": "Slop Sansは、米サンフランシスコのMixfontが公開した無料の欧文フォント。生成AIが画像やポスターに描き出すような不格好な文字を、書体として使えるようにした。AIによる自動生成ではなく、1文字ずつ手作業で設計・確認している。収録は322文字、ウェイトは200〜700で、イタリックも備える。ライセンスはSIL Open Font Licenseで、クレジット表記は任意。",
+    "background": "画像生成AIが出力するポスターなどには、形やバランスの崩れた独特の文字が現れる。Slop Sansはその見た目を題材にした書体である。Mixfontは文章や画像からフォントを作るAIツールを手がけるサービスだが、この書体は人の手で描いたと説明している。公式ページでは、AIがあなた風にデザインするのではなく、あなたがAIのようにデザインできるフォントだと位置づけている。",
+    "execution": "画像生成AIの文字に由来する崩れた字形を、手作業で1字ずつ設計した。Mixfontは自ら「醜く、不釣り合いで、汚く、ゴミのように見える」と説明する。一方で可変フォントとして太さや斜体を調整でき、アクセント付きのラテン文字にも対応するなど、現代的な書体の機能を備える。見本文には「I'm a large language model.」のようなチャットボット風の言い回しを使っている。",
+    "evaluationImpact": "AI生成物の粗さとして扱われがちな崩れ文字を、人が意図して選べる表現に読み替えた点が核。画像に焼き付いて直せないAIの文字とは違い、文章を打ち込み、太さや字間を調整して使える。「AIっぽさ」そのものを一つの書体様式として切り出した発想は、他の表現にも応用できる。国内ではINTERNET Watchが、海外ではDesign Compassなどが取り上げた。",
+    "relatedWorks": [],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/AI",
+      "Form/Product",
+      "Theme/Art"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "",
+    "gateTier": "accept",
+    "discoveryLens": 2
+  },
+  {
+    "id": "code-carols-2026",
+    "title": "Code Carols",
+    "summary": "ゲームの特典コードを聖歌隊が歌うキャロルにし、曲を聴いて書き取ると手に入る形に変えた。",
+    "client": "Supercell（Hay Day）",
+    "agency": "Forsman & Bodenfors",
+    "categories": [
+      "コンテンツ革新",
+      "ブランドエクスペリエンス"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://www.adsoftheworld.com/campaigns/code-carols",
+    "thumbnail": "https://i.ytimg.com/vi/NBW3yOBYq5s/hqdefault.jpg",
+    "videoId": "NBW3yOBYq5s",
+    "overview": "Supercellの農場ゲーム「Hay Day」が、Forsman & Bodenforsと展開したホリデー施策。販促用のストアコードを聖歌隊が大真面目に歌う全5曲のキャロルにした。歌詞はゲームにちなむ奇妙な言葉で満ち、曲ごとに異なるコードがその週だけ有効になる。聴き手は曲を聴きながらコードを書き取り、Supercell Storeで特典に引き換える。",
+    "background": "ゲームでは毎年、販促用のギフトコードが配られるが、コードそのものが祝祭気分を生むことはない。同社のマーケティング担当者も、ストアコードは目新しいものではないと述べている。そこで、無機質な文字列であるコードと、陽気で心を動かすクリスマスキャロルとの落差に着目し、その対比を笑いに変える企画とした。",
+    "execution": "シリーズは12月初めの「Shchedryk」を下敷きにした曲で始まり、大晦日の「Auld Lang Syne」で締めくくる。美しい合唱編曲に不条理な歌詞を乗せ、アルパカの放牧場やゲームでおなじみのトラックなど、曲ごとに農場の世界を舞台にした。映像制作はB-Reel Films。デジタル、SNS、ゲーム内で世界的に展開した。",
+    "evaluationImpact": "コピーして貼るだけだった特典コードを、最後まで聴きたくなるコンテンツに変えた点が新しい。報酬を得る行為が視聴そのものになる設計で、クーポンや合言葉の配布など他の販促にも転用できる。毎週コードが変わるため、次の曲を待つ理由も生まれる。再生数やコード利用数などの成果は、確認した範囲では公表されていない。",
+    "relatedWorks": [
+      {
+        "title": "Hay Day ハロウィン施策（Yvette Fielding出演）",
+        "description": "超常現象調査で知られるYvette Fieldingを起用し、ゴースト調査風の映像を制作した、Hay DayとForsman & Bodenforsによるハロウィン施策。",
+        "url": "https://www.contentgrip.com/hay-day-yvette-fielding-haunted-farms/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Film",
+      "Theme/Music",
+      "Tech/Game",
+      "Form/SNS"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "adsoftheworld",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "alcro-14m-2026",
+    "title": "Alcro 通行人がアートディレクションする約14mの手描き壁画広告",
+    "summary": "白い壁が好まれる街で、約14mの部屋の壁画の配色を通行人に委ね、色を選ぶ体験そのものを広告にした。",
+    "client": "Alcro（スウェーデンの塗料ブランド）",
+    "agency": "NORD",
+    "categories": [
+      "OOH革新",
+      "ブランドエクスペリエンス",
+      "カルチャーインサイト"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://lbbonline.com/news/paint-brand-alcro-challenges-sweden-s-love-of-white-walls-with-14-meter-mural",
+    "thumbnail": "https://i.ytimg.com/vi/w8d85j6fhS8/hqdefault.jpg",
+    "videoId": "w8d85j6fhS8",
+    "overview": "スウェーデンの塗料ブランドAlcroとNORDによる「Walls of Change」。ストックホルム・エステルマルム地区のGrev Turegatanで、建物の外壁に約14mの4部屋の住まいを原寸大で描いた。壁や天井、木部はニュートラルな色から始まり、立ち寄った通行人の好みや色の選択を反映して徐々に仕上がった。Marie Olsson Nylanderによる「Signature Collection」の発表施策。",
+    "background": "ストックホルムでは白を基調にした室内が好まれ、首都の住宅によく見られるわずかにオフホワイトの色合いは「Stockholmsvitt（ストックホルム・ホワイト）」という呼び名で定着している。Alcroはこの白い壁への愛着に挑むかたちで、デザイナーのMarie Olsson Nylanderと手がけた新コレクションの12の新色を打ち出し、白以外の色を選ぶことを街の人々に促した。",
+    "execution": "イラストレーターのFredrik Tjernströmが、建物の外壁に4部屋の住まいを描いた。当初は壁・天井・木部をニュートラルな色調にしておき、立ち寄った人が選んだ色を反映しながら少しずつ完成させた。最終的な見た目を事前に決めず、どの組み合わせになっても新色同士が調和するという前提で、制作の過程を屋外で公開した。",
+    "evaluationImpact": "塗料の色見本を原寸大の部屋に置き換え、色が空間をどう変えるかを街頭で見せた点が特徴。通行人が配色を決める側に回ることで、屋外広告が完成品の掲示ではなく参加型の制作現場になった。白い内装が定着した街の習慣を題材にしており、住宅・内装系ブランドが生活者に選択を試してもらう手法として転用できる。",
+    "relatedWorks": [
+      {
+        "title": "Dulux Let's Colour Project",
+        "description": "塗料ブランドDuluxが、灰色の公共空間などを人々と一緒に塗り替えた参加型の色彩プロジェクト。",
+        "url": "https://www.dandad.org/work/d-ad-awards-archive/dulux-lets-colour-project"
+      },
+      {
+        "title": "Greggs #FreshBillboard",
+        "description": "ロンドンの屋外広告面にその場で商品を描き、次に描かれるサンドイッチを当てる参加企画を組み合わせた事例。",
+        "url": "https://www.trendhunter.com/trends/billboard-ad"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/OOH",
+      "Form/Event",
+      "Theme/Art"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "lbbonline",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
     "id": "carton-clock-2026",
     "title": "Carton Clock（飲料紙パックの振り子時計）",
     "summary": "空の飲料紙パックを歯車などの部品に仕立て、1時間超動く振り子時計を自作。専用の治具と設計ツールで歯を成形する。",
