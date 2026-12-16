@@ -33817,5 +33817,215 @@
         "desc": "動画の中の1〜2枚の画像を手直しすると、その変更をショット全体に広げてくれる追加ツール。"
       }
     ]
+  },
+  {
+    "id": "2026-12-16-1",
+    "date": "2026-12-16",
+    "title": "自分の仕草で踊る姫",
+    "pattern": "文脈×技術",
+    "seed": "Sedaが姫の髪を変えた次は、仕草かも。Learning Kinematic Frequency-Awareの技術で少女本人の動きのクセを姫に移し、「私みたいな姫」を映像にできそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "seda-the-princess-the-crown",
+        "title": "The Princess & The Crown",
+        "desc": "ディズニーの姫が自然なカーリーヘアを下ろす姿を描き、ブラジルの少女の髪への自信を後押しした施策。"
+      },
+      {
+        "type": "tech",
+        "id": "learning-kinematic-frequency-aware-disentanglement-for-motio",
+        "title": "Learning Kinematic Frequency-Aware Disentanglement for Motion Style Transfer and Editing",
+        "desc": "人の動きを大きな動きと細かなクセに分け、ある人のクセだけを別の動作に移せる生成AI。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-2",
+    "date": "2026-12-16",
+    "title": "体で振り返る年間まとめ",
+    "pattern": "文脈×技術",
+    "seed": "SpotifyのWrappedを、画面で読むものから体で踊るものに。今年一番聴いた曲のダンス動画をMotionMindに渡し、自分のアバターを先生にして年末に振り付けを覚えるのはどうかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "spotify-wrapped-on-platform-experience",
+        "title": "Wrapped On Platform Experience",
+        "desc": "一年の聴き方を振り返る機能を、性格診断風の結果やAI DJなどでアプリ内の体験に広げた施策。"
+      },
+      {
+        "type": "tech",
+        "id": "motionmind",
+        "title": "MotionMind",
+        "desc": "ダンス動画1本から3Dアバターが動きを再現し、手順に分けて声で教えてくれる仕組み。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-3",
+    "date": "2026-12-16",
+    "title": "一席空いた修了曲",
+    "pattern": "文脈×技術",
+    "seed": "Play For LAの修了コンサートで、憧れの曲からStemDeckで生徒の楽器のパートだけを抜く。プロのバンドに一席だけ空きがあり、自分が弾かないと曲が完成しない舞台にできそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "fender-play-foundation-play-for-la",
+        "title": "Play For LA",
+        "desc": "学区の夏の音楽プログラムの修了式を、人気アーティストも出るオンライン公演に作り直した取り組み。"
+      },
+      {
+        "type": "tech",
+        "id": "stemdeck",
+        "title": "StemDeck",
+        "desc": "1つの曲を歌、ドラム、ベースなど最大6つのパートに自分のPC内で分けられる無料アプリ。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-4",
+    "date": "2026-12-16",
+    "title": "主役が消えるロンドン",
+    "pattern": "文脈×技術",
+    "seed": "The Grit & The Glitterの二面性を引き算で見せるかも。LTX-2.3 Clean Plateで街の映像から人を消し、華やかな通りの裏に残る汚れや、路地に残るきらめきを主役にする。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "the-grit-and-the-glitter-london-museum",
+        "title": "The Grit & The Glitter",
+        "desc": "ロンドンの華やかさと猥雑さという二つの顔を表現した、ロンドン博物館のブランドデザイン。"
+      },
+      {
+        "type": "tech",
+        "id": "ltx-2-3-clean-plate-ic-lora",
+        "title": "LTX-2.3 Clean Plate IC-LoRA",
+        "desc": "動画から人や車などを影ごと消して、何もいない背景だけの映像を作り直す追加モデル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-5",
+    "date": "2026-12-16",
+    "title": "帰り道の踊る相棒",
+    "pattern": "文脈×技術",
+    "seed": "Joyで噴水が男の動きを真似たように、Cuddle-Fishが夜道の歩き方を真似て隣で泳ぐのはどうかも。うつむくと一緒に沈み、足取りが弾むと跳ねる、帰り道だけの相棒。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "mgm-resorts-joy",
+        "title": "Joy",
+        "desc": "ラスベガスの噴水が、夜道を歩く男の動きを真似て一緒に踊り出す白黒の短編映像。"
+      },
+      {
+        "type": "tech",
+        "id": "cuddle-fish",
+        "title": "Cuddle-Fish（Floating Companion）",
+        "desc": "ヘリウムと柔らかいヒレで静かに浮いて泳ぎ、人について来る安全なロボット。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-6",
+    "date": "2026-12-16",
+    "title": "10秒で遊べる放課後の教室",
+    "pattern": "技術×技術",
+    "seed": "PERF-GSで教室の写真を十数秒で立体にし、その粗い映像をMatrix-Game 4.0に描き直させたら、昼休みに撮った場所が放課後には冒険ゲームの舞台になるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "perf-gs",
+        "title": "PERF-GS",
+        "desc": "写真の束から、本物そっくりの立体シーンを約10〜20秒で作れる無料の学習ツール。"
+      },
+      {
+        "type": "tech",
+        "id": "matrix-game-4-0",
+        "title": "Matrix-Game 4.0",
+        "desc": "粗いゲーム映像を動画生成AIがその場で精細な映像に描き直し、操作もできる研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-7",
+    "date": "2026-12-16",
+    "title": "置物が演じる店番劇",
+    "pattern": "技術×技術",
+    "seed": "商店街の古い置物をAniGenで骨入りの3Dキャラにし、Mocaraに「3歩進んで振り返る」と文章で演技指導。店主がひと言打つだけで、置物が主演する店の寸劇が作れそう。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "anigen",
+        "title": "AniGen",
+        "desc": "画像1枚から、骨格と皮膚の伸び縮みまで備えた動かせる3Dキャラクターを作る技術。"
+      },
+      {
+        "type": "tech",
+        "id": "mocara-for-unreal-engine",
+        "title": "Mocara for Unreal Engine",
+        "desc": "動きを文章で打ち込むと、ゲーム制作ソフト内でキャラの動きを作ってくれる拡張機能。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-8",
+    "date": "2026-12-16",
+    "title": "うなずくだけの理髪店注文",
+    "pattern": "転用",
+    "seed": "The Heinz Trimの理髪店にbFaaaPを転用。ピアノのペダルを踏む頭の傾き検知で見本の髭型をめくれば、顔に泡がのって喋れない客も、うなずきだけで注文できるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "the-heinz-trim-2026",
+        "title": "The Heinz Trim",
+        "desc": "ソースが付きにくい髭型をロゴの形に見立て、理髪店で実際に剃れるようにした施策。"
+      },
+      {
+        "type": "tech",
+        "id": "bfaaap",
+        "title": "bFaaaP (barrier-Free assist as a Pedal)",
+        "desc": "iPhoneで頭の傾きを読み取り、手足を使わずピアノのペダルを操作できる支援装置。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-9",
+    "date": "2026-12-16",
+    "title": "次の一瞬でつなぐ世界リレー",
+    "pattern": "文脈×技術",
+    "seed": "YOU CAN'T STOP USの画面分割を観客参加に。UniQuery4Rでボールや手の行き先を予測し、その軌道を引き継げる誰かの投稿動画を隣につなげば、終わらないパスになるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "nike-you-cant-stop-us",
+        "title": "YOU CAN'T STOP US",
+        "desc": "世界中のスポーツ映像を左右の分割画面でぴったりつなぎ、コロナ禍の停止に反論した映像。"
+      },
+      {
+        "type": "tech",
+        "id": "uniquery4r",
+        "title": "UniQuery4R",
+        "desc": "動画の中の点を指定すると、その点の次の位置や立体的な動きの向きを予測する技術。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-10",
+    "date": "2026-12-16",
+    "title": "旅写真で鳴らす地形の楽器",
+    "pattern": "転用",
+    "seed": "距離を測るDepth Pro 2を楽器に転用。Sounds Of The Landの発想で、旅先の写真の手前から奥への凹凸を音の波形にすれば、誰の一枚もその土地だけの音素材になりそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "billboard-arabia-sounds-of-the-land",
+        "title": "Sounds Of The Land",
+        "desc": "アラブ世界の地形データを音に変え、音楽を作る人が無料で使える素材として配った施策。"
+      },
+      {
+        "type": "tech",
+        "id": "depth-pro-2",
+        "title": "Depth Pro 2",
+        "desc": "写真や動画1本から、画面の各点までの実際の距離をメートル単位で推定するAI。"
+      }
+    ]
   }
 ]
