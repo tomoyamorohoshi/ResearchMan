@@ -1,5 +1,148 @@
 [
   {
+    "id": "rover",
+    "title": "Rover",
+    "org": "NVIDIA ほか（Chaoyue Song、Jiawei Ren ら）",
+    "type": "Research",
+    "domains": [
+      "GenVideo",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "撮影済みの映像を、別のカメラの動きで「撮り直す」NVIDIAの研究。手と物の触れ合いや、物の動き・状態を崩さないことを重視しています。コードとモデルを公開しています。",
+    "point": "すごいのは、1台のカメラで撮った映像から、後でカメラの位置や動きを変えた映像を作れるうえに、「手がコップをつかんでいる」「布が折れる」といった触れ合いや形の変化を保とうとする点です。映像の撮り直し系のAIは、視点を大きく回すと指と物がずれたり、物の形が変わったりしがちでした。人が見比べる評価では、手と物の映像で71.6%の票が本作を選んでいます（開発者側の発表値）。広告づくりでは、商品を手に取るカットを1回撮るだけで、回り込みや俯瞰などの別アングル案を後から試せます。絵コンテや事前確認で撮り直しの回数を減らしたり、時間を止めて視点だけが回る「バレットタイム」風の演出を検討したりする使い方が考えられます。ただし公開モデルは非商用なので、今は企画段階の検証向きです。",
+    "detail": "仕組みは2段階です。まず元の映像の奥行き（どこが手前でどこが奥か）とカメラ位置を推定し、指定した新しいカメラから見た「下書き映像」を作ります。下書きは、見えていなかった部分が穴になった状態です。次に動画生成AI（Wan2.1の140億パラメータ版を追加学習したもの）が、元の映像と下書きの両方を見比べながら穴を埋め、自然な映像に仕上げます。\n\n従来との違いは学習データにあります。同じ瞬間を複数のカメラで撮った映像は数が少なく、物に触る場面は特に不足していました。そこで画像から動画を作るAIで大量に生成し、選び抜いた13,500本の映像（ObjAlive）を追加しています。触れ合い、液体の動き、変形などを含むデータで、ロボットが物を扱う映像にも追加の専用学習なしで対応できたと報告されています。\n\n使うにはLinuxと高性能なNVIDIA製GPUが必要です（開発者の確認環境はデータセンター向けのA100）。入力はちょうど49コマで、標準の解像度は832×480です。カメラの動きはブラウザの画面で指定でき、この指定画面だけならGPUなしで動きます。コードはGitHub、モデルはHugging Faceから無料で入手できます。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "research-only",
+      "note": "NVIDIAが書いたコードはApache-2.0ですが、公開されているモデル本体（重み）はNVIDIAの非商用ライセンスで、研究・評価目的に限られます。組み込まれた第三者のコードはそれぞれの条件に従います。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/nv-tlabs/Rover"
+      },
+      {
+        "kind": "project",
+        "url": "https://research.nvidia.com/labs/sil/projects/rover/"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.04354"
+      },
+      {
+        "kind": "video",
+        "url": "https://www.youtube.com/watch?v=HMLkXdjBGiQ"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/rover.jpg",
+    "relatedWorks": [
+      {
+        "title": "GEN3C",
+        "description": "映像を3Dの点の集まりとして保持し、カメラ操作を正確に反映するNVIDIAの動画生成研究",
+        "url": "https://github.com/nv-tlabs/GEN3C"
+      },
+      {
+        "title": "ReCamMaster",
+        "description": "1本の映像を新しいカメラの動きで作り直すKling AI Researchの公開研究",
+        "url": "https://github.com/KlingTeam/ReCamMaster"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "byomocap",
+    "title": "BYOMocap (Build Your Own Mocap)",
+    "org": "aigengame",
+    "type": "Tool",
+    "domains": [
+      "Motion/Body",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "AIで作った「演技している人の動画」から体と指の動きを抜き出し、ゲームキャラクター用の3Dアニメーションにする公開ツール一式です。",
+    "point": "すごいのは、モーションキャプチャのスーツもスタジオも役者も使わず、欲しい動きをまずAI動画として作り、そこから3Dの動きを取り出す流れを最後までつないだ点です。動きが読み取りやすいように、関節に色の帯を付けた専用の仮想演者「Jet」を用意し、ゆっくりした動きの動画を作らせる工夫もしています。開発者が公開した2本の試験映像では、足が床の上で滑るようなずれが、既存手法との比較で約80〜97%減っています。広告・体験づくりでは、ブランドキャラクターの決めポーズ、イベント映像のアバターの演技、ゲーム風キャンペーンの攻撃やジャンプの動きを、言葉と数枚の絵から試作できます。撮影の手配前に「この振り付けでいけるか」を3Dで確認する用途にも向きます。",
+    "detail": "流れは、①仮想演者Jetの絵を出発点にして、動画生成AI（標準はMiniMax-H3、Wanなどにも差し替え可）でスローモーション動画を作る、②解像度を1080pに上げる、③体の動きと指の動きを別々のAIで読み取って合体する、④3DソフトのBlenderを画面なしで動かして自分のキャラクターの骨格に移し替え、品質検査をしてから書き出す、という順です。料理に例えると、下ごしらえから盛り付けまでの手順書と道具が一式そろった状態です。\n\n従来の動画からのモーション抽出は、撮った映像の質に左右され、指や手に持った棒の扱いが苦手でした。本作は入力する動画の側をAI向けに設計し直し、両手と武器の位置関係が崩れないように調整する処理も入れています。Mixamoなどの既存モーションも同じキャラクターに移せます。\n\n使うには16GB以上のメモリを持つGPU（動画生成まで行うなら24GBが目安）、Blender 5.2、Pythonの知識が必要です。ComfyUI上の部品としても、コマンドでも動きます。費用は無料ですが、モデルは各自で入手します。対応を確認済みの骨格は限られ、カメラは斜め35度の固定が前提です。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "conditional",
+      "note": "このツールのコードはMITです。ただし内部で使う動画生成・姿勢推定・人体モデル（SMPL-H/MANO、SAM 3D Bodyなど）は別ライセンスで、重みは同梱されていません。商用利用の前にそれぞれの確認が必要です。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/aigengame/BYOMocap"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/byomocap.jpg",
+    "relatedWorks": [
+      {
+        "title": "GVHMR",
+        "description": "映像から、地面を基準にした人の動きを3Dで復元する公開研究。本作の比較対象",
+        "url": "https://github.com/zju3dv/GVHMR"
+      },
+      {
+        "title": "WiLoR-mini",
+        "description": "画像から手と指の3D姿勢を推定する軽量版パッケージ。本作の指の読み取りに使用",
+        "url": "https://github.com/warmshao/WiLoR-mini"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "locavatar",
+    "title": "LocAvatar",
+    "org": "locraftapp",
+    "type": "Tool",
+    "domains": [
+      "AI/Agents",
+      "GenVideo",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "話しかけると、顔の映ったAIキャラクターが声と映像でその場で返事をする仕組みを、手元のパソコン1台（NVIDIA製GPU搭載）で動かせる公開ツールです。",
+    "point": "すごいのは、声の聞き取り、返事の読み上げ、口や表情が動く映像の生成、高画質化までを、クラウドに映像を送らず手元のGPU1枚でリアルタイムに回せる点です。好きな人物画像をキャラクターにでき、数秒の声の見本に似せた読み上げや、話の途中で割り込むことにも対応します。返事の文章を考えるAIは、手元のものでもクラウドのものでも選べます。広告・体験づくりでは、店頭や展示会の受付キャラクター、ブランドの世界観を持った対話サイネージ、作品の登場人物と会話できる展示などが作れそうです。通信が不安定な会場や、来場者の顔や声を外に出したくない場面で特に向きます。服を着替えた姿をその場で映すバーチャル試着の機能も入っています。",
+    "detail": "中では複数のAIが流れ作業をしています。マイクの音から話し始めと終わりを見つける係、声を文字にする係、返事を考える係、読み上げる係、その声に合わせて動く映像を作る係、最後に画質を上げる係です。映像を作る部分はVidu S3とSenseNova-Realitaの2種類から画面上で切り替えられ、速く動くように専用のプログラムに組み直されています。\n\n対話アバターの多くは、月額や利用時間ごとに料金がかかるクラウドサービスでした。本作は自分の機材で完結するため、長時間の常設展示でも利用料が増えません。開発者の測定では、RTX 5090でVidu S3使用時に毎秒約40コマ（768×1280出力）、RTX 4090で約24コマ（576×768出力）です。\n\n使うには、現時点ではLinuxと、RTX 4090か5090級のGPUが必要です。WindowsとMacは「近日対応」です。コードはGitHub、モデルはHugging Faceから無料で入手できますが、導入にはプログラムの組み立て作業があり、技術担当者が必要です。使える地域と売上規模の条件があるので、案件で使う前にライセンスを確認してください。",
+    "license": {
+      "spdx": null,
+      "commercial": "conditional",
+      "note": "リポジトリのLICENSEはVidu S3のコミュニティライセンスで、EU・英国・米国・韓国は利用地域の対象外です。年間売上が100万米ドルを超える場合は別途許可が必要です。組み込まれた他のモデルにはそれぞれの条件があります。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/locraftapp/locavatar"
+      },
+      {
+        "kind": "video",
+        "url": "https://files.locraft.app/locavatar/demo-en.mp4"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/locavatar.jpg",
+    "relatedWorks": [
+      {
+        "title": "Vidu S3",
+        "description": "リアルタイムのアバター動画と映像編集を行うShengShuの公開モデル。本作の映像エンジンの一つ",
+        "url": "https://github.com/shengshu-ai/Vidu-S3"
+      },
+      {
+        "title": "WearAct",
+        "description": "映像の中の服をリアルタイムで着せ替えるモデル。本作の試着機能に使用",
+        "url": "https://github.com/TaobaoTmall-AlgorithmProducts/WearAct"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "surround",
     "title": "Surround (Camera-Controllable 360° Video Generation from Sparse Views)",
     "org": "Meta / Carnegie Mellon University",
