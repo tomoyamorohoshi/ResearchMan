@@ -34027,5 +34027,221 @@
         "desc": "写真や動画1本から、画面の各点までの実際の距離をメートル単位で推定するAI。"
       }
     ]
+  },
+  {
+    "id": "2026-12-18-1",
+    "date": "2026-12-18",
+    "title": "拡張現実の観客を巨人に",
+    "pattern": "技術×技術",
+    "seed": "Travis Scottの巨人ライブのように、LynnReal-Handで手の動きだけを入力にして世界を操るかも。MoBack-Turboで背景を差し替えた実写の自分を巨人の演者にし、その手が街を動かす映像ができそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "travis-scott-astronomical",
+        "title": "Travis Scott × Fortnite「ASTRONOMICAL」",
+        "desc": "フォートナイト内で巨大なTravisが歌い踊り、1,200万人が同時接続したゲーム内コンサート。"
+      },
+      {
+        "type": "tech",
+        "id": "lynnreal-hand",
+        "title": "LynnReal-Hand",
+        "desc": "手の動きの映像を入れると、物に触れたり動かしたりする様子を生成する世界モデル。"
+      },
+      {
+        "type": "tech",
+        "id": "moback-turbo",
+        "title": "MoBack-Turbo",
+        "desc": "マスクやグリーンバックなしで、実写動画の背景差し替えと被写体のライティング調整ができる動画編集モデル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-2",
+    "date": "2026-12-18",
+    "title": "遺影を現在進行形の鼓動へ",
+    "pattern": "文脈×技術",
+    "seed": "'Til I Diedの壁画12人の「声」を、Magenta RealTime 3で鼓動や鼻歌に合わせて伴奏する音楽にできるかも。地元で壁画の前に立つ人の鼻歌に、亡き若者が一緒に演奏してくれる体験になりそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "british-heart-foundation-til-i-died",
+        "title": "'Til I Died",
+        "desc": "突然の心停止で亡くなった若者12人の壁画を、各人の地元に描いた英国心臓財団の施策。"
+      },
+      {
+        "type": "tech",
+        "id": "magenta-realtime-3",
+        "title": "Magenta RealTime 3 (MRT3)",
+        "desc": "楽器や鼻歌をマイクで聴き、その場で合わせて伴奏してくれる音楽AI。Macだけで動く。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-3",
+    "date": "2026-12-18",
+    "title": "万引き疑いをレシートで反転",
+    "pattern": "文脈×技術",
+    "seed": "Zumbi Dos Palmaresのレシート提示の差別を、HTD-Refineで転用するかも。店内の客の歩き方をスマホ動画から3Dモーション化し、「疑われやすい動き」の偏見が実は誰にでもある動きだと示せそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "university-zumbi-dos-palmares-ooh-1",
+        "title": "Ooh - 1",
+        "desc": "小売店で黒人客が万引きを疑われる差別を、実際のレシートとプリンターで可視化したキャンペーン。"
+      },
+      {
+        "type": "tech",
+        "id": "htd-refine",
+        "title": "HTD-Refine",
+        "desc": "スマホ1台で撮った普通の動画から、専用機材なしで自然な人体の3Dモーションを復元するAI。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-4",
+    "date": "2026-12-18",
+    "title": "73Hzを演奏するゲーム画面",
+    "pattern": "技術×技術",
+    "seed": "FreeRockの画面端の白黒帯で場面を読む反応型サウンドトラックに、OBSIDIAN Neuralのループ生成を重ねるかも。プレイ状況に応じ、その場でAIが新しいループを足し続ける、終わらないライブになりそう。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "freerock",
+        "title": "FreeRock",
+        "desc": "ゲーム画面の端の白黒の帯から状況を読み、録音済みパートを混ぜ替える反応型サウンドトラック。"
+      },
+      {
+        "type": "tech",
+        "id": "obsidian-neural",
+        "title": "OBSIDIAN Neural",
+        "desc": "AIがその場でループ音源を生成する、ライブ演奏向けのオープンソース楽器。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-5",
+    "date": "2026-12-18",
+    "title": "刺繍の会話を光で読み解く",
+    "pattern": "文脈×技術",
+    "seed": "小林楓太の「雑踏の会話を刺繍した布」を、GRayのレイトレーシングGaussian Splattingで撮ると面白いかも。糸の反射や影ごと3D化し、音が布の表面に触れる質感として残せそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "prtimes-000000698-000083761-html-2026",
+        "title": "小林楓太 個展",
+        "desc": "街で録音した会話を布に刺繍し、音を触れる形に変換したインスタレーションの個展。"
+      },
+      {
+        "type": "tech",
+        "id": "gray",
+        "title": "GRay",
+        "desc": "実写を3D化するGaussian Splattingを、反射・屈折・影ごとレイトレーシングで描画する新手法。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-6",
+    "date": "2026-12-18",
+    "title": "言い換えるキーボードの顔",
+    "pattern": "転用",
+    "seed": "Open Bot Avatarの目線追従する顔を、Doveの言い換え提案キーボードに転用するかも。悪口を打とうとした瞬間、キャラクターが悲しげにこちらを見つめる、罪悪感を呼ぶ入力補助になりそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "dove-thumbstopping-beauty-biases",
+        "title": "Thumbstopping Beauty Biases",
+        "desc": "外見を貶す言葉を打つと別の言い方を提案する、スマホキーボードAIを使ったDoveの施策。"
+      },
+      {
+        "type": "tech",
+        "id": "open-bot-avatar",
+        "title": "Open Bot Avatar",
+        "desc": "SVGパス1本と目の位置だけで、目線を追うAIエージェントの顔を作るOSSとエディタ。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-7",
+    "date": "2026-12-18",
+    "title": "ビールの苦味を3D空間で演出",
+    "pattern": "文脈×技術",
+    "seed": "Beck's Frequencyの73Hzと苦味の研究を、ComfyUI Motion Previs Studioで3Dのショットとして演出するかも。低音の揺れをカメラ・ライトの動きに変え、苦味を「見る」映像にできそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "beck-s-frequency",
+        "title": "Beck's Frequency",
+        "desc": "低い周波数の音でビールの苦味が強く感じられる研究をもとに、DJが曲を73Hzで作り直した施策。"
+      },
+      {
+        "type": "tech",
+        "id": "comfyui-motion-previs-studio",
+        "title": "ComfyUI Motion Previs Studio",
+        "desc": "3D空間でキャラ・カメラ・ライトを配置して、動画生成AI用の素材を書き出すローカルツール。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-8",
+    "date": "2026-12-18",
+    "title": "点群の影で見せる家の記憶",
+    "pattern": "技術×技術",
+    "seed": "spark-shadowでWeb上の実写3Dに影を落とし、PinchDropでつまんで展開する体験にできるかも。写真を開くたび、その場の光と影が空間に広がる、手触りのある記憶の再生になりそう。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "spark-shadow",
+        "title": "spark-shadow",
+        "desc": "ブラウザ上の実写3Dに、three.jsのライトからリアルタイムで影を落とせるオープンソース拡張。"
+      },
+      {
+        "type": "tech",
+        "id": "pinchdrop",
+        "title": "PinchDrop",
+        "desc": "スマホ写真をVision Proでつまむと、写真内の3Dシーンが空間に展開されるvisionOSアプリ。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-9",
+    "date": "2026-12-18",
+    "title": "観測できない駅広告",
+    "pattern": "転用",
+    "seed": "Osaka Metroの進行方向で絵柄が変わるベローズ印刷に、Fizgig v5で学習し直した動画生成を転用するかも。通勤客の流れで見え方が変わる広告を、AIが日替わりで描き直す仕掛けになりそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "osaka-metro-2024",
+        "title": "Osaka Metro本町駅 ベローズプリント大型トリックアート",
+        "desc": "特殊印刷で進行方向ごとに異なる絵柄が見える、大阪メトロ本町駅の大型メッセージボード。"
+      },
+      {
+        "type": "tech",
+        "id": "fizgig-v5",
+        "title": "Fizgig v5",
+        "desc": "ゲーミングPC程度のGPUで、動画生成AIなどのモデル本体を学習し直せる無料のオープンソースツール。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-10",
+    "date": "2026-12-18",
+    "title": "燃えない新聞に記録を残す",
+    "pattern": "引き算・不在",
+    "seed": "Fireproof Newspaperの「一度だけ刷る」を逆手に、RAVEN Streaming LoRAで紙面の映像を印刷されず消えていく生成にするかも。見せながら作り、残らない記事だけが寄付を呼ぶ構図になりそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "noticias-de-la-comarca-sesocio-fundacion-bomberos-de-argentina-fireproof-newspaper",
+        "title": "Fireproof Newspaper",
+        "desc": "燃えない紙で一度だけ地方紙を刷り、消防ボランティアへの寄付を呼びかけたアルゼンチンの施策。"
+      },
+      {
+        "type": "tech",
+        "id": "raven-streaming-lora-for-minimax-h3",
+        "title": "RAVEN Streaming LoRA for MiniMax-H3 (MiniMax-H3-RAVEN-Streaming-LoRA)",
+        "desc": "直前の映像を見ながら次の区切りをリアルタイムに生成し続ける、ストリーミング型の動画生成。"
+      }
+    ]
   }
 ]
