@@ -1,5 +1,177 @@
 [
   {
+    "id": "moback-turbo",
+    "title": "MoBack-Turbo",
+    "org": "Nanjing University / Moku Lab Orange Team(HUJING Digital Media & Entertainment Group)",
+    "type": "Tool",
+    "domains": [
+      "GenVideo",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "マスクもグリーンバックも使わず、実写動画の背景差し替えと被写体のライティング調整を4ステップで行う動画編集モデル。ComfyUI公式ノード付きで、2026-12-10にv1.0.0、12-14にv1.0.1が出た。",
+    "point": "すごい点は、普通なら「人物を切り抜く（ロトスコープ）→背景を合成→光をなじませる」と何工程もかかる作業を、切り抜き用の素材なしで1回の生成にまとめたことです。文章で『雨の夜の路地』と指示する、背景写真を1〜3枚渡す、編集済みのキーフレーム（途中の数コマ）を渡す、の3通りで指定でき、背景が変わると人物への光の当たり方まで自動で合わせてくれます。広告・体験づくりでは、ロケ撮影した人物素材を別の場所・時間帯に差し替えるロケ地違いバージョンの量産、商品撮影の背景だけを季節ごとに入れ替えるキャンペーン展開、ライブ映像や展示映像のルック変更などに使えそうです。4ステップなので試行錯誤を繰り返しやすく、ディレクターが『もう一案』を気軽に出せる点が現場向きです。ComfyUIのノードとして配布されているため、既存のワークフローに他の動画ノードと並べて組み込めます。",
+    "detail": "仕組みは、動画を理解する大規模言語モデル（Qwen3-VL）が『背景をこうしたい』という指示や参考画像を読み取り、その意図を動画生成エンジン（Wan系のDiffusion Transformer）に橋渡しする構成です。編集の指定（文章・背景写真・キーフレーム）が同じ1つのモデルで扱えるので、料理でいえば『1台のオーブンで焼き方を3通り切り替えられる』イメージです。Turbo版は注意計算の間引き（Video Sparse Attention）と蒸留で、元モデルより14〜78倍速い4ステップ生成を実現したと、著者らが報告しています（H200で720p 49フレーム約45.7秒、著者の自己評価）。\n\n従来は、人物の切り抜き、背景の差し替え、色味や影の補正を別々のツールで行う必要があり、髪の毛の縁や光の回り込みの破綻が頻発しました。MoBackは切り抜き自体を不要にし、ライティングまで一括で再生成する点が違います。学習データ（MoBack-100K）には約10.5万組のペアが含まれ、Unreal Engineで作った映像も約3割入っています。\n\n使うにはComfyUI（作者の検証は0.48）とcomfyui-moback v1.0.1以上、ディスクは約52GB（FP8構成）が必要です。VRAMは24GB級（RTX 3090/4090）で動作し、12GB台でもultra_low_vramモードとFP8の組み合わせで動く設計です。ComfyUI-Managerからインストールでき、サンプルワークフローが3つ付属します。費用はローカル実行なら無料ですが、動画の長さや解像度によっては生成に時間がかかる点と、編集結果は要目視チェックである点に注意してください。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "ok",
+      "note": "ComfyUIノード・コードはApache-2.0。重みはHugging Face/ModelScopeで公開。ただし重みの個別ライセンスはモデルカードで要確認（連携するQwen3-VLやWan VAEは各自の規約）"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/ShaoDingBao/ComfyUI-MoBack"
+      },
+      {
+        "kind": "project",
+        "url": "https://orange-3dv-team.github.io/MoBack/"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.03507"
+      },
+      {
+        "kind": "product",
+        "url": "https://huggingface.co/ShaoDingBao/MoBack-Turbo"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/moback-turbo.jpg",
+    "relatedWorks": [
+      {
+        "title": "Rembg Fuse",
+        "description": "DaVinci Resolve向けに背景除去を持ち込むオープンソースのFusionプラグイン（マスク前提の従来型アプローチ）",
+        "url": "https://github.com/Akascape/Rembg-Fuse"
+      },
+      {
+        "title": "ComfyUI-LTXVideo",
+        "description": "LightricksによるLTX系動画生成のComfyUIノード群。動画編集ワークフローの基盤として並べて使える",
+        "url": "https://github.com/Lightricks/ComfyUI-LTXVideo"
+      },
+      {
+        "title": "Viggle Remake",
+        "description": "既存映像を撮り直し風に差し替えるオープンなLoRAペア（ComfyUI向け）",
+        "url": "https://comfyui-wiki.com/en/news/2026-11-04-viggle-remake"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "casual-exo2ego",
+    "title": "Casual Exo2Ego",
+    "org": "University of Washington / National Yang Ming Chiao Tung University",
+    "type": "Research",
+    "domains": [
+      "GenVideo",
+      "Spatial/3D"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "三人称で撮った1本の動画（動くカメラでもOK）から、その人物の一人称視点（ヘッドカメラで見た映像）を生成する研究。コードとアダプター重みが公開され、ブラウザデモも付属する。",
+    "point": "すごい点は、『第三者が撮った映像』から『本人の目線の映像』をあとから作れることです。通常、一人称映像を得るには本人の頭にカメラを付けて撮り直すしかありませんでした。この手法は撮影済みの素材だけで、パルクール選手が走り抜ける視点やブレイクダンサーが回転する視点を再現します。広告・体験づくりでは、スポーツやダンスのPR映像の後撮りPOV版、アトラクションや展示体験の『もしあなたがこの場にいたら』映像、ゲーム的なPOV演出の素材づくりなどに使えそうです。撮影し直せない素材（過去の記録映像・イベント映像）に新しい見せ方を足せる点が特に面白く、1素材から複数カットの展開もできます。ただしまだ研究段階で、音のズレや人物復元の処理の重さなど、早期テスターの報告する課題もあります。",
+    "detail": "仕組みは3段階です。まず入力動画からシーンと人物の3D形状を復元し（SAM 3、SAM 3D Body、MoGe-2、Pi3Xなどを使用）、次に『この人の目の位置はどこを向いているか』という一人称カメラの軌跡を推定します。最後に、その視点で見たときの粗い絵（RGBの下書き）、体の位置、格子状の補助情報の3つの条件を作り、それを手がかりに動画生成モデル（MiniMax H3）が自然な映像に仕上げます。『舞台の模型を作って、役者の目の高さにカメラを置いて下絵を撮り、それを本物の映像に清書する』ような流れです。\n\n従来の一人称生成は、カメラが固定された映像向けで、カメラが動く日常的な撮影（casual）では破綻しがちでした。この研究は動くカメラの素材にも対応するよう、実データと合成データの両方で学習している点が違います。著者らはEgo-Exo4DとNymeriaで既存手法より画質が向上したと報告しています。\n\n使うには、重み約113GB（H3本体・8ステップのターボLoRA・VAE・テキストエンコーダー）とH200級（80GB）のGPUが想定され、小さいGPUではCPUオフロードで動かしますが遅くなります。SAM 3やSAM 3D Bodyは利用申請（ゲート）が必要で、SMPL-Xモデルの登録も要ります。./run.sh doctor で環境確認、bash demo/launch.sh でブラウザデモが立ち上がります。ComfyUIラッパー（siraxe/ComfyUI-Exo2Ego）は非公式・未最適化の段階です。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "conditional",
+      "note": "推論コードはMIT。ego視点アダプターはMiniMax H3 Community License、SAM 3/SAM 3D Body等の第三者モデルは各自の規約（一部は申請制）。商用は各ライセンスの確認が必要"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/ShihMengLi/casual_exo2ego"
+      },
+      {
+        "kind": "project",
+        "url": "https://casual-exo2ego.github.io"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.16424"
+      },
+      {
+        "kind": "product",
+        "url": "https://huggingface.co/MLShih/casual_exo2ego"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/casual-exo2ego.jpg",
+    "relatedWorks": [
+      {
+        "title": "Casual Exo2Ego ComfyUIラッパー",
+        "description": "コミュニティ製のComfyUI向けラッパー（未最適化・レジストリ未登録）",
+        "url": "https://github.com/siraxe/ComfyUI-Exo2Ego"
+      },
+      {
+        "title": "Viggle Remake",
+        "description": "既存映像を別の見え方に撮り直すH3向けLoRAペア",
+        "url": "https://comfyui-wiki.com/en/news/2026-11-04-viggle-remake"
+      },
+      {
+        "title": "ComfyUI-LTXVideo",
+        "description": "動画生成の基盤ノード群。視点変換系の研究を試す土台として併用できる",
+        "url": "https://github.com/Lightricks/ComfyUI-LTXVideo"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "arlift",
+    "title": "ARLIFT",
+    "org": "Huazhong University of Science and Technology / CWI / University of Trento",
+    "type": "Research",
+    "domains": [
+      "GenVideo"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "追加学習なしで、少ステップ自己回帰型の動画生成モデルの出力を縦横2倍（例: 832×480→1664×960）に引き上げる研究。まず低解像度の下書きを作り、それを手がかりに高解像度側を生成する。",
+    "point": "すごい点は、モデルを作り直さず、既存の動画生成モデルにそのまま被せるだけで解像度を2倍に上げられることです。ふつうに高解像度で出そうとすると、構図が崩れたり人物が増殖したりしますが、ARLIFTはまず軽い低解像度の『全体の下書き』を作り、その骨組みを頼りに細部だけ高解像度で描き込むので、構図を保ったまま緻密になります。広告・体験づくりでは、リアルタイム系の軽いモデルで素早く案出しした映像を、気に入ったものだけ高精細版にして納品用に仕上げる、といった二段構えの制作フローに向きます。ストーリーボード段階の動画カンプ（試作映像）を安く作り、採用案だけ2K級に格上げする使い方が想定できます。著者らの検証では、Krea Realtime 14B・LongLive 2.0 5B・MiniMax-H3の3種で2倍化を確認しています。",
+    "detail": "仕組みは『2本の並行世界』を走らせる方式です。同じ凍結済みのモデルで、低解像度の枝と高解像度の枝を同時に生成します。低解像度側の途中結果を拡大して高解像度側にガイドとして与え、構図や物の配置を決めさせます。生成が進んで細部を描く段階に入るとガイドを弱め、最後は高解像度側が自力で質感を描きます。たとえば『鉛筆の下書きに沿って、最後は筆で細部を仕上げる』イメージです。さらに、前の区間の見た目を短い『記憶』として持ち越し、ボートなど動く物体の見た目が区間をまたいでも揃うようにしています。\n\n従来の解像度拡張（CineScale、FreeSwimなど）は自己回帰型だと序盤の構造ミスが最後まで残る弱点があり、著者らのAI評価では約76%・73%で好まれたと報告されています（評価は小規模で、人間評価ではない点に注意）。\n\n使うにはリポジトリ内のdownload_weights.pyで重みを取得します。重みはKrea版約41GB、LongLive版約44GB、MiniMax-H3版は約146〜216GBで、検証環境はH100×2です。個人PCでの実行は現実的でなく、研究者やクラウドGPUを使える制作チーム向けです。コード（arlift/、各バックボーン用ディレクトリ、examples/）は実在を確認しました。ライセンスが成分ごとに異なるため、商用案件に使う前に、使うバックボーン側の規約を必ず確認してください。",
+    "license": {
+      "spdx": null,
+      "commercial": "conditional",
+      "note": "リポジトリ全体の単一ライセンスはなし。Wan/LongLive系コードはApache-2.0、Krea由来部分はCC BY-NC-SA 4.0（非商用）、MiniMax H3はH3 Community License、LongLiveの重みはNVIDIA Open Model License。商用は成分ごとに要確認"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/vibe-hust/arlift_code"
+      },
+      {
+        "kind": "project",
+        "url": "https://hulab.page/arlift_page/"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.01190"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/arlift.jpg",
+    "relatedWorks": [
+      {
+        "title": "LTX-2",
+        "description": "Lightricks製のオープンな動画生成モデル（高解像度化の素材として併用可能）",
+        "url": "https://github.com/Lightricks/LTX-2"
+      },
+      {
+        "title": "ComfyUI-FastVideo",
+        "description": "マルチGPUでの動画生成高速化をComfyUIに持ち込むノード",
+        "url": "https://github.com/kevin314/ComfyUI-FastVideo"
+      },
+      {
+        "title": "Steppe / ComfyUI-Steppe",
+        "description": "生成した映像を高画質化するGenerative Latent Upscaler系の近縁ツール",
+        "url": "https://github.com/Lightricks/ComfyUI-LTXVideo"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "rover",
     "title": "Rover",
     "org": "NVIDIA ほか（Chaoyue Song、Jiawei Ren ら）",
