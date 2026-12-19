@@ -1,5 +1,151 @@
 [
   {
+    "id": "ace-music-v1-flash",
+    "title": "ACE Music v1 Flash",
+    "org": "ACE Music (ACE Studio)",
+    "type": "Tool",
+    "domains": [
+      "Audio/Music",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "曲の説明文と歌詞から、最長10分・48kHzステレオの歌入り楽曲を自分のPCで作るオープンな音楽生成ツール。生成しながら再生でき、約8GBのGPUで動きます。",
+    "point": "文章で「こんな曲」と書くと、30言語の歌声つきフルコーラスの曲が自分のパソコンの中で作れます。特徴は速さです。曲が全部できあがるのを待たず、生成しながら再生が始まります。公式の数値では、RTX 5090で最初の音が出るまで約4.4秒、M5 Maxで約10.7秒です。クラウドに音源を送らないので、公開前のCM案や未発表の素材を扱う案件でも使いやすいはずです。広告や展示の現場では、企画段階で「この雰囲気の曲」を何十パターンも試作し、映像と合わせて方向性を決める用途に向きます。メロディとコードをABC記法という文字の楽譜で先に書かせ、あとから編集することもできます。既存曲を別の雰囲気に作り替えるカバー生成もあります。体験展示では、来場者の入力に応じて、その場で曲を鳴らす仕掛けも考えられます。",
+    "detail": "仕組み：ベースはQwen3.5 2Bという小さな言語モデルです。その中間の8層を2回通る「ループ型Transformer」に改造してあります。同じ層を繰り返し使うので、モデルの大きさを抑えたまま表現力を稼ぐ設計です。たとえるなら、短い通路を何周かして荷物を仕上げるイメージです。さらに、先に楽譜（ABC記法）を書いてから音にする「Symbolic Chain-of-Thought」と、音を小分けに出力して再生しながら作る「ストリーミングデコーダー」を組み合わせています。\n\n従来との違い：これまでのオープンな音楽生成は、曲全体の生成が終わるまで聴けないものが多くありました。本作は生成と再生を同時に進めます。READMEは、ベンチマークWildSongBenchでYuE2を上回ると主張しています。ただし数値は開発側の自己報告で、第三者による検証ではありません。\n\n使うには：macOS（Apple silicon）、Windows、Linux向けのインストーラーとスクリプト（install.sh／install.ps1）があります。約13GBの空き容量と、8GB程度のGPUがあれば動くと記載されています。NVIDIA・AMD・Vulkan・CPUにも対応します。ローカル版は無料で、デスクトップアプリ、Web画面、CLI、HTTP APIとして使えます。ブラウザで試すだけなら、Hugging FaceのSpaceがアカウント不要で使えます。ただしモデルの重みは独自のコミュニティライセンスなので、納品物に使う場合は条項を読んでください。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "conditional",
+      "note": "コードはApache-2.0。モデルの重みは「ACE Music v1 Flash Community License」で、商用利用には条件があります。販売や配信の前に条項を確認してください。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+      },
+      {
+        "kind": "product",
+        "url": "https://acemusic.ai/acemusic-v1-flash/"
+      },
+      {
+        "kind": "project",
+        "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+      },
+      {
+        "kind": "product",
+        "url": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/ace-music-v1-flash.jpg",
+    "relatedWorks": [
+      {
+        "title": "YuE",
+        "description": "歌詞から歌入りのフル楽曲を作るオープンな音楽生成モデル",
+        "url": "https://github.com/multimodal-art-projection/YuE"
+      },
+      {
+        "title": "HeartMuLa (heartlib)",
+        "description": "Apache-2.0のオープン音楽生成モデルとライブラリ",
+        "url": "https://github.com/HeartMuLa/heartlib"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "walzer",
+    "title": "Walzer",
+    "org": "Dominik Scholz（個人開発）",
+    "type": "Tool",
+    "domains": [
+      "Audio/Music",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "JavaScriptの短いコードで曲を書き、Rust/WASMのエンジンでブラウザやゲームなど他のアプリ内で鳴らす「オーディオ版three.js」。AIが書きやすい設計です。",
+    "point": "曲を「プログラムのコード」として書き、Webページやゲームの中でそのまま鳴らせるツールです。three.jsが3Dをコードで扱えるようにしたのと同じ発想を、音に持ち込んでいます。曲のできあがりは約束事のある楽譜データ（JSON）で、ブラウザ上のエディタで鳴らしながら書き直せます。特徴は、強度（0〜1）に応じて音の層をなめらかに足したり引いたりできる点です。広告のWebサイトで、スクロールや操作量に合わせて音楽が盛り上がる演出や、インスタレーションで来場者の動きに応じて曲が変わる仕掛けを作りやすくなります。エラーは行番号付きで返るため、AIにコードを書かせて試行錯誤させる使い方にも向きます。コマンドからWAVに書き出す機能もあり、完成した曲を映像編集に持ち込むこともできます。",
+    "detail": "仕組み：曲は、音符を短い記法の文字列で書き、音色や効果をメソッドでつなぐ形で記述します。ユークリッド・リズム（拍を均等に散らすリズムの作り方）やコードからの和音生成にも対応します。このコードは、ネットワークに触れられない隔離環境でコンパイルされ、JSONの楽譜になります。それをRust製の音声エンジン（WASMでブラウザ、C ABIでネイティブ）が再生します。楽譜データと再生エンジンが分かれているので、同じ曲をWebでもゲームでも鳴らせます。\n\n従来との違い：ライブコーディング音楽にはStrudelやTidal Cyclesなどがあります。Walzerは、アプリに組み込んで曲の強さを変える使い方と、AIエージェントが誤りを直しやすい設計を前面に出しています。READMEによれば、ライブコーディング環境との互換性や旧来のパターンエンジンは0.2.0で外しました。まだ初期段階で、記法や関数名は今後変わる可能性があります。\n\n使うには：ブラウザ版エディタ（上記プロジェクトページ）で、機材なしにすぐ試せます。組み込むなら`npm install walzerjs`です。開発や書き出しにはNode.js 22.12以上が必要で、エンジンを改造する場合だけRustを使います。費用はかからず、MITライセンスなので商用でも使えます。ただし仕様変更が続いているため、納品物に使う場合はバージョンを固定してください。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "ok",
+      "note": "Walzer本体・サンプル曲・同梱音源はMIT。第三者の依存ライブラリや同梱音源はそれぞれのライセンスに従います（docs/LICENSING.md参照）。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/DominikScholz/walzer"
+      },
+      {
+        "kind": "project",
+        "url": "https://dominikscholz.github.io/walzer/"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/walzer.jpg",
+    "relatedWorks": [
+      {
+        "title": "Strudel",
+        "description": "ブラウザで動くTidal Cycles系のライブコーディング音楽環境",
+        "url": "https://strudel.cc/"
+      },
+      {
+        "title": "Tone.js",
+        "description": "Web Audio向けの定番の音楽フレームワーク",
+        "url": "https://tonejs.github.io/"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "thrum",
+    "title": "Thrum",
+    "org": "aonetimeusername（個人開発）",
+    "type": "Tool",
+    "domains": [
+      "HCI/MediaArt",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "MacのトラックパッドのモーターをOS標準以上に細かく鳴らし、スクロールの刻み、ボタンのクリック感、砂のようなざらつき、音楽のビートを指先に返すmacOS用の無料オープンソースアプリ。",
+    "point": "普段は「押すと一回カチッ」としか返さないMacのトラックパッドに、手触りの表現を足せるのが面白い点です。スクロールにダイヤルを回すような刻みを付けたり、スワイプが決まった瞬間や画面の端に当たった瞬間に衝撃を返したり、指の下に砂のようなざらつきを感じさせたりできます。流れている音楽のビートに合わせて指先を震わせる機能もあります。広告・体験づくりでは、特別な機器を用意せずに「触って感じる」展示やWebサイトを作る土台になりそうです。たとえば来場者にMacBookを触ってもらう展示で、画像をなぞると素材の質感が指に伝わる体験や、音楽に合わせて指が脈打つ演出が考えられます。触覚の試作を手早く確かめたいときにも使えます。",
+    "detail": "仕組みは、Appleが公開していない内部の仕組み(MultitouchSupport)を直接呼び出し、トラックパッド内のモーターに波形を送るというものです。波形はガウシアンパルス(なだらかに立ち上がって消える一回の振動)と最大5つの音色(トーン)を重ねて作ります。指の位置は96バイトの生データから読み取り、スワイプはmacOS本来の動きと照合して誤検出を防いでいます。画面端やボタンの判定にはアクセシビリティ権限、ビート検出にはシステム音声録音の権限を使います。音声はメモリ上で解析するだけで保存しないとREADMEに書かれています。\n\n従来のMacでは、トラックパッドの振動は公式の限られた場面でしか鳴らせませんでした。Thrumはアプリを横断して、スクロール、ピンチ、ボタンの上、ゲームの操作などに触覚を足せます。トラックパッドを複数の領域に分けてゲームコントローラーのように使う「Game zones」や、メロディを単音で再生する実験機能もあります。\n\n使うにはmacOS 14.2以降とForce Touchトラックパッド搭載のMacが必要です。費用は無料で、GitHubのリリースからThrum.dmgをダウンロードしてApplicationsに入れ、「Feel it」を押すだけで試せます。ソースからのビルドは`tools/build.sh`を実行します。Appleの非公開APIを使うため、将来のOS更新で動かなくなる可能性があります。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "ok",
+      "note": "MIT。Appleの非公開フレームワーク(MultitouchSupport)を使うためApp Store配布は不可。動作確認はM3 Pro搭載のMacBook Proのみで、Intel MacとMagic Trackpadは未検証。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/aonetimeusername/thrum"
+      },
+      {
+        "kind": "product",
+        "url": "https://github.com/aonetimeusername/thrum/releases/latest/download/Thrum.dmg"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/thrum.jpg",
+    "relatedWorks": [
+      {
+        "title": "DualSense Haptic Designer",
+        "description": "DualSenseコントローラーの触覚波形を設計するツール。",
+        "url": "https://github.com/search?q=DualSense+Haptic+Designer&type=repositories"
+      },
+      {
+        "title": "Tactilex",
+        "description": "Android 16向けのハプティックエンジン兼波形エディタ。",
+        "url": "https://github.com/YoAria/Tactilex"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "moback-turbo",
     "title": "MoBack-Turbo",
     "org": "Nanjing University / Moku Lab Orange Team(HUJING Digital Media & Entertainment Group)",
