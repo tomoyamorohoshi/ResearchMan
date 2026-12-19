@@ -34243,5 +34243,221 @@
         "desc": "直前の映像を見ながら次の区切りをリアルタイムに生成し続ける、ストリーミング型の動画生成。"
       }
     ]
+  },
+  {
+    "id": "2026-12-19-1",
+    "date": "2026-12-19",
+    "title": "報道の詩を触覚で打つ",
+    "pattern": "文脈×技術",
+    "seed": "Life Needs Truthの「見出しをつないだ詩をジャズに合わせて打つ」手法に、DualSense Haptic Designerを掛けたら、記事の言葉がコントローラーの振動やトリガーの重さで手に伝わる報道体験になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "new-york-times-life-needs-truth",
+        "title": "Life Needs Truth",
+        "desc": "New York Timesの見出しをつないだ詩を、ジャズのリズムに合わせて画面に打ち出したブランド映像。"
+      },
+      {
+        "type": "tech",
+        "id": "dualsense-haptic-designer",
+        "title": "DualSense Haptic Designer",
+        "desc": "PS5コントローラーの振動やトリガーの手応えを、音やグラフから設計して試せるツール。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-2",
+    "date": "2026-12-19",
+    "title": "ミニチュアカフェを歩く",
+    "pattern": "文脈×技術",
+    "seed": "De'LonghiのTiny Coffee Shopsで作った精巧なミニチュアカフェをSplat Walkthroughで歩き動画にしたら、手のひらサイズの店に入り込んだような視点のCMになるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "delonghi-tiny-coffee-shops",
+        "title": "Tiny Coffee Shops",
+        "desc": "De'Longhiのマシンを世界5都市の精巧なミニチュアカフェに変えた屋外広告。"
+      },
+      {
+        "type": "tech",
+        "id": "splat-walkthrough",
+        "title": "Splat Walkthrough",
+        "desc": "実在の場所を撮った3Dデータを、手持ち撮影風の歩き動画にするAIエージェント向けスキル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-3",
+    "date": "2026-12-19",
+    "title": "植物の気持ちを声に",
+    "pattern": "技術×技術",
+    "seed": "Plantiqueの土壌センサーの目の表情を、smorphの音色モーフィングにつないだら、植物の渇きや元気が音色の変化として部屋に流れるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "plantique-2026",
+        "title": "Plantique（土壌センサーを表情ロボットにしたコンセプト）",
+        "desc": "土壌の水分を小さなOLEDの目の表情で見せる、小型ロボ型の植物センサー。"
+      },
+      {
+        "type": "tech",
+        "id": "smorph",
+        "title": "smorph (Playable Sound Morphing with Diffusion Models)",
+        "desc": "音の鳴り方を保ったまま、音色だけを別の音へ滑らかに変えるAI手法。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-4",
+    "date": "2026-12-19",
+    "title": "無人地帯を3Dで歩く",
+    "pattern": "文脈×技術",
+    "seed": "Where We Live, and Where We Don'tの「人が住まない土地」の分類を、Wild3Rで観光客の寄せ集め写真から復元した3D空間に重ねたら、人が来る場所と来ない場所の差を歩いて体感できるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "where-we-live-and-where-we-don-t-2026",
+        "title": "Where We Live, and Where We Don't",
+        "desc": "人が住まない土地を理由別に分け、首都人口の円で広さを実感させる地図。"
+      },
+      {
+        "type": "tech",
+        "id": "wild3r",
+        "title": "Wild3R",
+        "desc": "バラバラの日時に撮られた寄せ集め写真から、3D空間を一度で復元するAI技術。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-5",
+    "date": "2026-12-19",
+    "title": "手書き漫画に効果音",
+    "pattern": "技術×技術",
+    "seed": "Manga2Animateで漫画をアニメ化し、ComfyUI-DBSで音楽・効果音・セリフに分けた音を差し替えたら、同じ絵コンテから何通りもの音の世界観が作れるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "manga2animate",
+        "title": "Manga2Animate",
+        "desc": "漫画のページから台本・絵コンテ・動画まで自動で作るAIの枠組み。"
+      },
+      {
+        "type": "tech",
+        "id": "comfyui-dbs",
+        "title": "ComfyUI-DBS",
+        "desc": "映画やCMの音声を音楽・効果音・セリフの3つに分けるComfyUIノード。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-6",
+    "date": "2026-12-19",
+    "title": "恐竜レザーの試着室",
+    "pattern": "文脈×技術",
+    "seed": "T-REX LEATHERの恐竜レザーのバッグを、WearActのリアルタイム試着に載せたら、存在しない素材を画面の中の自分が身につける体験が先に売れるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "trex-leather",
+        "title": "T-REX LEATHER",
+        "desc": "恐竜の化石コラーゲンの情報から培養した革で作った、世界初のバッグ。"
+      },
+      {
+        "type": "tech",
+        "id": "wearact",
+        "title": "WearAct",
+        "desc": "服の画像1枚で、カメラ映像の自分がその服を着た姿になる試着AI。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-7",
+    "date": "2026-12-19",
+    "title": "ロボットが踊る広告",
+    "pattern": "転用",
+    "seed": "人型ロボット向けのモーションリターゲティングEMRを、本来の用途ではなくCMの制作に転用し、Doin' Lapsのような子どもの動きをロボットの動きに移し替えたら、ロボットが子どもらしく走る広告ができるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "emr",
+        "title": "EMR (Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands)",
+        "desc": "人の動きを体型の違うロボットやロボットハンドへ高速に移し替える公開コード。"
+      },
+      {
+        "type": "case",
+        "id": "apple-doin-laps",
+        "title": "Doin’ Laps",
+        "desc": "子どもが自転車にiPhoneを付けて撮り続ける姿で電池の持ちを見せたAppleの広告。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-8",
+    "date": "2026-12-19",
+    "title": "釘なし建築を光で飾る",
+    "pattern": "技術×技術",
+    "seed": "(Un)Buildの釘も接着剤も使わない解体できる木造接合を、Field of Lightの光ファイバーの花畑のように使い、仮設の光の建築を作って、撤去後に全部素材へ戻すランドアートになるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "un-build-2026",
+        "title": "(Un)Build – 釘もネジも接着剤も使わないストラップ締結の木造接合システム",
+        "desc": "張力ストラップと摩擦パッドだけで木材を固定し、解体して再利用できる接合方法。"
+      },
+      {
+        "type": "case",
+        "id": "field-of-light-uluru-tili-wiru-tjuta-nyakutjaku-2016",
+        "title": "Field of Light Uluru（Tili Wiru Tjuta Nyakutjaku）",
+        "desc": "砂漠に光ファイバーの花茎5万2000本を敷き、太陽光で光らせたランドアート。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-9",
+    "date": "2026-12-19",
+    "title": "MVの記憶を切り出す",
+    "pattern": "文脈×技術",
+    "seed": "ASAP FERGのGreen Juiceがハーレムの記憶を仮想空間に変えたように、gs-object-extractionで街の古い看板や窓だけを3Dで切り出して持ち帰れば、街の記憶を一つずつ配る企画ができるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "asap-ferg-green-juice",
+        "title": "ASAP FERG – Green Juice",
+        "desc": "スキャンとUnityでハーレムの記憶を現実から仮想空間へ変えたMV。"
+      },
+      {
+        "type": "tech",
+        "id": "gs-object-extraction",
+        "title": "gs-object-extraction",
+        "desc": "3Dのシーンから狙った物体だけをクリックで切り出す無料ツール。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-19-10",
+    "date": "2026-12-19",
+    "title": "サウナの度数を弾く",
+    "pattern": "技術×技術",
+    "seed": "Fjordのブランドロゴ「°」の温度記号を、RefModsのキャラ再現データとRev2Dの2Dリグにつなげたら、湯気の中で温度ごとに表情が変わる浮体サウナのマスコットが作れるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "fjord-id-2026",
+        "title": "Fjord（浮かぶサウナのブランドID）",
+        "desc": "ワードマークの「o」を温度の度数記号「°」にした、浮体サウナのブランドID。"
+      },
+      {
+        "type": "tech",
+        "id": "refmods",
+        "title": "RefMods (MiniMax H3 Reference Latent Adapters)",
+        "desc": "動画生成AI向けに、キャラの見た目を何度でも再現する軽量な参照データ形式。"
+      },
+      {
+        "type": "tech",
+        "id": "rev2d",
+        "title": "Rev2D",
+        "desc": "2Dキャラのリグを、AIエージェントが読み書きして検証できるOSSツールキット。"
+      }
+    ]
   }
 ]
