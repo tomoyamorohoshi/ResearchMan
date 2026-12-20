@@ -65060,7 +65060,10 @@
       "Tech/Web",
       "Form/Product",
       "Theme/Art"
-    ]
+    ],
+    "quarantined": true,
+    "quarantineReason": "link-dead(二重確認済): 到達不能（Jina救済も失敗）: https://www.christies.com/lot/lot-6296648",
+    "quarantineTs": "2026-12-20T09:42:14.974Z"
   },
   {
     "id": "openai-sora",
@@ -102404,7 +102407,10 @@
       "Tech/Data",
       "Form/Product"
     ],
-    "thumbnail": "/thumbnails/mercedes-benz-the-iconic-playlist.jpg"
+    "thumbnail": "/thumbnails/mercedes-benz-the-iconic-playlist.jpg",
+    "quarantined": true,
+    "quarantineReason": "link-dead(二重確認済): 404: https://media.mercedes-benz.fr/the-iconic-playlist-de-mercedes-benz/",
+    "quarantineTs": "2026-12-20T09:42:14.974Z"
   },
   {
     "year": "2024",
@@ -117956,7 +117962,10 @@
       "Form/Film",
       "Form/Website"
     ],
-    "thumbnail": "/thumbnails/dgt-the-36.jpg"
+    "thumbnail": "/thumbnails/dgt-the-36.jpg",
+    "quarantined": true,
+    "quarantineReason": "link-dead(二重確認済): 到達不能（Jina救済も失敗）: https://www.dgt.es/comunicacion/campanas/Los-Treinta-y-Seis",
+    "quarantineTs": "2026-12-20T09:42:14.974Z"
   },
   {
     "year": "2023",
@@ -131988,7 +131997,10 @@
       "Tech/Audio",
       "Tech/Device"
     ],
-    "thumbnail": "/thumbnails/horizon-therapeutic-s-eyedar.jpg"
+    "thumbnail": "/thumbnails/horizon-therapeutic-s-eyedar.jpg",
+    "quarantined": true,
+    "quarantineReason": "link-dead(二重確認済): 到達不能（Jina救済も失敗）: https://www.blindpig.tv/portfolio/eyedar",
+    "quarantineTs": "2026-12-20T09:42:14.974Z"
   },
   {
     "year": "2022",
@@ -155859,7 +155871,10 @@
       "Form/Print",
       "Theme/SocialGood"
     ],
-    "thumbnail": "/thumbnails/red-cross-zimbabwe.jpg"
+    "thumbnail": "/thumbnails/red-cross-zimbabwe.jpg",
+    "quarantined": true,
+    "quarantineReason": "link-dead(二重確認済): 404: https://arn.com/work/red-cross/",
+    "quarantineTs": "2026-12-20T09:42:14.974Z"
   },
   {
     "year": "2021",
