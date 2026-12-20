@@ -34459,5 +34459,215 @@
         "desc": "2Dキャラのリグを、AIエージェントが読み書きして検証できるOSSツールキット。"
       }
     ]
+  },
+  {
+    "id": "2026-12-20-1",
+    "date": "2026-12-20",
+    "title": "プレスマ×FlashRenderの撮り直し",
+    "pattern": "文脈×技術",
+    "seed": "那須ハイランドパークの「プレスマ」が撮った1日分の来場者映像に、FlashRenderで後から好きなカメラアングルを足したら、固定カメラ映像が自分だけの主観ドラマに変わるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "case-1nx6ns7-2026",
+        "title": "プレスマ（テーマパーク来場者自動撮影・AIハイライト動画サービス）",
+        "desc": "テーマパーク内のカメラが来場者を自動撮影し、AIが1日の思い出を動画にまとめて届けるサービス。"
+      },
+      {
+        "type": "tech",
+        "id": "flashrender",
+        "title": "FlashRender",
+        "desc": "撮影済みの動画を、後から好きなカメラ位置や動きで撮り直した映像にできる高速な技術。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-2",
+    "date": "2026-12-20",
+    "title": "指文字ゲートを動かすアバター",
+    "pattern": "文脈×技術",
+    "seed": "Washington School for the Deaf Art Gateの指文字を、vector-avatorで身振り手振りのキャラに演じさせたら、ゲートを通る人に手話の語彙が自然に伝わる入口になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "washington-school-deaf-art-gate-2025",
+        "title": "Washington School for the Deaf Art Gate",
+        "desc": "手話の指文字をレーザーカットの文字にして作った、全長22mの学校の門。"
+      },
+      {
+        "type": "tech",
+        "id": "vector-avator",
+        "title": "vector-avator",
+        "desc": "1枚のキャラ絵から、身振り手振りで動く2Dアバターをブラウザで作れる公開ツール。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-3",
+    "date": "2026-12-20",
+    "title": "空白プレートを消す映像",
+    "pattern": "文脈×技術",
+    "seed": "Empty PlatesのようにナンバーのないDubaiの車を実写で撮り、LTX-2.3 Clean Plate IC-LoRAで街の人や車ごと消して「誰もいない街」にしたら、飢餓の不在感を増幅できるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "uae-government-media-office-empty-plates",
+        "title": "Empty Plates",
+        "desc": "ナンバーを外した空白プレートの車を走らせ、飢餓を目に見える形にした施策。"
+      },
+      {
+        "type": "tech",
+        "id": "ltx-2-3-clean-plate-ic-lora",
+        "title": "LTX-2.3 Clean Plate IC-LoRA",
+        "desc": "動画から人や車などの動く物を、影ごと消して背景だけにするAI用の追加データ。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-4",
+    "date": "2026-12-20",
+    "title": "煙の立方体を3D復元",
+    "pattern": "文脈×技術",
+    "seed": "Vattenfallの排出量を煙の立方体で見せたVehicle Of Changeを、ARROWで動画から4D追跡し、煙の動きを点ごとに数値化したら、排出を計測できる彫刻になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "vattenfall-vehicle-of-change",
+        "title": "Vehicle Of Change",
+        "desc": "排出量を煙の立方体で見せながら、化石燃料ゼロの電動バイクを作った取り組み。"
+      },
+      {
+        "type": "tech",
+        "id": "arrow",
+        "title": "ARROW (Arbitrary Reconstruction and Tracking of 4D Observations in the Wild)",
+        "desc": "動画や写真から3D形状を復元し、画面上の点の3D動きまで追える研究モデル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-5",
+    "date": "2026-12-20",
+    "title": "DJ音源でキャラを踊らせる",
+    "pattern": "技術×技術",
+    "seed": "BackspnのステムをBeat同期の信号に使い、UniMateへテキストと一緒に流したら、犬や鳥や虫など骨格の違うキャラがドラムとベースで別々に踊るライブになるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "backspn",
+        "title": "Backspn",
+        "desc": "曲をドラムやボーカルに分けられる、無料のDJソフト。"
+      },
+      {
+        "type": "tech",
+        "id": "unimate",
+        "title": "UniMate",
+        "desc": "文章の指示だけで、形の違う様々な生き物を1つのAIで動かせる技術。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-6",
+    "date": "2026-12-20",
+    "title": "楽譜経由で歌う顔",
+    "pattern": "技術×技術",
+    "seed": "YuE2が出す人間に読める楽譜を、Live Avatarの音声入力に直結したら、歌詞を手で直すたび顔写真の歌い方が変わる、ステージ上の編集可能な歌手が作れるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "yue2",
+        "title": "YuE2",
+        "desc": "歌詞とスタイルから、楽譜を経由して曲を作る無料で動かせる音楽生成AI。"
+      },
+      {
+        "type": "tech",
+        "id": "live-avatar",
+        "title": "Live Avatar",
+        "desc": "顔写真と音声だけで、何時間も話し続けるリアルタイム映像アバターを作るAI。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-7",
+    "date": "2026-12-20",
+    "title": "スマホ動画から彫る追悼像",
+    "pattern": "技術×技術",
+    "seed": "4DAnyoneでスマホ撮りの人物動画を4D化し、SculptForgeの彫刻ワークフローで一瞬の仕草を1体のメッシュに固定したら、日常の動きを手で彫り直せる記念像が作れるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "4danyone",
+        "title": "4DAnyone",
+        "desc": "スマホで撮った普通の動画から、人物を時間で変わる3Dデータにする技術。"
+      },
+      {
+        "type": "tech",
+        "id": "sculptforge",
+        "title": "SculptForge",
+        "desc": "無料で使える彫刻アプリ。写真や動画から3D化して彫れる。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-8",
+    "date": "2026-12-20",
+    "title": "ゲーム映像で作る割引戦",
+    "pattern": "転用",
+    "seed": "Matrix-Game 4.0は本来ゲーム映像用だが、Coupon Rainの紙吹雪の代わりにスタジアム模型の粗い映像をリアルタイムで精細化し、観客が操作する仮想の試合中継を作る転用ができるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "matrix-game-4-0",
+        "title": "Matrix-Game 4.0",
+        "desc": "粗いゲーム映像を、動画生成AIが操作に合わせて精細な映像に描き直す技術。"
+      },
+      {
+        "type": "case",
+        "id": "mercado-livre-coupon-rain",
+        "title": "Coupon Rain",
+        "desc": "決勝の紙吹雪を割引クーポン入りにして、映像の中から探させた施策。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-9",
+    "date": "2026-12-20",
+    "title": "レシートの数字を歌に",
+    "pattern": "引き算・不在",
+    "seed": "Cancer Prevention Discountsで割引率になった科学データを、MoBack-Turboで背景を消した店頭映像の中に数字だけが浮かぶ形で見せたら、説明を引いた「数字だけの売り場」が作れるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "cancer-prevention-discounts-broadfork",
+        "title": "Cancer Prevention Discounts",
+        "desc": "がん予防の科学データを食料品の割引率に変えて、健康的な選択を促した施策。"
+      },
+      {
+        "type": "tech",
+        "id": "moback-turbo",
+        "title": "MoBack-Turbo",
+        "desc": "マスクなしで実写動画の背景を差し替え、光も調整できる動画編集モデル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-20-10",
+    "date": "2026-12-20",
+    "title": "洗顔料に差し替わる主役",
+    "pattern": "虚構の実在化",
+    "seed": "Bassi Vs Men's Facewashの100人超の動画を、MiniMax-H3-Character-Swap-LoRAで全員が洗顔料キャラに入れ替わった映像にしたら、ネタが実在する生き物のように拡散するかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "garnier-bassi-vs-men-s-facewash",
+        "title": "Bassi Vs Men's Facewash",
+        "desc": "コメディアンが洗顔料をいじるネタを活かし、100人超のクリエイターが参加したSNS企画。"
+      },
+      {
+        "type": "tech",
+        "id": "minimax-h3-character-swap-lora",
+        "title": "MiniMax-H3-Character-Swap-LoRA",
+        "desc": "動画の中の人物だけを、参照画像のキャラクターに入れ替える実験的な追加データ。"
+      }
+    ]
   }
 ]
