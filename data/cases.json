@@ -174691,5 +174691,2052 @@
       "Tech/Data"
     ],
     "thumbnail": "/thumbnails/los-paleteros-the-popsicle-elections.jpg"
+  },
+  {
+    "year": "2011",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "bjork-biophilia-app",
+    "title": "Björk「Biophilia」アプリアルバム",
+    "summary": "Björkが全10曲を触って遊べる専用アプリにし、アルバムを「アプリ集」として発表した、音楽×アプリの先駆けとなる企画。",
+    "client": "Björk（One Little Indian／Nonesuch）",
+    "agency": "Scott Snibbe Studio／Second Wind／RelativeWave／M/M Paris",
+    "categories": [
+      "コンテンツ革新",
+      "テクノロジー×アイデア"
+    ],
+    "award": "Tokyo TDC Award（M/M Paris、アートワーク・マニュアル・アプリ）／Webby Artist of the Year 2012／MoMA永久収蔵（2014）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://en.wikipedia.org/wiki/Biophilia_(album)",
+    "videoId": "dikvJM__zA4",
+    "overview": "2011年、Björkは自然と音楽の関係をテーマに、アルバム全曲を1曲1アプリで遊べる形にして公開した。母体となるアプリの中の3D星座メニューから、10曲分のアプリへ入る構造である。",
+    "background": "CD販売が縮む時期に、アルバムを聴くだけのものから触って参加するものへ変える挑戦だった。Appleの出資は受けず、Björk側が独自に制作を進めた。アプリはiOSで2011年7月、Androidでは2013年7月に提供された。",
+    "execution": "ファンは星座状のメニューから曲ごとのアプリを開き、画面を触って曲を演奏・アレンジし、結果を保存できる。「Crystalline」では作った結晶の形を画像として残せた。2011年12月には「Solstice」の無料ホリデー版を配布し、2012年1月にはBjörk自身がYouTubeで使い方動画を公開した。ニューヨーク公共図書館などで教育ワークショップも開かれた。",
+    "evaluationImpact": "Appleが2011年のベスト音楽アプリ5本に選出。2014年6月にニューヨーク近代美術館（MoMA）がダウンロード型アプリとして初めて永久収蔵すると発表した。M/M Parisが東京TDC賞を受賞し、Björkは2012年Webby賞のArtist of the Yearに選ばれた。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Device",
+      "Form/App",
+      "Theme/Art"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/dikvJM__zA4/hqdefault.jpg"
+  },
+  {
+    "year": "2013",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "bob-dylan-like-a-rolling-stone-interactive",
+    "title": "Bob Dylan「Like a Rolling Stone」インタラクティブMV",
+    "summary": "Bob Dylanの名曲に、視聴者が16のTVチャンネルをキーボードで切り替えて楽しむ双方向の公式MVを、初めて付けて公開した。",
+    "client": "Bob Dylan（Columbia／Legacy Recordings）",
+    "agency": "Interlude（監督: Vania Heymann）",
+    "categories": [
+      "コンテンツ革新",
+      "テクノロジー×アイデア"
+    ],
+    "award": "D&AD 2014 Wood Pencil（Digital Marketing）／The One Show Interactive部門 Gold",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://www.dandad.org/work/d-ad-awards-archive/like-a-rolling-stone-2",
+    "videoId": "v7USJs-CfVg",
+    "overview": "2013年11月、1965年発表の「Like a Rolling Stone」に初の公式MVが公開された。視聴者が操作して16チャンネルを行き来する、ブラウザ上の双方向映像である。",
+    "background": "47枚組のDylanコンプリート・アルバム・コレクションの発売に合わせ、半世紀近く前の曲を若い層にも届ける必要があった。Dylan側の関係者が、Interlude社に制作を持ちかけた。曲の発表から48年目にして初めての公式MVとなった。",
+    "execution": "視聴者は再生後、キーボードの操作で16のチャンネルを切り替える。クイズ番組、通販番組、リアリティ番組などを模した各チャンネルで、出演者が歌詞に合わせて口パクし、曲は途切れず流れ続ける。選ぶ順で見える映像が人ごとに変わるため、何度も見返したくなる作りになっている。",
+    "evaluationImpact": "Fox Newsによると公開から約36時間で150万回再生を超えた。D&ADでは2014年にWood Pencilを受賞し、The One Clubの公式動画ではInteractive部門のGold受賞作として紹介されている。Interlude側はチャンネル切替を行った視聴者の高い関与率を主張している。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Web",
+      "Form/MV",
+      "Form/Website"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/v7USJs-CfVg/hqdefault.jpg"
+  },
+  {
+    "year": "2013",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "pharrell-24-hours-of-happy",
+    "title": "Pharrell Williams「24 Hours of Happy」",
+    "summary": "Pharrellの「Happy」を24時間ぶんの映像にし、見たい時刻へ自由に飛べる専用Webサイトで公開した。「世界初の24時間MV」をうたった企画。",
+    "client": "Pharrell Williams（i am OTHER／Columbia）",
+    "agency": "We Are From LA（制作: Iconoclast）",
+    "categories": [
+      "コンテンツ革新",
+      "テクノロジー×アイデア"
+    ],
+    "award": "Cannes Lions 2014 Cyber Grand Prix（Cyber Craft）／D&AD 2014 Wood Pencil（Music Videos）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://24hoursofhappy.com/",
+    "videoId": "JRMOMjCoR58",
+    "overview": "2013年11月、世界初の24時間ミュージックビデオとして「24hoursofhappy.com」が公開された。4分の曲を360回繰り返し、ロサンゼルスの街で人々が踊る映像が続く。",
+    "background": "発売直後の「Happy」を1本のMVで終わらせず、時刻ごとに何度でも訪れられるWeb体験にすることが企画の軸だった。制作はフランスの映像チームWe Are From LAが担った。",
+    "execution": "サイトには24時間の時間軸があり、ユーザーは好きな時刻に飛んで、その時間帯のダンスを見られる。ロサンゼルスの街で多数の市民と有名人が登場し、ページ下には#24hoursofhappyのファンの投稿が時刻ごとに並ぶ。これを受け、世界各地のファンが自分の街版「We Are Happy From…」を作った。",
+    "evaluationImpact": "Cannes Lions 2014でCyber Grand Prix（Cyber Craft部門）を受賞した。楽曲「Happy」のMVは2015年Grammyで最優秀ミュージックビデオを受賞し、YouTubeの公式アップロードは各10億回を超えた。ファン制作の都市版は2014年5月までに1,500本超が作られ、「Happy」はBillboard JAPAN Hot 100でも最高5位を記録した。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Web",
+      "Form/Website",
+      "Form/Film"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/JRMOMjCoR58/hqdefault.jpg"
+  },
+  {
+    "year": "2010",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "the-johnny-cash-project",
+    "title": "Johnny Cash「The Johnny Cash Project」ファン参加型MV",
+    "summary": "世界中のファンが1コマずつ絵を描き、Johnny Cashの最後のスタジオ録音に合わせたMVを共同で作り上げたWebプロジェクト。",
+    "client": "Johnny Cash（American Recordings／Lost Highway、Cash財団協力）",
+    "agency": "@radical.media（クリエイティブディレクター: Chris Milk、Aaron Koblin）",
+    "categories": [
+      "コンテンツ革新",
+      "テクノロジー×アイデア"
+    ],
+    "award": "Webby Awards 2011 Online Film & Video 音楽部門 受賞およびPeople's Voice／The One Show 2011 Gold Pencil（Websites & Microsites）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://www.oneclub.org/awards/theoneshow/-award/13789/the-johnny-cash-project/",
+    "videoId": "WwNVlNt9iDk",
+    "overview": "2010年に公開された、Johnny Cashの最後のスタジオ録音「Ain't No Grave」に合わせたクラウドソース型MV。ファンの描いた絵が曲に合わせて並び、動画になる。",
+    "background": "Cashの最後のスタジオ録音を、ファンが描いた絵でつなぐ映像にする企画だった。Cash財団とSony Musicが協力した。2010年の公開から、ファンが参加するたびに映像が変わり続ける形をとった。",
+    "execution": "訪問者はサイト上の専用ペイントツールで、動画の1コマを自分の絵に描き直す。画像のアップロードはできず、必ずその場で描く。描いた絵は曲に合わせて順に再生され、任意のコマで止めて筆の動きのタイムラプスも見られる。制作はChris Milk、Aaron Koblin、Rick Rubinらが手がけた。ファンの絵は作者名つきで表示される。",
+    "evaluationImpact": "厳選した1,300枚超のコマを使ったDirector's Cutが作られた。2011年のWebbyで音楽部門の受賞とPeople's Voiceを獲得し、The One Showでは2011年にGold Pencilを受賞。Grammyの最優秀ミュージックビデオにもノミネートされた。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Web",
+      "Form/Website",
+      "Form/SNS"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/WwNVlNt9iDk/hqdefault.jpg"
+  },
+  {
+    "year": "2011",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "rome-3-dreams-of-black",
+    "title": "ROME（Danger Mouse & Daniele Luppi）「3 Dreams of Black」WebGLインタラクティブ映画",
+    "summary": "Danger Mouse&Luppiのアルバム『Rome』の曲「Black」を、ブラウザで操作できるWebGL映画にして公開した。",
+    "client": "Danger Mouse & Daniele Luppi（Parlophone／EMI、Google Chrome）",
+    "agency": "Google Creative Lab（Chris Milk、Aaron Koblin）",
+    "categories": [
+      "テクノロジー×アイデア",
+      "コンテンツ革新"
+    ],
+    "award": "D&AD 2012 Yellow Pencil（Digital Design）／The One Show 2012 入賞",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://www.dandad.org/work/d-ad-awards-archive/3-dreams-of-black",
+    "videoId": "VUQSoHFMD8c",
+    "overview": "2011年、アルバム『Rome』の「Black」を使い、ブラウザの3D技術WebGLだけで動くインタラクティブ映画「3 Dreams of Black」がGoogle Chrome Experimentsで公開された。",
+    "background": "ブラウザの3D技術WebGLの表現力を示す題材として、音楽を軸にした映像作品が作られた。コードと素材もサイトで公開された。アルバムは2011年5月発売で、Jack WhiteとNorah Jonesが参加した。",
+    "execution": "視聴者は3つの夢の世界を、ブラウザ上で視点を動かしながら体験する。2Dの手描きアニメと3Dのインタラクティブ映像が組み合わされ、曲「Black」に合わせて展開する。制作にはオープンソース技術が使われ、コードと素材もサイトで共有された。歌はNorah Jonesが担当している。",
+    "evaluationImpact": "D&ADのページによると、公開1週間で200万ページビューを記録し、訪問者の60%がGoogle Chromeを使っていた。D&AD 2012ではDigital DesignでYellow Pencilを受賞し、The One Show 2012でも入賞作として掲載された。",
+    "tags": [
+      "Theme/Music",
+      "Tech/3D",
+      "Tech/Web",
+      "Form/Website"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/VUQSoHFMD8c/hqdefault.jpg"
+  },
+  {
+    "year": "2013",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "arcade-fire-just-a-reflektor",
+    "title": "Arcade Fire「Just a Reflektor」スマホ連動インタラクティブMV",
+    "summary": "Arcade Fireの新曲で、スマホをかざすとパソコン画面の映像を照らせるWeb体験を、Google ChromeとUNIT9が公開した。",
+    "client": "Arcade Fire（Google Chrome）",
+    "agency": "AATOAA／UNIT9／Google Creative Lab",
+    "categories": [
+      "テクノロジー×アイデア",
+      "コンテンツ革新"
+    ],
+    "award": "Cannes Lions Bronze（2部門）／Emmy Outstanding Creative Achievement（Original Interactive Program）／Webby Awards",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://archive.unit9.com/project/reflektor/",
+    "videoId": "_3D8hYIfpqg",
+    "overview": "2013年9月、Arcade Fireの新曲を使い、パソコンのWebカメラとスマホを連動させて楽しむインタラクティブMVがChrome Experimentsとして公開された。",
+    "background": "スマホとパソコンのカメラを組み合わせ、「仮想の投影」を家のパソコンで体験させる試みだった。Google Creative LabのAaron Koblinが監督のVincent Morissetと組んだ。",
+    "execution": "ユーザーがスマホをパソコンのカメラにかざすと、スマホが懐中電灯のように働き、暗い映像の中を照らして見せる。スマホの傾きはWebSocketでパソコンへ送られ、Webカメラが距離と角度を検知する。カメラ映像もライブで映像に差し込まれ、自分の姿が作品の一部になる。技術はオープンソース化された。",
+    "evaluationImpact": "UNIT9のページは、Webby3件・Cannes Lions2件・FWA・Awwwards・SXSWなど計19の賞を挙げ、Wired・Engadget・Rolling Stone・The Vergeなど17媒体で紹介されたと記載。MIT DocubaseはCannes Bronze Lions、Emmy（Original Interactive Program）の受賞を記す。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Device",
+      "Tech/Web",
+      "Form/Website"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/_3D8hYIfpqg/hqdefault.jpg"
+  },
+  {
+    "year": "2007",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "radiohead-in-rainbows",
+    "title": "Radiohead「In Rainbows」言い値ダウンロード販売",
+    "summary": "Radioheadが新作を、ファンが価格を自分で決めるダウンロード販売で自主リリースし、世界の音楽業界で大きな話題になった。",
+    "client": "Radiohead",
+    "agency": "",
+    "categories": [
+      "メディア発明",
+      "コンテンツ革新"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://en.wikipedia.org/wiki/In_Rainbows",
+    "videoId": "GoLJJRIWCLU",
+    "overview": "2007年10月、Radioheadは新作『In Rainbows』を自社サイトで、0円を含む好きな価格で買えるダウンロード形式で発売した。大手レーベルを通さない自主発売である。",
+    "background": "2007年4月にマネジメントが提案した。ラジオやテレビの流れを避け、世界中が同時に聴けて、発売前の流出も防げる点が理由とされた。同時に複数国で聴ける形は当時の音楽業界で珍しかった。",
+    "execution": "10月1日に公式ブログで告知し、10日にMP3のダウンロードを開始した。購入者は購入画面で自分が払う金額を入力し、0円でも入手できた。配信は専用の経路で行われ、1本あたりのコストは3セント未満、173か国に届くとマネジメントは説明した。PacketExchangeという専用の配信経路が使われた。",
+    "evaluationImpact": "Comscoreは2007年11月、世界平均の支払額を2.26ドル、62%が無料と推計した（Radioheadは不正確と反論）。Time誌は「音楽ビジネス史上で最も重要なリリース」、New York Timesは「近年で最も大胆な実験」と評した。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Web",
+      "Form/Product",
+      "Form/Website"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/GoLJJRIWCLU/hqdefault.jpg"
+  },
+  {
+    "year": "2008",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "radiohead-house-of-cards",
+    "title": "Radiohead「House of Cards」カメラを使わないデータ公開MV",
+    "summary": "Radioheadのメンバーの顔をカメラでなくレーザー計測だけで3D化し、元データを公開して誰でも加工できるようにしたMV。",
+    "client": "Radiohead",
+    "agency": "Geometric Informatics／Velodyne（監督: James Frost）",
+    "categories": [
+      "データクリエイティブ",
+      "テクノロジー×アイデア"
+    ],
+    "award": "Grammy 第51回 Best Short Form Music Video／Best Rock Song／Best Rock Performance by a Duo or Group with Vocal ノミネート（受賞なし）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://en.wikipedia.org/wiki/House_of_Cards_(Radiohead_song)",
+    "videoId": "8nTFjVm9sTQ",
+    "overview": "2008年6月に公開された「House of Cards」のMVは、通常のカメラを使わず、モーションキャプチャとLiDARで集めた3Dデータだけで作られた。曲は『In Rainbows』収録。",
+    "background": "収録アルバム『In Rainbows』は直前に自主リリースされた。カメラを使わない新しい映像表現を示す企画として制作された。曲の収録年は2007年で、映像は翌2008年6月に出た。",
+    "execution": "Geometric Informaticsの計測技術とVelodyneのLiDARで、Thom Yorkeらの顔や場面を点の集まりの3Dデータとして記録した。元データはCSVとProcessingのコードとして、クリエイティブ・コモンズの条件でGoogle Codeに公開され、ファンは自分で映像を作り直せた。",
+    "evaluationImpact": "The Guardianはこの映像を「幽霊のようで、まばゆく、不気味」と評した。第51回Grammyで楽曲はBest Rock Performance by a Duo or Group with Vocal、Best Rock Song、Best Short Form Music Videoにノミネートされた（受賞はなし）。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Data",
+      "Tech/3D",
+      "Form/MV"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/8nTFjVm9sTQ/hqdefault.jpg"
+  },
+  {
+    "year": "2011",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "ok-go-all-is-not-lost",
+    "title": "OK Go「All Is Not Lost」HTML5インタラクティブMV",
+    "summary": "OK GoとPilobolusのダンスMVを、複数のブラウザウィンドウが連動して動くHTML5体験としてChromeで公開した。",
+    "client": "OK Go（Pilobolus／Google Chrome）",
+    "agency": "",
+    "categories": [
+      "テクノロジー×アイデア",
+      "コンテンツ革新"
+    ],
+    "award": "Cannes Lions 2012 Gold Film Lion・Gold Cyber Lion・Gold Design Lion・Silver Cyber Lion・Bronze Design Lion／Grammy 2012 Best Short Form Music Video ノミネート",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://en.wikipedia.org/wiki/All_Is_Not_Lost_(song)",
+    "videoId": "ur-y7oOto14",
+    "overview": "2011年8月、Google Chromeが制作を依頼したOK Goの新曲MVは、ブラウザの複数ウィンドウで別々のカットが動き、重なる、HTML5の実験作として公開された。",
+    "background": "東日本大震災の直後に制作が始まり、バンドは曲を「日本へのラブレター」と位置づけた。ChromeとHTML5の表現力を示す役割もあった。制作はGoogle Chromeが依頼した。",
+    "execution": "ダンサーが鋼とプレキシガラスの台の上で踊り、下から投影した映像を撮影した。公開版では、各ショットが別々のブラウザウィンドウに割り当てられ、ウィンドウが動き、大きさを変え、そろう。ユーザーはChrome上でこの画面構成を体験できた。Pilobolusのダンサーとバンドが同じ海緑色の衣装で踊った。",
+    "evaluationImpact": "Cannes Lions 2012で、Gold Film・Gold Cyber（Craft）・Gold Design・Silver Cyber・Bronze Designの計5つのLionを獲得した。2012年のGrammy最優秀ショートフォーム・ミュージックビデオにもノミネートされた。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Web",
+      "Form/MV",
+      "Form/Website"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/ur-y7oOto14/hqdefault.jpg"
+  },
+  {
+    "year": "2014",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "aphex-twin-syro",
+    "title": "Aphex Twin「Syro」飛行船とダークウェブでの新作告知",
+    "summary": "Aphex Twinが新作を、ロンドン上空の飛行船とTor経由のダークウェブで告知し、ファンの間で大きな話題を呼んだ。",
+    "client": "Aphex Twin（Warp Records）",
+    "agency": "",
+    "categories": [
+      "メディア発明",
+      "カルチャーインサイト"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://en.wikipedia.org/wiki/Syro",
+    "videoId": "RUAJ8KLGqis",
+    "overview": "2014年8月、新作『Syro』を、ロンドン上空の飛行船とダークウェブ上の告知ページで発表した。公式サイトでなく匿名ネットワークで題名を明かす異例の手法である。告知後は試聴会も開かれた。",
+    "background": "新作を従来の宣伝ではなく、街の中とネットの片隅に手がかりを置く形で発表した。公式Twitterも、手がかりの拡散に使われた。発売は各国で9月に順次行われた。",
+    "execution": "8月16日に「Aphex Twin」ロゴ入りの飛行船がロンドンに現れ、ニューヨークなどでもロゴの落書きが見つかった。18日に公式Twitterが匿名化ネットワークTorの隠しサービスへのリンクを投稿し、そこでアルバム名と曲目が公開された。9月にはオンライン抽選の当選者を集めた試聴会も欧米各地で開かれた。",
+    "evaluationImpact": "The Guardianは、ダークウェブの告知ページが1日足らずで13.3万回以上閲覧されたと報じた。作品は英国アルバムチャート8位、米Billboard 200で11位に入り、2015年のGrammyでBest Dance/Electronic Albumを受賞した。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Web",
+      "Form/Stunt",
+      "Form/SNS"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/RUAJ8KLGqis/hqdefault.jpg"
+  },
+  {
+    "year": "2011",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "kaiser-chiefs-the-future-is-medieval",
+    "title": "Kaiser Chiefs「The Future Is Medieval」ファンが作って売る自分だけのアルバム",
+    "summary": "Kaiser Chiefsが新作を、ファンが曲順とジャケを決めた自分の版を作り、友人に売れる専用サイトで発売した。",
+    "client": "Kaiser Chiefs（Universal Music）",
+    "agency": "Wieden+Kennedy London（制作協力: Specialmoves）",
+    "categories": [
+      "コンテンツ革新",
+      "テクノロジー×アイデア"
+    ],
+    "award": "BT Digital Music Awards 2011 Best Artist Promotion",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://en.wikipedia.org/wiki/The_Future_Is_Medieval",
+    "videoId": "kK9fBQrfp4o",
+    "overview": "2011年6月3日、Kaiser Chiefsは新作『The Future Is Medieval』を公式サイトで発売した。ファンが好きな10曲を選び、ジャケットも自分で作った自分専用のアルバムを買える形である。",
+    "background": "違法ダウンロードが当たり前の時代に、ファンが企画の当事者になる形で新作を届けようとした。英国向けに限定して展開され、公式サイトで6月3日に始まった。",
+    "execution": "サイトには収録候補の曲が並び、ファンは10曲を選んで並べ順を決め、アートワークも自分の好みに作る。作った自分の版は専用ページで友人に共有でき、他の人がその版を購入するたびに1ポンドの分け前が入る。制作はWieden+Kennedy Londonが担当した。",
+    "evaluationImpact": "このアルバム発売の企画は2011年のBT Digital Music AwardsでBest Artist Promotionを受賞した。ファンが自分の版を友人に売って分け前を得る仕組みは、ファンを宣伝役にした例として音楽メディアにも取り上げられた。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Web",
+      "Form/Website",
+      "Form/Product"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/kK9fBQrfp4o/hqdefault.jpg"
+  },
+  {
+    "year": "2013",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "beck-lincoln-sound-and-vision",
+    "title": "Beck「Sound and Vision」360度インタラクティブ・ライブ（Lincoln「Hello, Again」）",
+    "summary": "BeckがBowieの曲を大編成で演奏し、Webカメラで顔を動かすと視点が変わる360度ライブ映像として公開した。",
+    "client": "Beck（The Lincoln Motor Company）",
+    "agency": "Hudson Rouge／RadicalMedia（監督: Chris Milk）",
+    "categories": [
+      "ブランドエクスペリエンス",
+      "テクノロジー×アイデア"
+    ],
+    "award": "The One Show 2014 Bronze Pencil（Online Films & Video / Music Videos）",
+    "regions": [
+      "北米"
+    ],
+    "link": "https://www.oneclub.org/awards/theoneshow/-award/21293/beck-reimagine-david-bowies-sound-and-vision/",
+    "videoId": "7GXF-gjPRxY",
+    "overview": "2013年2月、Lincolnの企画「Hello, Again」の一環で、BeckがDavid Bowieの「Sound and Vision」を170人超の編成で演奏し、その模様が360度のインタラクティブ映像として公開された。",
+    "background": "自動車ブランドLincolnが、音楽を通じて新しい世代に近づく企画「Hello, Again」を進めていた。監督のChris Milkが、観客が自分で視点を選べる映像体験を作った。",
+    "execution": "ステージ全方向を撮る360度カメラと、全方向の音を録る専用の録音機材が使われた。視聴者はパソコンのWebカメラを起動し、顔を動かすと、ステージから客席まで、見る位置と聞こえる音が切り替わる。ブラウザ上の特設ページで公開され、高画質版は読み込みに時間がかかった。ファンは同じ演奏を何度も別の位置から見直せる。",
+    "evaluationImpact": "The One Show 2014でOnline Films & Video / Music VideosのBronze Pencilを受賞した。公開当時はConsequenceなど音楽メディアが、顔の動きで操作する360度ライブとして紹介した。",
+    "tags": [
+      "Theme/Music",
+      "Tech/XR",
+      "Tech/Web",
+      "Form/MV"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/7GXF-gjPRxY/hqdefault.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "marshmello-fortnite-live",
+    "title": "Marshmello Fortnite内ライブ（Marshmello × Epic Games）",
+    "summary": "Marshmelloがゲーム内の街「Pleasant Park」に登場し、Fortniteプレイヤー向けに無料の仮想ライブを行った。",
+    "client": "Marshmello（Epic Games共催）",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新",
+      "テクノロジー×アイデア"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://mobilesyrup.com/2019/02/21/fortnite-marshmello-concert-11-million-players/",
+    "videoId": "NBsCzN-jfvA",
+    "overview": "2019年2月2日、人気ゲームFortniteの中でMarshmelloが演奏するライブが開かれた。ゲーム内イベントとして音楽ライブを行った先駆けとして知られる。",
+    "background": "音楽を聴く人とゲームで遊ぶ人は別々に動いていた。ゲームは若い世代が毎日集まる場所になっており、新曲や演奏を届ける新しい会場としてゲームの世界が選ばれた。",
+    "execution": "プレイヤーはゲームにログインし、ゲーム内の会場でMarshmelloのパフォーマンスを見られた。ライブは演出と音楽が連動するゲーム内イベントとして進んだ。同時にMarshmelloをテーマにしたゲーム内グッズも発売された。",
+    "evaluationImpact": "Epicは「イベント日として過去最高」の1,070万人が参加したとThe Vergeに語った（MobileSyrup経由）。ライブ音源『Marshmello: Fortnite Extended Set』は2020年Billboard Music AwardsのTop Dance/Electronic Albumを受賞した。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Game",
+      "Form/Event",
+      "Theme/Entertainment"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/NBsCzN-jfvA/hqdefault.jpg"
+  },
+  {
+    "year": "2020",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "lil-nas-x-roblox-concert",
+    "title": "Lil Nas X Robloxコンサート（Lil Nas X × Roblox）",
+    "summary": "Lil Nas XがRoblox内で4公演の仮想コンサートを開き、新曲「Holiday」と共に3,300万超の訪問を集めた。",
+    "client": "Lil Nas X（Roblox）",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新",
+      "テクノロジー×アイデア"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://mobilesyrup.com/2020/11/16/lil-nas-xs-roblox-concert-attracted-33-million-views/",
+    "videoId": "f12ukZuUwWI",
+    "overview": "2020年11月の週末、ゲームプラットフォームRoblox内でLil Nas Xの仮想コンサートが4回行われた。モーションキャプチャで動くアーティストのアバターが登場した。",
+    "background": "新型コロナ禍でライブが開けず、若い世代が集まるゲーム空間への音楽イベント誘致が注目されていた。新曲「Holiday」のリリース時期に合わせた施策だった。",
+    "execution": "ファンはRoblox上のコンサート会場に入り、モーションキャプチャで作られたLil Nas Xのアバターが歌う4曲を、自分のアバターで体験した。曲ごとに周囲のゲーム世界が変化する演出があり、Robloxは「#RobloxPresentsLNX」のタグで告知し、最後の公演への参加も呼びかけた。",
+    "evaluationImpact": "MobileSyrupはThe Vergeを出典に、4公演の合計訪問が3,300万回超だったと報じた。Robloxはユニーク参加者数を公表していない。公演はRobloxの主要なアーティスト企画として話題になった。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Game",
+      "Tech/3D",
+      "Form/Event"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/f12ukZuUwWI/hqdefault.jpg"
+  },
+  {
+    "year": "2022",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "blackpink-pubg-the-virtual",
+    "title": "BLACKPINK「THE VIRTUAL」PUBG MOBILE内コンサート",
+    "summary": "BLACKPINKがPUBG MOBILE内で初のゲーム内コンサートを開催し、約1,570万人が参加、MTV VMAのメタバース部門を受賞した。",
+    "client": "BLACKPINK（YG Entertainment／PUBG MOBILE）",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新",
+      "ブランドエクスペリエンス"
+    ],
+    "award": "2022 MTV Video Music Awards Best Metaverse Performance",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://en.wikipedia.org/wiki/Blackpink:_The_Virtual",
+    "videoId": "9WEf-KDts8w",
+    "overview": "2022年7月、BLACKPINKがバトルロイヤルゲームPUBG MOBILEの中で2週末にわたり仮想ライブを行った。新曲「Ready for Love」が初披露された。",
+    "background": "BLACKPINKは2020年にもPUBG MOBILEとコラボしていた。ゲームの世界的な利用者層に向け、新アルバム前の新曲を届ける場としてゲーム内ライブが選ばれた。",
+    "execution": "ゲームアプリ内で無料の入場券を取得し、コンサートの専用リソースパックを受け取って参加した。ライブでは「Ddu-Du Ddu-Du」「Kill This Love」「How You Like That」と新曲を披露し、期間中はメンバーの衣装風アイテムも入手できた。",
+    "evaluationImpact": "参加者は2週末で約1,570万人。ライブ後に公開した新曲のMVは公開1週間で4,370万回再生に達した。MTV VMAとMTV EMAの2022年Best Metaverse Performanceを受賞した。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Game",
+      "Tech/3D",
+      "Form/Event"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/9WEf-KDts8w/hqdefault.jpg"
+  },
+  {
+    "year": "2023",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "eminem-fortnite-the-big-bang",
+    "title": "Eminem Fortnite「The Big Bang」ライブイベント",
+    "summary": "EminemがFortniteのシーズン最終ライブイベントにアバターで出演し、ゲームの新時代の幕開けを飾った。",
+    "client": "Eminem（Epic Games）",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新",
+      "テクノロジー×アイデア"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://www.gfinityesports.com/article/eminems-live-performance-sends-fortnite-twitch-viewership-soaring",
+    "videoId": "gmlKBsPCiUk",
+    "overview": "2023年12月2日、Fortniteがシーズン終了を告げるライブイベント「The Big Bang」を開き、Eminemがデジタルのアバターとして登場してパフォーマンスを行った。",
+    "background": "Fortniteは音楽イベントを通じ、ゲームが音楽体験の場になる流れを作ってきた。次の章への切り替えを世界規模の演出で見せる場に、Eminemを起用した。",
+    "execution": "プレイヤーはゲームにログインしてライブに参加し、スリム・シェイディ姿のEminemが「Lose Yourself」を、巨大化した姿が「Godzilla」を披露する演出を見た。参加者は限定のローディング画面やスタイルを受け取れ、ゲーム内ラジオでは10曲が追加された。",
+    "evaluationImpact": "Gfinity Esportsによると、Twitchの同時視聴ピークは3,291,525人に達した。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Game",
+      "Tech/3D",
+      "Form/Event"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/gmlKBsPCiUk/hqdefault.jpg"
+  },
+  {
+    "year": "2020",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "jean-michel-jarre-welcome-to-the-other-side",
+    "title": "Jean-Michel Jarre「Welcome to the Other Side」バーチャル・ノートルダム公演",
+    "summary": "Jarreが仮想ノートルダム大聖堂で大晦日ライブを行い、VR・SNS・TVで世界に届け、公表7,500万人視聴となった。",
+    "client": "Jean-Michel Jarre（VRrOOm／パリ市／UNESCO後援）",
+    "agency": "VRrOOm",
+    "categories": [
+      "空間体験",
+      "メディア発明"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://jeanmicheljarre.com/live/welcome-to-the-other-side",
+    "videoId": "KO-wcegvqMA",
+    "overview": "2020年大晦日、パリのスタジオで演奏するJarreのアバターが、再現されたノートルダム大聖堂の中でライブを行った。50分のセットで「Oxygène」などを再構成した。",
+    "background": "コロナ禍で集まれない年越しに、世界中の人が同時に参加できる公演を、パリ市やUNESCO後援のもとで作る狙いがあった。約100人のチームが3か月で制作した。",
+    "execution": "視聴者はVRChatやOculus Venuesで仮想空間に入るか、Facebook・YouTube・Weibo・Bilibili・Douyinなどの配信で観られた。EBUを通じて各国のTV・ラジオにも無料で提供された。Jarre本人はスタジオで実演し、同時に仮想空間のアバターが演奏した。",
+    "evaluationImpact": "公式サイトとPollstarは7,500万回超の視聴・参加を報じた。数字の内訳は公表されていない。Jarreのサイトは音源がストリーミングでも配信されたと伝えている。",
+    "tags": [
+      "Theme/Music",
+      "Tech/XR",
+      "Tech/3D",
+      "Form/Event"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/KO-wcegvqMA/hqdefault.jpg"
+  },
+  {
+    "year": "2012",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "2pac-hologram-coachella",
+    "title": "2Pac「ホログラム」Coachella 2012（Dr. Dre／Snoop Dogg）",
+    "summary": "故2Pacを映像で再現し、Coachellaのステージでドレー&スヌープと共演させた。2012年カンヌライオンズのチタニウム賞を受賞した。",
+    "client": "2Pac（Dr. Dre／Snoop Dogg）",
+    "agency": "Digital Domain／AV Concepts",
+    "categories": [
+      "テクノロジー×アイデア",
+      "空間体験"
+    ],
+    "award": "Cannes Lions 2012 Titanium",
+    "regions": [
+      "北米"
+    ],
+    "link": "https://andscape.com/features/the-strange-legacy-of-tupacs-hologram-after-coachella/",
+    "videoId": "TGbrFmPBV0Y",
+    "overview": "2012年4月15日（翌週末も実施）、CoachellaのDr. DreとSnoop Doggのステージに、1996年に亡くなった2Pacの映像が現れ、2曲を共演した。",
+    "background": "Dr. Dreが発案し、2Pacの母Afeniの了承を得て実現した。亡きアーティストを一夜限りの演出として復活させることで、ファンの記憶と熱量を呼び起こす狙いがあった。",
+    "execution": "Digital Domainが約20人で6週間かけて映像の2Pacを制作し、AV Conceptsがフォイルに投影した。実際はホログラムではなく、19世紀由来のペッパーズ・ゴースト手法を用いた投影だった。公演はYouTubeでも世界に配信された。",
+    "evaluationImpact": "Andscapeによると、この企画はカンヌライオンズ2012のチタニウム賞をDigital Domainが受賞した。観客の反応は驚きと賛否に割れ、亡きアーティストの再現をめぐる議論を呼んだ。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Projection",
+      "Tech/3D",
+      "Form/Event"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/TGbrFmPBV0Y/hqdefault.jpg"
+  },
+  {
+    "year": "2023",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "u2-uv-sphere",
+    "title": "U2「U2:UV Achtung Baby Live at Sphere」ラスベガス・スフィア公演",
+    "summary": "U2が新会場Sphereの開場公演として40公演を実施。16K巨大LED画面と没入音響を使い、約66万枚のチケットを売った。",
+    "client": "U2（Sphere Entertainment）",
+    "agency": "",
+    "categories": [
+      "空間体験",
+      "テクノロジー×アイデア"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "北米"
+    ],
+    "link": "https://en.wikipedia.org/wiki/U2:UV_Achtung_Baby_Live_at_Sphere",
+    "videoId": "NVPS2MBg6Qk",
+    "overview": "2023年9月29日から2024年3月2日まで、ラスベガスのSphereでU2が『Achtung Baby』を軸とした40公演を行った。会場の開場記念公演でもあった。",
+    "background": "4年ぶりのライブで、新会場の巨大スクリーンと音響技術を最大限に見せる顔として、U2が起用された。ライブを映像体験として再発明する狙いがあった。",
+    "execution": "ファンは16,000×16,000の曲面LEDスクリーンに囲まれ、HOLOPLOTの音響アレイによる立体音響でライブを体験した。ステージはレコード盤型で、一部の座席には触覚の振動も設けられ、映像とライブ演奏が一体で展開した。",
+    "evaluationImpact": "Pollstarによると、40公演の総収入は244,478,903ドル、販売チケットは662,532枚。3月2日はクラーク郡の委員により「U2 Day」と宣言された。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Device",
+      "Tech/Audio",
+      "Form/Event"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/NVPS2MBg6Qk/hqdefault.jpg"
+  },
+  {
+    "year": "2020",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "the-weeknd-experience-tiktok",
+    "title": "The Weeknd「The Weeknd Experience」TikTok LIVE公演（TikTok×Wave）",
+    "summary": "The WeekndがXR空間のアバターとしてTikTok LIVEに登場。視聴者のコメント投票で演出が変わり、ピーク27.5万人を集めた。",
+    "client": "The Weeknd（TikTok／XO／Republic Records）",
+    "agency": "Wave",
+    "categories": [
+      "コンテンツ革新",
+      "テクノロジー×アイデア"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://newsroom.tiktok.com/the-weeknd-experience-an-innovative-tiktok-live-stream-draws-over-2-million-unique-viewers?lang=en",
+    "videoId": "uViueiV8fME",
+    "overview": "2020年8月7日、The WeekndがTikTok LIVEでXR空間のライブを行い、Doja Catがゲスト出演した。国際向けの再配信は8月10日まで続いた。",
+    "background": "コロナ禍でライブが難しい中、短尺動画で曲が広がっていたThe Weekndが、TikTokの利用者向けにアバターで会える場を作った。",
+    "execution": "視聴者はTikTokで幻想的なXR空間のライブを見ながらコメントを送り、要所では視覚テーマを投票で選んだ。演奏者は視聴者のコメントにも応えた。公演に合わせ、限定グッズも販売された。",
+    "evaluationImpact": "TikTokの公式発表では、累計視聴2百万超、同時視聴ピーク27.5万人で、プラットフォームの記録。#TheWeekndEXPの動画再生は13億回超、グッズ売上35万ドルを慈善団体に寄付した。",
+    "tags": [
+      "Theme/Music",
+      "Tech/XR",
+      "Form/SNS",
+      "Form/Event"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/uViueiV8fME/hqdefault.jpg"
+  },
+  {
+    "year": "2014",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "taylor-swift-amex-unstaged-blank-space",
+    "title": "Taylor Swift「Blank Space」American Express Unstaged 体験アプリ",
+    "summary": "Taylor Swiftの「Blank Space」MVの世界を360度で探索できるアプリを公開し、Creative Arts Emmyを受賞した。",
+    "client": "Taylor Swift（American Express）",
+    "agency": "RadicalMedia",
+    "categories": [
+      "ブランドエクスペリエンス",
+      "コンテンツ革新"
+    ],
+    "award": "Creative Arts Emmy 2015 Outstanding Original Interactive Program",
+    "regions": [
+      "北米"
+    ],
+    "link": "https://www.radicalmedia.com/work/amex-unstaged-taylor-swift-experience",
+    "videoId": "MRhQ_9JQa_I",
+    "overview": "2014年11月、American ExpressとTaylor Swiftが、MV「Blank Space」を360度の環境に広げたiOS/Androidアプリを公開した。2015年にエミー賞を受賞した。",
+    "background": "アメックスのカード会員向け特典「Unstaged」の一環で、MV公開直後のTaylor Swiftのファンが自分で物語を探索できる体験を作る狙いがあった。当時はモバイルの360度映像が目新しい時期だった。",
+    "execution": "ファンはアプリでMVの屋敷を360度見渡し、自分で道を選んで進む。新たに加わる3人のキャラクターに出会い、Taylorにちなんだ41個の小物を探して、FacebookやTwitterで共有できた。スカベンジャーハントを達成すると、Taylor本人の限定コンテンツが解放された。",
+    "evaluationImpact": "Television Academyは「AMEX Unstaged: Taylor Swift Experience」に2015年のCreative Arts Emmy（Original Interactive Program）を授与した。PollstarはSwift、American Express、RadicalMediaの共同受賞と報じている。",
+    "tags": [
+      "Theme/Music",
+      "Tech/XR",
+      "Form/App",
+      "Form/Film"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/MRhQ_9JQa_I/hqdefault.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "david-bowie-is-ar",
+    "title": "David Bowie「David Bowie is」ARアプリ",
+    "summary": "V&Aの人気展覧会を自宅で体験できるARアプリ。Gary Oldmanが案内し、2019年Webby Awardsで People's Voice を受賞した。",
+    "client": "David Bowie（David Bowie Archive／Sony Music Japan）",
+    "agency": "Planeta",
+    "categories": [
+      "コンテンツ革新",
+      "テクノロジー×アイデア"
+    ],
+    "award": "2019 Webby Awards People's Voice Winner（Art & Experimental）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://winners.webbyawards.com/2019/apps-software/app-features/best-use-of-augmented-reality/93777/david-bowie-is",
+    "videoId": "kvP1ZczQ-C8",
+    "overview": "2019年1月8日、David Bowieの72回目の誕生日にあたる日に、展覧会「David Bowie is」をAR化したアプリが公開された。Gary Oldmanがナレーションを務めた。",
+    "background": "展覧会は世界を巡回して人気を集めたが、会場に行けない人も多かった。遺品や衣装を、世界中のファンが手元で見られる形にするためにARアプリが作られた。",
+    "execution": "ファンはスマートフォンのARで、Bowieの衣装や資料を現実の空間に呼び出して間近で見られる。Planetaが開発し、Gary Oldmanの語りが展示の文脈を案内した。制作はDavid Bowie ArchiveとSony Music Japanが関わった。",
+    "evaluationImpact": "Webby Awards 2019で、Art & Experimental部門のPeople's Voice Winner、Best Use of Augmented Reality部門のNomineeとなった。",
+    "tags": [
+      "Theme/Music",
+      "Tech/XR",
+      "Form/App",
+      "Form/Exhibition"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/kvP1ZczQ-C8/hqdefault.jpg"
+  },
+  {
+    "year": "2020",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "billie-eilish-infinite-bad-guy",
+    "title": "Billie Eilish「Infinite Bad Guy」ファンカバー1.5万本をAIで繋ぐ無限MV",
+    "summary": "「bad guy」10億回再生を記念し、世界のファンカバー約1.5万本をAIで繋いで終わらない映像を作ったYouTube企画。",
+    "client": "Billie Eilish（YouTube／Google Creative Lab）",
+    "agency": "Google Creative Lab（クレジット：Iyoiyo、Plan8）",
+    "categories": [
+      "テクノロジー×アイデア",
+      "コンテンツ革新"
+    ],
+    "award": "The One Show 2021 Bronze Pencil（Online-only Video / Interactive Video）／Webby Awards 2021 Music部門 Winner",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://blog.youtube/news-and-events/billie-eilish-infinite-bad-guy-music-video/",
+    "videoId": "DyDfgMOUjCI",
+    "overview": "「bad guy」がビリー・アイリッシュ初の10億再生MVになったのを機に、YouTubeとGoogle Creative Labが公開した、世界のファンカバーで組み上がる終わらないMV。",
+    "background": "世界中のファンが歌や楽器、ダンスで「bad guy」をカバーして投稿していた。その膨大な二次創作を、10億再生という節目の祝福として一つの作品に束ねる狙いがあった。",
+    "execution": "ファンがYouTubeに上げたカバー約1.5万本を素材にした。テンポ・調・楽器が違う動画を、ニューラルネットワークで原曲に合わせて整列させ、ナレッジグラフで楽器や小道具を分類した。視聴者はハッシュタグで見たいテーマを選ぶか自動再生で見続け、気になった投稿者のチャンネルへ移動できる。",
+    "evaluationImpact": "YouTube公式の発表では素材は約1.5万本・約1,050万秒、同年のチャンネル再生は40億超、登録者は3,500万超。One Show 2021でBronze Pencil、Webby 2021のMusic部門でWinner。ファンの投稿が作品の主役になり、投稿者への導線にもなった。",
+    "tags": [
+      "Theme/Music",
+      "Tech/AI",
+      "Form/MV",
+      "Tech/Web"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/DyDfgMOUjCI/hqdefault.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "queen-freddiemeter",
+    "title": "Queen「FreddieMeter」歌声がフレディに何%近いかをAIで採点",
+    "summary": "歌うとフレディ・マーキュリーの声との近さを0〜100で採点するAIウェブ体験。結果をSNSで友人への挑戦状にして広げた。",
+    "client": "Queen（YouTube／Google Creative Lab／Google Research／Universal Music Group／Hollywood Records）",
+    "agency": "Google Creative Lab",
+    "categories": [
+      "テクノロジー×アイデア",
+      "ブランドエクスペリエンス"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://blog.youtube/news-and-events/can-anyone-match-freddie-mercurys/",
+    "videoId": "fJ9rUzIMcZQ",
+    "overview": "Queenの楽曲4曲から1つ選んで歌うと、フレディの声にどれだけ近いかが数値で出るAI体験。2019年11月に公開され、エイズ慈善団体への寄付とも結びついた企画。",
+    "background": "映画『ボヘミアン・ラプソディ』後の再評価の中、フレディの歌声の特別さを「自分で試す」形で若い世代に伝える狙い。ボヘミアン・ラプソディは1975年の初演から44周年の節目でもあった。",
+    "execution": "サイトで4曲から1曲を選んで歌うと、音程・音色・旋律の近さが0〜100で出る。音声は端末内で処理され、共有しない限りサーバーに送られない。スコアカードを保存してSNSに投稿し、#FreddieChallengeで友人3人に挑戦状を送れる。Mercury Phoenix Trustへの寄付も促した。",
+    "evaluationImpact": "YouTube公式はPC・Android・iPhoneで利用でき、ボヘミアン・ラプソディが1990年以前のMVで初の10億再生に達したことも紹介。Engadgetなど海外メディアが相次いで取り上げ、続く企画「You Are The Champions」には120か国超から1万件超の投稿が集まった。",
+    "tags": [
+      "Theme/Music",
+      "Tech/AI",
+      "Tech/Web",
+      "Form/SNS"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/fJ9rUzIMcZQ/hqdefault.jpg"
+  },
+  {
+    "year": "2011",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "michael-jackson-behind-the-mask",
+    "title": "Michael Jackson「Behind the Mask」ファン投稿1.5万本から作った参加型MV",
+    "summary": "世界のファンが役割を選んで投稿した映像から、約1,600本を選んで編集したマイケル・ジャクソンの参加型ミュージックビデオ。",
+    "client": "Michael Jackson（Estate of Michael Jackson／Sony Music）",
+    "agency": "RadicalMedia",
+    "categories": [
+      "コンテンツ革新",
+      "カルチャーインサイト"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://www.radicalmedia.com/work/michael-jackson-behind-the-mask",
+    "videoId": "fx2ZmhYHxH4",
+    "overview": "死後発表アルバム『Michael』の曲「Behind the Mask」で、ファンの投稿映像を集めて作ったMV。専用サイトから誰でも参加でき、2011年6月にFacebookで公開された。",
+    "background": "亡き後も熱量の高い世界のファンが、自分たちの手で作品に加われる場を用意することで、死後発表アルバム『Michael』からの新曲の発売を盛り上げる狙いがあった。世界規模の参加を狙った。",
+    "execution": "専用サイトで「口パクで歌う」「群衆の一員になる」「ダンスを見せる」などの役割テンプレートを選び、手持ちのカメラかWebカメラで撮影して投稿する。特別な機材や技術は不要。監督のDennis Liuが投稿を選んで編集し、曲の歌詞に合わせて画面が分割される一本のMVに仕上げた。",
+    "evaluationImpact": "制作会社によると投稿は1万5,000件超で、約1,600本が採用された。ロイターなど海外メディアが、世界のファンが出演するMVとして報じた。",
+    "tags": [
+      "Theme/Music",
+      "Form/MV",
+      "Form/Website",
+      "Tech/Web"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/fx2ZmhYHxH4/hqdefault.jpg"
+  },
+  {
+    "year": "2013",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "avicii-x-you",
+    "title": "Avicii「Avicii X You」世界のファンと作った初のクラウドソーシング楽曲",
+    "summary": "エリクソンと組み、ファンが送った音をAviciiが選んで楽曲「X You」を完成させた、世界規模のクラウドソーシング共作プロジェクト。",
+    "client": "Avicii（Ericsson／Universal Music Sweden）",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新",
+      "テクノロジー×アイデア"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://www.complex.com/music/a/complex/avicii-says-he-worked-with-over-4000-fans-on-new-track-x-you",
+    "videoId": "LpKyzSxVhk4",
+    "overview": "2013年1月、通信企業エリクソンとAviciiが「世界初のクラウドソーシング・ヒット曲」を掲げて開始。ファンが音を投稿し、投票で選ばれた音で「X You」が生まれた。",
+    "background": "通信技術で世界の人をつなぐエリクソンのメッセージと、Aviciiの世界的な人気を掛け合わせ、ファンを曲作りの当事者にする体験を、ウェブ上で設計する狙いがあった。",
+    "execution": "ファンは専用サイトにベースライン・メロディ・リズム・ボーカル・エフェクトの音源を投稿する。毎週の候補から投票で選ばれた音をAviciiがエグゼクティブ・プロデューサーとして曲に組み込んだ。貢献度に応じたランキングやクレジット、グッズなどの報酬もあった。収益はHouse for Hungerに寄付された。",
+    "evaluationImpact": "報道では約1.3万件の投稿が140か国から寄せられ、Complexは4,000人超のファンと制作したと伝えた。公式MVは2025年5月時点で1,700万回超再生されている。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Web",
+      "Form/MV",
+      "Form/Event"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/LpKyzSxVhk4/hqdefault.jpg"
+  },
+  {
+    "year": "2013",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "jay-z-magna-carta-samsung-app",
+    "title": "Jay-Z「Magna Carta Holy Grail」サムスンのスマホ専用アプリで100万本先行配布",
+    "summary": "Galaxy利用者向けの無料アプリで、発売3日前に新作アルバムを100万本限定で配布。SNS共有で未発表曲の歌詞を解禁する仕掛けも付けた。",
+    "client": "Jay-Z（Samsung）",
+    "agency": "R/GA New York／72andSunny Los Angeles",
+    "categories": [
+      "テクノロジー×アイデア",
+      "ブランドエクスペリエンス"
+    ],
+    "award": "The One Show 2014 Interactive Gold Pencil（Mobile Applications/Sites）／D&AD Awards 2014 Graphic Design部門 掲載",
+    "regions": [
+      "北米"
+    ],
+    "link": "https://www.dandad.org/work/d-ad-awards-archive/jay-z-magna-carta-holy-grail-app",
+    "videoId": "foLesJTxvng",
+    "overview": "12作目のアルバム『Magna Carta Holy Grail』を、サムスンのGalaxy向け無料アプリで一般発売の3日前に100万本分先行配布した、アーティストと端末メーカーの協業企画。",
+    "background": "音楽の販売を、スマホメーカーの販促と結びつける新しいリリース手法に挑戦した。ファンにはGalaxyを持つ理由と、新作を誰よりも早く聴ける特典を同時に提示した。",
+    "execution": "Google Playで公開されたアプリを最初にダウンロードした100万人が、一般発売の3日前に無料でアルバムを入手できた。アプリにはJay-Zと制作陣のスタジオ映像があり、SNSでシェアすると未発表曲の歌詞が解禁された。ファンの共有行動が拡散を担い、先着制が購入動機を生んだ。",
+    "evaluationImpact": "The One Show 2014のInteractiveでGold Pencil（Mobile Applications/Sites）、D&AD Awards 2014にも掲載。報道ではサムスンが約500万ドルで100万本を購入し、Billboardが集計対象外と判断、アプリ障害も含め大きく話題になった。",
+    "tags": [
+      "Theme/Music",
+      "Form/App",
+      "Tech/Device",
+      "Form/Product"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/foLesJTxvng/hqdefault.jpg"
+  },
+  {
+    "year": "2021",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "ed-sheeran-pokemon-go",
+    "title": "Ed Sheeran × Pokémon GO 新作『＝』記念のゲーム内コンサートとイベント",
+    "summary": "Pokémon GO内でEd Sheeranの特別ライブ映像を公開し、サングラスのゼニガメが現れる9日間のコラボイベントを実施。",
+    "client": "Ed Sheeran（Niantic／The Pokémon Company）",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新",
+      "ブランドエクスペリエンス"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://pokemongo.com/en/news/ed-sheeran-collab",
+    "videoId": "k6ZoE4RrcDs",
+    "overview": "2021年11月22日〜30日、新アルバム『＝』の発売に合わせてPokémon GO内でEd Sheeranの特別パフォーマンスを配信し、ゲーム内イベントとしてコラボ展開した。",
+    "background": "Sheeranはポケモンのファンを公言しており、世界中で遊ばれる位置情報ゲームを、新作アルバム『＝』をゲーム好きの幅広い層に届ける接点として活用する狙いがあった。",
+    "execution": "プレイヤーはゲーム内ニュースでSheeranのコンサート映像を視聴でき、新曲「Overpass Graffiti」が夜間に流れた。サングラスのゼニガメなど水タイプが出現し、毎日のスナップショットやステッカー集め、無料イベントボックス、「＝」スウェットのアバターアイテムも用意された。",
+    "evaluationImpact": "Pokémon GO公式の発表に続き、NMEなど音楽・ゲームの両方の媒体が報じ、アルバムの話題をゲームのプレイヤー層まで広げた。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Game",
+      "Form/App",
+      "Form/Event"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/k6ZoE4RrcDs/hqdefault.jpg"
+  },
+  {
+    "year": "2012",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "coldplay-xylobands",
+    "title": "Coldplay「Xylobands」客席全員が光るリストバンドで会場を一つの光に",
+    "summary": "Mylo Xyloto ツアーで観客全員に配った無線制御のLEDリストバンド。曲に合わせて客席全体が光り、ライブ演出の定番になった。",
+    "client": "Coldplay（RB Concepts／Xylobands）",
+    "agency": "RB Concepts（Xylobands）",
+    "categories": [
+      "空間体験",
+      "テクノロジー×アイデア"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://en.wikipedia.org/wiki/Xyloband",
+    "videoId": "zTFBJgnNgU4",
+    "overview": "Coldplayのツアーで、観客全員が付ける無線LEDリストバンド「Xyloband」を導入。ライブの光が客席全体で同期し、観客自身が演出の一部になる体験を生んだ。",
+    "background": "発明者Jason Reglerが、観客席でColdplayの公演を見ていて、客席全員が一つの光になる演出を思いついたのが発端（事業者はグラストンベリーでの着想と説明）。",
+    "execution": "入場時に全員へ配られたバンドは、無線信号でステージの照明と同期して色が変わる。ファンは曲に合わせ手首の光でライブに参加する。2013年のJay-Z公演ではバンドを投げ上げる光景も生まれた。近年のツアーでは使用後のバンドを回収・再利用する取り組みも行われている。",
+    "evaluationImpact": "光るバンドはColdplayのツアーを象徴する演出として広まり、Washington Postも客席を彩る光に触れた。事業者の公表では、導入は70か国超・1,000万個超に及ぶ。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Device",
+      "Form/Event",
+      "Form/Installation"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/zTFBJgnNgU4/hqdefault.jpg"
+  },
+  {
+    "year": "2020",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "twenty-one-pilots-level-of-concern",
+    "title": "twenty one pilots「Level of Concern」暗号探しと約半年続くファン投稿MV",
+    "summary": "暗号解読ゲームでファンを導き、投稿動画を繋ぐ「終わらないMV」を約半年続けて、ギネス世界記録に認定された音楽企画。",
+    "client": "twenty one pilots（Fueled by Ramen）",
+    "agency": "Jason Zada（企画・ARG監督）",
+    "categories": [
+      "コンテンツ革新",
+      "テクノロジー×アイデア"
+    ],
+    "award": "Guinness World Records（最長のミュージックビデオ）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://en.wikipedia.org/wiki/Level_of_Concern",
+    "videoId": "loOWKm8GW6A",
+    "overview": "2020年6月、twenty one pilotsが暗号探しのゲームを開始。解いた先でファンが投稿した映像を繋ぐ「終わらないMV」が約半年続き、ギネス世界記録に認定された。",
+    "background": "コロナ禍で外出できない中、ファンコミュニティの結束と創造性を使い、新曲「Level of Concern」の世界観をみんなで共有して育てる体験を、ウェブ上に設計した。",
+    "execution": "6月12日の予告投稿の暗号から、YouTube生配信のヒントやWebサイトのコードを探す。20個のコードを解くと専用ページが開き、ファンが自分の動画をアップロードできる。投稿は公式の終わらないMVとして配信され続けた。最終段階の先着500人には物理のUSBも配られた。",
+    "evaluationImpact": "報道ではファンは約12時間で全20個を解いた。終わらないMVは6月21日〜12月16日の177日16時間10分25秒続き、ギネス世界記録が最長のMVと認定。曲はBillboard Hot 100で23位。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Web",
+      "Form/MV",
+      "Form/SNS"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/loOWKm8GW6A/hqdefault.jpg"
+  },
+  {
+    "year": "2020",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "bts-map-of-the-soul-one",
+    "title": "BTS「MAP OF THE SOUL ON:E」有料オンライン公演（AR/XR演出）",
+    "summary": "BTSがツアー中止後にAR・XRを多用した有料オンライン公演を2日間生配信し、191の国と地域から約99万人が視聴した。",
+    "client": "BTS（Big Hit Entertainment）",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新",
+      "ブランドエクスペリエンス"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://en.wikipedia.org/wiki/Map_of_the_Soul_ON:E",
+    "videoId": "Kw0Mvqpj3Rs",
+    "overview": "ツアーが中止になったBTSが、ソウルのKSPO DOMEから2日間の有料オンライン公演を生配信。AR・XRを多用した映像演出で、世界のファンが同じ時間に視聴した。",
+    "background": "2020年の「MAP OF THE SOUL」ツアーは新型コロナで全公演が延期・中止になった。会場に人を集められない中で、世界中のARMYに生の公演体験を届ける手段が求められていた。",
+    "execution": "2020年10月10日・11日、ソウルのKSPO DOMEから約150分の公演を生配信し、ファンは有料チケットで視聴した。舞台には拡張現実や拡張XRの映像表現を取り入れ、水中のような映像やエレベーター型スクリーンの錯覚演出を使った。セットリストは日ごとに一部変え、1日目と2日目の両方を見る動機をつくった。",
+    "evaluationImpact": "2日間で191の国と地域から延べ約99万3千人が視聴し、興行収入は約4,400万ドルとされる。制作費は前作オンライン公演の約8倍と推定されている。",
+    "tags": [
+      "Theme/Music",
+      "Tech/XR",
+      "Form/Event",
+      "Tech/Device"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/Kw0Mvqpj3Rs/hqdefault.jpg"
+  },
+  {
+    "year": "2022",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "triples-cosmo",
+    "title": "tripleS 24人のファン参加型アイドルとアプリ「COSMO」",
+    "summary": "tripleSが公式アプリCOSMOとデジタルカードの保有でファンが投票し、ユニットの編成を決める新しい仕組みを採用した",
+    "client": "tripleS（Modhaus）",
+    "agency": "",
+    "categories": [
+      "テクノロジー×アイデア",
+      "コンテンツ革新"
+    ],
+    "award": "MAMA Awards 2023 Best New Female Artist",
+    "regions": [
+      "アジア"
+    ],
+    "link": "https://en.wikipedia.org/wiki/TripleS",
+    "videoId": "zarkUnFOGF8",
+    "overview": "韓国の24人組tripleSは、公式アプリCOSMOで配布するデジタルフォトカードを使い、ファンの投票でユニット編成を決める「分散型アイドル」を掲げて活動する。",
+    "background": "従来のアイドルは事務所が編成を決め、ファンは見守る立場だった。ファンを意思決定に参加させることで、応援し続ける理由と継続的な熱量を生む仕組みが狙われた背景がある。",
+    "execution": "2022年8月にアプリCOSMOを公開し、NFT型のデジタルフォトカード「Objekt」を配信した。Objektの保有者は、アプリ内でユニットの組み合わせやコンテンツを決める投票に参加できる。2023年にはLovelutionなどのユニット、2024年にはVisionary VisionやHatchiのメンバーがファン投票で選ばれた。",
+    "evaluationImpact": "2023年のMAMAで最優秀新人女性アーティスト賞、Hanteo Music Awardsの新人賞（女性）などを受賞した。2024年に24人全員の初フルアルバムを発売し、ファン参加型の枠組みが継続している。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Web",
+      "Form/App",
+      "Tech/Data"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/zarkUnFOGF8/hqdefault.jpg"
+  },
+  {
+    "year": "2023",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "plave-virtual-idol",
+    "title": "PLAVE バーチャルアイドルのリアルタイム生配信と大型コンサート",
+    "summary": "モーションキャプチャで動くバーチャルアイドルPLAVEが生配信で人気を伸ばし、バーチャル勢として初めて音楽番組1位を獲得した",
+    "client": "PLAVE（Vlast）",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新",
+      "テクノロジー×アイデア"
+    ],
+    "award": "Hanteo Music Awards 2024・2025 Artist of the Year",
+    "regions": [
+      "アジア"
+    ],
+    "link": "https://en.wikipedia.org/wiki/Plave",
+    "videoId": "FxB6_qaqHlY",
+    "overview": "5人の演者がモーションキャプチャスーツで動かすバーチャルアイドルPLAVEは、生配信でファンと直接交流しながら人気を伸ばし、さらに大型会場での公演まで規模を広げた。",
+    "background": "バーチャルアイドルは作り込まれた映像が中心で、ファンとの距離感が弱くなりがちだった。生身のアイドルと同じ即時性とやりとりを、キャラクターで実現することが課題だった。",
+    "execution": "素顔を出さない5人の演者がモーションキャプチャで動かすキャラクターが、ゲームエンジンによるリアルタイムの映像で生配信や公演に出演する。2022年9月に生放送で登場し、2023年3月にデビュー、Weverseにも初のバーチャルグループとして参加した。",
+    "evaluationImpact": "2024年のアルバムは初週569,289枚、2025年のCaligo Pt.1は初週100万枚超でバーチャルアイドル初となった。音楽番組で1位を取った初のバーチャルグループでもあり、2025年11月にはソウルの高尺スカイドームを2日間満員にした。",
+    "tags": [
+      "Theme/Music",
+      "Tech/3D",
+      "Form/Event",
+      "Form/SNS"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/FxB6_qaqHlY/hqdefault.jpg"
+  },
+  {
+    "year": "2023",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "grimes-elf-tech",
+    "title": "Grimes「Elf.Tech」AI音声モデルを開放し収益を折半",
+    "summary": "Grimesが自分の声に変換できるAIソフトElf.Techを公開し、ファンが作った曲の原盤収益を50%折半すると表明した",
+    "client": "Grimes",
+    "agency": "CreateSafe",
+    "categories": [
+      "AIクリエイティブ",
+      "テクノロジー×アイデア"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://mixmag.net/read/grimes-software-elftech-mimic-voice-percent-royalties-news",
+    "videoId": "M6fVOoZxdQQ",
+    "overview": "Grimesは2023年、ユーザー自身の歌声を自分の声に変換するAIソフトElf.Techをベータ版として公開し、その声で作った曲の原盤収益を折半する条件を示した。",
+    "background": "同時期にAIで作られたドレイクらの偽物曲が話題になり、声の無断利用が問題視された。Grimesは禁止でなく開放を選び、AI時代の新しいファンとの関わり方を示そうとした。",
+    "execution": "ファンは録音ファイルをアップロードするか、アプリ上で歌うと、その声がGrimesの声に変換される。自分でGrimesのモデルを学習させることもできる。作った曲を公に配信する場合、原盤収益の50%をGrimesが受け取る条件で、共演とリリース支援を受ける形をとった。",
+    "evaluationImpact": "2023年4月30日にTwitterで発表し、5月5日にMixmagが報じた。ファンが自分の声でGrimesの声の曲を作り、収益を折半する仕組みとして話題になった。",
+    "tags": [
+      "Theme/Music",
+      "Tech/AI",
+      "Tech/Audio",
+      "Form/Product"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/M6fVOoZxdQQ/hqdefault.jpg"
+  },
+  {
+    "year": "2021",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "holly-herndon-holly-plus",
+    "title": "Holly Herndon「Holly+」誰でも声を使えるAI声モデル",
+    "summary": "Holly Herndonが自分の声のAIモデルHolly+を公開し、誰でも手元の音源を彼女の声で歌わせられるようにした",
+    "client": "Holly Herndon（Mat Dryhurst）",
+    "agency": "",
+    "categories": [
+      "AIクリエイティブ",
+      "カルチャーインサイト"
+    ],
+    "award": "Ars Electronica 2022 STARTS Prize Grand Prize（Artistic Exploration）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://en.wikipedia.org/wiki/Holly_Herndon",
+    "videoId": "kPAEMUzDxuo",
+    "overview": "Holly Herndonは2021年、自分の声を再現するAI「Holly+」を発表。ウェブサイトに音源をアップロードすると、彼女の声で歌い直された音が返ってくる。",
+    "background": "ディープフェイクで声が勝手に使われる懸念が高まる中、本人が声の使われ方を管理しながら一般に公開することで、アイデンティティを分散して共有する新しい形を試した試み。",
+    "execution": "ファンはウェブサイトに多重録音の音源を上げると、Herndon風の声で再演された音を受け取れる。新しい作品を共同販売するかは、ステュワードと呼ばれるコミュニティが決める。2021年のSonarではリアルタイム版を披露し、2022年にはTEDで紹介、Dolly Partonの「Jolene」カバーも制作した。",
+    "evaluationImpact": "DryhurstとHerndonは、Holly+で2022年Ars Electronica STARTS PrizeのGrand Prize（Artistic Exploration部門）を受賞した。TED2022での発表やJoleneのカバーを通して、AI時代の声の管理手法として紹介された。",
+    "tags": [
+      "Theme/Music",
+      "Tech/AI",
+      "Form/Website",
+      "Theme/Art"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/kPAEMUzDxuo/hqdefault.jpg"
+  },
+  {
+    "year": "2021",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "tyler-the-creator-call-me-if-you-get-lost-hotline",
+    "title": "Tyler, the Creator『Call Me If You Get Lost』電話番号の看板告知",
+    "summary": "Tyler, the Creatorが世界の主要都市に電話番号入りの看板を出し、電話をかけると新作の音声が流れる告知を展開した",
+    "client": "Tyler, the Creator（Columbia Records）",
+    "agency": "",
+    "categories": [
+      "メディア発明",
+      "カルチャーインサイト"
+    ],
+    "award": "Grammy Awards 2022 Best Rap Album",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://en.wikipedia.org/wiki/Call_Me_If_You_Get_Lost",
+    "videoId": "R4Y7JIQlv20",
+    "overview": "2021年6月、Tylerはアルバム名と電話番号だけを載せた看板を世界の主要都市に掲出した。番号にかけると本人と母親の会話が流れ、これが後に収録曲となった仕掛け。",
+    "background": "配信時代のアルバム告知はSNSの一斉投稿が中心になっていた。ファンが自分で謎を探して体験を共有したくなる入口を、街の看板と電話という手軽な手段で作ろうとした企画。",
+    "execution": "6月9日にロサンゼルスなど主要都市に「Call Me If You Get Lost」と電話番号の看板が現れ、ファンが番号にかけると本人と母親の会話が再生された。関連サイトも現れ、音声は後に別の曲の抜粋へ切り替わった。6月15日にTylerが番号をツイートして関与を認め、6月25日に発売した。",
+    "evaluationImpact": "Billboard 200で初登場1位、アルバム換算169,000ユニット。Grammy 2022でBest Rap Albumを受賞した。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Device",
+      "Form/OOH",
+      "Form/Stunt"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/R4Y7JIQlv20/hqdefault.jpg"
+  },
+  {
+    "year": "2013",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "boards-of-canada-tomorrows-harvest",
+    "title": "Boards of Canada『Tomorrow’s Harvest』暗号コード探しの新作告知",
+    "summary": "Boards of CanadaがRecord Store Dayの12インチなどに隠した暗号コードをファンが集めて新作を解禁",
+    "client": "Boards of Canada（Warp Records）",
+    "agency": "",
+    "categories": [
+      "カルチャーインサイト",
+      "メディア発明"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://en.wikipedia.org/wiki/Tomorrow%27s_Harvest",
+    "videoId": "2jTg-q6Drt0",
+    "overview": "2013年、Boards of Canadaは予告なしの12インチと各所に配った6桁コードを使い、ファンの探索を通じて新作の存在を少しずつ明かしていく告知を行った。",
+    "background": "新作を出すにあたり、ファン同士が謎解きで盛り上がる熱を、通常の予告広告では作れないと考え、暗号探しそのものを告知にした。ファンの探索が話題づくりの核になっていった。",
+    "execution": "Record Store Dayに予告なしの12インチを配布し、そこに6桁コードのひとつを収録した。他のコードは、BBC Radio 1、NPR、Adult Swim、ファンサイトなどに渡され、YouTube動画にも隠された。集めたコードを専用サイトに入れると映像や予約が解禁され、衛星写真の謎かけ投稿も行われた。",
+    "evaluationImpact": "6月発売のアルバムは英国チャート7位、米Billboard 200で13位。全曲配信の試聴で公式サイトが落ち、Metacriticで85点の高評価を得た。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Web",
+      "Form/Website",
+      "Form/Stunt"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/2jTg-q6Drt0/hqdefault.jpg"
+  },
+  {
+    "year": "2023",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "the-beatles-now-and-then",
+    "title": "The Beatles「Now and Then」AIで蘇らせた最後の新曲",
+    "summary": "ビートルズが機械学習でジョン・レノンの声を分離した最後の新曲を公開し、54年ぶりの英国1位とグラミー賞を獲得した話題作。",
+    "client": "The Beatles（Apple Corps）",
+    "agency": "WingNut Films",
+    "categories": [
+      "AIクリエイティブ",
+      "コンテンツ革新"
+    ],
+    "award": "Grammy Awards 2025 Best Rock Performance",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://en.wikipedia.org/wiki/Now_and_Then_(Beatles_song)",
+    "videoId": "APJAQoSCwuA",
+    "overview": "1970年代のジョン・レノンのデモ音源から、機械学習で声とピアノを分離し、現存メンバーが新たに演奏を重ねて完成させた、ビートルズ最後の新曲という位置づけの作品。",
+    "background": "デモ音源は声とピアノが同じトラックに録られ、長年にわたり修復できなかった。ピーター・ジャクソンの映像制作で使われた音声分離の技術が、その壁を超える大きな鍵になった。",
+    "execution": "2023年11月、WingNut Filmsの機械学習ツールMALでレノンの声を抽出し、マッカートニーとスターが演奏を加えた。11月1日にYouTubeなどで12分の記録映像を公開し、翌日に曲を発売した。制作の裏側を映像で見せてから曲を届ける順番にした。",
+    "evaluationImpact": "ビートルズにとって1969年の「The Ballad of John and Yoko」以来54年ぶりの英国シングル1位となり、第67回グラミー賞でBest Rock Performanceを受賞した。Engadgetは「AIがビートルズにグラミー賞をもたらした」と報じた。",
+    "tags": [
+      "Theme/Music",
+      "Tech/AI",
+      "Form/Film",
+      "Tech/Audio"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/APJAQoSCwuA/hqdefault.jpg"
+  },
+  {
+    "year": "2019",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "bts-armypedia",
+    "title": "BTS「ARMYPEDIA」世界7都市のQRコードを集めるファン参加型アーカイブ",
+    "summary": "BTSが世界7都市に2,080個のQRコードを置き、ファンがクイズに答えて思い出を書き込む年表サイトARMYPEDIAを公開した",
+    "client": "BTS（Big Hit Entertainment／Hyundai Motor）",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新",
+      "カルチャーインサイト"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://www.grammy.com/news/bts-asks-fans-share-memories-new-database-titled-armypedia/",
+    "videoId": "QeVDNPspKJE",
+    "overview": "2019年2月、BTSのデビューから2,080日分の年表を、ファン自身が書き込んで作るサイトARMYPEDIAが始動。世界の街に隠したQRコードが日付の入口になった。",
+    "background": "デビューから6年を迎えたBTSが、ファン（ARMY）の持つ思い出や知識を一つの記録として集めようとした。ファンを受け手でなく書き手にする企画を、世界規模で行った。",
+    "execution": "2,080個のQRコードを、ソウル、東京、ロサンゼルス、ニューヨーク、ロンドン、パリ、香港の街頭や広告、およびオンライン上に隠した。ファンはコードを読み取り、その日についてのBTSクイズに正解すると、自分の写真や文章、思い出をその日付に投稿できた。名称はARMYとWikipediaを合わせたもので、公式SNSも開設された。",
+    "evaluationImpact": "ARMYPEDIAのハッシュタグがTwitterでトレンド入りし、サイト用の絵文字も作られた（Grammy.com）。BTSがブランドアンバサダーを務めるHyundai Motorもキャンペーンに参加したと、Korea Heraldが報じている。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Web",
+      "Form/Website",
+      "Form/OOH"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/QeVDNPspKJE/hqdefault.jpg"
+  },
+  {
+    "year": "2021",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "kanye-west-donda-stem-player",
+    "title": "Kanye West「Donda Stem Player」曲をパーツごとに触れる専用端末",
+    "summary": "Kanye Westが新作を専用端末Stem Playerに収録し、ファンが手元で曲を分解・リミックスして聴く販売形態をとった",
+    "client": "Kanye West（Kano Computing）",
+    "agency": "Kano Computing",
+    "categories": [
+      "テクノロジー×アイデア",
+      "コンテンツ革新"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://www.engadget.com/kanye-west-donda-stem-player-164315448.html",
+    "videoId": "KZaPrVyUMdM",
+    "overview": "2021年8月、Kanye Westは新作『Donda』を収めた200ドルの携帯端末Stem Playerを発表。ベースやボーカルなどの音を分け、ファンが自分でミックスできる。",
+    "background": "配信で曲が無料で聴ける時代に、音源を手に持って触れる体験へ変えた。『Donda』のステムを収めた端末を売り、のちの『Donda 2』では端末を買ったファンだけが聴ける形にして、所有すること自体の価値をつくった。",
+    "execution": "端末は曲をベース、ドラム、サンプル、ボーカルなどに分け、4チャンネルのミックスやループ、速度変更ができる。『Donda』は8GBの内蔵ストレージにステムとして入った状態で届いた。2022年2月の『Donda 2』は、この端末だけで聴ける形で公開された。",
+    "evaluationImpact": "共同創業者のAlex Kleinは、2022年2月25日時点で累計60,878台、売上は約1,330万ドルと語った（Jake Woolfのインタビュー記事）。端末そのものへの評価は賛否が分かれた。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Device",
+      "Form/Product",
+      "Tech/Audio"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/KZaPrVyUMdM/hqdefault.jpg"
+  },
+  {
+    "year": "2024",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "linkin-park-from-zero-countdown",
+    "title": "Linkin Park「From Zero」100時間カウントダウンと生配信での再始動発表",
+    "summary": "Linkin Parkが100時間のカウントダウンで話題を集め、新ボーカル発表の生配信で再始動した。この施策は2025年のWebby賞を受賞した",
+    "client": "Linkin Park（Warner Records）",
+    "agency": "",
+    "categories": [
+      "メディア発明",
+      "コンテンツ革新"
+    ],
+    "award": "Webby Awards 2025（Top Events & Live Streams, Video: Social）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://en.wikipedia.org/wiki/From_Zero_(album)",
+    "videoId": "IL1nlWOciL0",
+    "overview": "2024年8月、Linkin Parkは説明なしの100時間カウントダウンを始め、9月5日の生配信で新ボーカルとアルバム『From Zero』を同時に発表して再始動した。",
+    "background": "新体制での再始動を発表するにあたり、ニュースをただ流すのではなく、ファンが一緒に待って盛り上がる時間をつくる方法を選んだ。カウントダウンはその大きな仕掛けだった。",
+    "execution": "8月下旬に理由を明かさない100時間のカウントダウンを開始し、終了後は「時間の問題だ」という短い声明だけを出した。ファンクラブ会員には9月5日のロサンゼルスのイベント招待が届き、当日の生配信でEmily Armstrongらの新体制と新曲を披露し、アルバム発売を告げた。",
+    "evaluationImpact": "『From Zero』は14か国で初登場1位、英国1位、米Billboard 200は2位。2025年のWebby Awards「Top Events & Live Streams（Video: Social）」部門を受賞した。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Web",
+      "Form/Event",
+      "Form/SNS"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/IL1nlWOciL0/hqdefault.jpg"
+  },
+  {
+    "year": "2025",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "lady-gaga-digital-home",
+    "title": "Lady Gaga公式サイト「A Digital Home for a Global Pop Icon」",
+    "summary": "Lady Gagaの公式サイトが動画を軸にしたデザインで、2025年のWebby賞（エンタメ部門）とPeople's Voice賞を受賞した",
+    "client": "Lady Gaga",
+    "agency": "Morningview／Commerce-UI／Yung Studio",
+    "categories": [
+      "ブランドエクスペリエンス",
+      "テクノロジー×アイデア"
+    ],
+    "award": "Webby Awards 2025 Entertainment 部門 Winner、People's Voice（Entertainment・Music）",
+    "regions": [
+      "北米"
+    ],
+    "link": "https://winners.webbyawards.com/2025/websites-and-mobile-sites/general-desktop-mobile-sites/entertainment/339814/lady-gaga--a-digital-home-for-a-global-pop-icon",
+    "videoId": "28_K3XAov2I",
+    "overview": "Lady Gagaの公式サイトを動画中心に作り直し、ファンの入口にした企画。アルバム『Mayhem』の告知にも使われ、2025年のWebby賞を受賞した作品である。",
+    "background": "SNSが中心になり、アーティストの公式サイトがファンの集まる場所として弱まっていた。ファンが訪れ続ける理由になる、動画と物販が一体の拠点を作り直す狙いがあった。",
+    "execution": "デザインはYung Studio、開発はCommerce-UIが担当し、動画をインターフェースの主役にしたサイトを構築した（Webbyの応募名義はMorningview・Commerce-UI・Yung Studio）。2025年1月にはサイトにカウントダウンが現れ、ソースコードから『Mayhem』の題名が見つかるなど、ファンの考察を呼んだ。",
+    "evaluationImpact": "2025年Webby賞Entertainment部門のWinnerと、People's Voice（EntertainmentとMusic）を受賞。制作側の発表では、再構築後にカート追加率が128%、平均注文額が55%上がったとされる。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Web",
+      "Form/Website",
+      "Tech/Data"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/28_K3XAov2I/hqdefault.jpg"
+  },
+  {
+    "year": "2026",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "bruno-mars-roblox-steal-a-brainrot",
+    "title": "Bruno Mars × Roblox「Steal a Brainrot」ゲーム内ライブ",
+    "summary": "Bruno MarsがRobloxの人気ゲーム内でライブを行い、同時接続1,286万人というアーティスト単独の記録を更新した",
+    "client": "Bruno Mars（Roblox／Live Nation／Ticketmaster）",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新",
+      "テクノロジー×アイデア"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://www.musicbusinessworldwide.com/bruno-mars-pulls-record-12-8m-concurrent-users-to-roblox-concert/",
+    "videoId": "lY5V4hSLWY8",
+    "overview": "2026年1月17日、Bruno Marsは若者に人気のRobloxゲーム「Steal a Brainrot」の中で初のアーティストとして出演し、ゲーム内ライブを開いた。",
+    "background": "Robloxはゲームの中で大規模なイベントを開ける場になっている。ツアーのチケット発売を前に、ゲームの利用者という広い層へ一度に届く場所として選ばれた企画だった。",
+    "execution": "プレイヤーはゲーム中にBruno Marsをテーマにした特性や、限定キャラクター「Brunito Marsito」を集められた。ゲーム内でライブが開かれ、SNS動画や生配信でも世界に流れた。",
+    "evaluationImpact": "同時接続のピークは12,862,161人で、Music Business Worldwideは「アーティスト単独の仮想コンサートとして最多の視聴」と伝えた。SNS動画の視聴は5,300万回超。同アーティストのスタジアムツアーは1日で210万枚のチケットを販売し、Live Nationの1日販売の最多記録とされる（同誌）。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Game",
+      "Form/Event",
+      "Form/SNS"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/lY5V4hSLWY8/hqdefault.jpg"
+  },
+  {
+    "year": "2024",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "fortnite-remix-the-finale",
+    "title": "Fortnite「Remix: The Finale」Ice Spice・Snoop Dogg・Eminemらのゲーム内ライブ",
+    "summary": "FortniteでSnoop DoggやEminem、Ice Spiceらが出演するゲーム内ライブを開き、同時接続1,430万人の記録を出した",
+    "client": "Snoop Dogg・Eminem・Ice Spice・Juice WRLD（Epic Games）",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新",
+      "テクノロジー×アイデア"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://routenote.com/blog/fortnite-hits-record-numbers-for-concert-as-14-3-million-players-join-the-show/",
+    "videoId": "c-rtUmJPLQM",
+    "overview": "2024年11月、Fortniteのゲーム内ライブ「Remix: The Finale」で複数のアーティストがそれぞれ短いステージを披露し、同時接続は約1,430万人になった。",
+    "background": "Fortniteは多くのプレイヤーが同時に集まれるため、ライブで複数の世代のアーティストと新作を一度に紹介できる。ゲームの場を、音楽に出会う入口にする狙いがあった。",
+    "execution": "Snoop Dogg、Eminem、Ice Spice、そして故Juice WRLDの映像が、ゲーム内のステージで1〜2曲ずつ披露された。ログインしたプレイヤーには限定のJuice WRLDスキンが無料で配られ、前日に発売されたJuice WRLDの新作アルバムとも重なった。Fortniteは同夜に再演も行った。",
+    "evaluationImpact": "同時接続は約1,430万人で、Fortniteは「ゲーム内ライブの新記録」と発表した。配信視聴も300万人超と推計され、Snoop Doggは新曲を初披露した（RouteNote記載）。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Game",
+      "Form/Event",
+      "Tech/3D"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/c-rtUmJPLQM/hqdefault.jpg"
+  },
+  {
+    "year": "2024",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "yonezu-lost-corner-ar-live",
+    "title": "米津玄師「LOST CORNER AR LIVE in HARAKADO」原宿交差点ARライブ",
+    "summary": "アルバム発売に合わせ、原宿の交差点を巨大な米津玄師が現れるARステージに変え、ビルの高層階からiPadで観るライブを実施した。",
+    "client": "米津玄師（REISSUE RECORDS／SIX）",
+    "agency": "SIX、Whatever、SoVeC、Spoon",
+    "categories": [
+      "空間体験",
+      "テクノロジー×アイデア"
+    ],
+    "award": "ONE Asia Creative Awards 2025 Merit Award（Virtual Installations）",
+    "regions": [
+      "国内"
+    ],
+    "link": "https://realsound.jp/tech/2024/11/post-1829999.html",
+    "videoId": "1kfO39Qrltg",
+    "overview": "6thアルバム『LOST CORNER』の発売を記念し、2024年8月15〜25日に東急プラザ原宿「ハラカド」で開催したARライブ。向かいの建物や交差点が、巨大化した米津玄師のステージになった。",
+    "background": "アルバムのリリースを、ただ聴かせるだけでなく、ファンが実際に原宿まで足を運ぶ理由になる体験にしたい、という狙いがあった。リアルな街とデジタル表現を組み合わせた新しいライブの形が求められていた。",
+    "execution": "来場者は抽選で予約し、ハラカドの6・7階から交差点を見下ろして、専用iPad越しにライブを観る。ソニーのVPS（カメラ映像から位置を割り出す技術）で周囲の建物にARを正確に重ね、影や空の演出もリアルタイムで合成した。昼夜を1つのマップにまとめ、時間帯を問わず安定して表示した。",
+    "evaluationImpact": "制作チームを取材した記事では、クリエイターや関係者から称賛されたと紹介されている。ONE Asia Creative Awards 2025でMerit Award（Virtual Installations部門）を受賞し、D&AD Awardsのアーカイブにも掲載された。会期後はユニクロ店舗のQRコードで体験できる展開にもつながった。",
+    "tags": [
+      "Theme/Music",
+      "Tech/XR",
+      "Form/Event",
+      "Form/Installation"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/1kfO39Qrltg/hqdefault.jpg"
+  },
+  {
+    "year": "2020",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "yonezu-stray-sheep-fortnite",
+    "title": "米津玄師「STRAY SHEEP in FORTNITE」フォートナイト内バーチャルライブ",
+    "summary": "世界的人気ゲーム『フォートナイト』の中で、羊のマスクをかぶった3DCGの米津玄師が5曲を披露する、全世界同時のバーチャルライブを行った。",
+    "client": "米津玄師（Epic Games）",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新",
+      "テクノロジー×アイデア"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://www.billboard-japan.com/d_news/detail/104495/2",
+    "videoId": "uvs7hNh1uso",
+    "overview": "2020年8月7日、『フォートナイト』のパーティロイヤル内で開かれた米津玄師のバーチャルイベント。日本人アーティストとして初めて同シリーズに出演し、アンコール公演も含め全世界同時に実施された。",
+    "background": "新型コロナの影響でツアーが中断され、ライブができない状況が続いていた。そこで、世界中の大勢が同時に集まれるゲーム空間を、ライブ会場の代わりにして新しい届け方を探った。",
+    "execution": "プレイヤーは自分のキャラクターで浜辺の巨大スクリーン前に集まり、「迷える羊」「感電」「砂の惑星」「パプリカ」「Lemon」の5曲を観る。米津は羊の被り物の3DCGで登場し、場所を移動しながら自身の姿を変えるパフォーマンスを見せた。期間中にログインした人にはアルバム絵柄のバナーアイコンも配布された。",
+    "evaluationImpact": "Billboard JAPANはメタバースにおける音楽ライブの先駆けとして大きな話題になったと伝えた。ゲーム情報サイトは、普段ゲームに触れない人もライブ目当てでインストールしたのではないかと指摘し、SNSには子どもから教えられてライブを知ったという声もあったと紹介している。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Game",
+      "Tech/3D",
+      "Form/Event"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/uvs7hNh1uso/hqdefault.jpg"
+  },
+  {
+    "year": "2020",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "gen-hoshino-uchide-odoro",
+    "title": "星野源「うちで踊ろう」誰でも重ねられる共作動画企画",
+    "summary": "星野源が弾き語り動画を公開し、誰でも歌や踊りを重ねて参加できるようにしたことで、外出自粛下の国内で共作の輪が一気に広がった。",
+    "client": "星野源",
+    "agency": "",
+    "categories": [
+      "カルチャーインサイト",
+      "コンテンツ革新"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "国内"
+    ],
+    "link": "https://ja.wikipedia.org/wiki/%E3%81%86%E3%81%A1%E3%81%A7%E8%B8%8A%E3%82%8D%E3%81%86",
+    "videoId": "b4DeMn_TtF4",
+    "overview": "2020年4月、外出自粛が続くなかで星野源がInstagramとYouTubeに弾き語り動画を公開。動画の概要欄でコラボを呼びかけ、俳優や芸人、一般の人までが動画を重ねて広がった。",
+    "background": "新型コロナで外出が控えられ、家で過ごす人が増えていた。星野源は主演ドラマの放送延期も重なるなか、家にいる人に向けて音楽を差し出した。家で踊れない医療従事者も心の中で踊れるよう、曲名は「うちで」とされた。",
+    "execution": "4月3日にInstagramで公開（5日にYouTube）し、誰でも自分のパートを重ねて投稿できるとした。三浦大知、広瀬香美、清塚信也らが同日から参加し、60人編成のオーケストラ版も作られた。4月15日には専用サイトで音源を無料配信し、二次創作しやすくした。",
+    "evaluationImpact": "当時の首相が自宅動画を投稿して批判を呼ぶほど話題が広がり、官房長官が会見で「いいね」35万超に言及した。12月の紅白歌合戦で披露し、GQ Men of the Year 2020のインスピレーション・オブ・ザ・イヤーを受賞した。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Web",
+      "Form/SNS",
+      "Form/MV"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/b4DeMn_TtF4/hqdefault.jpg"
+  },
+  {
+    "year": "2020",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "sakanaction-hikari-online",
+    "title": "サカナクション「SAKANAQUARIUM 光 ONLINE」ライブ映画型配信",
+    "summary": "MV監督が総合演出する「ライブ映画」型の初オンラインライブを、ライブ会場さながらの立体的な3D音響で2日間配信し、合計約6万人が視聴した。",
+    "client": "サカナクション",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新",
+      "空間体験"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "国内"
+    ],
+    "link": "https://gendai.media/articles/-/75828",
+    "videoId": "cSjyv-A0rBI",
+    "overview": "2020年8月15・16日に開催したサカナクション初のオンラインライブ。MVの映像監督として知られる田中裕介を総合演出に迎え、ライブを映画のように見せる「ライブ映画」というコンセプトで届けた。",
+    "background": "コロナでライブ開催が難しくなるなか、会場の代用品ではなく、配信ならではの表現を目指した。「ライブ映画」というコンセプトで、映像作品としての見せ方にこだわった。",
+    "execution": "ファンは4000円のチケットを買い、4つの配信プラットフォームのいずれかで2日間のライブを視聴する。ドイツのクラングテクノロジー社の技術を応用し、音が立体的に聞こえる3D音響にも挑戦した。映像はMVのような演出で組み立て、配信後はグッズをECサイトに誘導して受注販売した。",
+    "evaluationImpact": "2日間で約6万人が視聴（1日目約2万5000人、2日目約3万5000人）し、幕張メッセ2日間の想定動員（約4万6000人）と同程度の規模になったと報じられた。2日目の終了時にはX（旧Twitter）でトレンド1位になった。初めてライブを観られたというファンの声が寄せられた。",
+    "tags": [
+      "Theme/Music",
+      "Tech/3D",
+      "Form/Film",
+      "Form/Event"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/cSjyv-A0rBI/hqdefault.jpg"
+  },
+  {
+    "year": "2021",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "radwimps-shin-sekai",
+    "title": "RADWIMPS「SHIN SEKAI “nowhere”」スマホ向けバーチャルライブ",
+    "summary": "スマホアプリ内の仮想空間をアバターで探検し、巨大化したメンバーの演奏を楽しむ3日間のバーチャルライブを世界40か国超で配信した。",
+    "client": "RADWIMPS",
+    "agency": "PARTY",
+    "categories": [
+      "コンテンツ革新",
+      "テクノロジー×アイデア"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://realsound.jp/tech/2021/07/post-815579.html",
+    "videoId": "Q2sL_9kJFQ4",
+    "overview": "2021年7月16〜18日に開催した、スマートフォン専用アプリ上のバーチャルパーク「VARP」でのライブ。楽曲をモチーフにした世界を探検する「ロールプレイングミュージック」を掲げた。",
+    "background": "前年12月29日に無料のプロローグ版を実施し、1万1000人が同時参加した。その手応えを踏まえ、SHIN SEKAIの最終章として、有料チケット制で内容を大きく広げて開催した。",
+    "execution": "ファンはアプリを入れ、アバターで空中・宇宙・水中などの空間を自分で動き回る。ワープポイントをくぐって移動でき、モーションキャプチャーで演奏を再現した巨大アバターが登場した。有料パスで3日間のステージを観られ、有料アバターは4種類。友だちと一緒の参加もできた。",
+    "evaluationImpact": "世界40以上の国と地域で配信された。記事では、SNSでファンが楽しむ様子や海外ファンとの交流の声があったと紹介されている。前年のプロローグ版は1万1000人の同時参加があった。",
+    "tags": [
+      "Theme/Music",
+      "Tech/XR",
+      "Form/App",
+      "Form/Event"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/Q2sL_9kJFQ4/hqdefault.jpg"
+  },
+  {
+    "year": "2013",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "kyary-au-full-control-tokyo",
+    "title": "きゃりーぱみゅぱみゅ × au「FULL CONTROL TOKYO」スマホで東京タワーを操作",
+    "summary": "きゃりーぱみゅぱみゅのライブ中と後に、来場者のスマホで東京タワーの照明や噴水、タクシーを操作できるau参加型イベントを増上寺で実施した。",
+    "client": "きゃりーぱみゅぱみゅ（KDDI／au）",
+    "agency": "電通、GLIDER、ライゾマティクス、AOI Pro.",
+    "categories": [
+      "ブランドエクスペリエンス",
+      "テクノロジー×アイデア"
+    ],
+    "award": "第17回文化庁メディア芸術祭 エンターテインメント部門 審査委員会推薦作品",
+    "regions": [
+      "国内"
+    ],
+    "link": "https://www.advertimes.com/?p=100339",
+    "videoId": "qajz91Kvvi0",
+    "overview": "2013年1月29日、KDDIが増上寺で開いたユーザー参加型イベント。CM「FULL CONTROL」の世界を現実で再現し、20歳を迎えたきゃりーぱみゅぱみゅが1時間のライブを行った。",
+    "background": "auの4G LTEを、速度などのスペックの説明ではなく「スマホで街をコントロールする」体験で伝える狙いがあった。2012年12月にオンエアを始めたCMの世界観を、そのまま現実で再現する企画だった。",
+    "execution": "参加者は「odoroki」アプリを入れ、ライブ中は衣装や照明、プロジェクションマッピングにスマホ画面が同期する。ライブ後は噴水やタクシーの動きと色、近くの東京タワーのライティングを自分のスマホで操作できた。ライブ最後にはCM撮影も行われた。",
+    "evaluationImpact": "参加者は1,588人、Ustream中継の視聴は3,000人超、メディア約130名が来場した。ライブ最後に撮影した映像は新CMとして2月中旬からのオンエアが予定され、イベントは文化庁メディア芸術祭の審査委員会推薦作品に選ばれた。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Projection",
+      "Tech/Device",
+      "Form/App"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/qajz91Kvvi0/hqdefault.jpg"
+  },
+  {
+    "year": "2012",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "perfume-global-site-project",
+    "title": "Perfume「Perfume Global Site Project」モーションキャプチャ公開企画",
+    "summary": "Perfumeのダンスのモーションキャプチャと音源を無償で公開し、世界のファンやクリエイターが自由に二次創作できるようにした。",
+    "client": "Perfume（アミューズ／ユニバーサルミュージック）",
+    "agency": "Rhizomatiks",
+    "categories": [
+      "コンテンツ革新",
+      "テクノロジー×アイデア"
+    ],
+    "award": "第16回文化庁メディア芸術祭 エンターテインメント部門 大賞",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://www.bunka.go.jp/j-mediaarts-festival/en/award/single/perfume-global-site-project/index.html",
+    "videoId": "-dTwhjQvzWQ",
+    "overview": "Perfumeの世界デビューに合わせて始めた公式サイト企画。振付のモーションキャプチャデータと音源を公開し、世界のファンやクリエイターが自由に作品を作れる場にした。",
+    "background": "Perfumeの海外展開にあたり、トップダウンで像を作るのではなく、ファンと一緒にグループの国際的なイメージを育てる方法が求められた。アイドルらしさを保ったまま、参加を促す必要があった。",
+    "execution": "ファンは公式サイトからダンスのモーションキャプチャデータと楽曲データを取得し、プログラムや映像、ロボットなど好きな形で二次創作して投稿する。データは世界の開発者やクリエイターが使える形で公開され、公式がファンの創作を後押しする仕組みになった。",
+    "evaluationImpact": "第16回文化庁メディア芸術祭でエンターテインメント部門の大賞を受賞した。受賞時点で世界から500件を超える二次創作が生まれ、初音ミクやロボットを使った作品もあった。審査では、公式がファンの創作を支える点が評価された。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Web",
+      "Tech/3D",
+      "Form/Website"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/-dTwhjQvzWQ/hqdefault.jpg"
+  },
+  {
+    "year": "2021",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "fujii-kaze-free-live-2021",
+    "title": "藤井風「Fujii Kaze “Free” Live 2021」日産スタジアム無観客YouTube無料生中継",
+    "summary": "無観客の日産スタジアムの芝の上で、ピアノ1台だけの演奏をYouTubeで無料で生中継し、約18万人が同時に視聴した無観客ライブを行った。",
+    "client": "藤井風",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新",
+      "メディア発明"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "国内"
+    ],
+    "link": "https://www.thefirsttimes.jp/?p=29648",
+    "videoId": "4VUKDx0wfwY",
+    "overview": "2021年9月4日、日産スタジアムで開催した無観客の生中継ライブ。テーマは「Free」で、天然芝の上に藤井風とグランドピアノだけが置かれた、とてもシンプルな構成だった。",
+    "background": "当初は動員を絞った招待制での開催を予定していたが、感染の再拡大を受けて無観客に変更した。会場に来られなくても誰もが自由に楽しめるよう、YouTubeでの無料の生中継という形を選んだ。",
+    "execution": "YouTubeで無料の生中継を行い、誰でも視聴できるようにした。藤井風は、誰もが心を軽くして自由になれるライブにしたいと語り、自身も次第に「Free」になっていく過程を見せたかったという。後にインタビューを加えた60分番組もスペースシャワーTVで放送された。",
+    "evaluationImpact": "スペースシャワーTVの番組告知などで、約18万人が同時に視聴したと紹介されている。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Web",
+      "Form/Event",
+      "Form/Film"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/4VUKDx0wfwY/hqdefault.jpg"
+  },
+  {
+    "year": "2021",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "yoasobi-keep-out-theater",
+    "title": "YOASOBI「KEEP OUT THEATER」工事現場の初オンラインライブとnoteレポート企画",
+    "summary": "新宿ミラノ座跡の工事現場から初ライブを配信し、視聴者がnoteでレポートを書ける参加企画も用意。購入者は約4万人だった。",
+    "client": "YOASOBI",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新",
+      "カルチャーインサイト"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "国内"
+    ],
+    "link": "https://www.billboard-japan.com/d_news/detail/97533/2",
+    "videoId": "69EftbJEWY8",
+    "overview": "2021年2月14日、YOASOBI初のライブをオンラインで開催。新宿ミラノ座跡地の工事現場に特設ステージを設け、プロジェクションマッピングや電飾看板を使って届けた。",
+    "background": "小説を音楽にするユニットというYOASOBIの成り立ちや、デビュー時のビジュアルのイメージを、現実の場所で表現することが狙いだった。「立ち入り禁止の劇場」というタイトルが、工事現場という舞台を象徴している。",
+    "execution": "ファンは配信を視聴し、自分で撮ったスクリーンショットを使って「#YOASOBI初ライブ」を付けてnoteにレポートを投稿できた。公式レポートはライターのカツセマサヒコが担当して本人のnoteで公開され、ファンの投稿からは選ばれた12本が公式スタッフアカウントで紹介された。",
+    "evaluationImpact": "チケット購入者は約4万人。2月27日時点でnote投稿は100本以上に達した。Billboard JAPANは、ファンのレポートが現場の興奮を追体験する資料になると評価している。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Projection",
+      "Form/SNS",
+      "Form/Event"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/69EftbJEWY8/hqdefault.jpg"
+  },
+  {
+    "year": "2016",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "lyrical-school-run-and-run",
+    "title": "lyrical school「RUN and RUN」縦型スマホ専用MV",
+    "summary": "縦型で撮ったMVで視聴者のスマホが乗っ取られたように見せ、アイドルがアプリ画面を走り抜ける仕掛けを作り、カンヌでも受賞した。",
+    "client": "lyrical school（KING RECORDS）",
+    "agency": "TBWA\\HAKUHODO",
+    "categories": [
+      "コンテンツ革新",
+      "テクノロジー×アイデア"
+    ],
+    "award": "Cannes Lions 2016 Bronze（Cyber）／Spikes 2016 Silver・Bronze／ADFEST 2017 Gold",
+    "regions": [
+      "国内"
+    ],
+    "link": "https://www.hakuhodo-global.com/work/native-mobile-music-video.html",
+    "videoId": "g57fYTgVbDk",
+    "overview": "アイドルグループ lyrical school のMVを、スマホを縦に持ったまま見る前提で作った企画。メンバーが視聴者のスマホのアプリ画面を走り回り、端末が乗っ取られたように感じさせる。",
+    "background": "日本の10代はスマホで動画を見るが、端末を横に倒すことを嫌う。横長が前提の従来MVはこの層に合っておらず、新人グループの存在を届けるには見る姿勢に合わせた映像が必要だった。",
+    "execution": "映像は縦長の画面比率で撮影し、撮影の大半をスマホで行った。メンバー6人がホーム画面やアプリの間を走り抜けるように編集し、視聴者が自分のスマホをハッキングされたと錯覚する構成にした。CGは使わず、どのスマホでも再現できる質感を保った。視聴は縦のまま完結する。",
+    "evaluationImpact": "2016年のカンヌライオンズCyber部門でブロンズ、同年のSpikesで銀と銅、2017年のADFESTで金を受賞した。Campaign Brief Asiaは、公開から2週間で130万回超再生され、日本のTwitterトレンド1位になったと報じた。",
+    "tags": [
+      "Theme/Music",
+      "Form/Film",
+      "Form/MV",
+      "Tech/Device"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/g57fYTgVbDk/hqdefault.jpg"
+  },
+  {
+    "year": "2009",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "sour-hibi-no-neiro",
+    "title": "SOUR「日々の音色」Webカメラ映像だけで作ったMV",
+    "summary": "多くの協力者のWebカメラ映像を格子状の画面に並べ、人のつながりを表したSOURのMVが文化庁メディア芸術祭の大賞を受賞した。",
+    "client": "SOUR",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新",
+      "カルチャーインサイト"
+    ],
+    "award": "第13回 文化庁メディア芸術祭 エンターテインメント部門 大賞",
+    "regions": [
+      "国内"
+    ],
+    "link": "https://www.bunka.go.jp/j-mediaarts-festival/award/single/hibi-no-neiro-tone-of-everyday/index.html",
+    "videoId": "WfBlUQguvyw",
+    "overview": "バンドSOURの楽曲に合わせ、多数の協力者がWebカメラで撮った映像を素材に編集したMV。画面は複数の枠に分かれ、枠同士が反応し合いながら進む。制作者に川村真司らが名を連ねる。",
+    "background": "動画投稿サイトが日常になり、個人が撮った映像がつながる感覚が身近になっていた。その空気を曲の主題と重ね、ウェブ越しに人が触れ合う姿を、協力者の映像そのもので形にしようとした。",
+    "execution": "協力者がWebカメラで撮影した素材を集め、画面を格子状の枠に区切って配置した。枠内の映像は素人の投稿動画のように見え、枠の間で動きが伝わったり、映像が枠を越えて移動したりする。画面やウェブを越えて触れ合う人々という演出テーマを、そのまま見せ方にした。",
+    "evaluationImpact": "第13回文化庁メディア芸術祭のエンターテインメント部門で大賞を受賞した。贈賞理由では、素人投稿のような質感と綿密な演出の両立、曲のテーマとの一致が評価された。",
+    "tags": [
+      "Theme/Music",
+      "Form/Film",
+      "Form/MV",
+      "Tech/Web"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/WfBlUQguvyw/hqdefault.jpg"
+  },
+  {
+    "year": "2010",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "sour-utsushi-kagami",
+    "title": "SOUR「映し鏡」SNSとWebカメラで変わるインタラクティブMV",
+    "summary": "視聴者のWebカメラやSNS情報で映像が変わり、制作費はKickstarterで集めたSOURのMVが国内外で評価された。",
+    "client": "SOUR",
+    "agency": "",
+    "categories": [
+      "テクノロジー×アイデア",
+      "データクリエイティブ"
+    ],
+    "award": "第15回 文化庁メディア芸術祭 エンターテインメント部門 審査委員会推薦作品／D&AD 2011 Digital Experience Design 掲載",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://www.bunka.go.jp/j-mediaarts-festival/en/award/single/sour-mirror/index.html",
+    "videoId": "8p_rSEEAkLU",
+    "overview": "SOURの曲「映し鏡」の双方向MV。FacebookやTwitterの情報、Webカメラの映像を取り込み、見る人ごとに違う映像が現れる。制作者に川村真司、清水Qanta、Saqoosha、小野寛樹らが名を連ねる。",
+    "background": "SNSが広まり、個人のデータを作品に取り込んで共有する土壌ができていた。音楽映像を一方向で見るものから、一人ずつ違う体験にし、ファンの参加も制作費の調達に取り込む試みだった。",
+    "execution": "視聴者がWebカメラを使うか、FacebookやTwitterのデータを読み込ませると、自分専用のMVが生成される。公開前にはSOURのTwitterフォロワーのアイコンが映像内の色付きピクセルとして使われた。制作費の一部はKickstarterで集めた。",
+    "evaluationImpact": "D&AD 2011のDigital Experience Designに作品が掲載され、文化庁メディア芸術祭では第15回エンターテインメント部門の審査委員会推薦作品に選ばれた。ファンのTwitterアイコンが映像に使われ、資金調達にも参加が生かされた。",
+    "tags": [
+      "Theme/Music",
+      "Form/MV",
+      "Tech/Web",
+      "Tech/Data"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/8p_rSEEAkLU/hqdefault.jpg"
+  },
+  {
+    "year": "2025",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "hoshimachi-suisei-the-first-take-budokan",
+    "title": "星街すいせいがTHE FIRST TAKEから日本武道館へ至るVTuber音楽活動",
+    "summary": "VTuberとして初めてTHE FIRST TAKEに出演し、2025年に日本武道館公演を開催、代表曲「ビビデバ」は1億再生を超えた。",
+    "client": "星街すいせい（ホロライブプロダクション）",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新",
+      "カルチャーインサイト"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "国内"
+    ],
+    "link": "https://natalie.mu/music/news/610702",
+    "videoId": "AAsRtnbDs-0",
+    "overview": "VTuberの星街すいせいが、一発撮りの音楽チャンネルTHE FIRST TAKEに出演して広く知られ、その後にオリジナル曲のヒットを経て、2025年に日本武道館で単独公演を開いた。",
+    "background": "VTuberは配信の外で音楽ファンに届きにくく、リアルの大会場での単独公演も珍しかった。配信での人気を音楽の主流に結び付け、一般の音楽ファンに広げる道筋が求められていた。",
+    "execution": "2023年1月にVTuber史上初のTHE FIRST TAKE出演として「Stellar Stellar」などを披露。2024年3月に「ビビデバ」を配信し、2025年2月1日に武道館で全19曲のライブを開催した。バーチャル歌手の機材設置のため客席の一部を使い、翌日のアフタートークはYouTubeで配信された。",
+    "evaluationImpact": "THE FIRST TAKEの公開時の同時視聴は約15万9500人で同チャンネル史上最大と記されている。「ビビデバ」の累計ストリーミングは2024年11月に1億回を超えた（オリコン）。2025年2月1日に初の日本武道館公演を開いた。",
+    "tags": [
+      "Theme/Music",
+      "Form/Film",
+      "Form/Event",
+      "Tech/3D"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/AAsRtnbDs-0/hqdefault.jpg"
+  },
+  {
+    "year": "2013",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "hatsune-miku-magical-mirai",
+    "title": "初音ミク「マジカルミライ」ファン創作を軸にした毎年開催の大型イベント",
+    "summary": "2013年に始まった初音ミクの大型イベントで、楽曲公募や即売会など、ファンの創作を公式の舞台に載せる仕組みを毎年続けている。",
+    "client": "初音ミク（クリプトン・フューチャー・メディア／TOKYO MX）",
+    "agency": "",
+    "categories": [
+      "カルチャーインサイト",
+      "コンテンツ革新"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "国内"
+    ],
+    "link": "https://premium.gamepedia.jp/hobby/archives/25495",
+    "videoId": "14617WYrFbY",
+    "overview": "クリプトン・フューチャー・メディアとTOKYO MXが主催する、初音ミクの3DCGライブと企画展をあわせた年次イベント。2013年に横浜アリーナで始まり、現在は複数都市で開く。",
+    "background": "初音ミクは、ファンが作った曲や絵で育ってきたキャラクター。その創作文化を、ライブという公式の場に載せて、毎年見せ続ける必要があった。ファンの作品が主役になる場を用意することがねらいだった。",
+    "execution": "2017年から一般クリエイターの楽曲を公募し、グランプリ曲をライブで披露している。制作者から直接買える即売会、毎年のテーマ曲の制作も実施。ステージでは3DCGのミクたちとバンドが共演し、2019年からは自社のリアルタイム3DCG制御システムを使う。",
+    "evaluationImpact": "2025年は仙台・大阪・東京の3都市で8万5千人以上を動員し、2013年からの累計は58万人以上と報じられた。2015年には日本武道館でもライブを行っている。",
+    "tags": [
+      "Theme/Music",
+      "Form/Event",
+      "Tech/3D",
+      "Tech/Projection"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/14617WYrFbY/hqdefault.jpg"
+  },
+  {
+    "year": "2020",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "hatsune-miku-project-sekai",
+    "title": "初音ミク「プロジェクトセカイ カラフルステージ！」ボカロ曲で遊ぶリズムゲーム",
+    "summary": "初音ミクと新キャラが登場しボカロ曲で遊ぶスマホのリズムゲームが、国内1000万人超、全世界3900万DLの規模に育った。",
+    "client": "初音ミク（セガ／Colorful Palette／クリプトン・フューチャー・メディア）",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新",
+      "カルチャーインサイト"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "アジア"
+    ],
+    "link": "https://game.watch.impress.co.jp/docs/news/1579736.html",
+    "videoId": "Tifx6OauCu8",
+    "overview": "2020年9月配信開始のスマホ向けリズムゲーム。ボカロ曲を遊びながら、5つのユニットに属する初音ミクとオリジナルキャラクターのストーリーも楽しめる。セガとColorful Paletteが開発した。",
+    "background": "ボカロ曲を聴く文化は広いが、ゲームとして遊びながら、曲やキャラクター、作り手への入口を広げる仕組みは多くなかった。クリプトン・フューチャー・メディアが関与する公式の形で取り組んだ。",
+    "execution": "画面を流れるノーツをタップ・スライドして叩く形式で、DECO*27ら多くのボカロPが書き下ろした曲を収録。曲はミクだけが歌う版と、ゲーム内キャラと歌うセカイ版がある。3DMVではキャラの衣装を替えられ、物語はLive2Dで見せる。一般公募のコンテストも行う。",
+    "evaluationImpact": "国内ユーザーは2022年6月に1000万人を突破（ゲームビズ）。2024年3月にはセガが全世界3900万ダウンロードを発表した（Impress）。ボカロPの書き下ろし曲とキャラクターの物語でファンを広げた。",
+    "tags": [
+      "Theme/Music",
+      "Tech/Game",
+      "Form/App",
+      "Tech/3D"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/Tifx6OauCu8/hqdefault.jpg"
+  },
+  {
+    "year": "2018",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "kizuna-ai-hello-world",
+    "title": "キズナアイ「hello, world」VTuberが音楽アーティストになった初ライブ",
+    "summary": "バーチャルYouTuberのキズナアイが音楽活動を始め、9週連続配信の全曲でiTunes電子音楽1位を獲得し、初の単独ライブを開催した。",
+    "client": "キズナアイ",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新",
+      "カルチャーインサイト"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "国内"
+    ],
+    "link": "https://www.moguravr.com/kizuna-ai-21/",
+    "videoId": "4byaJ9w47uU",
+    "overview": "2018年に初のオリジナル曲を配信し、同年12月に東京・大阪で初の単独ライブを開催。AIを名乗るバーチャルYouTuberが、音楽アーティストとして活動を広げた例。",
+    "background": "VTuberは動画配信の中で人気を得たが、音楽チャートで結果を出した例は少なかった。配信で集めた熱量を、楽曲の聴取やライブの動員に変えられるかが試された。初のライブはその最初の答えとなった。",
+    "execution": "2018年7月15日に初のオリジナル曲「Hello,Morning」を配信し、ライブに先立って9週連続で新曲をリリースした。12月29日に東京のZepp Divercity Tokyoで初の単独ライブ「hello, world」を開き、プロデューサー陣のDJと共演した。",
+    "evaluationImpact": "9週連続で配信した曲はすべてiTunes Storeのエレクトロニックチャートで1位を獲得し（MoguraVR）、初のライブは約2500人規模の会場で開かれた。2019年にはサマーソニック東京にも出演した。",
+    "tags": [
+      "Theme/Music",
+      "Tech/3D",
+      "Form/Event",
+      "Form/SNS"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/4byaJ9w47uU/hqdefault.jpg"
+  },
+  {
+    "year": "2011",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "androp-bell",
+    "title": "androp「Bell」メッセージが動物になって旅する音楽ゲームMV",
+    "summary": "バンドandropの曲に合わせ、入力したメッセージが動物になって旅する遊べるMVを公開し、東京TDC賞2012を受賞した。",
+    "client": "androp（Warner Music Japan）",
+    "agency": "PARTY／AID-DCC／Katamari",
+    "categories": [
+      "コンテンツ革新",
+      "テクノロジー×アイデア"
+    ],
+    "award": "東京TDC賞（TDC Prize）2012",
+    "regions": [
+      "国内"
+    ],
+    "link": "https://saqoo.sh/a/2325",
+    "videoId": "jkqMwQfxhk8",
+    "overview": "バンドandropの曲「Bell」に合わせ、ブラウザで遊べるMV兼ゲームを公開。メッセージが旅の途中の困難を越えて届く、という曲の主題を遊びに変えた。2011年9月に公開されている。",
+    "background": "曲のメッセージは、相手に思いを伝える難しさだった。聴くだけでなく自分の言葉で体験できる形にすれば、リスナーに自分ごととして届くと考え、曲の主題をゲームの仕組みに置き換えた。",
+    "execution": "ウェブ上でメッセージを入力すると、その文字数に応じた動物が現れ、プレイヤーが障害物を避けながら曲に同期した世界を進める。ぶつかるとメッセージの文字が書き換わって崩れていく。遊び終えたら、崩れたメッセージを再生用のリンク付きで友人などに送れ、リンク先で元のメッセージが分かる。映像と曲は、動物の動きと同期して進む。",
+    "evaluationImpact": "制作者4名（川村真司、清水幹太、Saqoosha、Yuri Morimoto）が、このMVで東京TDC賞2012を受賞した。公開当時から日本と海外で報じられ、海外の広告・デザイン媒体にも紹介された。",
+    "tags": [
+      "Theme/Music",
+      "Form/MV",
+      "Tech/Web",
+      "Tech/Game"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/jkqMwQfxhk8/hqdefault.jpg"
+  },
+  {
+    "year": "2011",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "hatsune-miku-google-chrome-tell-your-world",
+    "title": "初音ミク×Google Chrome「Tell Your World」ファン創作を束ねたグローバルCM",
+    "summary": "ファンの創作から生まれた初音ミクをChromeのCMで描き、曲は要望を受けて全世界で配信され、動画は200万回超再生された。",
+    "client": "初音ミク（Google Chrome／クリプトン・フューチャー・メディア）",
+    "agency": "",
+    "categories": [
+      "カルチャーインサイト",
+      "ブランドエクスペリエンス"
+    ],
+    "award": "（受賞情報なし）",
+    "regions": [
+      "国内",
+      "グローバル"
+    ],
+    "link": "https://www.j-cast.com/trend/amp/2012/01/24119765.html",
+    "videoId": "MGt25mv4-2Q",
+    "overview": "Google Chromeのグローバルキャンペーンで、初音ミクを主役にしたCMを2011年12月16日から放送。曲はlivetune feat. 初音ミクの「Tell Your World」で、のちに世界配信された。",
+    "background": "初音ミクは、ユーザーが曲・絵・映像・ダンスなどを作り合うウェブ発の文化として育った。Chromeの「あなたのウェブを、はじめよう」という訴求と、その創作の広がりが重なった。",
+    "execution": "CMでは、ミクにまつわる生演奏、イラスト、CG、ダンス、コスプレなどのファンの創作と、クリエイター同士のつながりを約1分で見せた。曲は2012年1月18日にiTunesで配信され、利用できない地域のファンの要望を受け、1月25日から全世界で買えるようになった。",
+    "evaluationImpact": "J-CASTによれば、CM動画はYouTubeで200万回以上再生され、iTunes Storeの総合チャートで連続1位になった。各国のファンの要望を受けて全世界配信が決まり、EPは2012年3月にオリコン週間4位を記録した。",
+    "tags": [
+      "Theme/Music",
+      "Form/Film",
+      "Tech/Web",
+      "Form/SNS"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/MGt25mv4-2Q/hqdefault.jpg"
   }
 ]

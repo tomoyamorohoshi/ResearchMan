@@ -56,6 +56,7 @@ export const RESEARCH_SOURCES: ResearchSource[] = [
   { tag: "Creative OOH", kind: "order", label: "Creative OOH" },
   { tag: "Financial Branding", kind: "order", label: "Financial Branding" },
   { tag: "Print Ads", kind: "order", label: "Print Ads" },
+  { tag: "Music Fan Tech", kind: "order", label: "Music Fan Tech" },
   { tag: "Radar", kind: "radar", label: "Radar" },
 ];
 
