@@ -176738,5 +176738,38 @@
       "Form/SNS"
     ],
     "thumbnail": "https://i.ytimg.com/vi/MGt25mv4-2Q/hqdefault.jpg"
+  },
+  {
+    "year": "2015",
+    "relatedWorks": [],
+    "sources": [
+      "Music Fan Tech"
+    ],
+    "id": "namie-amuro-golden-touch",
+    "title": "安室奈美恵「Golden Touch」指で触れて遊ぶインタラクティブMV",
+    "summary": "画面中央に指を置くと映像の世界に触れている感覚になる体験型MVを公開し、世界で1000万回以上再生されD&ADも受賞した。",
+    "client": "安室奈美恵",
+    "agency": "PARTY NY / LOGAN",
+    "categories": [
+      "テクノロジー×アイデア",
+      "コンテンツ革新"
+    ],
+    "award": "D&AD 2016 Music Videos（Wood Pencil）",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://dandad.org/awards/professional/2016/music-videos/25572/namie-amuro-golden-touch",
+    "videoId": "",
+    "overview": "アルバム『_genic』の収録曲「Golden Touch」のMV。見る人が画面の中央に人差し指を置き続けると、映像内の小さな場面が指に反応して動いているように見える。2015年5月に公開された。",
+    "background": "日本語の曲を海外のリスナーにも届けるには、言葉に頼らず誰でもすぐ参加できる映像体験が必要だった。ニューヨークの制作チームPARTY NYがこの役を担い、監督は川村真司が務めた。",
+    "execution": "冒頭で人差し指を画面中央に押し当てて保つよう指示が出る。以降、実写・アニメ・写真・イラストの場面が指の位置を中心に動くよう設計されている。撮影はRED、仕上げはAfter EffectsやNukeなどで行われ、絵本『Press Here』に通じる発想と紹介されている。",
+    "evaluationImpact": "D&AD 2016のMusic VideosでWood Pencilを受賞し、同ページは世界で1200万回以上視聴され安室を海外に紹介したと記す。Billboard JAPANは、公開1週間でYouTube再生500万回、2015年8月末時点で1000万回超と報じた。",
+    "tags": [
+      "Theme/Music",
+      "Form/Film",
+      "Form/MV",
+      "Tech/Web"
+    ],
+    "thumbnail": "/thumbnails/namie-amuro-golden-touch.jpg"
   }
 ]
