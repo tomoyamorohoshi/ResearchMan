@@ -1,5 +1,111 @@
 [
   {
+    "id": "direct",
+    "title": "DIRECT (Direct Text-Driven Humanoid Control as Motion Diffusion)",
+    "org": "Northeastern University (Zichong Meng, Zeyu Han, Huaizu Jiang)",
+    "type": "Research",
+    "domains": [
+      "Motion/Body",
+      "AI/Agents"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "「ジョギングして」「ヒップホップを踊って」といった文章から、人型ロボット（Unitree G1）の全身の動きを1ステップで生成して動かす研究。従来の2段構成を1つのモデルに統合した。",
+    "point": "何がすごいか：従来の「文章→動きを作る」と「その動きをロボットが再現できるよう別のAIで追従させる」という2段構成を、1つの拡散モデルにまとめました。拡散モデルとは、ノイズから少しずつ絵や動きを仕上げる生成AIの方式です。著者らは学習計算量を従来比で約1,000分の1に減らし、生成も100回の工程から1回に短縮したと報告しています。実機のUnitree G1にも追加学習なしで載せ替えられ、動画で確認できます。広告・体験づくりでの使い道：「文章で指示するとロボットが踊る・走る」展示や、ロボットのパフォーマンスをその場で台本から作るライブ演出が考えられます。物理シミュレーション上のキャラクター（SOMA）にも使えるため、ゲームやCGで『倒れない・足が滑らない』自然な全身アニメを文章から作る下地にもなります。ただし位置ずれ（グローバル誤差）が残る点は、著者自身が弱点として挙げています。",
+    "detail": "仕組み：通常、文章からの動き生成は「動きの絵コンテを作るAI」と「それをロボットの関節トルクに直す制御AI」を別々に作ります。DIRECTは、動きを作る拡散モデルの内部に、ロボットの物理挙動を微分可能に模した世界モデルと、関節の状態を見ながら動作を出す行動ヘッドを組み込み、1つの「合成デノイザー」として学習します。料理で言えば、レシピ作りと調理を別の人に任せず、味見しながら作る1人のシェフにしたイメージです。文章と動きの一致度は、既存の評価用AI（TMR）を固定したまま採点役に使い、収束が速くなったと報告されています。さらに「Motion RDM」という後学習で、100回かけていた生成を1回に圧縮します。\n\n従来との違い：先行の組み合わせ（NVIDIA KimodoとSONIC）と比べ、学習計算量は約2,000から1.7 EFLOPsへ、FIDは302.7から295.6、文章一致率R@3は88.3%から92.0%へ改善したと主張しています。基本モデルは参照動作の追従にも使え、シミュレーション上の成功率は99.3%です。一方、全体位置の誤差は263mmで、SONICの117mmより大きいことが明記されています。\n\n使うには：GitHub（MIT）にtrain_base.py・infer.py・eval_tracking.pyが公開済みで、重みはtools/download_weights.shでHugging Faceから取得します。学習データBONES-SEED自体は再配布されていません。PyTorchとGPU環境が必要で、実機展開にはUnitree G1が必要です。READMEにデモ動画の埋め込みはなく、映像はプロジェクトページで確認できます。確認時点でコミット3件・星9と立ち上げ直後の段階です。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "conditional",
+      "note": "コードはMIT。重みはHugging Face上で「other」扱いで、学習に使ったBONES-SEEDのプロンプトはCC BY 4.0、ロボット資産はBSD-3-Clause、テキスト埋め込みにMeta Llama 3 8Bを使用。商用利用の前に各ライセンスの確認が必要。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/neu-3dvi/DIRECT"
+      },
+      {
+        "kind": "project",
+        "url": "https://neu-3dvi.github.io/DIRECT/"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.22772"
+      },
+      {
+        "kind": "post",
+        "url": "https://huggingface.co/cr8br0ze/DIRECT"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/direct.jpg",
+    "relatedWorks": [
+      {
+        "title": "Kimodo (NVIDIA Spatial Intelligence Lab)",
+        "description": "テキストと制約から人間・ロボットの動きを作る運動拡散モデル。DIRECTの比較対象。",
+        "url": "https://research.nvidia.com/labs/sil/projects/kimodo"
+      },
+      {
+        "title": "TextOp",
+        "description": "文章でリアルタイムにヒューマノイドを動かす枠組み。2段構成の代表例。",
+        "url": "https://arxiv.org/abs/2602.07439"
+      },
+      {
+        "title": "MaskedMimic (NVIDIA Research)",
+        "description": "物理シミュレーション上のキャラクターを多様な条件で動かす統一制御の研究。",
+        "url": "https://research.nvidia.com/labs/par/maskedmimic"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "avatar-distill",
+    "title": "avatar-distill",
+    "org": "Andrija Petrović ら（Factory Group 関連）",
+    "type": "Research",
+    "domains": [
+      "GenVideo",
+      "CreatorTools",
+      "Motion/Body"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "音声から話す顔の動画を作る重い動画生成モデル（InfiniteTalk など）の出力を、わずか約1,800万パラメータの小さなモデルに「蒸留」し、1枚のGPUで実時間の約13倍の速さで喋るアバターを生成する学習レシピと実装コード。",
+    "point": "何がすごいか: 音声に合わせて喋る顔動画を作る最新の動画生成AIは、きれいな反面、数秒の動画に数十秒〜数分かかります。この研究は、その重いAI（先生モデル）が作った映像を数時間ぶん教材にして、小さなモデル（生徒モデル）に口の動き方を覚えさせることで、見た目をほぼ保ったまま実時間の約13倍で動かしています。フォトリアル、CGI、アニメの4キャラクターで同じ手順がそのまま使え、顔検出に頼らないためアニメ絵でも手作業なしで動くのが特徴です。広告・体験づくりでの使い道: 展示会場やイベントで来場者の声に即座に反応して喋るキャラクター、店頭サイネージの案内役、ライブ配信のマスコットなど、「待たせない」対話型キャラクターの試作に向きます。多言語の音声でも動かせるので、英語とセルビア語のデモが付属しています。ただし商用利用は書面同意が必要なので、現時点ではプロトタイプ検証向けです。",
+    "detail": "①仕組み: 料理にたとえると、一流シェフ（InfiniteTalk のような大きな動画生成AI）が作った大量の完成品を見て、小さな調理ロボットがレシピを丸暗記するイメージです。まず先生モデルでキャラクター1人につき約4時間分の喋り動画を作ります。次に顔の位置を自動で見つけて頭の揺れをならし、音声（Whisper-tiny の特徴量）から「次の瞬間の顔の状態」を予測する小さなモデルを学習します。さらに口の動きだけを専門に磨く別モデルと、キャラクターの静止画を参照して細部を描くデコーダを加えます。5フレームをまとめて扱う工夫で、先生と同じ滑らかさの口の動きを出しています。②従来との違い: Wav2Lip・MuseTalk・LatentSync・Ditto など既存の口パク手法と比較した動画が同梱されており、アニメキャラではほとんどの既存手法が顔検出で失敗する一方、この方法は手を加えずに動くと報告されています。論文の数値では、顔の細部は先生の0.87倍、画質指標FIDは約半分に改善、口の同期は先生を上回るキャラもあります。③使うには: Python 3.10以上、CUDA対応GPU、ffmpegが必要です。学習は H200 1枚で1キャラあたり合計で約1日かかる設定ですが、公開済みの学習済みアバター4体（各約50MB、weights-v1）を使えば、16kHz モノラルの音声ファイルを scripts/talk.sh に渡すだけで動画を生成できます。費用は自前GPUかクラウドGPU代のみです。ライセンスは非商用限定のため、広告案件での本番利用には作者への問い合わせが必要です。",
+    "license": {
+      "spdx": "PolyForm-Noncommercial-1.0.0",
+      "commercial": "research-only",
+      "note": "コードは PolyForm Noncommercial 1.0.0、学習済みアバターは CC BY-NC 4.0。商用利用は Factory Group への事前の書面同意が必要。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/andrijaster/avatar-distill"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.18661"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/avatar-distill.jpg",
+    "relatedWorks": [
+      {
+        "title": "InfiniteTalk",
+        "description": "画像と音声から長尺の喋る動画を作る基盤モデル。本研究の先生モデル。",
+        "url": "https://github.com/MeiGen-AI/InfiniteTalk"
+      },
+      {
+        "title": "MuseTalk",
+        "description": "音声駆動のリップシンクを潜在空間のインペインティングで行う MIT ライセンスのモデル。",
+        "url": "https://github.com/TMElyralab/MuseTalk"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "ace-music-v1-flash",
     "title": "ACE Music v1 Flash",
     "org": "ACE Music (ACE Studio)",
