@@ -1,5 +1,94 @@
 [
   {
+    "id": "twix-christmas-compensation-scheme-2026",
+    "title": "Twix Christmas Compensation Scheme",
+    "summary": "クリスマス前後生まれの「誕生日プレゼント1回分の損」を現金で補償するという、損失の読み替えが新しい施策",
+    "client": "Twix (Mars)",
+    "agency": "adam&eve\\TBWA",
+    "categories": [
+      "カルチャーインサイト",
+      "ブランドエクスペリエンス"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://creative.salon/articles/work/twix-christmas-compensation-scheme-adam-eve-tbwa",
+    "thumbnail": "https://i.ytimg.com/vi/0Aeq1OY4FJk/hqdefault.jpg",
+    "videoId": "0Aeq1OY4FJk",
+    "overview": "TwixがadamandeveからTBWAと組み、12月24〜26日生まれの人を対象にした「Christmas Compensation Scheme」を2026年12月に始めた。当選した300人には、補償金£64.38の現金とTwix製品、Louis Tomlinsonのカード、季節小物を入れたギフトパックを贈る。応募は専用サイトで受け付ける。",
+    "background": "クリスマス前後生まれの人は、誕生日とクリスマスが重なって、プレゼントが1回分に減りやすいと言われる。Twixはこの不満を調査し、年間£64.38分の誕生日プレゼントを逃していると算出した。30歳までに累計£1,931.40になる計算だ。Twixのグローバル基盤「Two Is More Than One」の下に置かれ、Louis Tomlinson（12月24日生まれ）が起用された。",
+    "execution": "「補償制度」という公的な枠組みを模し、損失額の£64.38を実際の現金として配る。対象は12月24〜26日生まれで、枠は300人。補償金にはTwix詰め合わせと、Tomlinsonの個別カードやパーティ小物を添える。応募は専用サイト（制作Lime）で受け付ける。PRはWeber Shandwick、メディアとクリエイターはPublicis Mediaが担当した。賞金£1,931.40の抽選も報じられているが、媒体により条件の記述が異なる。",
+    "evaluationImpact": "「ダブルで損をしている」という誰もが共感できる小さな不公平を、調査で出した金額という具体的な数字に置き換えた点が評価できる。ブランドの「2つで1つ」という思想とも自然に結びつく。クリスマス商戦の定番である温かい感動路線を避け、現金補償というユーモアのある形で差別化した。ECDのMatt Gayは「形の違うクリスマスキャンペーン」と述べている。成果の数字は未確認。",
+    "relatedWorks": [
+      {
+        "title": "Twix Double Act（Two Is More Than One）",
+        "description": "TWIXの「2つで1つ」プラットフォームのキャンペーン。adam&eve\\TBWAが手がけた。",
+        "url": "https://www.adsoftheworld.com/campaigns/double-act"
+      },
+      {
+        "title": "Christmas Compensation Scheme（Ads of the World）",
+        "description": "本施策のクレジットと概要の掲載ページ。",
+        "url": "https://www.adsoftheworld.com/campaigns/christmas-compensation-scheme"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Stunt",
+      "Form/SNS",
+      "Theme/Food",
+      "Theme/Entertainment"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "places-renamed-2026",
+    "title": "Places, renamed",
+    "summary": "米国の公的地名DB(GNIS)の旧称欄を掘り起こし、約3.8万か所の改称履歴を地図で見せるデータ可視化。",
+    "client": "Beautiful Public Data",
+    "agency": "Jon Keegan",
+    "categories": [
+      "データクリエイティブ",
+      "カルチャーインサイト"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "北米"
+    ],
+    "link": "https://www.beautifulpublicdata.com/places-renamed/",
+    "thumbnail": "/thumbnails/places-renamed-2026.jpg",
+    "videoId": "",
+    "overview": "Beautiful Public DataのJon Keeganによる、米国内の地名の改称を地図で見られるインタラクティブ作品。米国の公的地名データベースGNISから、現在の名称と旧称を突き合わせ、旧称を持つ約3.8万か所・旧称約8万件を抽出して可視化している。FlowingDataも2026年12月に「改称の歴史」として紹介した。",
+    "background": "GNISは米国地名委員会(USGS)が管理する公式の地名データベースで、自然地形や未編入の居住地、運河、貯水池などの名称を収録している。旧称も記録されているが、通常は一覧表の形でしか触れられず、改称が地理的にどう分布するかは見えにくかった。公的データを美しく読み解く試みとして制作された。（制作意図の詳細は未確認）",
+    "execution": "GNISの現在名データに旧称データを結合し、旧称を持たない地点を除外した。残った約3.8万か所・約8万件の旧称を地図上に載せ、各地点の改称の履歴を調べられる形にしている。（地図の具体的な操作仕様・技術スタックは未確認）",
+    "evaluationImpact": "新規データの収集ではなく、既存の公的データにある旧称欄だけで改称という文化的・歴史的な層を可視化した点が要点。同じ手法は他国の地名データや行政データにも転用できる。FlowingDataなどデータ可視化系メディアで紹介された。受賞は確認できていない。",
+    "relatedWorks": [
+      {
+        "title": "history of renaming places (FlowingData)",
+        "description": "Places, renamedを紹介したFlowingDataの記事",
+        "url": "https://flowingdata.com/2026/12/10/history-of-renaming-places/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/Data",
+      "Form/Website"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "",
+    "gateTier": "accept",
+    "discoveryLens": 2
+  },
+  {
     "id": "warmest-welcome-mat-grubhub-taco-bell-2026",
     "title": "Warmest Welcome Mat（Grubhub × Taco Bell 加熱式ドアマット）",
     "summary": "置き配の料理が冷めないよう、玄関マット自体を温めるGrubhub×Taco Bellの限定200枚の加熱式マット。",
