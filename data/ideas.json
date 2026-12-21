@@ -34669,5 +34669,209 @@
         "desc": "動画の中の人物だけを、参照画像のキャラクターに入れ替える実験的な追加データ。"
       }
     ]
+  },
+  {
+    "id": "2026-12-21-1",
+    "date": "2026-12-21",
+    "title": "いじめ符丁を3D空間で解読",
+    "pattern": "文脈×技術",
+    "seed": "Orangeの絵文字いじめ符丁の施策に、WorldSculptを掛けたら、雑然とした部屋の映像から物を1つずつ切り出して並べ直し、「無害な物が子どもの間で何の符丁か」を親が空間ごと歩いて読み解く体験にできるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "orange-publicis-conseil-forgoodconnections-2026",
+        "title": "Orange × Publicis Conseil: 絵文字に隠れたネットいじめの符丁を親に解読させる施策 (#ForGoodConnections)",
+        "desc": "無害に見える絵文字が若者間ではいじめの符丁だと、親に解読させて気づかせる啓発施策。"
+      },
+      {
+        "type": "tech",
+        "id": "worldsculpt",
+        "title": "WorldSculpt",
+        "desc": "物が詰まった雑然とした映像から、重なる物を1つずつ3Dデータとして切り出し再配置できる技術。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-2",
+    "date": "2026-12-21",
+    "title": "平和迷彩を踊らせる",
+    "pattern": "文脈×技術",
+    "seed": "Peacecamoの抱き合う人々の迷彩柄に、ARDYのリアルタイム動作生成を掛けたら、迷彩の中の人物たちが指示でその場で踊り出し、戦争の象徴が動く平和の象徴に変わるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "the-lebanese-army-peacecamo",
+        "title": "Peacecamo",
+        "desc": "軍の迷彩柄を、抱き合う人や遊ぶ子のイラストで描き直し、平和の象徴にした施策。"
+      },
+      {
+        "type": "tech",
+        "id": "ardy",
+        "title": "ARDY",
+        "desc": "文章の指示だけで人の3D動作を約33ミリ秒ごとにリアルタイムで生成し続けるAIモデル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-3",
+    "date": "2026-12-21",
+    "title": "ライバル店員の舞台裏を空間化",
+    "pattern": "文脈×技術",
+    "seed": "7-Elevenの Roasts For Rivalsで来店した競合バリスタの動きを、PoseCapで拾ってBlenderに流し込み、ライバル店員が「自分の分身」として店頭ビジョンで接客するかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "7-eleven-roasts-for-rivals",
+        "title": "Roasts For Rivals",
+        "desc": "ライバル店のバリスタに無料でコーヒーを渡し、競合の店員を宣伝媒体にした施策。"
+      },
+      {
+        "type": "tech",
+        "id": "posecap",
+        "title": "PoseCap",
+        "desc": "Webカメラ1台でBlenderにリアルタイムでモーションキャプチャを流せる無料ツール。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-4",
+    "date": "2026-12-21",
+    "title": "有料壁の向こうを音にする",
+    "pattern": "文脈×技術",
+    "seed": "L'Oreal ParisのPaywall Downで無料化された記事を、Resonantで歌詞にして曲にし、読めなかった人が耳で聴いて当事者の声に触れられるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "l-oreal-paris-paywall-down",
+        "title": "Paywall Down",
+        "desc": "ブラジルの主要メディアでハラスメント記事の有料壁を外し、無料で読めるようにした施策。"
+      },
+      {
+        "type": "tech",
+        "id": "resonant",
+        "title": "Resonant",
+        "desc": "作詞から作曲、声の変換、DAW編集まで1台のPCで行えるローカルAI音楽制作スタジオ。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-5",
+    "date": "2026-12-21",
+    "title": "360°動画を経由した花火の3D保存",
+    "pattern": "技術×技術",
+    "seed": "giroで花火大会の1枚の写真から周回動画を作り、そこからSoftIcon Splat Viewerで埋め込める3D化をすれば、一瞬で消える花火を後からぐるりと歩いて見られるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "giro",
+        "title": "giro",
+        "desc": "1枚の画像から360°周回動画をAIで生成し、VR対応の3Dを作る実験的パイプライン。"
+      },
+      {
+        "type": "tech",
+        "id": "softicon-splat-viewer",
+        "title": "SoftIcon Splat Viewer",
+        "desc": "写真から作る3Dスキャンを、WordPressページにブロックとして埋め込める無料プラグイン。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-6",
+    "date": "2026-12-21",
+    "title": "楽譜を経由して動きを振付ける",
+    "pattern": "技術×技術",
+    "seed": "YuE2が出す人が直せる「楽譜」を、MotioNEVAのような途切れず動作を生む仕組みに渡したら、楽譜を書き換えるだけで踊りも同時に変わる作曲兼振付になるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "yue2",
+        "title": "YuE2",
+        "desc": "歌詞とスタイルから、人が読んで直せる楽譜を経由して楽曲を作る音楽生成AI。"
+      },
+      {
+        "type": "tech",
+        "id": "motioneva",
+        "title": "MotionEVA",
+        "desc": "文章の指示で人の3D動作を途切れず生成し続け、指示の切替にも追従するモデル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-7",
+    "date": "2026-12-21",
+    "title": "監視カメラを植物の記録係に",
+    "pattern": "転用",
+    "seed": "CYANPUPPETSのマーカーレスモーションキャプチャは本来人の全身用だが、店先で風に揺れる植木や布の動きの記録に転用したら、街の「風の振付」を残せるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "cyanpuppets-1b-parameter-ai-motion-capture",
+        "title": "CYANPUPPETS 1B-parameter AI Motion Capture",
+        "desc": "ウェブカメラ2台や動画から全身・顔・指の208点をリアルタイムで抽出するモーションキャプチャ。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-8",
+    "date": "2026-12-21",
+    "title": "BLOCK WISHの棚を事前に演出",
+    "pattern": "文脈×技術",
+    "seed": "BLOCK WISHで客が欲しい商品を伝える前に、ComfyUI Motion Previs Studioで棚と客の動線をショットとして演出しておけば、店舗体験を撮影前に試せるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "hok-elanto-s-group-block-wish",
+        "title": "BLOCK WISH",
+        "desc": "客がチャットボットで欲しい商品を伝えると、近所の店の棚に並ぶ小型スーパーのサービス。"
+      },
+      {
+        "type": "tech",
+        "id": "comfyui-motion-previs-studio",
+        "title": "ComfyUI Motion Previs Studio",
+        "desc": "3D空間でキャラ・カメラ・ライトを置き、動画生成AI用の素材を書き出すローカルツール。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-9",
+    "date": "2026-12-21",
+    "title": "建築の不在を編集で埋める",
+    "pattern": "引き算・不在",
+    "seed": "Quick GS Editorでガウシアン・スプラットから特定の建物や人だけを消して穴を残せば、Liquid Billboardのように都市の巨大スクリーンで「そこにあったはずのもの」を問う展示になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "adidas-liquid-billboard",
+        "title": "Liquid Billboard",
+        "desc": "透明な巨大プールで泳ぐ女性たちの姿をドバイの大型スクリーンに映した屋外広告施策。"
+      },
+      {
+        "type": "tech",
+        "id": "quick-gs-editor",
+        "title": "Quick GS Editor（Quick Gaussian Splat Editor）",
+        "desc": "写真から作る3Dシーンをブラウザ上で穴埋め・クリーニング・合成できる無料エディタ。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-10",
+    "date": "2026-12-21",
+    "title": "動画編集AIが制度を代筆",
+    "pattern": "制度への実装",
+    "seed": "Video Useに規約文書の読み上げ素材を渡し、Johnson & Johnsonの Illustrate Changeのような「足りない表現を補う」ルールを、字幕付き動画として自動で公開する仕組みにできるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "johnson-johnson-illustrate-change",
+        "title": "Illustrate Change",
+        "desc": "濃い肌色の人物を描いた医療イラストの不足に、無料ライブラリとフェローシップで取り組んだ施策。"
+      },
+      {
+        "type": "tech",
+        "id": "video-use",
+        "title": "Video Use",
+        "desc": "素材を渡してチャットで指示すると、コーディングAIが動画を編集してくれるツール。"
+      }
+    ]
   }
 ]
