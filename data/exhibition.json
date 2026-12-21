@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "statusAsOf": "2026-12-20",
+  "statusAsOf": "2026-12-21",
   "items": [
     {
       "id": "2027-sapporo-shiryokan-siaf2027-school-of-planet-snow",
@@ -843,7 +843,7 @@
       "city": "中央区",
       "startDate": "2026-12-11",
       "endDate": "2026-12-20",
-      "status": "ongoing",
+      "status": "ended",
       "admission": "UNKNOWN",
       "tags": [
         "media_art",
@@ -1334,7 +1334,7 @@
       "city": "港区・江東区・品川区",
       "startDate": "2026-10-10",
       "endDate": "2026-12-20",
-      "status": "ongoing",
+      "status": "ended",
       "admission": "無料（一部有料プログラムあり）",
       "tags": [
         "installation",
