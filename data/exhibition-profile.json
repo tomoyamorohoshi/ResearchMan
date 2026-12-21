@@ -1,7 +1,7 @@
 {
   "_description": "Exhibitionタブ日次ジョブ(scripts/auto-research-exhibition.mjs)がプロンプトに読み込む機械可読プロファイル。根拠は docs/EXHIBITION_RESEARCH.md。重みやしきい値の更新は隔週チューンアップ(お気に入り/ごみ箱/intake)経由。sources.urlは2026-10-04に取得確認済みのもののみ",
   "version": 1,
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-21",
   "scope": {
     "region": "日本全国（地域で差をつけない）",
     "includeStatuses": [
@@ -241,7 +241,12 @@
       "大石一貴",
       "清原啓",
       "Finnegan Shannon",
-      "岡田利規"
+      "岡田利規",
+      "マックス・クーパー",
+      "坂本龍一",
+      "エヴェリン・グレニー",
+      "ホリー・ハーンダン",
+      "BIEN"
     ],
     "venues": [
       "NEORT++",
