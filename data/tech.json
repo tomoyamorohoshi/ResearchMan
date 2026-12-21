@@ -1,5 +1,148 @@
 [
   {
+    "id": "phystate",
+    "title": "PhyState",
+    "org": "Stability AI（Yuqun Wu, Mark Boss ら）",
+    "type": "Research",
+    "domains": [
+      "Spatial/3D",
+      "AI/Agents"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "1枚のRGB画像から「この後、物がどう動き、ぶつかるか」を3D空間で予測する世界モデル。映像ではなく3D点の軌跡・速度・衝突を直接予測する点が特徴です。",
+    "point": "ふつうの映像生成AIは、次のコマを「絵」として描くため、物がぶつかると形や質感が崩れがちでした。PhyState は絵ではなく、物体の3D位置・動く速さ・衝突の有無を先に予測します。たとえば、箱が瓶に向かって飛ぶ映像では、箱が瓶に当たり、上に載った缶が落ちる様子を、箱の形を保ったまま予測できると示されています。広告・体験づくりでは、物理的に「それらしい」動きを先に設計する下地として使えそうです。たとえば商品が倒れる、積んだ物が崩れる、ドミノが連鎖する、といった演出で、映像を生成する前に動きの筋書きを3D軌跡として作るプレビズ（事前検討）に向きます。ロボットや展示インスタレーションで「次に何が起きるか」を先読みして反応する作品にも発想を広げられます。ただし現時点は研究コードで、見た目の再現は崩れることもあり、動きの予測側を使う位置づけです。",
+    "detail": "仕組み：まず学習済みの視覚モデル（DINOv3）で映像を「圧縮した特徴（潜在表現）」に変換します。その特徴を時間方向に先へ進める「動力学モデル」で未来の状態を予測し、最後に4D知覚モデルが、3D点の軌跡・速度・見えているか・衝突しているかに読み戻します。映像のコマを描かずに、物体の動きの設計図だけを先に作るイメージです。論文では、見る力が高いエンコーダほど予測も良いとは限らないこと、RGBの再構成より4Dの教師信号で学習した方が良い潜在表現になることを示しています。\n\n従来との違い：映像生成型の世界モデルは衝突後に物体の形や質感が崩れやすい一方、本手法は3D点入力が必要な PointWorld-L と同等の3D点予測精度を、RGB 1枚だけで達成しました。実機のロープ操作では、目標形状との誤差が約1.3cm（映像潜在ベースラインは約2.3cm）でした。\n\n使うには：GitHub に phystate（モデル）、demo、Kubric/DROID 評価コードがあり、重みは Hugging Face（yuqun/PhyState）から取得します。Python と GPU 環境が必要で、導入にはコマンド操作のスキルが要ります。リポジトリはコミット1件・スターわずかの公開直後の状態で、動作は未検証です。付属の4Dビューアで結果を確認できます。商用利用は上記ライセンス条件を確認してください。",
+    "license": {
+      "spdx": null,
+      "commercial": "conditional",
+      "note": "Stability AI Community License。年間売上100万ドル以下の組織・個人は商用も無料、それを超えると Enterprise License が必要。rgb_decoder.pt は CC BY-NC 4.0、tokenizer.pt は DINOv3 のライセンスに従う。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/yuqunw/PhyState"
+      },
+      {
+        "kind": "project",
+        "url": "https://phystate.github.io/"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.28870"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/phystate.jpg",
+    "relatedWorks": [
+      {
+        "title": "Spark",
+        "description": "WebでGaussian Splatを描画するThree.js用ライブラリ（World Labs）。4D表現を表示する際の土台になり得る。",
+        "url": "https://github.com/sparkjsdev/spark"
+      },
+      {
+        "title": "PointWorld",
+        "description": "3D点を入力にする世界モデル。PhyStateが精度比較の基準にしている手法。",
+        "url": "https://arxiv.org/abs/2612.28870"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "softicon-splat-viewer",
+    "title": "SoftIcon Splat Viewer",
+    "org": "SoftIcon",
+    "type": "Tool",
+    "domains": [
+      "Spatial/3D",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "Gaussian Splat（写真から作る3Dスキャン）を、WordPressのページにブロックとして埋め込める無料プラグイン。ホットスポット、ガイドツアー、実寸の定規、切り取り表示に対応します。",
+    "point": "3Dスキャンを自分のサイトで見せたいとき、通常は専用サービスに載せるか、Web開発者にビューアを作ってもらう必要がありました。このプラグインは、WordPressの編集画面でブロックを置いて、スキャンファイルを指定するだけで、訪問者が回したり拡大したりできる3D表示になります。最新版では、スキャン上のポイントを順に案内するガイドツアー、2点をクリックして実寸を測れる定規、不要部分を隠す切り取り枠、最初に一度だけ寄っていく導入アニメーションが加わりました。広告・体験づくりでは、商品の3Dスキャンを使うECページ、店舗や展示空間を「歩く」ように見せるキャンペーンサイト、ポップアップ展の事前告知ページなどを、コードを書かずに公開できます。外部サービスやAPIキー、トラッキングを使わないので、クライアント案件でも扱いやすい点も利点です。",
+    "detail": "仕組み：Gaussian Splat は、無数の小さな色つきのぼかした点を空間に置いて3Dシーンを表現する方式です。このプラグインは、World Labs の描画ライブラリ Spark 2.4.0 と three.js 0.180.0 を同梱し、ブラウザ（WebGL 2）上でそれを描画します。ファイルは .spz、.ply、.splat、.ksplat、.sog に対応し、WordPress のメディアライブラリか外部URLから読み込めます。ブロックには最大50個の情報／リンクのホットスポットを置け、ショートコードで WooCommerce、クラシックエディタ、Elementor などにも貼れます。\n\n従来との違い：これまでの埋め込みは外部サービスのiframeが中心で、データを他社に預けたり、表示に外部通信が走ったりしました。このプラグインは自分のサーバー内で完結し、CDN・アカウント・Cookieを使いません。1.1.0 の新機能は初期状態でオフで、必要なものだけ有効にできます。矢印キーでの回転や Tab でのホットスポット移動など、キーボード操作にも対応しています。\n\n使うには：WordPress 6.5 以上、PHP 7.4 以上、WebGL 2 対応ブラウザが必要です。入手は WordPress のプラグインディレクトリから無料で、管理画面から1クリックで導入できます。3Dスキャン自体は別途、スマホアプリや撮影ソフトなどで作る必要があります。大きなスキャンは読み込みが重くなるため、ポスター画像を先に出して、クリックで3D表示に切り替える設定も用意されています。",
+    "license": {
+      "spdx": null,
+      "commercial": "ok",
+      "note": "WordPress公式ディレクトリで無料配布のオープンソースプラグイン。具体的なライセンス名は配布ページに明記なし（同梱の Spark・three.js・fflate は MIT）。"
+    },
+    "links": [
+      {
+        "kind": "product",
+        "url": "https://wordpress.org/plugins/softicon-splat-viewer/"
+      },
+      {
+        "kind": "post",
+        "url": "https://radiancefields.com/softicon-splat-viewer-1-1-adds-measuring-to-wordpress"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/softicon-splat-viewer.jpg",
+    "relatedWorks": [
+      {
+        "title": "Spark (World Labs)",
+        "description": "このプラグインが描画に使っている、Three.js用のGaussian Splatレンダラー。MITライセンス。",
+        "url": "https://github.com/sparkjsdev/spark"
+      },
+      {
+        "title": "Three.js Native Gaussian Splat Renderer",
+        "description": "Three.js標準でスプラットを描画する流れの一例（既掲載の関連技術）。",
+        "url": "https://radiancefields.com"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "blender-agent-skills",
+    "title": "Blender Agent Skills（blender-gaussian-splats skill）",
+    "org": "EL4CTEO",
+    "type": "Tool",
+    "domains": [
+      "Spatial/3D",
+      "AI/Agents",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "Claude Code や Codex などのAIエージェントが、Blender で Gaussian Splat（PLY/SPZ）を点検・取り込み・フィルタできるようにするオープンソースのスキル集です。",
+    "point": "3Dスキャンは、撮影した結果をそのまま使うと、ノイズの点が浮いていたり、ファイルの中身が想定と違ったりして、取り込んでから困ることが多くあります。このスキルは、AIエージェントに「まずファイルの中身を点検し、取り込み、不透明度やサイズで不要な点を絞り、正面・斜め・横から確認用の画像を出す」という手順を教えます。ヘッダーだけを見る事前検査で「これは実はメッシュや普通の点群では」と見分けられ、元データを壊さないよう、フィルタは非表示の複製に対して行う設計です。広告・体験づくりでは、撮りためた会場や商品のスキャンを、AIに頼んで一括で整理・確認してから Blender の映像制作やリアルタイム展示へ回すといった、地味だが時間のかかる前処理の自動化に向きます。",
+    "detail": "仕組み：これは新しい3D技術そのものではなく、AIエージェントに渡す「作業手順書＋実行ツール」のセットです。ヘッドレス（画面を開かない）Blender を動かすランナーが、Blender 5.3 の標準機能でPLY・SPZ を読み込み、範囲（バウンディング）を報告します。フィルタは最小の不透明度・最大スケール・範囲で指定でき、コピーを付けない場合は「何点残るか」の予測だけを返します。非有限の値、ゼロ長の回転、範囲外の不透明度などの異常も検出し、未対応の属性を黙って捨てません。\n\n従来との違い：人が Blender の画面で目視しながら確認していた作業を、エージェントが再現可能な手順で実行できます。パック全体はモデリング、UV、PBR、ベイク、リギング、アニメーション、書き出し、レンダリングまで28スキル・45ツールを含み、スプラット用はその一部（2.0.0で追加）です。\n\n使うには：Blender 5.3（ヘッダー検査のみなら 5.2 LTS でも可）、Python 3.9 以上、Node.js 18 以上が必要で、Claude Code や Codex のプラグイン、または npx @el4cteo/blender-skills で導入します。費用はMITで無料ですが、エージェント側（Claude Code 等）の利用料は別です。ツール実行の経験があるクリエイター向けです。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "ok",
+      "note": "MIT。Blender 5.3 のネイティブ Gaussian Splat 読み込みが必要。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/EL4CTEO/blender-skills"
+      },
+      {
+        "kind": "post",
+        "url": "https://radiancefields.com/blender-agent-skills-lets-coding-agents-inspect-splats"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/blender-agent-skills.jpg",
+    "relatedWorks": [
+      {
+        "title": "Gaussian Splat to Blender Nodes (World to World Mapping)",
+        "description": "既掲載。スプラットをBlenderのノードで扱う手法。",
+        "url": "https://radiancefields.com"
+      },
+      {
+        "title": "Blender 5.3 Gaussian Splat import",
+        "description": "このスキルが利用する Blender 本体のネイティブ Gaussian Splat 読み込み機能。",
+        "url": "https://www.blender.org"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "direct",
     "title": "DIRECT (Direct Text-Driven Humanoid Control as Motion Diffusion)",
     "org": "Northeastern University (Zichong Meng, Zeyu Han, Huaizu Jiang)",
