@@ -254,12 +254,13 @@ function measureLabel(title: string): { text: string; canvasLogicalW: number; wo
 
 let measureCtx: CanvasRenderingContext2D | undefined;
 
-export function drawLabelCanvas(title: string): HTMLCanvasElement {
+// cpu: アトラス転送元にする時だけtrue。GPU canvasだと転送のたびに読み戻しが起きる
+export function drawLabelCanvas(title: string, { cpu = false } = {}): HTMLCanvasElement {
   const { text, canvasLogicalW } = measureLabel(title);
   const canvas = document.createElement("canvas");
   canvas.width = canvasLogicalW * LABEL_CANVAS_SCALE;
   canvas.height = LABEL_LOGICAL_H * LABEL_CANVAS_SCALE;
-  const ctx = canvas.getContext("2d")!;
+  const ctx = canvas.getContext("2d", cpu ? { willReadFrequently: true } : undefined)!;
   ctx.font = LABEL_FONT(LABEL_FONT_LOGICAL_PX * LABEL_CANVAS_SCALE);
   ctx.fillStyle = "#111111";
   ctx.textAlign = "left";

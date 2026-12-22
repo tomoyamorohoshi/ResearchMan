@@ -274,7 +274,7 @@ export function createGraphBatch(graph: Graph) {
   }
 
   function addLabel(title: string): Entry {
-    const full = drawLabelCanvas(title);
+    const full = drawLabelCanvas(title, { cpu: true });
     const w = Math.ceil(full.width * LABEL_SCALE);
     const slot = labelPacker.place(w);
     labelCanvas.width = w;
