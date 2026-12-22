@@ -11,6 +11,9 @@ import * as THREE from "three";
 import {
   createInstanceArrays,
   createShelfPacker,
+  createTimeBudget,
+  createDecodeQueue,
+  coverSize,
   gridSlot,
   isInView,
   nextNear,
@@ -21,6 +24,7 @@ import {
 } from "./graphLod";
 import {
   CARD_W,
+  IMG_H,
   SPRITE_W,
   drawCard,
   drawLabelCanvas,
@@ -33,8 +37,18 @@ const PAGE_SIZE = 4096;
 const CARD_CELL = 128;
 const LABEL_SCALE = 0.25; // ラベルcanvas(高さ96px)に対する縮小率
 const LABEL_ROW_H = 24;
-const UPLOAD_BUDGET_MS = 8; // 初回以降、1フレームでアトラス更新に使う時間
+const UPLOAD_BUDGET_MS = 16; // 初回以降、1フレームでアトラス更新に使う時間
 const PROMOTE_PER_FRAME = 200; // 1フレームでSprite用テクスチャを作る上限（ホバー/選択は除く）
+const DECODE_LIMIT = 256; // 同時にデコード中/転送待ちにするサムネの数
+
+// 読み込み済み<img>をそのまま描くと、描画時にメインスレッドで同期デコードされる（1枚約10ms）。
+// HTTPキャッシュのBlobから作るImageBitmapは、別スレッドでデコード＋縮小される。
+async function decodeForCell(img: HTMLImageElement): Promise<ImageBitmap> {
+  const res = await fetch(img.src, { cache: "force-cache" });
+  if (!res.ok) throw new Error(`failed to fetch ${img.src}`);
+  const [w, h] = coverSize(img.width, img.height, CARD_CELL, (CARD_CELL * IMG_H) / CARD_W);
+  return createImageBitmap(await res.blob(), { resizeWidth: w, resizeHeight: h, resizeQuality: "high" });
+}
 
 type Graph = {
   scene(): THREE.Scene;
@@ -225,10 +239,11 @@ export function createGraphBatch(graph: Graph) {
   const cardCanvas = document.createElement("canvas");
   cardCanvas.width = CARD_CELL;
   cardCanvas.height = CARD_CELL;
-  const cardCtx = cardCanvas.getContext("2d")!;
+  // willReadFrequently: 転送元なのでCPU側のcanvasにする
+  const cardCtx = cardCanvas.getContext("2d", { willReadFrequently: true })!;
   cardCtx.imageSmoothingQuality = "high";
   const labelCanvas = document.createElement("canvas");
-  const labelCtx = labelCanvas.getContext("2d")!;
+  const labelCtx = labelCanvas.getContext("2d", { willReadFrequently: true })!;
   const dstPosition = new THREE.Vector2();
 
   function pageFor(pages: PageMesh[], page: number, transparent: boolean): PageMesh {
@@ -247,7 +262,7 @@ export function createGraphBatch(graph: Graph) {
     src.dispose();
   }
 
-  function addCard(key: string, img: HTMLImageElement | null): Entry {
+  function addCard(key: string, img: HTMLImageElement | ImageBitmap | null): Entry {
     const slot = gridSlot(cards.size, pageSize, CARD_CELL);
     cardCtx.setTransform(CARD_CELL / CARD_W, 0, 0, CARD_CELL / CARD_W, 0, 0);
     drawCard(cardCtx, img);
@@ -279,13 +294,15 @@ export function createGraphBatch(graph: Graph) {
   const view = new THREE.Vector3();
   const bufferSize = new THREE.Vector2();
   let firstFrame = true;
+  const budget = createTimeBudget(UPLOAD_BUDGET_MS);
+  const decoder = createDecodeQueue<HTMLImageElement, ImageBitmap>(DECODE_LIMIT, decodeForCell, (b) => b.close());
 
   function update(camera: THREE.PerspectiveCamera) {
     const { nodes, links: linkData } = graph.graphData();
     links.update(linkData);
 
     const viewportH = renderer.getDrawingBufferSize(bufferSize).y;
-    const deadline = firstFrame ? Infinity : performance.now() + UPLOAD_BUDGET_MS;
+    budget.reset();
     let promotions = PROMOTE_PER_FRAME;
 
     for (const p of cardPages) p.begin(nodes.length);
@@ -300,9 +317,11 @@ export function createGraphBatch(graph: Graph) {
       return p;
     };
 
+    let processed = false;
     for (const node of nodes) {
       const group = (node as { __threeObj?: THREE.Object3D }).__threeObj;
       if (!group || !group.parent || !group.visible) continue;
+      processed = true;
       const data = getUserData(group);
       const { image, label } = data;
       const e = group.matrixWorld.elements;
@@ -323,11 +342,18 @@ export function createGraphBatch(graph: Graph) {
       setNodeNear(group, near);
       if (near) continue;
 
-      const canUpload = performance.now() < deadline;
       let card = cards.get(data.thumbKey);
-      if (!card && canUpload) {
+      if (!card) {
         const img = getCachedThumbnail(data.thumbKey);
-        if (img) card = addCard(data.thumbKey, img);
+        if (img) {
+          const source = budget.available() ? decoder.take(data.thumbKey) : undefined;
+          if (source) {
+            card = budget.run(() => addCard(data.thumbKey, source));
+            if ("close" in source) source.close();
+          } else {
+            decoder.request(data.thumbKey, img);
+          }
+        }
       }
       card ??= placeholder;
       ready(cardPages[card.page]).push(x, y, z, image.scale.x || SPRITE_W, image.scale.y, card.uv, 1);
@@ -335,7 +361,7 @@ export function createGraphBatch(graph: Graph) {
       const opacity = label.material.opacity;
       if (opacity <= 0) continue;
       let entry = labels.get(data.spec.title);
-      if (!entry && canUpload) entry = addLabel(data.spec.title);
+      if (!entry && (firstFrame || budget.available())) entry = budget.run(() => addLabel(data.spec.title));
       if (!entry) continue;
       const lp = label.position;
       ready(labelPages[entry.page]).push(
@@ -351,7 +377,8 @@ export function createGraphBatch(graph: Graph) {
 
     for (const p of cardPages) ready(p).end();
     for (const p of labelPages) ready(p).end();
-    if (nodes.length > 0) firstFrame = false;
+    // ラベルは全件を最初の描画でまとめて作る（groupがまだ無いフレームは数えない）
+    if (processed) firstFrame = false;
   }
 
   // updateMatrixWorld の後・描画対象の収集より前に呼ばれる
@@ -365,6 +392,7 @@ export function createGraphBatch(graph: Graph) {
     dispose() {
       scene.onBeforeRender = previous;
       links.dispose();
+      decoder.dispose();
       for (const p of [...cardPages, ...labelPages]) {
         scene.remove(p.mesh);
         p.dispose();

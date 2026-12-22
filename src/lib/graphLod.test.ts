@@ -12,7 +12,29 @@ import {
   writeUvRect,
   writeInstance,
   createInstanceArrays,
+  createTimeBudget,
+  createDecodeQueue,
+  coverSize,
 } from "./graphLod";
+
+test("時間予算は渡した処理の時間だけを数える（呼び出しの合間の時間は含めない）", () => {
+  let now = 0;
+  const budget = createTimeBudget(8, () => now);
+  const work = () => {
+    now += 3;
+  };
+  budget.reset();
+  now += 100; // ノード走査などの予算外の時間
+  assert.equal(budget.available(), true);
+  budget.run(work);
+  now += 100;
+  budget.run(work);
+  assert.equal(budget.available(), true);
+  budget.run(work);
+  assert.equal(budget.available(), false);
+  budget.reset();
+  assert.equal(budget.available(), true);
+});
 
 test("screenSizePx: 画角いっぱいの大きさは画面高さと同じ", () => {
   const depth = 100;
@@ -93,4 +115,51 @@ test("writeInstance: i番目の位置に属性を書く", () => {
   assert.deepEqual(Array.from(a.scale), [0, 0, 16, 8, 0, 0]);
   assert.deepEqual(Array.from(a.uv.slice(4, 8)), [0.5, 0.25, 0.125, 0.0625]);
   assert.deepEqual(Array.from(a.alpha), [0, 0.75, 0]);
+});
+
+test("縮小デコードの寸法は枠を覆う大きさで縦横比を保つ", () => {
+  assert.deepEqual(coverSize(480, 300, 128, 80), [128, 80]);
+  assert.deepEqual(coverSize(480, 480, 128, 80), [128, 128]);
+  assert.deepEqual(coverSize(1000, 100, 128, 80), [800, 80]);
+});
+
+test("デコード待ち行列は同時数を超えず、同じキーを二重に走らせず、結果は1回だけ取り出せる", async () => {
+  const started: string[] = [];
+  const done = new Map<string, (v: string) => void>();
+  const queue = createDecodeQueue<string, string>(2, (source) => {
+    started.push(source);
+    return new Promise((resolve) => done.set(source, resolve));
+  });
+  queue.request("a", "A");
+  queue.request("a", "A");
+  queue.request("b", "B");
+  queue.request("c", "C"); // 枠が無いので受け付けない（次のフレームで再要求される）
+  assert.deepEqual(started, ["A", "B"]);
+  assert.equal(queue.take("a"), undefined);
+  done.get("A")!("bitmapA");
+  await Promise.resolve();
+  await Promise.resolve();
+  assert.equal(queue.take("a"), "bitmapA");
+  assert.equal(queue.take("a"), undefined);
+  queue.request("c", "C");
+  assert.deepEqual(started, ["A", "B", "C"]);
+});
+
+test("デコードに失敗したら元の画像を返し、破棄後に届いた結果は解放する", async () => {
+  const released: string[] = [];
+  let resolveLate: (v: string) => void = () => {};
+  const queue = createDecodeQueue<string, string>(
+    4,
+    (source) =>
+      source === "bad" ? Promise.reject(new Error("x")) : new Promise((resolve) => (resolveLate = resolve)),
+    (v) => released.push(v)
+  );
+  queue.request("x", "bad");
+  queue.request("y", "Y");
+  await new Promise((r) => setTimeout(r, 0));
+  assert.equal(queue.take("x"), "bad");
+  queue.dispose();
+  resolveLate("late");
+  await new Promise((r) => setTimeout(r, 0));
+  assert.deepEqual(released, ["late"]);
 });

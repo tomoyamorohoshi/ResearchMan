@@ -147,7 +147,7 @@ function drawPlaceholderImage(ctx: CanvasRenderingContext2D) {
   ctx.fillText("RM", CARD_W / 2, IMG_H / 2);
 }
 
-function drawCoverImage(ctx: CanvasRenderingContext2D, img: HTMLImageElement) {
+function drawCoverImage(ctx: CanvasRenderingContext2D, img: HTMLImageElement | ImageBitmap) {
   const scale = Math.max(CARD_W / img.width, IMG_H / img.height);
   const w = img.width * scale;
   const h = img.height * scale;
@@ -171,7 +171,7 @@ export function getCachedThumbnail(key: string): HTMLImageElement | null | undef
 }
 
 /** CARD_W×IMG_H の座標系でカードを描く（imgが無ければプレースホルダ）。 */
-export function drawCard(ctx: CanvasRenderingContext2D, img: HTMLImageElement | null | undefined) {
+export function drawCard(ctx: CanvasRenderingContext2D, img: HTMLImageElement | ImageBitmap | null | undefined) {
   drawCardBase(ctx);
   if (img) drawCoverImage(ctx, img);
   else drawPlaceholderImage(ctx);

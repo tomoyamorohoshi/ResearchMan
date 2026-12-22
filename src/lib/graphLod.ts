@@ -126,3 +126,68 @@ export function writeInstance(
   for (let k = 0; k < 4; k++) a.uv[i * 4 + k] = uvSrc[uvOffset + k];
   a.alpha[i] = alpha;
 }
+
+/** 1フレーム内で処理に使える時間の枠。run() に渡した処理の時間だけを数える。 */
+export function createTimeBudget(ms: number, now: () => number = () => performance.now()) {
+  let spent = 0;
+  return {
+    reset() {
+      spent = 0;
+    },
+    available: () => spent < ms,
+    run<T>(fn: () => T): T {
+      const start = now();
+      const result = fn();
+      spent += now() - start;
+      return result;
+    },
+  };
+}
+
+/** boxを覆う（cover）縮小寸法。縦横比は保つ。 */
+export function coverSize(width: number, height: number, boxW: number, boxH: number): [number, number] {
+  const scale = Math.max(boxW / width, boxH / height);
+  return [Math.max(1, Math.round(width * scale)), Math.max(1, Math.round(height * scale))];
+}
+
+/**
+ * 非同期デコードの待ち行列。処理中と取り出し待ちの合計をlimit以下に抑える。
+ * 枠が無い要求は捨てる（呼び出し側が次のフレームで再要求する）。
+ * デコードに失敗したキーは元の画像をそのまま返す。
+ */
+export function createDecodeQueue<S, B>(
+  limit: number,
+  decode: (source: S) => Promise<B>,
+  release: (value: B) => void = () => {}
+) {
+  const held = new Set<string>();
+  const ready = new Map<string, { value: B } | { source: S }>();
+  let disposed = false;
+  return {
+    request(key: string, source: S) {
+      if (held.has(key) || held.size >= limit) return;
+      held.add(key);
+      decode(source).then(
+        (value) => {
+          if (disposed) release(value);
+          else ready.set(key, { value });
+        },
+        () => {
+          ready.set(key, { source });
+        }
+      );
+    },
+    take(key: string): B | S | undefined {
+      const entry = ready.get(key);
+      if (!entry) return undefined;
+      ready.delete(key);
+      held.delete(key);
+      return "value" in entry ? entry.value : entry.source;
+    },
+    dispose() {
+      disposed = true;
+      for (const entry of ready.values()) if ("value" in entry) release(entry.value);
+      ready.clear();
+    },
+  };
+}
