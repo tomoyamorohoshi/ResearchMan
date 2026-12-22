@@ -26,6 +26,7 @@ test("ポーズ中は、エンジン停止直後の座標上書きでポーズ�
       graph.tickFrame();
       assert.deepEqual(group.position.toArray(), [1, 2, 3]);
       phase.current = "idle";
+      graph.onEngineStop(() => {}); // 再停止でポーズを置き直さないようにする
       graph.resetCountdown();
       graph.tickFrame();
       assert.notDeepEqual(group.position.toArray(), [1, 2, 3], "ポーズ解除後はライブラリが座標を更新する");

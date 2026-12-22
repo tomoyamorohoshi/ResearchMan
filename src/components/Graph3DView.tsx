@@ -28,7 +28,13 @@ import {
   computeCameraFitDistance,
   computeStaggerDelay,
 } from "@/lib/alignLayout";
-import { defaultCameraDistance, cardRectToPlanePose, type PlaneCardRect, type CameraParams } from "@/lib/planePose";
+import {
+  defaultCameraDistance,
+  cardRectToPlanePose,
+  holdPosedPositions,
+  type PlaneCardRect,
+  type CameraParams,
+} from "@/lib/planePose";
 
 // 3d-force-graph(three-forcegraph)がnodeThreeObjectの戻り値に自動で束縛するプロパティ
 type NodeWithSprite<T> = GraphNode<T> & { __threeObj?: THREE.Group };
@@ -417,6 +423,7 @@ export default function Graph3DView<T>({ items, adapter, renderPanel, onReady }:
         }
       });
     graph.d3Force("charge")?.strength(-120);
+    holdPosedPositions(graph, planePhaseRef);
     graphRef.current = graph;
     clusterLabelsRef.current = createClusterLabels(graph.scene(), adapter);
     // 画面上で小さいノードとリンク線をまとめ描画する

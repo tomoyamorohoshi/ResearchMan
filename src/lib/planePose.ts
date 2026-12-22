@@ -15,6 +15,17 @@ export function defaultCameraDistance(nodeCount: number): number {
   return Math.cbrt(Math.max(nodeCount, 1)) * 170;
 }
 
+/**
+ * 平面ポーズ中はライブラリに座標を上書きさせない。three-forcegraphは onEngineStop を呼んだ直後に
+ * ノード座標を力学レイアウトへ戻すため、これが無いとグリッド寸法のカードが重なった1フレームが出る。
+ */
+export function holdPosedPositions(
+  graph: { nodePositionUpdate: (fn: () => boolean) => unknown },
+  phase: { current: string },
+): void {
+  graph.nodePositionUpdate(() => phase.current === "posed");
+}
+
 /** 垂直画角(度)・距離から、その距離のz=0平面上でカメラに収まるワールド高さ。
  * V = 2 * D * tan(f/2) */
 export function visibleWorldHeight(distance: number, vFovDeg: number): number {

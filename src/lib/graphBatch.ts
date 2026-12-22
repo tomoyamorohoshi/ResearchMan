@@ -304,7 +304,7 @@ export function createGraphBatch(
     return entry;
   }
 
-  // 読み込みに失敗した画像が共有するプレースホルダ（読み込み中の画像には使わない）
+  // 読み込み中・読み込み失敗の遠景ノードが共有する「RM」プレースホルダ
   let placeholder = addCard("", null);
 
   const view = new THREE.Vector3();
@@ -419,8 +419,8 @@ export function createGraphBatch(
       }
 
       let near = nextNear(data.near, size, inView, forced);
-      // 画像を出せるノードはアトラスの用意ができるまでSpriteを残す（画像→RMに戻さない）
-      if (data.near && (awaiting || !text)) near = true;
+      // 画像を出せるノードはアトラスの用意ができるまでSpriteで描く（画像→RMに戻さない）
+      if ((awaiting && inView) || (data.near && (awaiting || !text))) near = true;
       if (near && !data.near) {
         // セルが無いまま遠景にすると画像のあるノードがRMになるので、上限を待たない
         if (forced || awaiting) setNodeNear(group, true);
