@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import VideoPlayer from "@/components/VideoPlayer";
 import TrashedRedirect from "@/components/TrashedRedirect";
+import CaseAdminActions from "@/components/CaseAdminActions";
 import { tagLabel } from "@/lib/tags";
 import { pickThumbnailSrc } from "@/lib/thumbSm";
 
@@ -55,7 +56,7 @@ export default async function CasePage({
       </header>
       <div className="max-w-3xl mx-auto px-4 py-10">
 
-        <div>
+        <div className="relative">
         {c.videoId ? (
           <VideoPlayer videoId={c.videoId} title={c.title} placeholder={placeholder} />
         ) : (
@@ -72,6 +73,7 @@ export default async function CasePage({
             />
           </div>
         )}
+        <CaseAdminActions id={c.id} />
         </div>
 
         <div className="flex flex-wrap gap-2 mb-4">
