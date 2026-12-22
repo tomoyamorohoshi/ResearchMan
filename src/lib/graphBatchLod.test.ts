@@ -87,6 +87,8 @@ async function makeNodes(count: number): Promise<FakeNode[]> {
 function setup(options: Parameters<typeof createGraphBatch>[1] = {}) {
   const scene = new THREE.Scene();
   let nodes: FakeNode[] = [];
+  let links: object[] = [];
+  let linksVisible = true;
   let uploads = 0;
   const inits: THREE.Texture[] = [];
   let slowInitMs = 0;
@@ -108,7 +110,8 @@ function setup(options: Parameters<typeof createGraphBatch>[1] = {}) {
     {
       scene: () => scene,
       renderer: () => renderer as unknown as THREE.WebGLRenderer,
-      graphData: () => ({ nodes, links: [] }),
+      graphData: () => ({ nodes, links }),
+      linkVisibility: () => linksVisible,
     },
     options
   );
@@ -126,6 +129,12 @@ function setup(options: Parameters<typeof createGraphBatch>[1] = {}) {
       for (const n of nodes) scene.remove(n.__threeObj);
       nodes = next;
       for (const n of nodes) scene.add(n.__threeObj);
+    },
+    // ライブラリの再構築前の状態を作る(シーンには触らない)
+    setData(nextNodes: FakeNode[], nextLinks: object[], visible = true) {
+      nodes = nextNodes;
+      links = nextLinks;
+      linksVisible = visible;
     },
     frame(distance: number) {
       camera.position.z = distance;
@@ -383,6 +392,97 @@ test("遠景ノードのテクスチャは、大きく映る順に1フレーム4
   s.frame(FAR);
   assert.equal(s.inits.length, 12);
   assert.equal(new Set(s.inits).size, 12, "同じものを送り直さない");
+  s.batch.dispose();
+});
+
+test("カメラ移動中はGPUへ0件送り、静止してから約200msで送る", async () => {
+  autoDecode = true;
+  const nodes = await makeNodes(6);
+  const s = setup();
+  s.setNodes(nodes);
+  s.frame(FAR);
+  await tick();
+  for (let i = 1; i <= 4; i++) s.frame(FAR + i * 10);
+  assert.equal(nearCount(nodes), 0, "前提: 遠景になっている");
+  assert.equal(s.inits.length, 0);
+  s.frame(FAR + 40); // 止まった直後はまだ送らない
+  assert.equal(s.inits.length, 0);
+  await new Promise((resolve) => setTimeout(resolve, 250));
+  s.frame(FAR + 40);
+  assert.ok(s.inits.length > 0);
+  s.batch.dispose();
+});
+
+test("モーフ中はGPUへ送らず、終わってから送る", async () => {
+  autoDecode = true;
+  const nodes = await makeNodes(6);
+  let morphing = true;
+  const s = setup({ isMorphing: () => morphing });
+  s.setNodes(nodes);
+  s.frame(FAR);
+  await tick();
+  s.frame(FAR);
+  s.frame(FAR);
+  assert.equal(s.inits.length, 0);
+  morphing = false;
+  await new Promise((resolve) => setTimeout(resolve, 250));
+  s.frame(FAR);
+  assert.ok(s.inits.length > 0);
+  s.batch.dispose();
+});
+
+test("GPUへ送る順は、画面内が先で、その中は大きく映る順", async () => {
+  autoDecode = true;
+  const nodes = await makeNodes(3);
+  nodes[0].__threeObj.position.set(5000, 0, 500); // 画面外だが手前で大きい
+  nodes[1].__threeObj.position.set(0, 0, 0);
+  nodes[2].__threeObj.position.set(0, 0, 200);
+  const s = setup();
+  s.setNodes(nodes);
+  s.slowInit(6);
+  s.frame(FAR);
+  await tick();
+  s.frame(FAR);
+  assert.equal(s.inits[0], maps(nodes[2])[0]);
+  s.batch.dispose();
+});
+
+test("__threeObj や __lineObj が付くまでは、前のフレームのバッチを描き続ける", async () => {
+  autoDecode = true;
+  const nodes = await makeNodes(4);
+  const s = setup();
+  const makeLink = () => {
+    const geometry = new THREE.BufferGeometry();
+    geometry.setAttribute("position", new THREE.BufferAttribute(new Float32Array([0, 0, 0, 1, 1, 1]), 3));
+    const line = new THREE.Line(geometry, new THREE.LineBasicMaterial());
+    s.scene.add(line);
+    return { __lineObj: line };
+  };
+  const lines = () => s.scene.children.find((c): c is THREE.LineSegments => c instanceof THREE.LineSegments)!;
+  s.setNodes(nodes);
+  s.setData(nodes, [makeLink(), makeLink()]);
+  s.frame(FAR);
+  await tick();
+  s.frame(FAR);
+  assert.deepEqual(cardInstances(s.scene), { total: 4, placeholder: 0 });
+  const labelsBefore = labelInstances(s.scene);
+  assert.equal(lines().geometry.drawRange.count, 4);
+
+  s.setData([{ id: "new" } as unknown as FakeNode, nodes[0]], [{}]);
+  s.frame(FAR);
+  assert.deepEqual(cardInstances(s.scene), { total: 4, placeholder: 0 });
+  assert.equal(labelInstances(s.scene), labelsBefore);
+  assert.ok(lines().visible);
+  assert.equal(lines().geometry.drawRange.count, 4);
+
+  s.setData(nodes, [{}]); // ノードは再利用され、線だけ作り直し待ち
+  s.frame(FAR);
+  assert.ok(lines().visible);
+  assert.equal(lines().geometry.drawRange.count, 4);
+
+  s.setData(nodes, [{}], false); // linkVisibility(false) は待たずに消す
+  s.frame(FAR);
+  assert.equal(lines().visible, false);
   s.batch.dispose();
 });
 
