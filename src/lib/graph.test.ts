@@ -18,31 +18,64 @@ import {
 import { caseGraphAdapter } from "./caseGraphAdapter";
 
 type Opts<T> = Parameters<typeof buildGraphData<T>>[1];
+type BuildGraphDataOptions<T> = Opts<T>;
 
-function referenceBuildGraphData<T>(items: T[], opts: Opts<T>): GraphData<T> {
+// 参照実装: マージベース 9dfbb6ce の src/lib/graph.ts の keySimilarity / buildGraphData 本文の逐語コピー
+// (関数名のみ reference* に変更)。最適化版と出力が完全一致することを確認する。
+function referenceKeySimilarity(a: string[], b: string[], weight: (key: string) => number): number {
+  if (!a || !b || a.length === 0 || b.length === 0) return 0;
+  const setB = new Set(b);
+  const seen = new Set<string>();
+  let intersectionWeight = 0;
+  let unionWeight = 0;
+  for (const k of a) {
+    if (seen.has(k)) continue;
+    seen.add(k);
+    const w = weight(k);
+    unionWeight += w;
+    if (setB.has(k)) intersectionWeight += w;
+  }
+  for (const k of b) {
+    if (seen.has(k)) continue;
+    seen.add(k);
+    unionWeight += weight(k);
+  }
+  return unionWeight === 0 ? 0 : intersectionWeight / unionWeight;
+}
+
+function referenceBuildGraphData<T>(items: T[], opts: BuildGraphDataOptions<T>): GraphData<T> {
   const { getId, getKeys, keyWeight = () => 1.0, topK = DEFAULT_TOP_K, minSim = DEFAULT_MIN_SIM } = opts;
-  const nodes: GraphNode<T>[] = items.map((item) => ({ id: getId(item), item }));
+  const n = items.length;
+  const ids = items.map(getId);
+  const keysByIndex = items.map(getKeys);
+
+  const nodes: GraphNode<T>[] = items.map((item, i) => ({ id: ids[i], item }));
   const candidatesByIndex: Array<Array<{ j: number; sim: number }>> = items.map(() => []);
-  for (let i = 0; i < items.length; i++) {
-    for (let j = i + 1; j < items.length; j++) {
-      const sim = keySimilarity(getKeys(items[i]), getKeys(items[j]), keyWeight);
-      if (sim >= minSim) {
-        candidatesByIndex[i].push({ j, sim });
-        candidatesByIndex[j].push({ j: i, sim });
+
+  for (let i = 0; i < n; i++) {
+    for (let j = i + 1; j < n; j++) {
+      const sim = referenceKeySimilarity(keysByIndex[i], keysByIndex[j], keyWeight);
+      if (sim < minSim) continue;
+      candidatesByIndex[i].push({ j, sim });
+      candidatesByIndex[j].push({ j: i, sim });
+    }
+  }
+
+  const linkMap = new Map<string, GraphLink>();
+  for (let i = 0; i < n; i++) {
+    const top = candidatesByIndex[i].sort((a, b) => b.sim - a.sim).slice(0, topK);
+    for (const { j, sim } of top) {
+      const idA = ids[i];
+      const idB = ids[j];
+      const source = idA < idB ? idA : idB;
+      const target = idA < idB ? idB : idA;
+      const key = `${source}::${target}`;
+      if (!linkMap.has(key)) {
+        linkMap.set(key, { source, target, sim });
       }
     }
   }
-  const linkMap = new Map<string, GraphLink>();
-  for (let i = 0; i < items.length; i++) {
-    const top = candidatesByIndex[i].sort((a, b) => b.sim - a.sim).slice(0, topK);
-    for (const { j, sim } of top) {
-      const idA = getId(items[i]);
-      const idB = getId(items[j]);
-      const [source, target] = idA < idB ? [idA, idB] : [idB, idA];
-      const key = `${source}::${target}`;
-      if (!linkMap.has(key)) linkMap.set(key, { source, target, sim });
-    }
-  }
+
   return { nodes, links: Array.from(linkMap.values()) };
 }
 
@@ -146,4 +179,16 @@ test("swayOffsetInto: キャッシュしたparamsからの出力が swayOffset �
       assert.deepStrictEqual(swayOffset(id, t), expected);
     }
   }
+});
+
+test("n=0 / n=1 で参照実装と一致", () => {
+  assertSame<Item>([], itemOpts, "n=0");
+  assertSame<Item>([{ id: "a", keys: [] }], itemOpts, "n=1 keysなし");
+  assertSame<Item>([{ id: "a", keys: ["x"] }], { ...itemOpts, minSim: 0 }, "n=1 minSim=0");
+});
+
+test("data/cases.json 全件で参照実装と一致", () => {
+  const cases = JSON.parse(readFileSync("data/cases.json", "utf8"));
+  const list = Array.isArray(cases) ? cases : cases.cases;
+  assertSame(list, { getId: caseGraphAdapter.id, getKeys: caseGraphAdapter.groupKeys, keyWeight: caseGraphAdapter.keyWeight }, "cases.json 全件");
 });
