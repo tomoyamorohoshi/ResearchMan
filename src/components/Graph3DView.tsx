@@ -7,7 +7,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import ForceGraph3D, { type ForceGraph3DInstance } from "3d-force-graph";
 import * as THREE from "three";
-import { buildGraphData, linkDistance, linkStrength, swayOffset, type GraphNode } from "@/lib/graph";
+import { buildGraphData, linkDistance, linkStrength, swayOffsetInto, swayParamsForId, type SwayParams, type GraphNode } from "@/lib/graph";
 import type { GraphDomainAdapter } from "@/lib/graphDomain";
 import { toNodeSpec } from "@/lib/graphDomain";
 import {
@@ -892,9 +892,14 @@ export default function Graph3DView<T>({ items, adapter, renderPanel, onReady }:
     };
 
     let swayFrameId: number;
+    // swayTickは毎フレーム全ノードを回すため、作業用オブジェクトは使い回し、
+    // 揺れパラメータ（idのハッシュ由来）はノードごとに1回だけ計算する
+    const right = new THREE.Vector3();
+    const swayOut = { dx: 0, dy: 0, dz: 0 };
+    const swayParams = new WeakMap<object, SwayParams>();
     const swayTick = () => {
       const now = performance.now();
-      const right = new THREE.Vector3().setFromMatrixColumn(graph.camera().matrixWorld, 0);
+      right.setFromMatrixColumn(graph.camera().matrixWorld, 0);
 
       // 平面モーフ中(idle以外)は最優先で処理し、align/sway側には一切触れさせない
       // （整列とは時間的に排他だが、同じgroup.positionを握り合う競合を避けるため早期return）
@@ -942,7 +947,12 @@ export default function Graph3DView<T>({ items, adapter, renderPanel, onReady }:
         const group = (node as NodeWithSprite<T>).__threeObj;
         if (!group) continue;
         if (swaying) {
-          const { dx, dy, dz } = swayOffset(node.id, t);
+          let params = swayParams.get(node);
+          if (!params) {
+            params = swayParamsForId(node.id);
+            swayParams.set(node, params);
+          }
+          const { dx, dy, dz } = swayOffsetInto(params, t, swayOut);
           group.position.set((node.x ?? 0) + dx, (node.y ?? 0) + dy, (node.z ?? 0) + dz);
         }
         updateLabelFacing(group, right);

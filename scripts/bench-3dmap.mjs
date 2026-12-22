@@ -48,7 +48,7 @@ function benchBuildGraph() {
 
 // ページ内の計測フック
 function initScript() {
-  const m = (window.__bench = { clickAt: 0, readyAt: 0, longTasks: [], textures: 0, draws: 0 });
+  const m = (window.__bench = { clickAt: 0, readyAt: 0, longTasks: [], textures: 0, draws: 0, uploads: 0 });
   new PerformanceObserver((list) => {
     for (const e of list.getEntries()) m.longTasks.push([e.startTime, e.duration]);
   }).observe({ entryTypes: ["longtask"] });
@@ -74,6 +74,7 @@ function initScript() {
   };
   wrap("createTexture", () => m.textures++);
   wrap("deleteTexture", () => m.textures--);
+  for (const n of ["texImage2D", "texSubImage2D", "texStorage2D"]) wrap(n, () => m.uploads++);
   for (const n of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced"]) wrap(n, () => m.draws++);
 }
 
@@ -179,10 +180,19 @@ async function measureOnce(browser) {
 
 async function screenshot(browser, file) {
   const { context, page } = await openPage(browser, { reducedMotion: "reduce" });
+  let requests = 0;
+  page.on("request", () => requests++);
   await page.click(TOGGLE);
   await page.waitForFunction(() => window.__bench.readyAt > 0, null, { timeout: READY_TIMEOUT_MS, polling: 500 });
-  await page.waitForLoadState("networkidle", { timeout: 180_000 });
-  await page.waitForTimeout(8000);
+  // サムネイルは遅れて届くので、通信とテクスチャ転送が15秒間止まるまで待つ（撮影条件を揃える）
+  const state = async () => `${requests}/${await page.evaluate(() => window.__bench.uploads)}`;
+  for (let prev = "", quiet = 0, waited = 0; quiet < 3 && waited < 60; waited++) {
+    await page.waitForTimeout(5000);
+    const cur = await state();
+    quiet = cur === prev ? quiet + 1 : 0;
+    prev = cur;
+  }
+  console.log(`settled (requests/uploads): ${await state()}`);
   mkdirSync(path.dirname(file), { recursive: true });
   await page.mouse.move(1, 1);
   await page.screenshot({ path: file });

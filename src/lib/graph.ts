@@ -43,7 +43,7 @@ export type BuildGraphDataOptions<T> = {
 
 /**
  * フィルタ済みアイテム集合からグラフデータを構築する（ドメイン非依存）。
- * 全ペア(i<j)で類似度を計算し、各ノードでsim>=minSimの相手をsim降順にtopK件だけ採用、
+ * 共通キーを持つペア(i<j)の類似度を計算し、各ノードでsim>=minSimの相手をsim降順にtopK件だけ採用、
  * [min(id),max(id)]キーでdedupeしてリンク化する。キー0〜1件のアイテムも全てノード化する
  * （孤立ノードを許容）。戻り値は毎回新規オブジェクト
  * （3d-force-graphがx,y,z等を破壊的に書き込むため呼び出しごとに再生成する必要がある）。
@@ -57,19 +57,82 @@ export function buildGraphData<T>(items: T[], opts: BuildGraphDataOptions<T>): G
   const nodes: GraphNode<T>[] = items.map((item, i) => ({ id: ids[i], item }));
   const candidatesByIndex: Array<Array<{ j: number; sim: number }>> = items.map(() => []);
 
+  // 全候補を溜めて後でsortせず、上位topK件だけを保持する（候補は数百万件になる）。
+  // 各リストにはjの昇順で届くので、同simの後ろに挿入すれば安定ソート+sliceと同じ並びになる
+  const addCandidate = (list: Array<{ j: number; sim: number }>, j: number, sim: number) => {
+    if (topK <= 0 || (list.length >= topK && sim <= list[list.length - 1].sim)) return;
+    let pos = list.length;
+    while (pos > 0 && list[pos - 1].sim < sim) pos--;
+    list.splice(pos, 0, { j, sim });
+    if (list.length > topK) list.pop();
+  };
+
+  // 重複を除いたキー集合（出現順を保持）。ペアごとのSet生成を避けるため1回だけ作る
+  const keySets = keysByIndex.map((keys) => new Set(keys));
+  // keySimilarityと同じ値（加算順も同じ）を、事前計算したSetから求める
+  const similarity = (i: number, j: number): number => {
+    const a = keySets[i];
+    const b = keySets[j];
+    if (a.size === 0 || b.size === 0) return 0;
+    let intersectionWeight = 0;
+    let unionWeight = 0;
+    for (const k of a) {
+      const w = keyWeight(k);
+      unionWeight += w;
+      if (b.has(k)) intersectionWeight += w;
+    }
+    for (const k of b) {
+      if (!a.has(k)) unionWeight += keyWeight(k);
+    }
+    return unionWeight === 0 ? 0 : intersectionWeight / unionWeight;
+  };
+
+  // キー→そのキーを持つindex（昇順）の転置インデックス。共通キーの無いペアはsim=0なので、
+  // minSim>0なら計算せずに除外できる（minSim<=0は全ペアが候補になるため使わない）
+  const usePostings = minSim > 0;
+  const postings = new Map<string, number[]>();
+  if (usePostings) {
+    for (let i = 0; i < n; i++) {
+      for (const k of keySets[i]) {
+        const list = postings.get(k);
+        if (list) list.push(i);
+        else postings.set(k, [i]);
+      }
+    }
+  }
+
+  // partnerMark[j] === i なら、jはiの相手として収集済み
+  const partnerMark = new Int32Array(n).fill(-1);
+  const partners = new Int32Array(n);
   for (let i = 0; i < n; i++) {
-    for (let j = i + 1; j < n; j++) {
-      const sim = keySimilarity(keysByIndex[i], keysByIndex[j], keyWeight);
+    let count = 0;
+    if (usePostings) {
+      for (const k of keySets[i]) {
+        const list = postings.get(k)!;
+        for (let p = list.length - 1; p >= 0 && list[p] > i; p--) {
+          const j = list[p];
+          if (partnerMark[j] === i) continue;
+          partnerMark[j] = i;
+          partners[count++] = j;
+        }
+      }
+      // 全ペア走査と同じ「jの昇順」で積む（同simの並び＝安定ソート後の順序を保つ）
+      partners.subarray(0, count).sort();
+    } else {
+      for (let j = i + 1; j < n; j++) partners[count++] = j;
+    }
+    for (let c = 0; c < count; c++) {
+      const j = partners[c];
+      const sim = similarity(i, j);
       if (sim < minSim) continue;
-      candidatesByIndex[i].push({ j, sim });
-      candidatesByIndex[j].push({ j: i, sim });
+      addCandidate(candidatesByIndex[i], j, sim);
+      addCandidate(candidatesByIndex[j], i, sim);
     }
   }
 
   const linkMap = new Map<string, GraphLink>();
   for (let i = 0; i < n; i++) {
-    const top = candidatesByIndex[i].sort((a, b) => b.sim - a.sim).slice(0, topK);
-    for (const { j, sim } of top) {
+    for (const { j, sim } of candidatesByIndex[i]) {
       const idA = ids[i];
       const idB = ids[j];
       const source = idA < idB ? idA : idB;
@@ -106,6 +169,7 @@ export function hashId(id: string): number {
 }
 
 export type SwayParams = { phase: number; freq: number; ampSeed: number };
+export type SwayOffset = { dx: number; dy: number; dz: number };
 
 // idから決定論的に位相・周波数係数・振幅シードを導出
 export function swayParamsForId(id: string): SwayParams {
@@ -121,11 +185,16 @@ export function swayParamsForId(id: string): SwayParams {
  * 振幅1.5〜2.5（カード幅16に対し控えめ）、周期5〜9秒相当。軸ごとに位相・周波数をずらし
  * 単純な円運動にならないようにする。純粋関数（同じid・tなら常に同じ値）
  */
-export function swayOffset(id: string, t: number): { dx: number; dy: number; dz: number } {
-  const { phase, freq, ampSeed } = swayParamsForId(id);
+export function swayOffset(id: string, t: number): SwayOffset {
+  return swayOffsetInto(swayParamsForId(id), t, { dx: 0, dy: 0, dz: 0 });
+}
+
+// swayOffsetの毎フレーム版: 事前計算済みのparamsを使い、outに書き込んで返す（割り当てなし）
+export function swayOffsetInto(params: SwayParams, t: number, out: SwayOffset): SwayOffset {
+  const { phase, freq, ampSeed } = params;
   const amp = 1.5 + ampSeed * 1.0;
-  const dx = amp * Math.sin(t * freq + phase);
-  const dy = amp * Math.sin(t * freq * 0.8 + phase * 1.3 + 1.0);
-  const dz = amp * Math.sin(t * freq * 1.1 + phase * 0.7 + 2.0);
-  return { dx, dy, dz };
+  out.dx = amp * Math.sin(t * freq + phase);
+  out.dy = amp * Math.sin(t * freq * 0.8 + phase * 1.3 + 1.0);
+  out.dz = amp * Math.sin(t * freq * 1.1 + phase * 0.7 + 2.0);
+  return out;
 }

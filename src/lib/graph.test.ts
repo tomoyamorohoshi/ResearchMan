@@ -14,8 +14,8 @@ import {
   type GraphData,
   type GraphLink,
   type GraphNode,
-} from "./graph.ts";
-import { caseGraphAdapter } from "./caseGraphAdapter.ts";
+} from "./graph";
+import { caseGraphAdapter } from "./caseGraphAdapter";
 
 type Opts<T> = Parameters<typeof buildGraphData<T>>[1];
 
@@ -86,6 +86,7 @@ test("buildGraphData: 合成データ（重み・重複キー・空キー・重�
     assertSame(items, itemOpts, `seed ${seed} (重みなし)`);
     assertSame(items, { ...itemOpts, keyWeight: weight, topK: 1, minSim: 0.5 }, `seed ${seed} (topK=1)`);
     assertSame(items, { ...itemOpts, keyWeight: weight, topK: 100, minSim: 1e-9 }, `seed ${seed} (minSim≈0)`);
+    assertSame(items, { ...itemOpts, keyWeight: weight, topK: 0 }, `seed ${seed} (topK=0)`);
   }
 });
 
