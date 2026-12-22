@@ -35,6 +35,37 @@ test("ポーズ中は、エンジン停止直後の座標上書きでポーズ�
   });
 });
 
+// ON 中の絞り込み解除で増えたノードや、rect が無くて置かれなかったノードは原点に残さない
+test("ポーズ中に追加されたノードはレイアウト位置に置き、置済みのノードは動かさない", async () => {
+  (globalThis as unknown as { window: unknown }).window = globalThis;
+  const { default: ThreeForceGraph } = await import("three-forcegraph");
+  const phase = { current: "idle" };
+  const graph = new ThreeForceGraph();
+  holdPosedPositions(graph, phase);
+  const objects = new Map<string, THREE.Group>();
+  const a = { id: "a" };
+  graph
+    .nodeThreeObject((node) => {
+      const group = new THREE.Group();
+      objects.set((node as { id: string }).id, group);
+      return group;
+    })
+    .warmupTicks(1)
+    .cooldownTicks(0)
+    .graphData({ nodes: [a], links: [] });
+  await new Promise((resolve) => setTimeout(resolve, 50));
+  graph.tickFrame();
+  phase.current = "posed";
+  objects.get("a")!.position.set(1, 2, 3);
+  const b: { id: string; x?: number; y?: number; z?: number } = { id: "b" };
+  graph.graphData({ nodes: [a, b], links: [] });
+  await new Promise((resolve) => setTimeout(resolve, 50));
+  graph.tickFrame();
+  assert.deepEqual(objects.get("a")!.position.toArray(), [1, 2, 3]);
+  assert.notDeepEqual(objects.get("b")!.position.toArray(), [0, 0, 0]);
+  assert.deepEqual(objects.get("b")!.position.toArray(), [b.x, b.y, b.z]);
+});
+
 // linkVisibility の切替はエンジン再開を次のタスクへ遅らせるので、座標の上書きは
 // モーフ開始後にも届く。その時点の自前トゥイーン座標を失ってはいけない
 for (const morphing of ["toLayout", "toPlane"]) {

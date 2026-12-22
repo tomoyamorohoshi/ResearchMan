@@ -3,19 +3,26 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import * as THREE from "three";
 import { createGraphBatch } from "./graphBatch";
-import { createNodeObject, getUserData, setNodeNear, warmThumbnailCache } from "./graphSprites";
+import { createNodeObject, getUserData, setNodeHover, setNodeNear, warmThumbnailCache } from "./graphSprites";
 
 // ── DOM の代役 ─────────────────────────────
 // drawImage に時間がかかる状況（同期デコード）を作る
 let slowDrawMs = 0;
+// canvas の生成と drawImage の回数
+let canvasCreated = 0;
+let drawCalls = 0;
+const busy = (ms: number) => {
+  const until = performance.now() + ms;
+  while (performance.now() < until);
+};
 const noopCtx = () =>
   new Proxy({} as Record<string, unknown>, {
     get: (target, prop: string) => {
       if (prop === "measureText") return (s: string) => ({ width: s.length * 20 });
       if (prop === "drawImage")
         return () => {
-          const until = performance.now() + slowDrawMs;
-          while (performance.now() < until);
+          drawCalls++;
+          busy(slowDrawMs);
         };
       return prop in target ? target[prop] : () => {};
     },
@@ -23,6 +30,7 @@ const noopCtx = () =>
 const g = globalThis as unknown as Record<string, unknown>;
 g.document = {
   createElement: () => {
+    canvasCreated++;
     const ctx = noopCtx();
     return { width: 0, height: 0, getContext: () => ctx };
   },
@@ -80,11 +88,16 @@ function setup(options: Parameters<typeof createGraphBatch>[1] = {}) {
   const scene = new THREE.Scene();
   let nodes: FakeNode[] = [];
   let uploads = 0;
+  const inits: THREE.Texture[] = [];
+  let slowInitMs = 0;
   const domElement = new EventTarget();
   const renderer = {
     capabilities: { maxTextureSize: 4096 },
     domElement,
-    initTexture() {},
+    initTexture(texture: THREE.Texture) {
+      inits.push(texture);
+      busy(slowInitMs);
+    },
     copyTextureToTexture() {
       uploads++;
     },
@@ -104,6 +117,10 @@ function setup(options: Parameters<typeof createGraphBatch>[1] = {}) {
     batch,
     domElement,
     uploads: () => uploads,
+    inits,
+    slowInit(ms: number) {
+      slowInitMs = ms;
+    },
     setNodes(next: FakeNode[]) {
       for (const n of nodes) scene.remove(n.__threeObj);
       nodes = next;
@@ -316,18 +333,127 @@ test("読み込み中の近距離Spriteは main と同じく RM を表示する"
   assert.equal(getUserData(group).image.material.visible, true);
 });
 
-test("読み込み済みでセルが無い大きいノードは、時間の上限を超えてもすぐSpriteにする", async () => {
+const maps = (node: FakeNode) => {
+  const { image, label } = getUserData(node.__threeObj);
+  return [image.material.map, label.material.map];
+};
+
+test("近景用テクスチャはノード生成時に作り、near/far の切替では作り直さない", async () => {
+  autoDecode = true;
+  const nodes = await makeNodes(8);
+  const created = nodes.map(maps);
+  assert.ok(created.flat().every(Boolean), "生成時にテクスチャがある");
+  const s = setup();
+  s.setNodes(nodes);
+  for (let i = 0; i < 3; i++) {
+    s.frame(FAR);
+    await tick();
+  }
+  assert.equal(nearCount(nodes), 0);
+  const versions = created.flat().map((t) => t!.version);
+  canvasCreated = 0;
+  drawCalls = 0;
+  for (const distance of [NEAR, FAR, NEAR]) s.frame(distance);
+  assert.equal(nearCount(nodes), 8);
+  assert.equal(canvasCreated, 0);
+  assert.equal(drawCalls, 0);
+  nodes.forEach((n, i) => maps(n).forEach((t, k) => assert.equal(t, created[i][k])));
+  assert.deepEqual(created.flat().map((t) => t!.version), versions);
+  s.batch.dispose();
+});
+
+test("遠景ノードのテクスチャは、大きく映る順に1フレーム4ms以内で少しずつGPUへ送る", async () => {
+  autoDecode = true;
+  const nodes = await makeNodes(6);
+  nodes.forEach((n, i) => n.__threeObj.position.set(0, 0, i * 40)); // 後ろの番号ほど手前
+  const s = setup();
+  s.setNodes(nodes);
+  s.slowInit(6);
+  s.frame(FAR);
+  assert.equal(nearCount(nodes), 6); // セルが無い間は Sprite（three が描画時に送る）
+  assert.equal(s.inits.length, 0);
+  await tick();
+  s.frame(FAR);
+  assert.equal(nearCount(nodes), 0);
+  assert.equal(s.inits.length, 1);
+  assert.equal(s.inits[0], maps(nodes[5])[0]);
+  s.slowInit(0);
+  s.frame(FAR);
+  s.frame(FAR);
+  assert.equal(s.inits.length, 12);
+  assert.equal(new Set(s.inits).size, 12, "同じものを送り直さない");
+  s.batch.dispose();
+});
+
+test("読み込み中の画像テクスチャはGPUへ先送りしない", () => {
+  const node = {
+    __threeObj: createNodeObject({ id: "hi", title: "hi", thumbSources: ["/t/hang-init.webp"] }),
+    id: "hi",
+  };
+  const s = setup();
+  s.setNodes([node]);
+  s.frame(FAR);
+  s.frame(FAR);
+  assert.equal(s.inits.length, 1); // ラベルだけ
+  assert.equal(s.inits[0], maps(node)[1]);
+  s.batch.dispose();
+});
+
+test("アトラスへの登録は1フレーム4msの枠で打ち切る", async () => {
   autoDecode = false;
   const nodes = await makeNodes(8);
   const s = setup();
   s.setNodes(nodes);
-  slowDrawMs = 6;
+  s.frame(FAR);
+  await finishDecodes();
+  const before = s.uploads();
+  slowDrawMs = 5;
   try {
-    s.frame(NEAR);
+    s.frame(FAR);
   } finally {
     slowDrawMs = 0;
   }
-  assert.equal(nearCount(nodes), 8);
-  await finishDecodes();
+  assert.equal(s.uploads() - before, 1);
+  s.batch.dispose();
+});
+
+test("近景の画像は不透明として描き（奥の遠景ラベルに上書きされない）、ホバー中だけ前面化する", () => {
+  const group = createNodeObject({ id: "o", title: "o", thumbSources: ["/t/o.webp"] });
+  const { image } = getUserData(group);
+  const opaque = () => {
+    assert.equal(image.material.transparent, false);
+    assert.equal(image.material.depthWrite, true);
+    assert.equal(image.material.depthTest, true);
+  };
+  opaque();
+  setNodeHover(group, true);
+  // 不透明の物より後に描くため、ホバー中は半透明パスに入れる
+  assert.equal(image.material.transparent, true);
+  assert.equal(image.material.depthTest, false);
+  assert.equal(image.renderOrder, 1);
+  setNodeHover(group, false);
+  opaque();
+});
+
+test("2000件でも、near/far を切り替える1フレームでは canvas を作らず上限内に収まる", async () => {
+  autoDecode = true;
+  const nodes = await makeNodes(2000);
+  const s = setup();
+  s.setNodes(nodes);
+  for (let i = 0; i < 400 && (i === 0 || nearCount(nodes) > 0); i++) {
+    s.frame(FAR);
+    await tick();
+  }
+  assert.equal(nearCount(nodes), 0);
+  canvasCreated = 0;
+  drawCalls = 0;
+  const times = [NEAR, FAR].map((distance) => {
+    const start = performance.now();
+    s.frame(distance);
+    return performance.now() - start;
+  });
+  assert.equal(canvasCreated, 0);
+  assert.equal(drawCalls, 0);
+  assert.ok(Math.max(...times) < 100, `切替1フレームが長い: ${times.join(", ")}ms`);
   s.batch.dispose();
 });
