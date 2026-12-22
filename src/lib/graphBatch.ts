@@ -406,20 +406,24 @@ export function createGraphBatch(
       const forced = data.hovered || data.pinned;
 
       let card = cards.get(data.thumbKey);
+      // 画像は読めているがセルがまだ無い
+      let awaiting = false;
       if (!card) {
         const img = getCachedThumbnail(data.thumbKey);
         if (img === null) card = placeholder;
         else if (img) {
+          awaiting = true;
           if (inView) decoder.request(data.thumbKey, img);
           else offscreen.push([data.thumbKey, img]);
         }
       }
 
       let near = nextNear(data.near, size, inView, forced);
-      // アトラスの用意ができるまではSpriteを残す
-      if (data.near && (!card || !text)) near = true;
+      // 画像を出せるノードはアトラスの用意ができるまでSpriteを残す（画像→RMに戻さない）
+      if (data.near && (awaiting || !text)) near = true;
       if (near && !data.near) {
-        if (forced) setNodeNear(group, true);
+        // セルが無いまま遠景にすると画像のあるノードがRMになるので、上限を待たない
+        if (forced || awaiting) setNodeNear(group, true);
         else if (promoteBudget.available()) promoteBudget.run(() => setNodeNear(group, true));
         else near = false;
       } else {
@@ -430,7 +434,9 @@ export function createGraphBatch(
         continue;
       }
 
-      if (card) cardPages[card.page].push(x, y, z, image.scale.x || SPRITE_W, image.scale.y, card.uv, 1);
+      // 画像が未ロードの間は main と同じく RM（空白にしない）
+      const cell = card ?? placeholder;
+      cardPages[cell.page].push(x, y, z, image.scale.x || SPRITE_W, image.scale.y, cell.uv, 1);
 
       const alpha = label.material.opacity;
       if (alpha <= 0 || !text) continue;
