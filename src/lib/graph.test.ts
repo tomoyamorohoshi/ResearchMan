@@ -5,7 +5,6 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import {
   buildGraphData,
-  keySimilarity,
   swayOffset,
   swayOffsetInto,
   swayParamsForId,
