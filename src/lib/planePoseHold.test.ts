@@ -34,3 +34,28 @@ test("ポーズ中は、エンジン停止直後の座標上書きでポーズ�
     }, 50);
   });
 });
+
+// linkVisibility の切替はエンジン再開を次のタスクへ遅らせるので、座標の上書きは
+// モーフ開始後にも届く。その時点の自前トゥイーン座標を失ってはいけない
+for (const morphing of ["toLayout", "toPlane"]) {
+  test(`モーフ中(${morphing})は、遅れて届くエンジン再開でトゥイーン座標が上書きされない`, async () => {
+    (globalThis as unknown as { window: unknown }).window = globalThis;
+    const { default: ThreeForceGraph } = await import("three-forcegraph");
+    const phase = { current: "idle" };
+    const group = new THREE.Group();
+    const graph = new ThreeForceGraph();
+    holdPosedPositions(graph, phase);
+    graph
+      .nodeThreeObject(() => group)
+      .warmupTicks(1)
+      .cooldownTicks(0)
+      .graphData({ nodes: [{ id: "a" }], links: [] });
+    await new Promise((resolve) => setTimeout(resolve, 50));
+    graph.tickFrame();
+    phase.current = morphing;
+    group.position.set(1, 2, 3);
+    graph.resetCountdown();
+    graph.tickFrame();
+    assert.deepEqual(group.position.toArray(), [1, 2, 3]);
+  });
+}
