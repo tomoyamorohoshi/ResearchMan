@@ -15,7 +15,7 @@
 // --sway=<prefix> は揺れ・自動回転ありで連続フレームを撮る（ちらつき・LOD境目の確認用）。
 // どちらもカメラ操作は three.js の __THREE_DEVTOOLS__ 通知で scene を掴んで行う（製品コードには触れない）。
 import { spawn } from "node:child_process";
-import { mkdirSync, readFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { chromium } from "playwright";
 import { buildGraphData } from "../src/lib/graph.ts";
@@ -383,13 +383,16 @@ function startProbe() {
       Object.assign(s, { blank: 0, imageToRm: 0, unloadedRm: 0, gridToRm: 0 });
       // 遠景の描画内容: ノード位置 → RMセルかどうか
       const far = new Map();
+      // RMセルはアトラス1ページ目の左上だけ（2ページ目以降の左上は普通の画像）
+      const firstPage = map.scene.children.find((o) => o.geometry?.isInstancedBufferGeometry && !o.material.transparent);
+      const isRmCell = (o, uv, i) => o === firstPage && uv[i * 4] < 2 / 4096 && uv[i * 4 + 1] < 2 / 4096;
       for (const o of map.scene.children) {
         const geo = o.geometry;
         if (!o.visible || !geo?.isInstancedBufferGeometry || o.material.transparent) continue;
         const pos = geo.getAttribute("iPos").array;
         const uv = geo.getAttribute("iUv").array;
         for (let i = 0; i < geo.instanceCount; i++) {
-          far.set(at(pos[i * 3], pos[i * 3 + 1], pos[i * 3 + 2]), uv[i * 4] < 2 / 4096 && uv[i * 4 + 1] < 2 / 4096);
+          far.set(at(pos[i * 3], pos[i * 3 + 1], pos[i * 3 + 2]), isRmCell(o, uv, i));
         }
       }
       for (const g of map.groups) {
@@ -397,6 +400,15 @@ function startProbe() {
         const { image, label, thumbKey } = g.userData;
         s.nodes++;
         const rm = () => {
+          // 画面上で最も大きく出た「RM」（カメラ直前を横切るノードの確認用）
+          const cam = map.camera;
+          const m = g.matrixWorld.elements;
+          const v = cam.matrixWorldInverse.elements;
+          const depth = -(v[2] * m[12] + v[6] * m[13] + v[10] * m[14] + v[14]);
+          const px = depth > cam.near ? Math.round((image.scale.x * cam.projectionMatrix.elements[5] * innerHeight) / 2 / depth) : 0;
+          if (px > (s.bigRm?.px ?? 0)) {
+            s.bigRm = { px, depth: Math.round(depth), camZ: Math.round(cam.position.z), scale: Math.round(image.scale.x), sprite: image.visible, label: label.material.opacity };
+          }
           if (shown.has(thumbKey)) s.imageToRm++;
           else s.unloadedRm++;
           if (window.__gridLoaded.some((src) => thumbKey === src)) s.gridToRm++;
@@ -430,7 +442,7 @@ function startProbe() {
           s.cards += geo.instanceCount;
           const uv = geo.getAttribute("iUv").array;
           for (let i = 0; i < geo.instanceCount; i++) {
-            if (uv[i * 4] < 2 / 4096 && uv[i * 4 + 1] < 2 / 4096) s.placeholder++;
+            if (isRmCell(o, uv, i)) s.placeholder++;
           }
         }
       }
@@ -458,6 +470,8 @@ function stopProbe() {
     placeholderInstancesMax: max((x) => x.placeholder),
     nearFirst: s[0]?.near,
     nearLast: s.at(-1)?.near,
+    bigRm: s.reduce((best, x) => ((x.bigRm?.px ?? 0) > (best?.px ?? 0) ? x.bigRm : best), null),
+    bigRmFrames: s.filter((x) => (x.bigRm?.px ?? 0) > 450).length,
   };
 }
 
@@ -581,7 +595,14 @@ function countMissing() {
   for (const o of map.scene.children) {
     if (o.visible && o.geometry?.isInstancedBufferGeometry && !o.material.transparent) cards += o.geometry.instanceCount;
   }
-  return { nodes, near, cards, missing: nodes - near - cards };
+  // draw callの内訳: 見えている描画オブジェクトの数
+  const drawn = {};
+  map.scene.traverseVisible((o) => {
+    if (!o.isMesh && !o.isLine && !o.isSprite) return;
+    const kind = o.geometry?.isInstancedBufferGeometry ? (o.material.transparent ? "labelBatch" : "cardBatch") : o.type;
+    drawn[kind] = (drawn[kind] ?? 0) + 1;
+  });
+  return { nodes, near, cards, missing: nodes - near - cards, drawn };
 }
 
 // 長いフレーム（50ms超の連続した非idle区間）の中で、時間を使った関数
@@ -630,9 +651,11 @@ async function burst(browser, prefix) {
   const report = async (name, rec) => {
     const squares = [];
     for (const f of rec.frames) squares.push(await page.evaluate(countPlaceholderPixels, f.data));
+    const worst = squares.indexOf(Math.max(0, ...squares));
+    if (worst >= 0) writeFileSync(`${prefix}-${name}-max-rm.png`, Buffer.from(rec.frames[worst].data, "base64"));
     console.log(
       `${name}:`,
-      JSON.stringify({ ...rec.probe, screenFrames: rec.frames.length, placeholderPixelsMax: Math.max(0, ...squares) }),
+      JSON.stringify({ ...rec.probe, screenFrames: rec.frames.length, placeholderPixelsMax: Math.max(0, ...squares), worstFrame: worst }),
     );
     await sheet(browser, rec.frames, `${prefix}-${name}.png`);
   };
