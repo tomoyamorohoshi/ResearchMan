@@ -1,13 +1,16 @@
 "use client";
 
-// 事例詳細ページのヒーロー画像に重ねる、管理者専用の★・ゴミ箱ボタン。
+// 事例詳細ページの管理者専用★・ゴミ箱ボタン。画像事例はヒーロー画像に重ね、
+// 動画事例は再生後の iframe の操作を塞がないようメディア直下に置く（placement="below"）。
 // 状態と保存先は一覧カード(CaseCard)と同じ useFavorites / useTrash を使う。
 import { useAdmin } from "@/hooks/useAdmin";
 import { useFavorites } from "@/hooks/useFavorites";
 import { useTrash } from "@/hooks/useTrash";
 import { selectCaseAdminView } from "@/lib/caseAdminView";
 
-export default function CaseAdminActions({ id }: { id: string }) {
+type Placement = "overlay" | "below";
+
+export default function CaseAdminActions({ id, placement }: { id: string; placement?: Placement }) {
   const { isAdmin, ready } = useAdmin();
   const { favorites, toggle: toggleFavorite, mounted: favoritesMounted } = useFavorites();
   const { trashed, toggle: toggleTrash, mounted: trashMounted } = useTrash();
@@ -16,6 +19,7 @@ export default function CaseAdminActions({ id }: { id: string }) {
   return (
     <CaseAdminButtons
       {...view}
+      placement={placement}
       onToggleFavorite={() => toggleFavorite(id)}
       onToggleTrash={() => toggleTrash(id)}
     />
@@ -25,26 +29,41 @@ export default function CaseAdminActions({ id }: { id: string }) {
 type ButtonsProps = {
   isFavorite: boolean;
   isTrashed: boolean;
+  placement?: Placement;
   onToggleFavorite: () => void;
   onToggleTrash: () => void;
 };
 
-// 明るい画像の上でも見えるよう、ボタンに薄い下地を敷く（アイコンと色は一覧カードと同じ）
+// 白い画像の上でもアイコンが3:1以上になる濃さの下地を敷く。
+// focusリングは白の内側＋暗色の外側の二重で、どの画像の上でも見える
 const BUTTON_CLASS =
-  "w-7 h-7 flex items-center justify-center rounded-full bg-black/40 transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600";
+  "w-7 h-7 flex items-center justify-center rounded-full bg-black/65 transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-white focus-visible:shadow-[0_0_0_4px_rgba(0,0,0,0.85)]";
 
-export function CaseAdminButtons({ isFavorite, isTrashed, onToggleFavorite, onToggleTrash }: ButtonsProps) {
+// below: VideoPlayer の下余白(mb-8)を詰めてメディア直下の右寄せにする
+const WRAPPER_CLASS: Record<Placement, string> = {
+  overlay: "absolute top-2 right-2 z-10 flex items-center gap-1",
+  below: "flex items-center justify-end gap-1 -mt-6 mb-3",
+};
+
+export function CaseAdminButtons({
+  isFavorite,
+  isTrashed,
+  placement = "overlay",
+  onToggleFavorite,
+  onToggleTrash,
+}: ButtonsProps) {
   return (
-    <div className="absolute top-2 right-2 z-10 flex items-center gap-1">
+    <div className={WRAPPER_CLASS[placement]}>
       {isTrashed && (
         <span className="text-[10px] font-black leading-none px-1.5 py-1 bg-red-600 text-white">ゴミ箱</span>
       )}
       <button
         type="button"
         onClick={onToggleTrash}
-        aria-label={isTrashed ? "復元" : "ごみ箱に入れる"}
+        aria-label="ゴミ箱"
         aria-pressed={isTrashed}
-        className={`${BUTTON_CLASS} ${isTrashed ? "text-white/80 hover:text-emerald-300" : "text-white/80 hover:text-red-300"}`}
+        title={isTrashed ? "クリックで復元" : "クリックでゴミ箱に入れる"}
+        className={`${BUTTON_CLASS} ${isTrashed ? "text-white hover:text-emerald-300" : "text-white hover:text-red-300"}`}
       >
         {isTrashed ? (
           // 復元アイコン（undo矢印）
@@ -52,7 +71,7 @@ export function CaseAdminButtons({ isFavorite, isTrashed, onToggleFavorite, onTo
             <path strokeLinecap="round" strokeLinejoin="round" d="M9 15L4 10m0 0l5-5m-5 5h11a4 4 0 014 4v1" />
           </svg>
         ) : (
-          // ごみ箱アイコン
+          // ゴミ箱アイコン
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} className="w-4 h-4 drop-shadow" aria-hidden="true">
             <path
               strokeLinecap="round"
@@ -65,9 +84,10 @@ export function CaseAdminButtons({ isFavorite, isTrashed, onToggleFavorite, onTo
       <button
         type="button"
         onClick={onToggleFavorite}
-        aria-label={isFavorite ? "お気に入りを解除" : "お気に入りに追加"}
+        aria-label="お気に入り"
         aria-pressed={isFavorite}
-        className={`${BUTTON_CLASS} ${isFavorite ? "text-yellow-400" : "text-white/80 hover:text-yellow-300"}`}
+        title={isFavorite ? "クリックでお気に入りを解除" : "クリックでお気に入りに追加"}
+        className={`${BUTTON_CLASS} ${isFavorite ? "text-yellow-400" : "text-white hover:text-yellow-300"}`}
       >
         <svg
           viewBox="0 0 24 24"

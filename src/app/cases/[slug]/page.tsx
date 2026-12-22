@@ -56,25 +56,28 @@ export default async function CasePage({
       </header>
       <div className="max-w-3xl mx-auto px-4 py-10">
 
-        <div className="relative">
         {c.videoId ? (
-          <VideoPlayer videoId={c.videoId} title={c.title} placeholder={placeholder} />
+          <>
+            <VideoPlayer videoId={c.videoId} title={c.title} placeholder={placeholder} />
+            <CaseAdminActions id={c.id} placement="below" />
+          </>
         ) : (
-          <div
-            className="relative aspect-video rounded-xl overflow-hidden mb-8 bg-gray-100 bg-cover bg-center"
-            style={{ backgroundImage: `url("${placeholder}")` }}
-          >
-            <Image
-              src={c.thumbnail}
-              alt={c.title}
-              fill
-              className="object-cover"
-              priority
-            />
+          <div className="relative">
+            <div
+              className="relative aspect-video rounded-xl overflow-hidden mb-8 bg-gray-100 bg-cover bg-center"
+              style={{ backgroundImage: `url("${placeholder}")` }}
+            >
+              <Image
+                src={c.thumbnail}
+                alt={c.title}
+                fill
+                className="object-cover"
+                priority
+              />
+            </div>
+            <CaseAdminActions id={c.id} />
           </div>
         )}
-        <CaseAdminActions id={c.id} />
-        </div>
 
         <div className="flex flex-wrap gap-2 mb-4">
           {c.categories.map((cat) => (
