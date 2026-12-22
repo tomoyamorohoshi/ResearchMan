@@ -3,7 +3,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import * as THREE from "three";
 import { createGraphBatch } from "./graphBatch";
-import { createNodeObject, getUserData, warmThumbnailCache } from "./graphSprites";
+import { createNodeObject, getUserData, setNodeNear, warmThumbnailCache } from "./graphSprites";
 
 // ── DOM の代役 ─────────────────────────────
 const noopCtx = () =>
@@ -28,7 +28,7 @@ g.Image = class {
   private url = "";
   set src(v: string) {
     this.url = v;
-    queueMicrotask(() => this.onload());
+    queueMicrotask(() => (v.includes("fail") ? this.onerror() : this.onload()));
   }
   get src() {
     return this.url;
@@ -36,7 +36,7 @@ g.Image = class {
 };
 g.fetch = async () => ({ ok: true, blob: async () => ({}) });
 let autoDecode = false;
-let pendingDecodes: Array<() => void> = [];
+const pendingDecodes: Array<() => void> = [];
 g.createImageBitmap = () =>
   new Promise((resolve) => {
     const done = () => resolve({ width: 128, height: 128, close() {} });
@@ -282,4 +282,14 @@ test("遠景ラベルはクラスタ見出しと奥行き順に重なる", async
     }
   }
   s.batch.dispose();
+});
+
+test("画像の読み込み中はSpriteの画像を出さず、完了か失敗確定で出す", async () => {
+  const groups = ["/t/loading.webp", "/t/fail.webp"].map((url) =>
+    createNodeObject({ id: url, title: url, thumbSources: [url] })
+  );
+  for (const group of groups) setNodeNear(group, true);
+  for (const group of groups) assert.equal(getUserData(group).image.material.visible, false);
+  for (let i = 0; i < 4; i++) await tick();
+  for (const group of groups) assert.equal(getUserData(group).image.material.visible, true);
 });
