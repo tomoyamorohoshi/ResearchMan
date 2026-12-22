@@ -34873,5 +34873,209 @@
         "desc": "素材を渡してチャットで指示すると、コーディングAIが動画を編集してくれるツール。"
       }
     ]
+  },
+  {
+    "id": "2026-12-22-1",
+    "date": "2026-12-22",
+    "title": "首をかしげて聴くドラキュラ",
+    "pattern": "文脈×技術",
+    "seed": "Give Blood with Draculaの献血中に、頭の傾きで操作するbFaaaPを使い、首筋をさらすほど朗読の残響が深まる仕掛けにしたら、動けない時間が吸血される演技に変わるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "give-blood-with-dracula-2026",
+        "title": "Give Blood with Dracula",
+        "desc": "献血で拘束される時間を、小説『ドラキュラ』の朗読を聴く時間に変えた取り組み。"
+      },
+      {
+        "type": "tech",
+        "id": "bfaaap",
+        "title": "bFaaaP (barrier-Free assist as a Pedal)",
+        "desc": "頭の傾きをiPhoneで読み取り、ピアノのペダルを手足を使わず操作できる支援楽器の仕組み。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-22-2",
+    "date": "2026-12-22",
+    "title": "頬の横に出勤する分身の手",
+    "pattern": "文脈×技術",
+    "seed": "分身ロボットカフェ DAWN ver.βで働く人の相づちを、同僚の顔のそばで動くEmoMimeの手に届けたら、外出できない人が頬をつつき、耳打ちもする「いちばん近い同僚」になれるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "dawn-ver-2018",
+        "title": "分身ロボットカフェ DAWN ver.β",
+        "desc": "外出が難しい重い障がいのある人が、分身ロボットを遠隔操作して接客するカフェ。"
+      },
+      {
+        "type": "tech",
+        "id": "emomime",
+        "title": "EmoMime",
+        "desc": "顔のすぐそばでも安全に動く手の形のロボットアームで、表情やしぐさを大きく伝える装置。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-22-3",
+    "date": "2026-12-22",
+    "title": "汗で開く運転復帰の合図",
+    "pattern": "文脈×技術",
+    "seed": "R Platesの思いやりを車内にも広げ、汗に反応して開くbioLogicの納豆菌生地をシートベルトカバーにしたら、「まだ怖い」と言えない復帰ドライバーの緊張が、同乗者にそっと伝わるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "mycar-tyre-auto-r-plates",
+        "title": "R Plates",
+        "desc": "事故などから運転に戻る人が車に貼り、周囲に思いやりを促すプレートを配った施策。"
+      },
+      {
+        "type": "tech",
+        "id": "biologic",
+        "title": "bioLogic",
+        "desc": "湿度で伸び縮みする納豆菌を生地に印刷し、汗や体温に反応して開閉させるウェアの研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-22-4",
+    "date": "2026-12-22",
+    "title": "コピペで増える代弁者",
+    "pattern": "文脈×技術",
+    "seed": "Abolish Paragraph 219Aの「医師の代わりに一般人が伝える」構図にCharAIを掛け、短い台本テキストで動くキャラを配れば、コピペするだけで誰もが代弁者を増やせて、情報を止めきれなくなるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "terre-des-femmes-abolish-paragraph-219a",
+        "title": "Abolish Paragraph 219A",
+        "desc": "医師が中絶情報を公表できない法律に抗議し、一般の人を情報の伝え手にしたSNS施策。"
+      },
+      {
+        "type": "tech",
+        "id": "charai",
+        "title": "CharAI",
+        "desc": "短いテキストの台本で、2Dの人物キャラクターを歩かせたり話させたりできる公開ソフト。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-22-5",
+    "date": "2026-12-22",
+    "title": "気温を回せる街のつまみ",
+    "pattern": "文脈×技術",
+    "seed": "Los Santos +3ºCの「今の街」と「暑くなった街」の言葉の差を、ComfyUI-Dialsで約14KBのつまみにしたら、観客が自分の手で+0℃から+3℃へ回し、戻したくなる体験を作れるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "greenpeace-los-santos-3oc",
+        "title": "Los Santos +3ºC",
+        "desc": "ゲームGTA Vの街を気温が3℃上がった姿に作り替え、気候危機を体験させた施策。"
+      },
+      {
+        "type": "tech",
+        "id": "comfyui-dials",
+        "title": "ComfyUI-Dials",
+        "desc": "2つの指示文の差を小さなスライダーに変え、生成する映像の様子を数値で調整する道具。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-22-6",
+    "date": "2026-12-22",
+    "title": "体型を越える一足の系譜",
+    "pattern": "文脈×技術",
+    "seed": "Superstarが文化を越えて受け継がれた歴史に、Toyxyz Blender Retargeterを掛け、往年のステップを幼児体型や巨人に移していけば、「誰の足にも継げる」継承の映像ができそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "adidas-superstar",
+        "title": "Superstar",
+        "desc": "バスケ用の靴がヒップホップやスケートに受け継がれた歴史を、時代を行き来して描く映像。"
+      },
+      {
+        "type": "tech",
+        "id": "toyxyz-blender-retargeter",
+        "title": "Toyxyz Blender Retargeter",
+        "desc": "体型が違うキャラ同士で、歩幅や足の接地を自動で合わせながら動きを移し替える追加機能。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-22-7",
+    "date": "2026-12-22",
+    "title": "目で聴くループ楽団",
+    "pattern": "技術×技術",
+    "seed": "StemgenRTで曲をリアルタイムに4分割し、C1連続モーション生成ツールの踊りループを各パートの4体に割り当てたら、ドラムが抜けた瞬間に1体だけ立ち尽くす「目で聴くDJ」ができそう。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "stemgenrt",
+        "title": "StemgenRT",
+        "desc": "再生中の曲を歌・ドラム・ベース・その他の4つに、ほぼ遅れなく分けるプラグイン。"
+      },
+      {
+        "type": "tech",
+        "id": "akasaki-c1-loop-motion-tool",
+        "title": "C1連続 in-loop-out モーション生成ツール",
+        "desc": "撮った人の動きの一部から、つなぎ目が滑らかな繰り返しアニメーションを自動で作る道具。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-22-8",
+    "date": "2026-12-22",
+    "title": "きのこが口ずさむ新曲",
+    "pattern": "技術×技術",
+    "seed": "Fungal Computerで記録した菌糸の電気の脈を音に変え、tsovに鼻歌として聞かせて楽譜化したら、湿度や刺激で曲調が変わる「きのこが作曲者」の音楽レーベルを立ち上げられるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "fungal-computer",
+        "title": "Fungal Computer（菌糸体メムリスタ／きのこコンピューティング）",
+        "desc": "キノコの根のような菌糸に電極を刺し、電気信号を記録して計算などに使う研究。"
+      },
+      {
+        "type": "tech",
+        "id": "tsov",
+        "title": "tsov (the shape of voice)",
+        "desc": "鼻歌を楽譜データに起こし、AIとの会話で編曲や書き出しまで進められる音楽制作ソフト。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-22-9",
+    "date": "2026-12-22",
+    "title": "掃除で消える記憶の展示",
+    "pattern": "転用",
+    "seed": "Gaussian Splat Cleanup HDAが取り除く浮遊物やノイズだけを逆に集めて空間に展示したら、写したかった物ではなく、撮影の場に漂っていた「記憶の削りかす」を見せる追悼表現になるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "gaussian-splat-cleanup-hda",
+        "title": "Gaussian Splat Cleanup HDA",
+        "desc": "写真などから作った3Dデータの重複点やノイズ、浮遊物を自動で掃除する無料ツール。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-22-10",
+    "date": "2026-12-22",
+    "title": "ぼんやりで選ぶ謎の箱",
+    "pattern": "転用",
+    "seed": "Box Mystèreの「中身はお楽しみ」に、ComfyUI-KMSの安いプレビューを転用し、客がぼやけた絵から1枚選ぶとその箱の中身が鮮明に仕上がる、注文自体がくじになる売り場を作れるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "box-myst-re-free-reef-burger-king-france-2026",
+        "title": "Box Mystère × Free「Reef」（Burger King France）",
+        "desc": "架空の競合の世界に便乗し、中身がランダムな4品入りの10ユーロの箱を売った施策。"
+      },
+      {
+        "type": "tech",
+        "id": "comfyui-kms",
+        "title": "ComfyUI-KMS（Multi-Choice KSampler）",
+        "desc": "画像を完成させる前に粗い下見で構図を比べ、選んだ1つだけを仕上げる拡張機能。"
+      }
+    ]
   }
 ]
