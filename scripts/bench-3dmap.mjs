@@ -8,6 +8,7 @@
 //   scriptMsPerFrame  同区間のメインスレッドJS時間/フレーム（CDP ScriptDuration）
 //   textures / drawCalls  WebGL呼び出しを数えた値（renderer.info.memory.textures / render.calls 相当）
 //   heapMB       performance.memory.usedJSHeapSize
+//   rtMaxMs/rtP95Ms  上記の後、遠近を5往復（片道1.2秒）したときの最長/p95フレーム時間（mainのビルドにも使える）
 //   buildGraphMs buildGraphData の全件所要時間（Node単体）
 // --shot は reduced-motion（揺れ・自動回転なし）で3D全景を撮る。外部ホストへの通信は遮断する。
 // --shots=<prefix> は reduced-motion で <prefix>-{a,b,c,d,e}.png（全景/クリック接近/ホバー/整列/全景ホバー）を撮る。
@@ -111,6 +112,7 @@ async function openPage(browser, extra = {}) {
   const context = await browser.newContext({ viewport: VIEWPORT, deviceScaleFactor: 1, ...extra });
   await context.route("**/*", allowLocal);
   await context.addInitScript(initScript);
+  await context.addInitScript(sceneHook);
   const page = await context.newPage();
   await page.goto(BASE, { waitUntil: "load" });
   await page.waitForFunction(() => /[1-9]\d* items/.test(document.body.innerText), null, { timeout: 60_000 });
@@ -171,6 +173,7 @@ async function measureOnce(browser) {
       gpu: dbg ? gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL) : "unknown",
     };
   });
+  const rt = await roundTrip(page);
   await context.close();
 
   const sortedFrames = [...idle.frames].sort((a, b) => a - b);
@@ -183,6 +186,8 @@ async function measureOnce(browser) {
     drawCalls: median(idle.draws),
     textures: info.textures,
     heapMB: round(info.heapMB, 0),
+    rtMaxMs: rt.max,
+    rtP95Ms: rt.p95,
     gpu: info.gpu,
   };
 }
@@ -363,29 +368,53 @@ async function swayFrames(browser, prefix) {
 
 // --burst=<prefix>: LOD切替の途中フレームを検査する。ONモーフ/ズームアウト/パネルを閉じる途中を
 // 画面配信で全コマ取り、0.1秒間隔の10コマを番号付きで並べる。プレースホルダ色の正方形と、
-// 描かれていないノード/ラベルの数を数値で出す。最後に遠近の往復で最長フレーム時間を測る。
+// 描かれていないノード/ラベル、画像が出た後に「RM」へ戻ったノードの数を数値で出す。最後に遠近の往復で最長フレーム時間を測る。
 function startProbe() {
   const samples = (window.__samples = []);
   window.__probing = true;
-  window.__rm = new Set();
+  // 一度でも画像を出したノード（フェーズをまたいで引き継ぐ）
+  const shown = (window.__shown ??= new Set());
+  const at = (x, y, z) => `${Math.fround(x)},${Math.fround(y)},${Math.fround(z)}`;
   const tick = () => {
     if (!window.__probing) return;
     const map = window.__map();
     if (map) {
       const s = { nodes: 0, near: 0, cards: 0, placeholder: 0, labelWanted: 0, farLabels: 0, nearLabels: 0 };
+      Object.assign(s, { blank: 0, imageToRm: 0, unloadedRm: 0, gridToRm: 0 });
+      // 遠景の描画内容: ノード位置 → RMセルかどうか
+      const far = new Map();
+      for (const o of map.scene.children) {
+        const geo = o.geometry;
+        if (!o.visible || !geo?.isInstancedBufferGeometry || o.material.transparent) continue;
+        const pos = geo.getAttribute("iPos").array;
+        const uv = geo.getAttribute("iUv").array;
+        for (let i = 0; i < geo.instanceCount; i++) {
+          far.set(at(pos[i * 3], pos[i * 3 + 1], pos[i * 3 + 2]), uv[i * 4] < 2 / 4096 && uv[i * 4 + 1] < 2 / 4096);
+        }
+      }
       for (const g of map.groups) {
         if (!g.parent || !g.visible) continue;
-        const { image, label } = g.userData;
+        const { image, label, thumbKey } = g.userData;
         s.nodes++;
+        const rm = () => {
+          if (shown.has(thumbKey)) s.imageToRm++;
+          else s.unloadedRm++;
+          if (window.__gridLoaded.some((src) => thumbKey === src)) s.gridToRm++;
+        };
+        if (!image.visible) {
+          const e = g.matrixWorld.elements;
+          const isRm = far.get(at(e[12], e[13], e[14]));
+          if (isRm === undefined) s.blank++;
+          else if (isRm) rm();
+          else shown.add(thumbKey);
+        } else if (!image.material.visible) s.blank++;
         if (image.visible) {
           s.near++;
           const c = image.material.visible ? image.material.map?.image : null;
           if (c) {
             const [r, gr, b] = c.getContext("2d").getImageData(c.width / 2, c.height / 2, 1, 1).data;
-            if (r > 220 && gr < 80 && b > 220) {
-              s.nearPlaceholder = (s.nearPlaceholder ?? 0) + 1;
-              (window.__rm ??= new Set()).add(`${g.userData.thumbKey} near=${g.userData.near}`);
-            }
+            if (r > 220 && gr < 80 && b > 220) rm();
+            else shown.add(thumbKey);
           }
         }
         if (label.material.opacity > 0) {
@@ -418,13 +447,15 @@ function stopProbe() {
   const max = (f) => Math.max(0, ...s.map(f));
   return {
     frames: s.length,
-    missingNodes: max((x) => x.nodes - x.near - x.cards),
-    missingFirst: s[0] ? s[0].nodes - s[0].near - s[0].cards : 0,
-    missingLast: s.at(-1) ? s.at(-1).nodes - s.at(-1).near - s.at(-1).cards : 0,
+    blankMax: max((x) => x.blank),
+    imageToRmMax: max((x) => x.imageToRm),
+    imageToRmFrames: s.filter((x) => x.imageToRm > 0).length,
+    gridToRmMax: max((x) => x.gridToRm),
+    gridLoaded: window.__gridLoaded.length,
+    unloadedRmFirst: s[0]?.unloadedRm,
+    unloadedRmLast: s.at(-1)?.unloadedRm,
     missingLabels: max((x) => x.labelWanted - x.nearLabels - x.farLabels),
     placeholderInstancesMax: max((x) => x.placeholder),
-    nearPlaceholderMax: max((x) => x.nearPlaceholder ?? 0),
-    placeholderKeys: [...(window.__rm ?? [])].slice(0, 5),
     nearFirst: s[0]?.near,
     nearLast: s.at(-1)?.near,
   };
@@ -506,6 +537,32 @@ function dolly({ factor, durationMs }) {
   });
 }
 
+// カメラを5往復させて、その間のフレーム時間を集計する
+async function roundTrip(page) {
+  await page.evaluate(() => {
+    const frames = (window.__frames = []);
+    let last = performance.now();
+    const tick = (now) => {
+      frames.push(now - last);
+      last = now;
+      requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  });
+  for (let i = 0; i < 5; i++) {
+    await page.evaluate(dolly, { factor: 0.2, durationMs: 1200 });
+    await page.evaluate(dolly, { factor: 5, durationMs: 1200 });
+  }
+  const frames = await page.evaluate(() => window.__frames.slice(1).sort((a, b) => b - a));
+  return {
+    count: frames.length,
+    max: round(frames[0]),
+    top5: frames.slice(0, 5).map((f) => round(f)),
+    over50: frames.filter((f) => f > 50).length,
+    p95: round(frames[Math.floor(frames.length * 0.05)]),
+  };
+}
+
 const STUB_PNG = Buffer.from(
   "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPj/HwADhgGAWjR9awAAAABJRU5ErkJggg==",
   "base64",
@@ -582,6 +639,10 @@ async function burst(browser, prefix) {
 
   // ONモーフ: onReady直後からカードが縮んでいく途中
   await page.mouse.move(1, 1);
+  // DOMグリッドで画像が出ていたノード（3Dで RM になったら数える）
+  await page.evaluate(() => {
+    window.__gridLoaded = [...document.images].filter((i) => i.complete && i.naturalWidth > 0).map((i) => i.getAttribute("src"));
+  });
   await page.click(TOGGLE);
   await page.waitForFunction(() => window.__bench.readyAt > 0, null, { timeout: READY_TIMEOUT_MS, polling: 50 });
   await report("on-morph", await record(page, cdp, async () => {}, 3000));
@@ -622,25 +683,7 @@ async function burst(browser, prefix) {
   await cdp.send("Profiler.enable");
   await cdp.send("Profiler.start");
   await page.waitForTimeout(1000);
-  await page.evaluate(() => {
-    const frames = (window.__frames = []);
-    let last = performance.now();
-    const tick = (now) => {
-      frames.push(now - last);
-      last = now;
-      requestAnimationFrame(tick);
-    };
-    requestAnimationFrame(tick);
-  });
-  for (let i = 0; i < 5; i++) {
-    await page.evaluate(dolly, { factor: 0.2, durationMs: 1200 });
-    await page.evaluate(dolly, { factor: 5, durationMs: 1200 });
-  }
-  const frames = await page.evaluate(() => window.__frames.slice(1).sort((a, b) => b - a));
-  console.log(
-    "round-trip frames:",
-    JSON.stringify({ count: frames.length, max: round(frames[0]), top5: frames.slice(0, 5).map((f) => round(f)), over50: frames.filter((f) => f > 50).length, p95: round(frames[Math.floor(frames.length * 0.05)]) }),
-  );
+  console.log("round-trip frames:", JSON.stringify(await roundTrip(page)));
   const { profile } = await cdp.send("Profiler.stop");
   console.log("busy in long frames:", JSON.stringify(busyTop(profile), null, 1));
   console.log("errors:", JSON.stringify(errors));
