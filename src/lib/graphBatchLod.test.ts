@@ -161,13 +161,14 @@ test("アトラスのセルが無い間は near のまま残し、プレース�
   s.batch.dispose();
 });
 
-test("遠景はセルができるまで RM を描き、空白にしない", async () => {
+test("画像が読み込み済みなら、最初から遠景でもセルができるまで Sprite で描き RM にしない", async () => {
   autoDecode = false;
   const nodes = await makeNodes(8);
   const s = setup();
   s.setNodes(nodes);
   s.frame(FAR);
-  assert.deepEqual(cardInstances(s.scene), { total: 8, placeholder: 8 });
+  assert.equal(nearCount(nodes), 8);
+  assert.equal(cardInstances(s.scene).total, 0);
   await finishDecodes();
   s.frame(FAR);
   assert.deepEqual(cardInstances(s.scene), { total: 8, placeholder: 0 });
