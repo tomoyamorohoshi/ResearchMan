@@ -14,6 +14,7 @@ import {
   createTimeBudget,
   createDecodeQueue,
   coverSize,
+  depthSegments,
   gridSlot,
   isInView,
   nextNear,
@@ -31,6 +32,8 @@ import {
   getCachedThumbnail,
   getUserData,
   setNodeNear,
+  setNodePinned,
+  clearTextureCache,
 } from "./graphSprites";
 
 const PAGE_SIZE = 4096;
@@ -38,8 +41,8 @@ const CARD_CELL = 128;
 const LABEL_SCALE = 0.25; // ラベルcanvas(高さ96px)に対する縮小率
 const LABEL_ROW_H = 24;
 const UPLOAD_BUDGET_MS = 16; // 初回以降、1フレームでアトラス更新に使う時間
-const PROMOTE_PER_FRAME = 200; // 1フレームでSprite用テクスチャを作る上限（ホバー/選択は除く）
-const DECODE_LIMIT = 256; // 同時にデコード中/転送待ちにするサムネの数
+const PROMOTE_BUDGET_MS = 4; // 1フレームでSprite用テクスチャを作る時間（ホバー/選択は除く）
+const DECODE_LIMIT = 256; // 同時にデコードするサムネの数
 
 // 読み込み済み<img>をそのまま描くと、描画時にメインスレッドで同期デコードされる（1枚約10ms）。
 // HTTPキャッシュのBlobから作るImageBitmapは、別スレッドでデコード＋縮小される。
@@ -57,6 +60,8 @@ type Graph = {
 };
 
 type Entry = { page: number; uv: Float32Array };
+type FarLabel = { depth: number; x: number; y: number; z: number; sx: number; sy: number; entry: Entry; alpha: number };
+type LabelPage = { texture: THREE.DataTexture; segments: PageMesh[] };
 
 const vertexShader = /* glsl */ `
 attribute vec3 iPos;
@@ -109,7 +114,6 @@ function createPageMesh(texture: THREE.Texture, transparent: boolean) {
   const quad = new THREE.PlaneGeometry(1, 1);
   const mesh = new THREE.Mesh(new THREE.InstancedBufferGeometry(), material);
   mesh.frustumCulled = false;
-  mesh.renderOrder = transparent ? 0.5 : 0;
 
   let arrays: InstanceArrays = createInstanceArrays(0);
   let capacity = 0;
@@ -157,8 +161,7 @@ function createPageMesh(texture: THREE.Texture, transparent: boolean) {
     dispose() {
       mesh.geometry.dispose();
       material.dispose();
-      texture.dispose();
-      quad.dispose();
+      quad.dispose(); // テクスチャは複数のMeshで共有するので呼び出し側が解放する
     },
   };
 }
@@ -223,16 +226,19 @@ export function createLinkBatch(scene: THREE.Scene) {
   };
 }
 
-export function createGraphBatch(graph: Graph) {
+export function createGraphBatch(
+  graph: Graph,
+  { isSelected }: { isSelected?: (node: object) => boolean } = {}
+) {
   const scene = graph.scene();
   const renderer = graph.renderer();
   const pageSize = Math.min(PAGE_SIZE, renderer.capabilities.maxTextureSize);
 
   const cardPages: PageMesh[] = [];
-  const labelPages: PageMesh[] = [];
+  const labelPages: LabelPage[] = [];
   const cards = new Map<string, Entry>(); // thumbKey → セル
   const labels = new Map<string, Entry>(); // タイトル → セル
-  const labelPacker = createShelfPacker(pageSize, LABEL_ROW_H);
+  let labelPacker = createShelfPacker(pageSize, LABEL_ROW_H);
   const links = createLinkBatch(scene);
 
   // アトラスへの部分転送に使う作業用canvas
@@ -246,18 +252,28 @@ export function createGraphBatch(graph: Graph) {
   const labelCtx = labelCanvas.getContext("2d", { willReadFrequently: true })!;
   const dstPosition = new THREE.Vector2();
 
-  function pageFor(pages: PageMesh[], page: number, transparent: boolean): PageMesh {
-    while (pages.length <= page) {
-      const created = createPageMesh(createAtlasTexture(renderer, pageSize), transparent);
-      pages.push(created);
-      scene.add(created.mesh);
-    }
-    return pages[page];
+  function addPageMesh(texture: THREE.DataTexture, transparent: boolean): PageMesh {
+    const created = createPageMesh(texture, transparent);
+    scene.add(created.mesh);
+    return created;
   }
 
-  function upload(canvas: HTMLCanvasElement, page: PageMesh, x: number, y: number) {
+  function cardTexture(page: number): THREE.Texture {
+    while (cardPages.length <= page) {
+      cardPages.push(addPageMesh(createAtlasTexture(renderer, pageSize), false));
+    }
+    return (cardPages[page].mesh.material as THREE.ShaderMaterial).uniforms.atlas.value as THREE.Texture;
+  }
+
+  function labelTexture(page: number): THREE.Texture {
+    while (labelPages.length <= page) {
+      labelPages.push({ texture: createAtlasTexture(renderer, pageSize), segments: [] });
+    }
+    return labelPages[page].texture;
+  }
+
+  function upload(canvas: HTMLCanvasElement, dst: THREE.Texture, x: number, y: number) {
     const src = new THREE.CanvasTexture(canvas);
-    const dst = (page.mesh.material as THREE.ShaderMaterial).uniforms.atlas.value as THREE.Texture;
     renderer.copyTextureToTexture(src, dst, null, dstPosition.set(x, y));
     src.dispose();
   }
@@ -266,7 +282,7 @@ export function createGraphBatch(graph: Graph) {
     const slot = gridSlot(cards.size, pageSize, CARD_CELL);
     cardCtx.setTransform(CARD_CELL / CARD_W, 0, 0, CARD_CELL / CARD_W, 0, 0);
     drawCard(cardCtx, img);
-    upload(cardCanvas, pageFor(cardPages, slot.page, false), slot.x, slot.y);
+    upload(cardCanvas, cardTexture(slot.page), slot.x, slot.y);
     const entry = { page: slot.page, uv: new Float32Array(4) };
     writeUvRect(entry.uv, 0, slot.x, slot.y, CARD_CELL, CARD_CELL, pageSize);
     cards.set(key, entry);
@@ -281,21 +297,72 @@ export function createGraphBatch(graph: Graph) {
     labelCanvas.height = LABEL_ROW_H;
     labelCtx.imageSmoothingQuality = "high";
     labelCtx.drawImage(full, 0, 0, full.width * LABEL_SCALE, full.height * LABEL_SCALE);
-    upload(labelCanvas, pageFor(labelPages, slot.page, true), slot.x, slot.y);
+    upload(labelCanvas, labelTexture(slot.page), slot.x, slot.y);
     const entry = { page: slot.page, uv: new Float32Array(4) };
     writeUvRect(entry.uv, 0, slot.x, slot.y, full.width * LABEL_SCALE, LABEL_ROW_H, pageSize);
     labels.set(title, entry);
     return entry;
   }
 
-  // セル0は未ロード/失敗の画像が共有するプレースホルダ
-  const placeholder = addCard("", null);
+  // 読み込みに失敗した画像が共有するプレースホルダ（読み込み中の画像には使わない）
+  let placeholder = addCard("", null);
 
   const view = new THREE.Vector3();
+  const world = new THREE.Vector3();
   const bufferSize = new THREE.Vector2();
   let firstFrame = true;
   const budget = createTimeBudget(UPLOAD_BUDGET_MS);
+  const promoteBudget = createTimeBudget(PROMOTE_BUDGET_MS);
   const decoder = createDecodeQueue<HTMLImageElement, ImageBitmap>(DECODE_LIMIT, decodeForCell, (b) => b.close());
+
+  // デコード済みの画像は、要求したノードの状態に関係なくアトラスへ登録する
+  function drainDecoded() {
+    while (budget.available()) {
+      const next = decoder.takeAny();
+      if (!next) break;
+      const { key, value } = next;
+      if (!cards.has(key)) budget.run(() => addCard(key, value));
+      if ("close" in value) value.close();
+    }
+  }
+
+  function viewDepth(object: THREE.Object3D, camera: THREE.PerspectiveCamera): number {
+    return -view.setFromMatrixPosition(object.matrixWorld).applyMatrix4(camera.matrixWorldInverse).z;
+  }
+
+  // 半透明の物はthreeがObject単位で奥行き順に描く。間に見出し等が入る位置でMeshを分けて順序を保つ
+  function drawFarLabels(farLabels: FarLabel[][], camera: THREE.PerspectiveCamera, cuts: number[]) {
+    for (const child of scene.children) {
+      const sprite = child as THREE.Sprite;
+      if (sprite.isSprite && sprite.visible && sprite.material.opacity > 0) {
+        cuts.push(viewDepth(sprite, camera));
+      }
+    }
+    labelPages.forEach((page, pageIndex) => {
+      const list = farLabels[pageIndex] ?? [];
+      list.sort((a, b) => b.depth - a.depth);
+      const ranges = depthSegments(
+        list.map((l) => l.depth),
+        cuts
+      );
+      ranges.forEach(([start, end], i) => {
+        const segment = (page.segments[i] ??= addPageMesh(page.texture, true));
+        const origin = list[start];
+        segment.mesh.position.copy(world.set(origin.x, origin.y, origin.z));
+        segment.mesh.updateMatrixWorld();
+        segment.begin(2 ** Math.ceil(Math.log2(end - start)));
+        for (let k = start; k < end; k++) {
+          const l = list[k];
+          segment.push(l.x - origin.x, l.y - origin.y, l.z - origin.z, l.sx, l.sy, l.entry.uv, l.alpha);
+        }
+        segment.end();
+      });
+      for (const segment of page.segments.slice(ranges.length)) {
+        segment.begin(0);
+        segment.end();
+      }
+    });
+  }
 
   function update(camera: THREE.PerspectiveCamera) {
     const { nodes, links: linkData } = graph.graphData();
@@ -303,27 +370,29 @@ export function createGraphBatch(graph: Graph) {
 
     const viewportH = renderer.getDrawingBufferSize(bufferSize).y;
     budget.reset();
-    let promotions = PROMOTE_PER_FRAME;
+    promoteBudget.reset();
+    drainDecoded(); // カードのページはここまでに出そろう
 
     for (const p of cardPages) p.begin(nodes.length);
-    for (const p of labelPages) p.begin(nodes.length);
-    // このフレーム中に増えたページは作成直後に begin する
-    const begun = new Set<PageMesh>([...cardPages, ...labelPages]);
-    const ready = (p: PageMesh) => {
-      if (!begun.has(p)) {
-        p.begin(nodes.length);
-        begun.add(p);
-      }
-      return p;
-    };
+    const farLabels: FarLabel[][] = [];
+    const cuts: number[] = [];
+    const offscreen: [string, HTMLImageElement][] = [];
 
     let processed = false;
     for (const node of nodes) {
       const group = (node as { __threeObj?: THREE.Object3D }).__threeObj;
-      if (!group || !group.parent || !group.visible) continue;
-      processed = true;
+      if (!group) continue;
       const data = getUserData(group);
       const { image, label } = data;
+
+      // ラベルは不透明度や表示状態に関係なく先に登録し、フェードを欠けさせない
+      let text = labels.get(data.spec.title);
+      if (!text && (firstFrame || budget.available())) text = budget.run(() => addLabel(data.spec.title));
+
+      if (!group.parent || !group.visible) continue;
+      processed = true;
+      if (isSelected) setNodePinned(group, isSelected(node));
+
       const e = group.matrixWorld.elements;
       const x = e[12];
       const y = e[13];
@@ -331,55 +400,87 @@ export function createGraphBatch(graph: Graph) {
 
       view.set(x, y, z).applyMatrix4(camera.matrixWorldInverse);
       // 余白は右側に浮くラベルまで含める
-      const inView = isInView(view.x, view.y, view.z, image.scale.x * 2.5, camera.fov, camera.aspect);
-      const size = screenSizePx(image.scale.x, -view.z, viewportH, camera.fov);
+      const inView = isInView(view.x, view.y, view.z, image.scale.x * 2.5, camera.fov, camera.aspect, data.near);
+      const depth = -view.z;
+      const size = screenSizePx(image.scale.x, depth, viewportH, camera.fov);
       const forced = data.hovered || data.pinned;
-      let near = nextNear(data.near, size, inView, forced);
-      if (near && !data.near && !forced) {
-        if (promotions > 0) promotions--;
-        else near = false;
-      }
-      setNodeNear(group, near);
-      if (near) continue;
 
       let card = cards.get(data.thumbKey);
       if (!card) {
         const img = getCachedThumbnail(data.thumbKey);
-        if (img) {
-          const source = budget.available() ? decoder.take(data.thumbKey) : undefined;
-          if (source) {
-            card = budget.run(() => addCard(data.thumbKey, source));
-            if ("close" in source) source.close();
-          } else {
-            decoder.request(data.thumbKey, img);
-          }
+        if (img === null) card = placeholder;
+        else if (img) {
+          if (inView) decoder.request(data.thumbKey, img);
+          else offscreen.push([data.thumbKey, img]);
         }
       }
-      card ??= placeholder;
-      ready(cardPages[card.page]).push(x, y, z, image.scale.x || SPRITE_W, image.scale.y, card.uv, 1);
 
-      const opacity = label.material.opacity;
-      if (opacity <= 0) continue;
-      let entry = labels.get(data.spec.title);
-      if (!entry && (firstFrame || budget.available())) entry = budget.run(() => addLabel(data.spec.title));
-      if (!entry) continue;
+      let near = nextNear(data.near, size, inView, forced);
+      // アトラスの用意ができるまではSpriteを残す
+      if (data.near && (!card || !text)) near = true;
+      if (near && !data.near) {
+        if (forced) setNodeNear(group, true);
+        else if (promoteBudget.available()) promoteBudget.run(() => setNodeNear(group, true));
+        else near = false;
+      } else {
+        setNodeNear(group, near);
+      }
+      if (near) {
+        if (forced) cuts.push(depth);
+        continue;
+      }
+
+      if (card) cardPages[card.page].push(x, y, z, image.scale.x || SPRITE_W, image.scale.y, card.uv, 1);
+
+      const alpha = label.material.opacity;
+      if (alpha <= 0 || !text) continue;
       const lp = label.position;
-      ready(labelPages[entry.page]).push(
-        x + lp.x,
-        y + lp.y,
-        z + lp.z,
-        label.scale.x,
-        label.scale.y,
-        entry.uv,
-        opacity
-      );
+      const lx = x + lp.x;
+      const ly = y + lp.y;
+      const lz = z + lp.z;
+      (farLabels[text.page] ??= []).push({
+        depth: -view.set(lx, ly, lz).applyMatrix4(camera.matrixWorldInverse).z,
+        x: lx,
+        y: ly,
+        z: lz,
+        sx: label.scale.x,
+        sy: label.scale.y,
+        entry: text,
+        alpha,
+      });
     }
 
-    for (const p of cardPages) ready(p).end();
-    for (const p of labelPages) ready(p).end();
+    // 画面外のぶんは、画面内の要求を出した後の空き枠で先読みする
+    for (const [key, img] of offscreen) decoder.request(key, img);
+
+    for (const p of cardPages) p.end();
+    drawFarLabels(farLabels, camera, cuts);
     // ラベルは全件を最初の描画でまとめて作る（groupがまだ無いフレームは数えない）
     if (processed) firstFrame = false;
   }
+
+  function removePages() {
+    const textures = new Set<THREE.Texture>(labelPages.map((page) => page.texture));
+    for (const p of [...cardPages, ...labelPages.flatMap((page) => page.segments)]) {
+      textures.add((p.mesh.material as THREE.ShaderMaterial).uniforms.atlas.value as THREE.Texture);
+      scene.remove(p.mesh);
+      p.dispose();
+    }
+    for (const texture of textures) texture.dispose();
+    cardPages.length = 0;
+    labelPages.length = 0;
+  }
+
+  // コンテキスト復帰後はアトラスの中身が消えているので作り直す
+  function rebuildAtlas() {
+    removePages();
+    cards.clear();
+    labels.clear();
+    labelPacker = createShelfPacker(pageSize, LABEL_ROW_H);
+    placeholder = addCard("", null);
+    firstFrame = true;
+  }
+  renderer.domElement.addEventListener("webglcontextrestored", rebuildAtlas);
 
   // updateMatrixWorld の後・描画対象の収集より前に呼ばれる
   const previous = scene.onBeforeRender;
@@ -391,12 +492,11 @@ export function createGraphBatch(graph: Graph) {
   return {
     dispose() {
       scene.onBeforeRender = previous;
+      renderer.domElement.removeEventListener("webglcontextrestored", rebuildAtlas);
       links.dispose();
       decoder.dispose();
-      for (const p of [...cardPages, ...labelPages]) {
-        scene.remove(p.mesh);
-        p.dispose();
-      }
+      removePages();
+      clearTextureCache();
     },
   };
 }

@@ -4,6 +4,7 @@
 import * as THREE from "three";
 import type { NodeSpec } from "./graphDomain";
 import { needsCrossOrigin } from "./imageCors";
+import { createRetainCache } from "./graphLod";
 
 // 画像カード寸法（canvas px）。テキスト帯は廃止し、画像のみの正方形にした
 export const CARD_W = 256;
@@ -333,23 +334,36 @@ export function createNodeObject(spec: NodeSpec): THREE.Group {
   return group;
 }
 
-/** near/far の切替。near でSprite用テクスチャを作り、far で解放する。 */
+function disposeTextures(group: THREE.Object3D): void {
+  const { image, label } = getUserData(group);
+  for (const material of [image.material, label.material]) {
+    material.map?.dispose();
+    material.map = null;
+    material.needsUpdate = true;
+  }
+}
+
+// far に戻ったノードのテクスチャは直近ぶんだけ残し、すぐ near に戻る時の作り直しを省く
+const RETAINED_FAR_NODES = 200;
+const farTextures = createRetainCache<THREE.Object3D>(RETAINED_FAR_NODES, disposeTextures);
+
+export function clearTextureCache(): void {
+  farTextures.clear();
+}
+
+/** near/far の切替。near でSprite用テクスチャを用意し、far では隠して解放を後回しにする。 */
 export function setNodeNear(group: THREE.Object3D, near: boolean): void {
   const data = getUserData(group);
   if (data.near === near) return;
   data.near = near;
   const { image, label } = data;
-  if (near) {
+  if (!near) farTextures.keep(group);
+  else if (!farTextures.revive(group)) {
     image.material.map = createImageTexture(data.spec, image.material);
     label.material.map = toSpriteTexture(drawLabelCanvas(data.spec.title));
-  } else {
-    image.material.map?.dispose();
-    label.material.map?.dispose();
-    image.material.map = null;
-    label.material.map = null;
+    image.material.needsUpdate = true;
+    label.material.needsUpdate = true;
   }
-  image.material.needsUpdate = true;
-  label.material.needsUpdate = true;
   image.visible = near;
   label.visible = near;
 }

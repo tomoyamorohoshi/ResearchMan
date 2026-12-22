@@ -13,7 +13,6 @@ import { toNodeSpec } from "@/lib/graphDomain";
 import {
   createNodeObject,
   setNodeHover,
-  setNodePinned,
   setLabelOpacity,
   setImageScale,
   updateLabelFacing,
@@ -196,6 +195,7 @@ export default function Graph3DView<T>({ items, adapter, renderPanel, onReady }:
   const containerRef = useRef<HTMLDivElement>(null);
   const graphRef = useRef<ForceGraph3DInstance | null>(null);
   const [selected, setSelected] = useState<T | null>(null);
+  const selectedRef = useRef<T | null>(null);
   // ノードクリック直前のカメラ位置/注視点。パネルclose時にここへ復帰する。
   // 未保存時のみ書き込む（パネルを開いたまま別ノードをクリックしても、
   // 復帰先は最初のクリック前の位置を維持する）
@@ -420,7 +420,9 @@ export default function Graph3DView<T>({ items, adapter, renderPanel, onReady }:
     graphRef.current = graph;
     clusterLabelsRef.current = createClusterLabels(graph.scene(), adapter);
     // 画面上で小さいノードとリンク線をまとめ描画する
-    const batch = createGraphBatch(graph);
+    const batch = createGraphBatch(graph, {
+      isSelected: (node) => selectedRef.current !== null && (node as NodeWithSprite<T>).item === selectedRef.current,
+    });
 
     const resizeObserver = new ResizeObserver(() => {
       if (!containerRef.current) return;
@@ -1089,14 +1091,10 @@ export default function Graph3DView<T>({ items, adapter, renderPanel, onReady }:
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [idsKey]);
 
-  // 選択中のノードは画面上の大きさに関わらずSpriteで描く（graphBatch.ts）
+  // 選択中のノードは画面上の大きさに関わらずSpriteで描く（graphBatch.ts）。
+  // フィルタ変更でGroupが作り直されても効くよう、描画側が毎フレーム参照する
   useEffect(() => {
-    if (!selected) return;
-    const node = currentNodesRef.current.find((n) => n.item === selected) as NodeWithSprite<T> | undefined;
-    const group = node?.__threeObj;
-    if (!group) return;
-    setNodePinned(group, true);
-    return () => setNodePinned(group, false);
+    selectedRef.current = selected;
   }, [selected]);
 
   // パネルclose: クリック前に保存したカメラ位置/注視点があれば復帰する。

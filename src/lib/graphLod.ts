@@ -15,6 +15,9 @@ export function screenSizePx(
   return (worldSize * viewportHeightPx) / (2 * depth * Math.tan((fovDeg * Math.PI) / 360));
 }
 
+// near のノードは画面の端から少し出ても視野内扱いにして、作成と破棄の繰り返しを防ぐ
+const LOD_VIEW_EXIT = 1.2;
+
 /** ビュー空間座標（カメラは -z を向く）の点が、半径 halfSize の余白込みで視野内か。 */
 export function isInView(
   x: number,
@@ -22,11 +25,12 @@ export function isInView(
   z: number,
   halfSize: number,
   fovDeg: number,
-  aspect: number
+  aspect: number,
+  wasNear = false
 ): boolean {
   const depth = -z;
   if (depth <= 0) return false;
-  const halfH = depth * Math.tan((fovDeg * Math.PI) / 360);
+  const halfH = depth * Math.tan((fovDeg * Math.PI) / 360) * (wasNear ? LOD_VIEW_EXIT : 1);
   return Math.abs(x) <= halfH * aspect + halfSize && Math.abs(y) <= halfH + halfSize;
 }
 
@@ -151,7 +155,8 @@ export function coverSize(width: number, height: number, boxW: number, boxH: num
 }
 
 /**
- * 非同期デコードの待ち行列。処理中と取り出し待ちの合計をlimit以下に抑える。
+ * 非同期デコードの待ち行列。同時にデコードする数をlimit以下に抑える。
+ * 枠はデコードが終わった時点で空く。結果は take / takeAny で取り出すまで保持する。
  * 枠が無い要求は捨てる（呼び出し側が次のフレームで再要求する）。
  * デコードに失敗したキーは元の画像をそのまま返す。
  */
@@ -160,29 +165,38 @@ export function createDecodeQueue<S, B>(
   decode: (source: S) => Promise<B>,
   release: (value: B) => void = () => {}
 ) {
-  const held = new Set<string>();
+  const held = new Set<string>(); // デコード中＋取り出し待ち（二重要求を防ぐ）
   const ready = new Map<string, { value: B } | { source: S }>();
+  let running = 0;
   let disposed = false;
+  function take(key: string): B | S | undefined {
+    const entry = ready.get(key);
+    if (!entry) return undefined;
+    ready.delete(key);
+    held.delete(key);
+    return "value" in entry ? entry.value : entry.source;
+  }
   return {
     request(key: string, source: S) {
-      if (held.has(key) || held.size >= limit) return;
+      if (held.has(key) || running >= limit) return;
       held.add(key);
+      running++;
       decode(source).then(
         (value) => {
+          running--;
           if (disposed) release(value);
           else ready.set(key, { value });
         },
         () => {
+          running--;
           ready.set(key, { source });
         }
       );
     },
-    take(key: string): B | S | undefined {
-      const entry = ready.get(key);
-      if (!entry) return undefined;
-      ready.delete(key);
-      held.delete(key);
-      return "value" in entry ? entry.value : entry.source;
+    take,
+    takeAny(): { key: string; value: B | S } | undefined {
+      const key = ready.keys().next().value;
+      return key === undefined ? undefined : { key, value: take(key)! };
     },
     dispose() {
       disposed = true;
@@ -190,4 +204,50 @@ export function createDecodeQueue<S, B>(
       ready.clear();
     },
   };
+}
+
+/** 使わなくなったものを新しい順にlimit件まで残し、あふれた古いものから解放する。 */
+export function createRetainCache<T>(limit: number, release: (item: T) => void) {
+  const items = new Set<T>();
+  return {
+    keep(item: T) {
+      items.delete(item);
+      items.add(item);
+      for (const oldest of items) {
+        if (items.size <= limit) break;
+        items.delete(oldest);
+        release(oldest);
+      }
+    },
+    /** 残っていれば解放対象から外して true。 */
+    revive: (item: T) => items.delete(item),
+    clear() {
+      for (const item of items) release(item);
+      items.clear();
+    },
+  };
+}
+
+/**
+ * 奥から手前の順に並んだ深度を、cuts（間に描かれる別の物の深度）をまたぐ位置で区切る。
+ * 返り値は [開始, 終了) の組。
+ */
+export function depthSegments(depths: number[], cuts: number[]): [number, number][] {
+  const sorted = [...cuts].sort((a, b) => b - a);
+  const out: [number, number][] = [];
+  let start = 0;
+  let c = 0;
+  for (let i = 0; i < depths.length; i++) {
+    let crossed = false;
+    while (c < sorted.length && sorted[c] > depths[i]) {
+      c++;
+      crossed = true;
+    }
+    if (crossed && i > start) {
+      out.push([start, i]);
+      start = i;
+    }
+  }
+  if (depths.length > start) out.push([start, depths.length]);
+  return out;
 }
