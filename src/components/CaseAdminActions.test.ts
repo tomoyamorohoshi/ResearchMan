@@ -44,30 +44,39 @@ test("静的生成(サーバ描画)のHTMLには管理UIが出ない", () => {
   assert.equal(renderToStaticMarkup(createElement(CaseAdminActions, { id: "a" })), "");
 });
 
-const html = (isFavorite: boolean, isTrashed: boolean) =>
+const html = (isFavorite: boolean, isTrashed: boolean, placement?: "overlay" | "below") =>
   renderToStaticMarkup(
     createElement(CaseAdminButtons, {
       isFavorite,
       isTrashed,
+      placement,
       onToggleFavorite: () => {},
       onToggleTrash: () => {},
     }),
   );
 
-test("未登録の事例: 追加/ごみ箱に入れる、aria-pressed=false、バッジなし", () => {
+test("未登録の事例: ラベル固定、aria-pressed=false、バッジなし", () => {
   const h = html(false, false);
-  assert.match(h, /aria-label="お気に入りに追加" aria-pressed="false"/);
-  assert.match(h, /aria-label="ごみ箱に入れる" aria-pressed="false"/);
+  assert.match(h, /aria-label="お気に入り" aria-pressed="false"/);
+  assert.match(h, /aria-label="ゴミ箱" aria-pressed="false"/);
   assert.doesNotMatch(h, />ゴミ箱</);
 });
 
-test("お気に入り済み・ゴミ箱入り: 解除/復元、aria-pressed=true、バッジあり", () => {
+test("お気に入り済み・ゴミ箱入り: ラベルは変えず aria-pressed=true、title で操作を補足、バッジあり", () => {
   const h = html(true, true);
-  assert.match(h, /aria-label="お気に入りを解除" aria-pressed="true"/);
-  assert.match(h, /aria-label="復元" aria-pressed="true"/);
+  assert.match(h, /aria-label="お気に入り" aria-pressed="true"/);
+  assert.match(h, /aria-label="ゴミ箱" aria-pressed="true"/);
+  assert.match(h, /title="クリックで復元"/);
+  assert.match(h, /title="クリックでお気に入りを解除"/);
   assert.match(h, />ゴミ箱</);
 });
 
+test("配置: 既定は画像右上に重ね、below はメディアの外に右寄せ（重ねない）", () => {
+  assert.match(html(false, false), /^<div class="absolute top-2 right-2 /);
+  const below = html(false, false, "below");
+  assert.match(below, /^<div class="[^"]*justify-end/);
+  assert.doesNotMatch(below, /absolute/);
+});
 type ButtonProps = { "aria-label"?: string; onClick?: () => void; children?: ReactNode; type?: string };
 
 function findButtons(node: ReactNode, out: ReactElement<ButtonProps>[] = []) {
@@ -90,9 +99,9 @@ test("各ボタンは対応するトグルだけを呼ぶ", () => {
     }),
   );
   const click = (label: string) => buttons.find((b) => b.props["aria-label"] === label)!.props.onClick!();
-  click("お気に入りに追加");
+  click("お気に入り");
   assert.deepEqual(calls, ["fav"]);
-  click("ごみ箱に入れる");
+  click("ゴミ箱");
   assert.deepEqual(calls, ["fav", "trash"]);
   assert.ok(buttons.every((b) => b.props.type === "button"));
 });
