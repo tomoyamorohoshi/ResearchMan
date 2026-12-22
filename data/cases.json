@@ -1,5 +1,229 @@
 [
   {
+    "id": "reincarnation-2026",
+    "title": "Reincarnation",
+    "summary": "改修で出たバルコニーの廃コンクリートを砕かず、内部に埋まる鉄筋メッシュを外に出して支持体にした家具群。",
+    "client": "OFF_RAW（Donatas Šopis / Lurda Kasilevičiūtė）",
+    "agency": "OFF_RAW",
+    "categories": [
+      "コンテンツ革新"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://www.designboom.com/design/salvaged-concrete-fragments-exposed-steel-mesh-functional-design-objects-off-raw-lithuania-reincarnation/",
+    "thumbnail": "/thumbnails/reincarnation-2026.jpg",
+    "videoId": "",
+    "overview": "「Reincarnation」は、リトアニア・カウナスのデザインスタジオOFF_RAWによるプロジェクト。改修された集合住宅から出たバルコニーのコンクリート片を回収し、自立する機能的なオブジェに作り替えた。通常はコンクリートの内部に埋まる鉄筋メッシュを外側に出し、構造フレーム兼土台として使う。デザインチームはDonatas ŠopisとLurda Kasilevičiūtė。",
+    "background": "素材は、カウナスの集合住宅の改修で取り外されたバルコニーの部材。本作はこれを骨材へと破砕せず、元の形状、表面の質感、風化の跡を残したまま、設計の主な条件として扱った。改修で生じる余剰の建築部材と、素材を起点にしたプロダクトデザインを結びつけ、繰り返し使えるモデルとして提示している点が特徴である。",
+    "execution": "鉄筋コンクリートの通常の構成を反転させ、塗装したスチールメッシュのグリッドを外部の支持体にして、加工していないスラブを載せた。片持ちや傾きのある構成で視覚的な緊張感を生んでいる。作品はカウナスの歴史あるシナゴーグで「過去・現在・未来」の3部構成で展示され、改修時の写真や破片、同じ重さの砕石とスラブの対比、完成品を順に見せた。",
+    "evaluationImpact": "廃コンクリートを砕いて再利用する代わりに、部材の形と経年の痕跡を価値として残した点が独自である。内部に隠れる補強材を外に出すという一手で、構造の仕組みと造形を同時に成り立たせた。展示では砕いた場合と残した場合を同じ重さで並べ、再利用の選択肢の違いを体感できるようにした。改修廃材を扱う他の素材やプロダクトにも応用できる考え方である。",
+    "relatedWorks": [
+      {
+        "title": "re:stockholm",
+        "description": "余った建設廃材を頑丈な公共家具に作り替えるプロジェクト。",
+        "url": "https://www.designboom.com/design/restockholm-leftover-construction-waste-robust-public-furniture-nicholas-niemen/"
+      },
+      {
+        "title": "urbi et orbi のコンクリートモノリス",
+        "description": "産業由来の瓦礫を現代的なコンクリートのモノリスにアップサイクルした作品。",
+        "url": "https://www.designboom.com/design/urbi-et-orbi-upcycled-concrete-monolith/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Product",
+      "Form/Exhibition",
+      "Theme/Sustainability",
+      "Theme/Art"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "designboom",
+    "gateTier": "accept",
+    "discoveryLens": 3
+  },
+  {
+    "id": "fliptrack-2026",
+    "title": "FlipTrack",
+    "summary": "ソレノイド9個を載せた台車が列を順に裏返し、50×9画素の機械式表示を少部品で実現。",
+    "client": "GRIFFOTRON",
+    "agency": "",
+    "categories": [
+      "テクノロジー×アイデア"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/",
+    "thumbnail": "https://i.ytimg.com/vi/t78lDbjub_c/hqdefault.jpg",
+    "videoId": "t78lDbjub_c",
+    "overview": "FlipTrackは、griffotronが公開したオープンソースの機械式ドット表示装置。NEMA 17ステッピングモーターが9個のソレノイドを載せた台車を動かし、3Dプリント製の画素を1列ずつ裏返して50×9の表示を作る。制御にはESP32-S3を使い、ファームウェア、基板、CADのデータがGitHubで公開されている。",
+    "background": "画素ごとに駆動部を持たせず、移動する1列分の駆動部で表示を書き換える仕組み。作者は、同じ基本機構を持つBERGからの着想を認めている。BERGは2014年にFuture Cities Catapultと協働し、裏側を走る走査機構で機械式の画素を裏返す表示の試作「Pixel Track」を制作していた。",
+    "execution": "台車をGT2ベルトで走らせ、タイミングを合わせてソレノイドを作動させる。画素には作者が設計したカム形状を採用し、軸には低摩擦のピアノ線を使用。筐体には2040アルミフレームと3Dプリント部品を用いる。ファームウェアはC++で、ブラウザから操作するWeb UIも備える。",
+    "evaluationImpact": "9個のソレノイドとモーターで450画素を扱え、大型表示の駆動部を大幅に減らせる点が特徴。台車に載せるソレノイドを増やせば縦方向の拡張も考えられる。一方、1列ずつ書き換えるため通常のフリップドット表示より更新は遅く、横に長いほど時間がかかる。設計データの公開により再現や改変もしやすい。",
+    "relatedWorks": [
+      {
+        "title": "FlipTrack（GitHubリポジトリ）",
+        "description": "ファームウェア、基板、CADデータと部品情報を公開する本作のリポジトリ。",
+        "url": "https://github.com/griffotron/FlipTrack"
+      },
+      {
+        "title": "Pixel Track（BERG）",
+        "description": "走査機構が機械式の画素を裏返す、2014年発表のネット接続型表示装置の試作。",
+        "url": "https://www.designboom.com/technology/pixel-track-berg-cloud-connected-signage-system-05-29-2014/"
+      },
+      {
+        "title": "制作解説動画",
+        "description": "9個のソレノイドとタイミング制御で画素を裏返すFlipTrackの動画。",
+        "url": "https://www.youtube.com/watch?v=t78lDbjub_c"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/Device",
+      "Tech/Robotics",
+      "Form/Product"
+    ],
+    "gateCriterion": "D",
+    "sourceId": "",
+    "gateTier": "accept",
+    "discoveryLens": 4
+  },
+  {
+    "id": "ductus-2026",
+    "title": "Ductus",
+    "summary": "本人の筆の動きを学んだAIが字の癖をまね、別のAIが読み返して確かめながら紙に手書きするプロッター",
+    "client": "Daniel（個人制作）",
+    "agency": "",
+    "categories": [
+      "AIクリエイティブ",
+      "テクノロジー×アイデア"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://fabscene.com/new/make/ductus-handwriting-pen-plotter-esp32-ai/",
+    "thumbnail": "https://i.ytimg.com/vi/v86EWbRuMEo/hqdefault.jpg",
+    "videoId": "v86EWbRuMEo",
+    "overview": "Ductusは、Daniel Yordanovが個人で制作した手書きペンプロッター。画像ではなく、ペンタブレットで記録した筆の動きから書き癖を学習し、入力した文章をESP32制御の機体が本人風の字で紙に書く。作者はHackadayで、自分の筆跡を約9時間分記録したと説明している。コードや基板データ、3Dプリント用データはGitHubで公開されている。",
+    "background": "作者の説明では、AIによる宿題の代筆が広がり、学校が手書きの提出を求めるようになったことが制作のきっかけ。既存の手書き風マシンはフォントをなぞるため、同じ文字がいつも同じ形になる。そこで、人が書くように字形が毎回揺らぎ、しかも特定の本人の癖が出る仕組みを目指した。2026年12月にHackadayとPCBWayで公開された。",
+    "execution": "Alex Gravesの2013年の研究を基にしたモデルを、手書きデータ集IAMで事前学習し、自分の筆跡で追加学習する。タブレットは113Hzでペンの位置を記録。出力は画像ではなくペンの軌跡なので、そのままプロッターで描ける。別のネットワークが生成結果を読み返し、読めないものは書き直す。機体はESP32の自作基板と3Dプリント部品で構成する。",
+    "evaluationImpact": "手書き風の「フォント」ではなく、書く動作そのものを個人ごとに学ばせる点が特徴。生成と読み返しを分けて品質を保つ設計も、他の生成AI制作に応用できる。作者は自分の筆跡で100語中98語が読み返しに合格したとする一方、一部の字の傾きが本人と違うと認めている。手書きが本人の証明になるという前提を問い直す試作でもある。",
+    "relatedWorks": [
+      {
+        "title": "Recurrent Neural Network Handwriting Generation Demo（Alex Graves）",
+        "description": "ニューラルネットで筆記体の手書きを生成する研究デモ。Ductusのモデルの基になった手法の系譜。",
+        "url": "https://www.cs.toronto.edu/~graves/handwriting.html"
+      },
+      {
+        "title": "mimikro",
+        "description": "手書き生成モデルの出力をSVGにし、ペンプロッターとボールペンで紙に描くオープンソースの試み。",
+        "url": "https://github.com/bskp/mimikro"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/AI",
+      "Tech/Device",
+      "Form/Product"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "",
+    "gateTier": "accept",
+    "discoveryLens": 4
+  },
+  {
+    "id": "etihad-rail-dune-part-three-2026",
+    "title": "Etihad Rail × Dune: Part Three 砂虫トレイン",
+    "summary": "実物の旅客列車を『デューン』の砂虫に仕立て、ロケ地の砂漠を走らせて鉄道を怪物に読み替えた。",
+    "client": "Etihad Rail / Legendary Pictures",
+    "agency": "",
+    "categories": [
+      "ブランドエクスペリエンス",
+      "OOH革新",
+      "カルチャーインサイト"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "中東・アフリカ"
+    ],
+    "link": "https://www.thenationalnews.com/news/uae/2026/12/16/etihad-rail-train-transformed-into-giant-sandworm-to-mark-dune-release/",
+    "thumbnail": "https://i.ytimg.com/vi/cexH4v2WceA/hqdefault.jpg",
+    "videoId": "cexH4v2WceA",
+    "overview": "Etihad Railが『Dune: Part Three』の公開に合わせ、旅客列車を巨大な砂虫シャイ＝フルードに変身させた施策。4両をうろこ状のビニールで覆い、先頭に発泡スチロール製の巨大な頭部を装着した。アブダビのリワ砂漠を走る姿を撮影し、スタントパフォーマーが劇中のフレメンのように乗る様子も映像に収めた。アブダビのCreative Media AuthorityやLegendary Picturesなどが協力した。",
+    "background": "リワ砂漠は『デューン』三部作で惑星アラキスのロケ地となり、第3作の撮影は31日間行われた。Etihad Railは旅客サービスをアル・ダフラ地域へ広げ、リワとマディーナ・ザーイドの駅を開業したばかりだった。企画の発端は、同社の列車を砂虫に見立てたファンのAI画像。世界各地に砂虫が現れるファンアートの流行も背景に、それを実物で実現した。",
+    "execution": "ZBrushで頭部を造形し、発泡ブロックを削って手作業で彩色。設計と製作には70時間以上をかけた。車体のラッピングは965平方メートルに及び、30人が約1週間で印刷と施工を行った。セットデザインのEvolution Scenicと制作会社Wassermanが変身を担当。完成した列車を砂丘の中で走らせ、ドローンなどで撮影した。頭部は駅でも展示された。",
+    "evaluationImpact": "細長い車体と砂漠を走る鉄道の特性を、そのまま砂虫の身体と生態に重ねた点が秀逸。映画の世界を架空のCGではなく、ロケ地と実在のインフラで立ち上げた。作品の宣伝に加え、リワの観光地としての魅力と新しい鉄道路線の訴求も兼ねる。ファンの空想を現実にした流れも含め、DezeenやGulf Newsなど複数のメディアが報じた。",
+    "relatedWorks": [],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Stunt",
+      "Form/Film",
+      "Theme/Entertainment",
+      "Theme/Mobility"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "creapills",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "let-help-in-2026",
+    "title": "Let Help In",
+    "summary": "父親の募る感情を室内で上がる実物の水として描き、暴力の瞬間の大波でDVの予兆を可視化した啓発映像。",
+    "client": "シンガポール社会・家族開発省（MSF）",
+    "agency": "Ogilvy Singapore / FreeFlow Productions",
+    "categories": [
+      "社会包摂",
+      "コンテンツ革新"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "アジア"
+    ],
+    "link": "https://www.adsoftheworld.com/campaigns/let-help-in",
+    "thumbnail": "https://i.ytimg.com/vi/aEsGBm_8PZU/hqdefault.jpg",
+    "videoId": "aEsGBm_8PZU",
+    "overview": "シンガポール社会・家族開発省（MSF）が2026年12月に公開した、DVの早期介入を促すキャンペーン。Ogilvy Singaporeが手がけ、FreeFlow ProductionsのRoslee Yusofが監督した。父親と息子の言い合いが激しくなるにつれて水位が上がり、父親が息子に手を上げる瞬間に大波が砕ける。感情や行動の制御に悩む人に、危害を加える前に支援を求めるよう呼びかける。",
+    "background": "本作はDVが起きた後の被害ではなく、起きる前の兆候に焦点を当てる。対象は感情や行動をうまく制御できずに悩む人で、圧力が高まって他者を傷つける前に警告サインに気づき、専門的な支援への一歩を踏み出してもらうことを狙う。MSFのキャンペーンサイトでは、早めに支援を求めることが危害を防ぎ、より安全な家庭につながると訴えている。",
+    "execution": "水を「もう一人の登場人物」と位置づけ、父親の内面の葛藤を水の動きに重ねた。VFXだけに頼らず実際の水を使い、俳優は腰の深さの水の中で演技。波の衝撃に耐えるセットを組み、水位の上昇やうねり、砕ける波の一つひとつを感情の展開に合わせて設計した。監督は、シンガポールの人々になじみのある世界を作り、それを徐々に壊していくことを目指したと語る。",
+    "evaluationImpact": "目に見えにくい感情の蓄積を、水位という一目で分かる尺度に置き換え、暴力の前段階に介入の余地があることを示した点が特徴。OgilvyのTroy Limは、水は判断を鈍らせるものの比喩であり、暴力を正当化せずに、そこへ至る圧力を自分ごととして感じられるようにしたかったと説明する。公開後の反響や効果を示す数値は確認できていない。",
+    "relatedWorks": [
+      {
+        "title": "Let's Break the Silence Together",
+        "description": "MSFが2025年8月に開始したDV対策の取り組み。ヘルプラインの番号を携帯電話に保存するよう呼びかけた。",
+        "url": "https://www.msf.gov.sg/media-room/article/let's-break-the-silence-together----strengthening-partnerships-against-domestic-violence"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Film",
+      "Theme/SocialGood"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "creapills",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
     "id": "twix-christmas-compensation-scheme-2026",
     "title": "Twix Christmas Compensation Scheme",
     "summary": "クリスマス前後生まれの「誕生日プレゼント1回分の損」を現金で補償するという、損失の読み替えが新しい施策",
