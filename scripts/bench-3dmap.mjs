@@ -764,6 +764,34 @@ async function morph(browser, dir, tag) {
     return route.fulfill({ contentType: "image/png", headers: { "access-control-allow-origin": "*" }, body: STUB_PNG });
   });
   const page = await context.newPage();
+  // 画像の取得状況。撮影前に出そろうのを待ち、両ビルドを同じ読み込み状態で比べる
+  let loaded = 0;
+  let inflight = 0;
+  let lastChange = Date.now();
+  const track = (req, delta) => {
+    if (req.resourceType() !== "image") return;
+    inflight += delta;
+    if (delta < 0) loaded++;
+    lastChange = Date.now();
+  };
+  page.on("request", (req) => track(req, 1));
+  page.on("requestfinished", (req) => track(req, -1));
+  page.on("requestfailed", (req) => track(req, -1));
+  const waitImages = async (label) => {
+    const deadline = Date.now() + 180_000;
+    // 読み込み開始前の静かな時間で抜けないよう、全ノードの「RM」canvasが無くなるまで待つ
+    const unpainted = () =>
+      page.evaluate(() => {
+        const groups = window.__map()?.groups ?? [];
+        return groups.filter((g) => {
+          const p = g.userData.image.material.map.image.getContext("2d").getImageData(10, 10, 1, 1).data;
+          return p[0] > 220 && p[1] < 80 && p[2] > 220;
+        }).length;
+      });
+    while ((inflight > 0 || Date.now() - lastChange < 3000 || (await unpainted()) > 0) && Date.now() < deadline)
+      await page.waitForTimeout(500);
+    console.log(`${tag} ${label}: images ${loaded} done, ${inflight} inflight`);
+  };
   await page.goto(BASE, { waitUntil: "load" });
   await page.waitForFunction(() => /[1-9]\d* items/.test(document.body.innerText), null, { timeout: 60_000, polling: 200 });
   await page.waitForLoadState("networkidle", { timeout: 180_000 });
@@ -778,6 +806,7 @@ async function morph(browser, dir, tag) {
     page.screenshot({ path: path.join(dir, `${name}-${tag}-${String(i).padStart(2, "0")}.png`) });
   // 16msずつ進めて最初に動いたコマをt=0とし、以後100msずつ(16ms刻み)進めて撮る
   const capture = async (name, start) => {
+    await waitImages(name);
     await start();
     const before = await pose();
     let waited = 0;
