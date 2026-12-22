@@ -1,7 +1,168 @@
 {
   "version": 1,
-  "statusAsOf": "2026-12-21",
+  "statusAsOf": "2026-12-22",
   "items": [
+    {
+      "id": "2027-sapporo-citizens-gallery-siaf2027-planet-snow-starting",
+      "slug": "2027-sapporo-citizens-gallery-siaf2027-planet-snow-starting",
+      "title": "札幌国際芸術祭2027 札幌市民ギャラリー会場「プラネット・スノーの始まりの場所」",
+      "artists": [
+        "荒牧悠",
+        "セシリア・ベンゴレア",
+        "ファニャ・バウツ",
+        "チェン・シー",
+        "アレクサンドラ・デイジー・ギンズバーグ",
+        "川上りえ",
+        "アッカラウィン・クライルーク",
+        "森夕香",
+        "ジ・オブザーバトリー",
+        "フローデ・オデロイツ／トーマス・クーバン",
+        "バグース・パンデガ",
+        "シゲチャンランド（大西重成）",
+        "若木くるみ"
+      ],
+      "venue": "札幌市民ギャラリー",
+      "venueType": "gallery",
+      "prefecture": "北海道",
+      "city": "札幌市中央区",
+      "startDate": "2027-01-16",
+      "endDate": "2027-02-21",
+      "status": "upcoming",
+      "admission": "一般 前売1,600円／会期中オンライン2,000円／当日窓口2,400円",
+      "tags": [
+        "installation",
+        "kinetic",
+        "media_art",
+        "sculpture",
+        "video_art"
+      ],
+      "score": 65,
+      "matchReason": "高さ約4mの顔のロボット《Requiem for an Exit》や、モーターを使う荒牧悠の作品、映像インスタレーションを含む13組の展示。札幌国際芸術祭2027の会場の一つ。",
+      "sources": [
+        {
+          "name": "札幌市民ギャラリー（札幌国際芸術祭2027）",
+          "url": "https://siaf.jp/2027/venue/sapporo-citizens-gallery/",
+          "kind": "official"
+        },
+        {
+          "name": "SIAF2027 公式 About",
+          "url": "https://siaf.jp/2027/about/",
+          "kind": "listing"
+        },
+        {
+          "name": "SIAF2027 公式 チケット料金",
+          "url": "https://siaf.jp/2027/ticket/",
+          "kind": "listing"
+        }
+      ],
+      "link": "https://siaf.jp/2027/venue/sapporo-citizens-gallery/",
+      "thumbnail": "/thumbnails/exhibition/2027-sapporo-citizens-gallery-siaf2027-planet-snow-starting.jpg",
+      "addedAt": "2026-12-22T01:41:28.640Z",
+      "origin": "auto",
+      "highlight": false
+    },
+    {
+      "id": "2027-hiroshima-moca-som-supaparinya-nonfiction",
+      "slug": "2027-hiroshima-moca-som-supaparinya-nonfiction",
+      "title": "ソム・スパパリンヤ：ノンフィクション",
+      "artists": [
+        "ソム・スパパリンヤ"
+      ],
+      "venue": "広島市現代美術館",
+      "venueType": "museum",
+      "prefecture": "広島県",
+      "city": "広島市南区",
+      "startDate": "2027-02-13",
+      "endDate": "2027-05-23",
+      "status": "upcoming",
+      "admission": "一般1100円",
+      "tags": [
+        "video_art",
+        "installation",
+        "media_art",
+        "sound"
+      ],
+      "score": 65,
+      "matchReason": "映像、オブジェ、インスタレーションを横断し、映像・音・証言・アーカイブ資料を重ねる作家の、美術館での日本初個展。",
+      "sources": [
+        {
+          "name": "ソム・スパパリンヤ：ノンフィクション",
+          "url": "https://www.hiroshima-moca.jp/exhibition/somsupaparinya",
+          "kind": "official"
+        },
+        {
+          "name": "美術手帖",
+          "url": "https://bijutsutecho.com/magazine/news/exhibition/33470",
+          "kind": "news"
+        },
+        {
+          "name": "美術手帖 展覧会一覧",
+          "url": "https://bijutsutecho.com/exhibitions/19298",
+          "kind": "listing"
+        }
+      ],
+      "link": "https://www.hiroshima-moca.jp/exhibition/somsupaparinya",
+      "thumbnail": "/thumbnails/exhibition/2027-hiroshima-moca-som-supaparinya-nonfiction.jpg",
+      "addedAt": "2026-12-22T01:38:45.425Z",
+      "origin": "auto",
+      "highlight": false
+    },
+    {
+      "id": "2027-2121-design-sight-time-exhibition",
+      "slug": "2027-2121-design-sight-time-exhibition",
+      "title": "企画展「時間展」",
+      "artists": [
+        "岡崎智弘",
+        "アグネス吉井",
+        "aircord",
+        "岡篤郎",
+        "梶田ひかる",
+        "後藤映則",
+        "ザック・リーバーマン",
+        "佐藤卓",
+        "杉浦康平",
+        "田上亜希乃",
+        "高山芳の",
+        "田中達也",
+        "角尾舞",
+        "中路景暁",
+        "橋本俊行",
+        "深澤直人",
+        "ペレ・キャス"
+      ],
+      "venue": "21_21 DESIGN SIGHT ギャラリー1&2",
+      "venueType": "museum",
+      "prefecture": "東京都",
+      "city": "港区",
+      "startDate": "2027-02-05",
+      "endDate": "2027-05-23",
+      "status": "upcoming",
+      "admission": "一般2000円",
+      "tags": [
+        "installation",
+        "media_art",
+        "graphic_design"
+      ],
+      "score": 70,
+      "matchReason": "会場全体を一つの大きな時計に見立て、時間をテーマにしたインスタレーションを展開する企画展。ザック・リーバーマン、後藤映則、aircordらが参加する。",
+      "sources": [
+        {
+          "name": "企画展「時間展」",
+          "url": "https://www.2121designsight.jp/program/time/",
+          "kind": "official"
+        },
+        {
+          "name": "21_21 DESIGN SIGHT",
+          "url": "https://www.2121designsight.jp/",
+          "kind": "listing"
+        }
+      ],
+      "link": "https://www.2121designsight.jp/program/time/",
+      "thumbnail": "/thumbnails/exhibition/2027-2121-design-sight-time-exhibition.jpg",
+      "addedAt": "2026-12-22T01:38:41.463Z",
+      "origin": "auto",
+      "highlight": false
+    },
     {
       "id": "2027-sapporo-shiryokan-siaf2027-school-of-planet-snow",
       "slug": "2027-sapporo-shiryokan-siaf2027-school-of-planet-snow",
