@@ -161,45 +161,55 @@ function drawCoverImage(ctx: CanvasRenderingContext2D, img: HTMLImageElement) {
   ctx.restore();
 }
 
+export function getThumbKey(spec: NodeSpec): string {
+  return cacheKeyFor(spec);
+}
+
+/** 読み込み済みならImage、失敗確定ならnull、未完了ならundefined。 */
+export function getCachedThumbnail(key: string): HTMLImageElement | null | undefined {
+  return imageCache.get(key);
+}
+
+/** CARD_W×IMG_H の座標系でカードを描く（imgが無ければプレースホルダ）。 */
+export function drawCard(ctx: CanvasRenderingContext2D, img: HTMLImageElement | null | undefined) {
+  drawCardBase(ctx);
+  if (img) drawCoverImage(ctx, img);
+  else drawPlaceholderImage(ctx);
+}
+
+function toSpriteTexture(canvas: HTMLCanvasElement): THREE.CanvasTexture {
+  const texture = new THREE.CanvasTexture(canvas);
+  texture.colorSpace = THREE.SRGBColorSpace;
+  texture.minFilter = THREE.LinearFilter;
+  texture.generateMipmaps = false;
+  return texture;
+}
+
 /**
- * 画像スプライト生成。呼び出しごとに必ず新規のSprite/Material/Textureを作る
+ * 近距離表示用の画像テクスチャ。呼び出しごとに必ず新規に作る
  * （理由は上部の imageCache コメント参照）。画像が未キャッシュならプレースホルダを
- * 同期描画した上で非同期ロードして再描画し、ロード済みなら即座に反映する。
+ * 同期描画し、非同期ロード完了後に再描画する。
  */
-function createImageSprite(spec: NodeSpec): THREE.Sprite {
+function createImageTexture(spec: NodeSpec, material: THREE.SpriteMaterial): THREE.CanvasTexture {
   const canvas = document.createElement("canvas");
   canvas.width = CARD_W;
   canvas.height = IMG_H;
   const ctx = canvas.getContext("2d")!;
 
-  drawCardBase(ctx);
-
   const cached = imageCache.get(cacheKeyFor(spec));
-  if (cached) {
-    drawCoverImage(ctx, cached);
-  } else {
-    drawPlaceholderImage(ctx);
-  }
-
-  const texture = new THREE.CanvasTexture(canvas);
-  texture.colorSpace = THREE.SRGBColorSpace;
-  texture.minFilter = THREE.LinearFilter;
-  texture.generateMipmaps = false;
-
-  const material = new THREE.SpriteMaterial({ map: texture });
-  const sprite = new THREE.Sprite(material);
-  sprite.scale.set(SPRITE_W, SPRITE_H, 1);
+  drawCard(ctx, cached);
+  const texture = toSpriteTexture(canvas);
 
   if (cached === undefined) {
     ensureLoadStarted(spec).then((img) => {
-      if (!img) return;
-      drawCardBase(ctx);
-      drawCoverImage(ctx, img);
+      // far に戻って解放済みなら何もしない
+      if (!img || material.map !== texture) return;
+      drawCard(ctx, img);
       texture.needsUpdate = true;
     });
   }
 
-  return sprite;
+  return texture;
 }
 
 // ── タイトルラベル（画像の外側に浮かぶ独立スプライト） ──────────────
@@ -229,82 +239,123 @@ function truncateToWidth(ctx: CanvasRenderingContext2D, text: string, maxWidth: 
   return `${s}…`;
 }
 
-/** タイトルラベルスプライトを生成。世界幅はテキスト実測幅に比例（最大 LABEL_WORLD_MAX_W） */
-function createLabelSprite(title: string): THREE.Sprite {
-  const physFont = LABEL_FONT_LOGICAL_PX * LABEL_CANVAS_SCALE;
-
+/** ラベルの寸法。世界幅はテキスト実測幅に比例（最大 LABEL_WORLD_MAX_W） */
+function measureLabel(title: string): { text: string; canvasLogicalW: number; worldW: number } {
   // 測定専用の一時canvasでフォントを設定し、1行・末尾…切詰めした実測幅を得る
-  const measureCanvas = document.createElement("canvas");
-  const mctx = measureCanvas.getContext("2d")!;
-  mctx.font = LABEL_FONT(physFont);
+  measureCtx ??= document.createElement("canvas").getContext("2d")!;
+  measureCtx.font = LABEL_FONT(LABEL_FONT_LOGICAL_PX * LABEL_CANVAS_SCALE);
   const maxTextPhysW = (LABEL_LOGICAL_MAX_W - LABEL_PAD_LOGICAL * 2) * LABEL_CANVAS_SCALE;
-  const truncated = truncateToWidth(mctx, title, maxTextPhysW);
-  const textPhysW = mctx.measureText(truncated).width;
-
+  const text = truncateToWidth(measureCtx, title, maxTextPhysW);
+  const textPhysW = measureCtx.measureText(text).width;
   const canvasLogicalW = Math.ceil(textPhysW / LABEL_CANVAS_SCALE) + LABEL_PAD_LOGICAL * 2;
+  const worldW = Math.min(canvasLogicalW / LABEL_PX_PER_WORLD, LABEL_WORLD_MAX_W);
+  return { text, canvasLogicalW, worldW };
+}
+
+let measureCtx: CanvasRenderingContext2D | undefined;
+
+export function drawLabelCanvas(title: string): HTMLCanvasElement {
+  const { text, canvasLogicalW } = measureLabel(title);
   const canvas = document.createElement("canvas");
   canvas.width = canvasLogicalW * LABEL_CANVAS_SCALE;
   canvas.height = LABEL_LOGICAL_H * LABEL_CANVAS_SCALE;
   const ctx = canvas.getContext("2d")!;
-  ctx.font = LABEL_FONT(physFont);
+  ctx.font = LABEL_FONT(LABEL_FONT_LOGICAL_PX * LABEL_CANVAS_SCALE);
   ctx.fillStyle = "#111111";
   ctx.textAlign = "left";
   ctx.textBaseline = "middle";
-  ctx.fillText(truncated, LABEL_PAD_LOGICAL * LABEL_CANVAS_SCALE, canvas.height / 2);
-
-  const texture = new THREE.CanvasTexture(canvas);
-  texture.colorSpace = THREE.SRGBColorSpace;
-  texture.minFilter = THREE.LinearFilter;
-  texture.generateMipmaps = false;
-
-  const material = new THREE.SpriteMaterial({
-    map: texture,
-    transparent: true,
-    depthWrite: false,
-    opacity: LABEL_OPACITY,
-  });
-  const sprite = new THREE.Sprite(material);
-  const worldW = Math.min(canvasLogicalW / LABEL_PX_PER_WORLD, LABEL_WORLD_MAX_W);
-  sprite.scale.set(worldW, LABEL_WORLD_H, 1);
-  return sprite;
+  ctx.fillText(text, LABEL_PAD_LOGICAL * LABEL_CANVAS_SCALE, canvas.height / 2);
+  return canvas;
 }
 
 // createNodeObject()が返すGroupに添える内部情報。userDataはthree.jsの型がRecord<string, any>の
 // ためどんなキーでも代入できるが、読み出し側は必ずこの型でキャストして使う
-type NodeUserData = {
+export type NodeUserData = {
   image: THREE.Sprite;
   label: THREE.Sprite;
   // ラベルの画像に対する相対オフセット。x成分はカメラのright vector方向、
   // y成分はworld up方向に適用する（updateLabelFacing参照）
   labelOffsetX: number;
   labelUpOffset: THREE.Vector3;
+  spec: NodeSpec;
+  thumbKey: string;
+  // true の間だけ Sprite が描画される。false の間はアトラス描画（graphBatch.ts）
+  near: boolean;
+  hovered: boolean;
+  pinned: boolean;
 };
 
-function getUserData(group: THREE.Group): NodeUserData {
+export function getUserData(group: THREE.Object3D): NodeUserData {
   return group.userData as NodeUserData;
 }
 
 /**
  * ノードオブジェクト生成。画像スプライト＋タイトルラベルスプライトをまとめたGroupを返す。
- * 呼び出しごとに必ず新規のGroup/Sprite/Material/Textureを作る（imageCacheコメント参照）。
+ * 呼び出しごとに必ず新規のGroup/Sprite/Materialを作る（imageCacheコメント参照）。
+ * テクスチャは持たせず非表示で作り、画面上で大きくなった時に setNodeNear が生成する。
  * ラベルは画像の右肩に浮かべる基準位置を初期値として持つが、実際の画面上の見え方は
  * Graph3DView側のswayループが毎フレーム「カメラのright vector」で上書きする
  * （world固定オフセットだと視点によって画像の裏に回りこんでしまうため）。
  */
 export function createNodeObject(spec: NodeSpec): THREE.Group {
   const group = new THREE.Group();
-  const image = createImageSprite(spec);
-  const label = createLabelSprite(spec.title);
+  ensureLoadStarted(spec);
 
-  const labelWorldW = label.scale.x;
+  const image = new THREE.Sprite(new THREE.SpriteMaterial());
+  image.scale.set(SPRITE_W, SPRITE_H, 1);
+  image.visible = false;
+
+  const label = new THREE.Sprite(
+    new THREE.SpriteMaterial({ transparent: true, depthWrite: false, opacity: LABEL_OPACITY })
+  );
+  const labelWorldW = measureLabel(spec.title).worldW;
+  label.scale.set(labelWorldW, LABEL_WORLD_H, 1);
+  label.visible = false;
+
   const labelOffsetX = SPRITE_W / 2 + labelWorldW / 2 + 1.2;
   const labelUpOffset = new THREE.Vector3(0, SPRITE_W / 2 - 1.3, 0);
   label.position.copy(labelUpOffset); // 初回描画用の暫定値。次フレームでswayループが上書きする
 
   group.add(image, label);
-  const userData: NodeUserData = { image, label, labelOffsetX, labelUpOffset };
+  const userData: NodeUserData = {
+    image,
+    label,
+    labelOffsetX,
+    labelUpOffset,
+    spec,
+    thumbKey: cacheKeyFor(spec),
+    near: false,
+    hovered: false,
+    pinned: false,
+  };
   group.userData = userData;
   return group;
+}
+
+/** near/far の切替。near でSprite用テクスチャを作り、far で解放する。 */
+export function setNodeNear(group: THREE.Object3D, near: boolean): void {
+  const data = getUserData(group);
+  if (data.near === near) return;
+  data.near = near;
+  const { image, label } = data;
+  if (near) {
+    image.material.map = createImageTexture(data.spec, image.material);
+    label.material.map = toSpriteTexture(drawLabelCanvas(data.spec.title));
+  } else {
+    image.material.map?.dispose();
+    label.material.map?.dispose();
+    image.material.map = null;
+    label.material.map = null;
+  }
+  image.material.needsUpdate = true;
+  label.material.needsUpdate = true;
+  image.visible = near;
+  label.visible = near;
+}
+
+/** 選択中ノードは画面上の大きさに関わらず Sprite で描く。 */
+export function setNodePinned(group: THREE.Object3D, on: boolean): void {
+  getUserData(group).pinned = on;
 }
 
 /**
@@ -319,7 +370,9 @@ export function updateLabelFacing(group: THREE.Group, cameraRight: THREE.Vector3
 
 /** ホバー強調。画像は1.15倍拡大+前面化（現行同等）、ラベルは不透明度0.75→1 */
 export function setNodeHover(group: THREE.Group, on: boolean): void {
-  const { image, label } = getUserData(group);
+  const data = getUserData(group);
+  data.hovered = on;
+  const { image, label } = data;
   image.scale.set(on ? SPRITE_W * 1.15 : SPRITE_W, on ? SPRITE_H * 1.15 : SPRITE_H, 1);
   image.material.depthTest = !on;
   image.renderOrder = on ? 1 : 0;

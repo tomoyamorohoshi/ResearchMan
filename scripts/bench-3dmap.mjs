@@ -10,6 +10,9 @@
 //   heapMB       performance.memory.usedJSHeapSize
 //   buildGraphMs buildGraphData の全件所要時間（Node単体）
 // --shot は reduced-motion（揺れ・自動回転なし）で3D全景を撮る。外部ホストへの通信は遮断する。
+// --shots=<prefix> は reduced-motion で <prefix>-{a,b,c,d,e}.png（全景/クリック接近/ホバー/整列/全景ホバー）を撮る。
+// --sway=<prefix> は揺れ・自動回転ありで連続フレームを撮る（ちらつき・LOD境目の確認用）。
+// どちらもカメラ操作は three.js の __THREE_DEVTOOLS__ 通知で scene を掴んで行う（製品コードには触れない）。
 import { spawn } from "node:child_process";
 import { mkdirSync, readFileSync } from "node:fs";
 import path from "node:path";
@@ -98,9 +101,15 @@ async function startServer() {
   throw new Error("next start timeout");
 }
 
+// 外部ホストと Next の先読み(?_rsc=)は遮断。件数を絞ったビルドでは未生成ページの先読みが返らず networkidle に達しない
+const allowLocal = (route) => {
+  const url = route.request().url();
+  return url.startsWith(BASE) && !url.includes("_rsc=") ? route.continue() : route.abort();
+};
+
 async function openPage(browser, extra = {}) {
   const context = await browser.newContext({ viewport: VIEWPORT, deviceScaleFactor: 1, ...extra });
-  await context.route("**/*", (route) => (route.request().url().startsWith(BASE) ? route.continue() : route.abort()));
+  await context.route("**/*", allowLocal);
   await context.addInitScript(initScript);
   const page = await context.newPage();
   await page.goto(BASE, { waitUntil: "load" });
@@ -200,6 +209,158 @@ async function screenshot(browser, file) {
   console.log(`screenshot: ${path.resolve(file)}`);
 }
 
+// three.jsのScene生成通知を拾い、描画時にカメラも控える
+function sceneHook() {
+  const hook = new EventTarget();
+  window.__scenes = [];
+  hook.addEventListener("observe", (e) => {
+    const s = e.detail;
+    if (!s?.isScene) return;
+    window.__scenes.push(s);
+    s.onBeforeRender = (_r, _s, camera) => {
+      s.userData.camera = camera;
+    };
+  });
+  window.__THREE_DEVTOOLS__ = hook;
+  window.__map = () => {
+    for (const scene of window.__scenes) {
+      const groups = [];
+      scene.traverse((o) => o.userData?.image && groups.push(o));
+      if (groups.length) return { scene, groups, camera: scene.userData.camera };
+    }
+    return null;
+  };
+}
+
+// 90パーセンタイルの外周ノードの正面・距離90へカメラを置く（クリック接近と同じ構図）。戻り値は画面座標
+function approach() {
+  const { groups, camera } = window.__map();
+  const sorted = [...groups].sort((a, b) => a.position.length() - b.position.length());
+  const g = sorted[Math.floor(sorted.length * 0.9)];
+  const d = g.position.length();
+  camera.position.copy(g.position).multiplyScalar(1 + 90 / d);
+  window.__target = g;
+  return d;
+}
+
+function screenPosOfTarget() {
+  const { camera } = window.__map();
+  const v = window.__target.position.clone().project(camera);
+  const r = [...document.querySelectorAll("canvas")].find((c) => c.width > 300).getBoundingClientRect();
+  return { x: r.left + ((v.x + 1) / 2) * r.width, y: r.top + ((1 - v.y) / 2) * r.height };
+}
+
+function sceneStats() {
+  const { scene, groups } = window.__map();
+  const count = {};
+  scene.traverseVisible((o) => {
+    if (o.isMesh || o.isLine || o.isSprite) count[o.type] = (count[o.type] ?? 0) + 1;
+  });
+  const real = groups.filter((g) => g.userData.image.visible).length;
+  return { visible: count, nodes: groups.length, realImageSprites: real };
+}
+
+async function open3d(browser, extra) {
+  const context = await browser.newContext({ viewport: VIEWPORT, deviceScaleFactor: 1, ...extra });
+  await context.route("**/*", allowLocal);
+  await context.addInitScript(initScript);
+  await context.addInitScript(sceneHook);
+  const page = await context.newPage();
+  const errors = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  page.on("console", (m) => m.type() === "error" && !/Failed to load resource/.test(m.text()) && errors.push(m.text()));
+  let requests = 0;
+  page.on("request", () => requests++);
+  await page.goto(BASE, { waitUntil: "load" });
+  await page.waitForFunction(() => /[1-9]\d* items/.test(document.body.innerText), null, { timeout: 60_000 });
+  await page.waitForLoadState("networkidle", { timeout: 180_000 });
+  await page.click(TOGGLE);
+  await page.waitForFunction(() => window.__bench.readyAt > 0, null, { timeout: READY_TIMEOUT_MS, polling: 500 });
+  const state = async () => `${requests}/${await page.evaluate(() => window.__bench.uploads)}`;
+  for (let prev = "", quiet = 0, waited = 0; quiet < 3 && waited < 60; waited++) {
+    await page.waitForTimeout(5000);
+    const cur = await state();
+    quiet = cur === prev ? quiet + 1 : 0;
+    prev = cur;
+  }
+  return { context, page, errors };
+}
+
+async function shots(browser, prefix) {
+  const { context, page, errors } = await open3d(browser, { reducedMotion: "reduce" });
+  mkdirSync(path.dirname(prefix), { recursive: true });
+  const snap = async (name) => {
+    await page.waitForTimeout(2500);
+    await page.screenshot({ path: `${prefix}-${name}.png` });
+    console.log(`${name}:`, JSON.stringify(await page.evaluate(sceneStats)), await page.evaluate(() => document.body.style.cursor));
+  };
+  const space = async () => {
+    await page.waitForTimeout(1700);
+    await page.keyboard.press("Space");
+  };
+  await page.mouse.move(1, 1);
+  await snap("a");
+  // e: 全景のまま外周ノードをホバー
+  await page.evaluate(() => {
+    const { groups } = window.__map();
+    const sorted = [...groups].sort((a, b) => a.position.x - b.position.x);
+    window.__target = sorted[sorted.length - 1];
+  });
+  let p = await page.evaluate(screenPosOfTarget);
+  await page.mouse.move(p.x - 1, p.y);
+  await page.mouse.move(p.x, p.y);
+  await snap("e");
+  await page.mouse.move(1, 1);
+  await page.waitForTimeout(500);
+  await page.evaluate(() => document.activeElement?.blur());
+  for (let i = 0; i < 5; i++) await space();
+  await snap("d");
+  await space(); // 整列解除
+  await page.waitForTimeout(1500);
+  await page.evaluate(approach);
+  await page.waitForTimeout(1500);
+  p = await page.evaluate(screenPosOfTarget);
+  await page.mouse.move(p.x - 1, p.y);
+  await page.mouse.move(p.x, p.y);
+  await snap("c");
+  await page.mouse.down();
+  await page.mouse.up();
+  await page.waitForTimeout(500);
+  await page.mouse.move(1, 1);
+  await snap("b");
+  console.log("errors:", JSON.stringify(errors));
+  await context.close();
+}
+
+async function swayFrames(browser, prefix) {
+  const { context, page, errors } = await open3d(browser, {});
+  mkdirSync(path.dirname(prefix), { recursive: true });
+  await page.mouse.move(1, 1);
+  const frame = async (name) => {
+    await page.screenshot({ path: `${prefix}-${name}.png` });
+    console.log(`${name}:`, JSON.stringify(await page.evaluate(sceneStats)));
+  };
+  for (let i = 0; i < 3; i++) {
+    await frame(`far${i}`);
+    await page.waitForTimeout(1500);
+  }
+  // LOD境目をまたぐ距離へ段階的に寄る
+  await page.evaluate(() => {
+    window.__map().camera.position.multiplyScalar(0.35);
+  });
+  for (let i = 0; i < 3; i++) {
+    await page.waitForTimeout(1000);
+    await frame(`mid${i}`);
+  }
+  await page.evaluate(approach);
+  for (let i = 0; i < 3; i++) {
+    await page.waitForTimeout(1000);
+    await frame(`near${i}`);
+  }
+  console.log("errors:", JSON.stringify(errors));
+  await context.close();
+}
+
 const server = await startServer();
 let browser;
 try {
@@ -209,7 +370,9 @@ try {
     args: ["--enable-gpu", "--ignore-gpu-blocklist", "--use-angle=d3d11", "--enable-precise-memory-info"],
   });
   if (args.shot) await screenshot(browser, args.shot);
-  if (!args["shot-only"]) {
+  if (args.shots) await shots(browser, args.shots);
+  if (args.sway) await swayFrames(browser, args.sway);
+  if (!args["shot-only"] && !args.shots && !args.sway) {
     const graph = benchBuildGraph();
     console.log("buildGraphData:", JSON.stringify(graph));
     const runs = [];

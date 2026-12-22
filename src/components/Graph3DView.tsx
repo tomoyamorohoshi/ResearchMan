@@ -13,6 +13,7 @@ import { toNodeSpec } from "@/lib/graphDomain";
 import {
   createNodeObject,
   setNodeHover,
+  setNodePinned,
   setLabelOpacity,
   setImageScale,
   updateLabelFacing,
@@ -20,6 +21,7 @@ import {
   LABEL_OPACITY,
 } from "@/lib/graphSprites";
 import { createClusterLabels, type ClusterLabelHandle } from "@/lib/clusterLabels";
+import { createGraphBatch } from "@/lib/graphBatch";
 import {
   assignColumns,
   computeGridLayout,
@@ -417,6 +419,8 @@ export default function Graph3DView<T>({ items, adapter, renderPanel, onReady }:
     graph.d3Force("charge")?.strength(-120);
     graphRef.current = graph;
     clusterLabelsRef.current = createClusterLabels(graph.scene(), adapter);
+    // 画面上で小さいノードとリンク線をまとめ描画する
+    const batch = createGraphBatch(graph);
 
     const resizeObserver = new ResizeObserver(() => {
       if (!containerRef.current) return;
@@ -1032,6 +1036,7 @@ export default function Graph3DView<T>({ items, adapter, renderPanel, onReady }:
       resizeObserver.disconnect();
       window.removeEventListener("keydown", handleSpaceKey);
       if (ambientFailsafeTimerRef.current) clearTimeout(ambientFailsafeTimerRef.current);
+      batch.dispose(); // アトラス等はライブラリ管理外なので自前で解放する
       graph._destructor(); // 内部でノードごとのGroup配下Sprite/Material/Textureも解放される
       clusterLabelsRef.current?.dispose();
       clusterLabelsRef.current = null;
@@ -1083,6 +1088,16 @@ export default function Graph3DView<T>({ items, adapter, renderPanel, onReady }:
     // idsKeyだけに反応させる意図的な依存配列（itemsは絞込のたびに新規配列になるため）
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [idsKey]);
+
+  // 選択中のノードは画面上の大きさに関わらずSpriteで描く（graphBatch.ts）
+  useEffect(() => {
+    if (!selected) return;
+    const node = currentNodesRef.current.find((n) => n.item === selected) as NodeWithSprite<T> | undefined;
+    const group = node?.__threeObj;
+    if (!group) return;
+    setNodePinned(group, true);
+    return () => setNodePinned(group, false);
+  }, [selected]);
 
   // パネルclose: クリック前に保存したカメラ位置/注視点があれば復帰する。
   // これが無いと、graph.cameraPosition()のsetLookAt()がOrbitControlsの
