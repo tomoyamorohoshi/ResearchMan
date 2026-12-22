@@ -15,6 +15,8 @@ import {
   createTimeBudget,
   createDecodeQueue,
   coverSize,
+  createRetainCache,
+  depthSegments,
 } from "./graphLod";
 
 test("時間予算は渡した処理の時間だけを数える（呼び出しの合間の時間は含めない）", () => {
@@ -162,4 +164,51 @@ test("デコードに失敗したら元の画像を返し、破棄後に届い�
   resolveLate("late");
   await new Promise((r) => setTimeout(r, 0));
   assert.deepEqual(released, ["late"]);
+});
+test("isInView: near のノードは少し画面外に出ても視野内扱い（画面端の作り直しを防ぐ）", () => {
+  const depth = 100;
+  const edge = depth * Math.tan((75 * Math.PI) / 360);
+  assert.equal(isInView(edge * 1.1, 0, -depth, 0, 75, 1), false);
+  assert.equal(isInView(edge * 1.1, 0, -depth, 0, 75, 1, true), true);
+  assert.equal(isInView(edge * 1.5, 0, -depth, 0, 75, 1, true), false);
+});
+
+test("デコードが終わった時点で枠が空き、結果は takeAny で取り出せる", async () => {
+  const started: string[] = [];
+  const queue = createDecodeQueue<string, string>(2, async (source) => {
+    started.push(source);
+    return source.toLowerCase();
+  });
+  queue.request("a", "A");
+  queue.request("b", "B");
+  await new Promise((r) => setTimeout(r, 0));
+  queue.request("c", "C"); // a,b を誰も take していなくても受け付ける
+  queue.request("a", "A"); // 結果が残っているキーは二重に要求しない
+  assert.deepEqual(started, ["A", "B", "C"]);
+  await new Promise((r) => setTimeout(r, 0));
+  assert.deepEqual(queue.takeAny(), { key: "a", value: "a" });
+  assert.deepEqual(queue.takeAny(), { key: "b", value: "b" });
+  assert.deepEqual(queue.takeAny(), { key: "c", value: "c" });
+  assert.equal(queue.takeAny(), undefined);
+});
+
+test("createRetainCache: 上限を超えた古いものから解放し、revive したものは解放しない", () => {
+  const released: string[] = [];
+  const cache = createRetainCache<string>(2, (v) => released.push(v));
+  cache.keep("a");
+  cache.keep("b");
+  assert.equal(cache.revive("a"), true);
+  assert.equal(cache.revive("a"), false);
+  cache.keep("c");
+  cache.keep("d");
+  assert.deepEqual(released, ["b"]);
+  cache.clear();
+  assert.deepEqual(released, ["b", "c", "d"]);
+});
+
+test("depthSegments: 奥から順の深度を、間に挟まる物の深度で区切る", () => {
+  assert.deepEqual(depthSegments([90, 80, 40, 10], [50, 20]), [[0, 2], [2, 3], [3, 4]]);
+  assert.deepEqual(depthSegments([90, 80], []), [[0, 2]]);
+  assert.deepEqual(depthSegments([90, 80], [200, 100, 5]), [[0, 2]]);
+  assert.deepEqual(depthSegments([], [50]), []);
 });
