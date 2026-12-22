@@ -713,6 +713,150 @@ async function burst(browser, prefix) {
   await context.close();
 }
 
+// --morph=<dir> --tag=main|branch: ONモーフ/OFFモーフ/ズームアウトを、仮想時計でちょうど0.1秒ずつ
+// 進めて撮る(ビルド間で経過時間tが揃う)。mainとbranchの両方が<dir>にそろうと横並びのシートを作る。
+function virtualClock() {
+  const realNow = performance.now.bind(performance);
+  const raf = window.requestAnimationFrame.bind(window);
+  let frozen = false;
+  let vnow = 0;
+  let offset = 0;
+  let held = [];
+  performance.now = () => (frozen ? vnow : realNow() - offset);
+  window.requestAnimationFrame = (cb) => raf(() => (frozen ? held.push(cb) : cb(performance.now())));
+  window.__freeze = () => {
+    if (frozen) return;
+    vnow = performance.now();
+    frozen = true;
+  };
+  window.__unfreeze = () => {
+    offset = realNow() - vnow;
+    frozen = false;
+    for (const cb of held.splice(0)) window.requestAnimationFrame(cb);
+  };
+  const settle = () => new Promise((r) => raf(() => raf(r)));
+  window.__step = async (ms) => {
+    await settle();
+    vnow += ms;
+    for (const cb of held.splice(0)) cb(vnow);
+    await settle();
+  };
+  const timeout = window.setTimeout;
+  window.setTimeout = function (fn, ms, ...rest) {
+    // onReady(initScriptと同じ目印)でONモーフの直前に止める
+    if (ms === 4000 && window.__bench?.clickAt) window.__freeze();
+    return timeout.call(window, fn, ms, ...rest);
+  };
+}
+
+const MORPH_FRAMES = { "on": 19, "off": 14, "zoom-out": 12 };
+
+async function morph(browser, dir, tag) {
+  mkdirSync(dir, { recursive: true });
+  const context = await browser.newContext({ viewport: VIEWPORT, deviceScaleFactor: 1 });
+  await context.addInitScript(initScript);
+  await context.addInitScript(sceneHook);
+  await context.addInitScript(markPlaceholder);
+  await context.addInitScript(virtualClock);
+  await context.route("**/*", (route) => {
+    const req = route.request();
+    if (req.url().startsWith(BASE) || !["image", "fetch"].includes(req.resourceType())) return allowLocal(route);
+    return route.fulfill({ contentType: "image/png", headers: { "access-control-allow-origin": "*" }, body: STUB_PNG });
+  });
+  const page = await context.newPage();
+  await page.goto(BASE, { waitUntil: "load" });
+  await page.waitForFunction(() => /[1-9]\d* items/.test(document.body.innerText), null, { timeout: 60_000, polling: 200 });
+  await page.waitForLoadState("networkidle", { timeout: 180_000 });
+
+  const pose = () =>
+    page.evaluate(() => {
+      const map = window.__map();
+      if (!map) return "";
+      return map.groups.slice(0, 40).map((g) => `${g.position.x},${g.position.y},${g.userData.image.scale.x}`).join(";");
+    });
+  const shoot = async (name, i) =>
+    page.screenshot({ path: path.join(dir, `${name}-${tag}-${String(i).padStart(2, "0")}.png`) });
+  // 16msずつ進めて最初に動いたコマをt=0とし、以後100msずつ(16ms刻み)進めて撮る
+  const capture = async (name, start) => {
+    await start();
+    const before = await pose();
+    let waited = 0;
+    while ((await pose()) === before) {
+      await page.evaluate(() => window.__step(16));
+      if (++waited > 300) throw new Error(`${name}: morph did not start`);
+    }
+    for (let i = 0; i < MORPH_FRAMES[name]; i++) {
+      await shoot(name, i);
+      for (const ms of [16, 17, 17, 16, 17, 17]) await page.evaluate((d) => window.__step(d), ms);
+    }
+    console.log(`${tag} ${name}: started after ${waited} steps`);
+  };
+
+  await page.mouse.move(1, 1);
+  await page.click(TOGGLE);
+  await page.waitForFunction(() => window.__bench.readyAt > 0, null, { timeout: READY_TIMEOUT_MS, polling: 50 });
+  await capture("on", async () => {});
+
+  await page.evaluate(() => window.__unfreeze());
+  await page.waitForTimeout(8000);
+  await page.evaluate(approach);
+  await page.waitForTimeout(4000);
+  await page.evaluate(() => window.__freeze());
+  await capture("zoom-out", () =>
+    page.evaluate(() => {
+      const { camera } = window.__map();
+      const from = camera.position.clone();
+      let start = null;
+      const tick = (now) => {
+        start ??= now;
+        const t = Math.min(1, (now - start) / 1000);
+        camera.position.copy(from).multiplyScalar(8 ** t);
+        if (t < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    }),
+  ).catch((e) => console.log(e.message));
+
+  await page.evaluate(() => window.__unfreeze());
+  await page.waitForTimeout(4000);
+  await page.evaluate(() => window.__freeze());
+  await capture("off", () => page.click(TOGGLE));
+  await context.close();
+  await composeMorph(browser, dir);
+}
+
+async function composeMorph(browser, dir) {
+  const read = (file) => {
+    try {
+      return readFileSync(path.join(dir, file)).toString("base64");
+    } catch {
+      return null;
+    }
+  };
+  const context = await browser.newContext({ viewport: { width: 1280, height: 400 } });
+  const page = await context.newPage();
+  for (const [name, count] of Object.entries(MORPH_FRAMES)) {
+    for (let from = 0, part = 1; from < count; from += 5, part++) {
+      const cells = [];
+      for (let i = from; i < Math.min(from + 5, count); i++) {
+        for (const tag of ["main", "branch"]) {
+          const data = read(`${name}-${tag}-${String(i).padStart(2, "0")}.png`);
+          if (!data) continue;
+          cells.push(
+            `<div style="position:relative;height:400px;border:1px solid #f00;box-sizing:border-box"><img width="638" height="398" src="data:image/png;base64,${data}"><b style="position:absolute;left:4px;bottom:4px;font:bold 22px sans-serif;background:#000;color:#ff0;padding:2px 8px">${name} ${tag} t=${(i / 10).toFixed(1)}s</b></div>`,
+          );
+        }
+      }
+      if (cells.length !== Math.min(5, count - from) * 2) continue;
+      await page.setContent(
+        `<body style="margin:0;display:grid;grid-template-columns:640px 640px;background:#000">${cells.join("")}</body>`,
+      );
+      await page.screenshot({ path: path.join(dir, `sheet-${name}-${part}.png`), fullPage: true });
+    }
+  }
+  await context.close();
+}
+
 const server = await startServer();
 let browser;
 try {
@@ -725,7 +869,8 @@ try {
   if (args.shots) await shots(browser, args.shots);
   if (args.sway) await swayFrames(browser, args.sway);
   if (args.burst) await burst(browser, args.burst);
-  if (!args["shot-only"] && !args.shots && !args.sway && !args.burst) {
+  if (args.morph) await morph(browser, args.morph, args.tag ?? "branch");
+  if (!args["shot-only"] && !args.shots && !args.sway && !args.burst && !args.morph) {
     const graph = benchBuildGraph();
     console.log("buildGraphData:", JSON.stringify(graph));
     const runs = [];
