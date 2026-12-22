@@ -437,11 +437,15 @@ test("GPUへ送る順は、画面内が先で、その中は大きく映る順",
   nodes[0].__threeObj.position.set(5000, 0, 500); // 画面外だが手前で大きい
   nodes[1].__threeObj.position.set(0, 0, 0);
   nodes[2].__threeObj.position.set(0, 0, 200);
-  const s = setup();
+  let morphing = true; // 全ノードが遠景の候補にそろってから送り始める
+  const s = setup({ isMorphing: () => morphing });
   s.setNodes(nodes);
   s.slowInit(6);
   s.frame(FAR);
   await tick();
+  s.frame(FAR);
+  morphing = false;
+  await new Promise((resolve) => setTimeout(resolve, 250));
   s.frame(FAR);
   assert.equal(s.inits[0], maps(nodes[2])[0]);
   s.batch.dispose();

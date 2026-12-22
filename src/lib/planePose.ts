@@ -15,13 +15,13 @@ export function defaultCameraDistance(nodeCount: number): number {
   return Math.cbrt(Math.max(nodeCount, 1)) * 170;
 }
 
-import type { Object3D } from "three";
+import type { Object3D, Vector3 } from "three";
 
 /**
  * 平面ポーズ中とモーフ中はライブラリに座標を上書きさせない。three-forcegraphは onEngineStop の直後に
  * ノード座標を力学レイアウトへ戻す。linkVisibility切替によるエンジン再開は次のタスクへ遅れて届くため、
  * モーフ開始後にも起こり、これが無いとグリッド寸法のカードが重なった1フレームが出る。
- * ただし原点のままのもの（ポーズ中の絞り込み解除で増えた・rectが無く置かれなかったノード）はレイアウト位置に置く。
+ * ただし原点のままのもの（ポーズ中の絞り込み解除で増えた・rectが無く置かれなかったノード）はレイアウト位置に置き、ポーズが解けるまで追従させる。
  */
 export function holdPosedPositions(
   graph: {
@@ -29,10 +29,19 @@ export function holdPosedPositions(
   },
   phase: { current: string },
 ): void {
+  // 原点から置いたノードと、その時書いた座標。他(ポーズ・トゥイーン)が動かすまで追従する
+  let followed = new WeakMap<Object3D, Vector3>();
   graph.nodePositionUpdate((obj, { x, y, z }) => {
-    if (phase.current === "idle") return false;
+    if (phase.current === "idle") {
+      followed = new WeakMap();
+      return false;
+    }
     const p = obj.position;
-    if (p.x === 0 && p.y === 0 && p.z === 0) p.set(x, y, z);
+    const last = followed.get(obj);
+    if ((p.x === 0 && p.y === 0 && p.z === 0) || last?.equals(p)) {
+      p.set(x, y, z);
+      followed.set(obj, p.clone());
+    }
     return true;
   });
 }

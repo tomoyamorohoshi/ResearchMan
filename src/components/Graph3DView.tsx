@@ -429,6 +429,7 @@ export default function Graph3DView<T>({ items, adapter, renderPanel, onReady }:
     // 画面上で小さいノードとリンク線をまとめ描画する
     const batch = createGraphBatch(graph, {
       isSelected: (node) => selectedRef.current !== null && (node as NodeWithSprite<T>).item === selectedRef.current,
+      isMorphing: () => alignTweenRef.current !== null || planeTweenRef.current !== null,
     });
 
     const resizeObserver = new ResizeObserver(() => {

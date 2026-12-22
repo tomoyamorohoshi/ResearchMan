@@ -41,6 +41,9 @@ const LABEL_SCALE = 0.25; // ラベルcanvas(高さ96px)に対する縮小率
 const LABEL_ROW_H = 24;
 const UPLOAD_BUDGET_MS = 4; // 初回以降、1フレームでアトラス更新・Sprite用テクスチャのGPU転送に各々使う時間
 const DECODE_LIMIT = 256; // 同時にデコードするサムネの数
+const CAMERA_SETTLE_MS = 200; // カメラ・モーフが止まってからGPU先送りを再開するまで
+// 毎秒の回転量(rad)・移動量(原点距離比)がこれを超えたら操作中。常時の自動回転(約0.035)は静止とみなす
+const CAMERA_MOVING_RATE = 0.2;
 
 // 読み込み済み<img>をそのまま描くと、描画時にメインスレッドで同期デコードされる（1枚約10ms）。
 // HTTPキャッシュのBlobから作るImageBitmapは、別スレッドでデコード＋縮小される。
@@ -55,6 +58,7 @@ type Graph = {
   scene(): THREE.Scene;
   renderer(): THREE.WebGLRenderer;
   graphData(): { nodes: object[]; links: object[] };
+  linkVisibility?(): unknown;
 };
 
 type Entry = { page: number; uv: Float32Array };
@@ -226,7 +230,7 @@ export function createLinkBatch(scene: THREE.Scene) {
 
 export function createGraphBatch(
   graph: Graph,
-  { isSelected }: { isSelected?: (node: object) => boolean } = {}
+  { isSelected, isMorphing }: { isSelected?: (node: object) => boolean; isMorphing?: () => boolean } = {}
 ) {
   const scene = graph.scene();
   const renderer = graph.renderer();
@@ -326,10 +330,32 @@ export function createGraphBatch(
     }
   }
 
-  // 寄った時に止まらないよう、遠景ノードのSprite用テクスチャを大きく映る順に少しずつGPUへ送る
-  function sendSpriteTextures(pending: { texture: THREE.Texture; size: number }[]) {
+  const lastPosition = new THREE.Vector3();
+  const lastQuaternion = new THREE.Quaternion();
+  let lastFrameAt: number | null = null;
+  let movedAt = -Infinity;
+
+  // カメラ操作中・モーフ中とその直後はfalse
+  function isSettled(camera: THREE.PerspectiveCamera): boolean {
+    const now = performance.now();
+    let moving = isMorphing?.() ?? false;
+    if (lastFrameAt !== null) {
+      const limit = (CAMERA_MOVING_RATE * Math.max(now - lastFrameAt, 1)) / 1000;
+      moving ||=
+        camera.quaternion.angleTo(lastQuaternion) > limit ||
+        camera.position.distanceTo(lastPosition) > limit * Math.max(lastPosition.length(), 1);
+    }
+    lastFrameAt = now;
+    lastPosition.copy(camera.position);
+    lastQuaternion.copy(camera.quaternion);
+    if (moving) movedAt = now;
+    return now - movedAt >= CAMERA_SETTLE_MS;
+  }
+
+  // 寄った時に止まらないよう、遠景ノードのSprite用テクスチャを画面内・大きく映る順に少しずつGPUへ送る
+  function sendSpriteTextures(pending: { texture: THREE.Texture; size: number; inView: boolean }[]) {
     gpuBudget.reset();
-    pending.sort((a, b) => b.size - a.size);
+    pending.sort((a, b) => Number(b.inView) - Number(a.inView) || b.size - a.size);
     for (const { texture } of pending) {
       if (!gpuBudget.available()) break;
       gpuBudget.run(() => renderer.initTexture(texture));
@@ -376,18 +402,28 @@ export function createGraphBatch(
   }
 
   function update(camera: THREE.PerspectiveCamera) {
+    const settled = isSettled(camera);
     const { nodes, links: linkData } = graph.graphData();
-    links.update(linkData);
+    // 絞り込み直後はライブラリの再構築が遅れて届く。届くまで前のフレームのバッチを残す
+    const linksPending =
+      graph.linkVisibility?.() !== false && linkData.some((l) => !(l as { __lineObj?: object }).__lineObj);
+    if (!linksPending) links.update(linkData);
+    if (nodes.some((n) => !(n as { __threeObj?: object }).__threeObj)) return;
 
     const viewportH = renderer.getDrawingBufferSize(bufferSize).y;
     budget.reset();
+    // ラベルは不透明度や表示状態に関係なく全ノード分を画像より先に登録し、フェードを欠けさせない
+    for (const node of nodes) {
+      const { title } = getUserData((node as { __threeObj: THREE.Object3D }).__threeObj).spec;
+      if (!labels.has(title) && (firstFrame || budget.available())) budget.run(() => addLabel(title));
+    }
     drainDecoded(); // カードのページはここまでに出そろう
 
     for (const p of cardPages) p.begin(nodes.length);
     const farLabels: FarLabel[][] = [];
     const cuts: number[] = [];
     const offscreen: [string, HTMLImageElement][] = [];
-    const unsent: { texture: THREE.Texture; size: number }[] = [];
+    const unsent: { texture: THREE.Texture; size: number; inView: boolean }[] = [];
 
     let processed = false;
     for (const node of nodes) {
@@ -396,9 +432,7 @@ export function createGraphBatch(
       const data = getUserData(group);
       const { image, label } = data;
 
-      // ラベルは不透明度や表示状態に関係なく先に登録し、フェードを欠けさせない
-      let text = labels.get(data.spec.title);
-      if (!text && (firstFrame || budget.available())) text = budget.run(() => addLabel(data.spec.title));
+      const text = labels.get(data.spec.title);
 
       if (!group.parent || !group.visible) continue;
       processed = true;
@@ -441,7 +475,7 @@ export function createGraphBatch(
       // 読み込み中の画像は、描き直されるまで送らない
       const imageReady = getCachedThumbnail(data.thumbKey) !== undefined;
       for (const texture of [imageReady ? image.material.map : null, label.material.map]) {
-        if (texture && sent.get(texture) !== texture.version) unsent.push({ texture, size });
+        if (texture && sent.get(texture) !== texture.version) unsent.push({ texture, size, inView });
       }
 
       // 画像が未ロードの間は main と同じく RM（空白にしない）
@@ -471,7 +505,7 @@ export function createGraphBatch(
 
     for (const p of cardPages) p.end();
     drawFarLabels(farLabels, camera, cuts);
-    sendSpriteTextures(unsent);
+    if (settled) sendSpriteTextures(unsent);
     // ラベルは全件を最初の描画でまとめて作る（groupがまだ無いフレームは数えない）
     if (processed) firstFrame = false;
   }
