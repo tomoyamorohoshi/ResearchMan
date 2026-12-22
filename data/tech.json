@@ -1,5 +1,148 @@
 [
   {
+    "id": "open-vfx-studio",
+    "title": "Open VFX Studio",
+    "org": "OpenVFXStudio（オープンソースプロジェクト）",
+    "type": "Tool",
+    "domains": [
+      "CreatorTools",
+      "GenVideo",
+      "AI/Agents"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "Claude CodeなどのAIエージェントに言葉で頼むと、自分のPC上の映像タイムラインを直接編集してくれる無料の動画編集ソフト。2026年12月公開のパブリックベータ。",
+    "point": "すごいのは、AIに「素材を作らせる」だけでなく「編集ソフトを操作させる」ところまでを1つにまとめた点です。画面の上の直したい場所に丸を描いてコメントを残すと、AIがその指示を読んで修正し、気に入らなければ1回の操作でまるごと元に戻せます。人物を追いかけるマスク（切り抜き範囲）、背景の差し替え、不要物の消去、名前やチャット欄のぼかし、話し声からの字幕づけも同じタイムライン上で行えます。タイトルやグラフなどの動く図版は、AIがプログラムとして書いて配置します。広告や体験づくりでは、SNS向け縦型動画の量産、イベント記録の即日ハイライト編集、社外に出せない未公開素材を手元のPCに置いたまま加工するといった使い方が考えられます。監督が口頭で直しを伝え、アシスタントが手を動かす関係を、机の上で再現するような道具です。ただしAIエージェントに渡る指示や画面情報は外部に送られる場合があるため、秘密保持の確認は必要です。",
+    "detail": "ソフト自体にはAIの「頭脳」が入っていません。代わりに、Claude Code、Codex、Gemini CLI、手元で動かすLLMなどを接続し、ソフト側がMCP（AIが外部の道具を操作するための共通の差し込み口）で「カットする」「マスクを作る」といった操作手段を提供します。画像・動画・音楽・声を作るモデルはHugging Face（AIモデルの配布サイト）から自動で取り込み、画像のZ-Image、動画のWan、文字起こしのWhisper、切り抜きのSAM 2などが手元のGPU（画像処理チップ）で動きます。\n\n従来のノード式ツール（処理の箱を線でつなぐ画面）と違い、利用者は配線を組まず、普通の動画編集画面を見ながら言葉で指示します。クラウド型の生成サービスと違って、書き出しごとの料金もかかりません。\n\n必要なのはWindows 10か11のPCです。画像や動画の生成にはNVIDIA製GPUが必須で、字幕やマスクなどの軽い処理はCPUでも遅いながら動きます。必要なVRAM（GPUのメモリ）容量は公表されていません。AIエージェントのアカウントかAPIキーも用意します。GitHubからインストーラーを入手できますが、署名がないためWindowsの警告が出ます。まだ版番号0.1台で、macOS版とLinux版は今後対応予定です。",
+    "license": {
+      "spdx": "AGPL-3.0-only",
+      "commercial": "conditional",
+      "note": "本体は無料。改変版の配布やネット越しの提供にはソース公開の義務がある。名称とロゴは対象外。使うAIモデルと外部エージェントの利用条件は別途確認が必要。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/OpenVFXStudio/Open-VFX-Studio"
+      },
+      {
+        "kind": "product",
+        "url": "https://openvfxstudio.com"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/open-vfx-studio.jpg",
+    "relatedWorks": [
+      {
+        "title": "Palmier Pro",
+        "description": "AIエージェントがタイムラインを編集できるmacOS向け動画エディタ。",
+        "url": "https://github.com/palmier-io/palmier-pro"
+      },
+      {
+        "title": "HyperFrames",
+        "description": "HTMLで動画を組み立て、AIエージェントに編集させてMP4に書き出すHeyGenのツール。",
+        "url": "https://github.com/heygen-com/hyperframes"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "comfy-tatami",
+    "title": "Comfy Tatami",
+    "org": "Comfy Org",
+    "type": "Tool",
+    "domains": [
+      "CreatorTools",
+      "Spatial/3D"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "表面を真上から撮った写真1枚から、3DCGの質感表現に使う5種類の画像をComfyUIでまとめて作る公開モデル。文章から作る手順も用意されている。",
+    "point": "3DCGで「本物らしい質感」を出すには、色だけでなく、表面の凹凸の向き、高さ、ざらつき、くぼみの影といった複数の画像（PBRマップ）が必要で、専用の撮影機材や手作業の調整がつきものでした。Comfy Tatamiは、布や石、木などを真上から撮った平らな写真1枚を入れると、その5枚を自分のPC上で推定してくれます。出力はPNG画像なので、Blenderやゲームエンジンにそのまま読み込めます。広告づくりでは、商品パッケージの紙の手触りや生地の織り目を写真から起こして商品CGに使う、ロケ地の壁や床を撮ってバーチャル背景やARの空間に貼る、といった使い方が考えられます。文章からタイル状の素材を作る手順を使えば、実在しない質感を企画段階で何案も並べて比べることもできます。あくまでAIによる推定なので、実物の寸法や反射を正確に測った値ではない点には注意が必要です。",
+    "detail": "中身は5つのLoRA（大きなAIモデルに特定の技能を足す小さな追加ファイル）です。画像編集モデルQwen-Image-Edit-2509を土台に、色、凹凸の向き、高さ、ざらつき、くぼみの影を1種類ずつ担当します。学習には、Quixel MegascansとMatSynthという素材集の数千点を、Blenderで真上からCG撮影した画像が使われています。いわば、たくさんの見本を見た質感の職人が5人並び、1枚の写真をそれぞれの目で読み解く仕組みです。\n\nこれまでも同種の研究はありましたが、Tatamiはライセンスが商用利用しやすいApache-2.0で、ComfyUIの本体テンプレートとして選ぶだけで動かせる点が実務向きです。継ぎ目なく繰り返せる素材にする設定も用意されています。\n\n使うにはComfyUI 0.49.0以降と、NVIDIAなどのGPUを積んだPCが必要です。写真から作る場合のダウンロード量は約30GB、文章から作る場合は約79GBです。必要なVRAM（GPUのメモリ）容量は紹介記事に明記されていません。入力は斜めから撮った写真ではなく、真上からの平らな写真が前提です。学習範囲外の素材でどこまで正確かは公表されていないため、重要な案件では実物との見比べをおすすめします。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "ok",
+      "note": "Tatamiの追加モデルはApache-2.0。文章から作る手順で併用するMiniMax H3系モデルには独自ライセンス（地域制限などあり）が適用されるため別途確認が必要。"
+    },
+    "links": [
+      {
+        "kind": "product",
+        "url": "https://huggingface.co/Comfy-Org/Comfy-Tatami"
+      },
+      {
+        "kind": "post",
+        "url": "https://comfyui-wiki.com/en/news/2026-12-17-comfy-tatami"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/comfy-tatami.jpg",
+    "relatedWorks": [
+      {
+        "title": "Marigold V2",
+        "description": "写真から奥行き・面の向き・素の色を推定する、Tatamiの土台になったモデル群。",
+        "url": "https://huggingface.co/huawei-bayerlab/marigold-v2-0"
+      },
+      {
+        "title": "CHORD (Ubisoft La Forge)",
+        "description": "生成した質感画像からPBR素材を推定する研究実装（研究目的限定）。",
+        "url": "https://github.com/ubisoft/ubisoft-laforge-chord"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "taomate-refvsr",
+    "title": "TaoMate-RefVSR",
+    "org": "TaoLiveAIGC（Taobao & Tmall Group）",
+    "type": "Research",
+    "domains": [
+      "GenVideo",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "商品などの高精細な参考写真を手がかりに、480pの動画を2K（2560×1440）へ拡大し、ロゴや細かい文字、布の質感を復元する技術。コード、重み、ComfyUI用ノードを公開。",
+    "point": "動画を大きく引き伸ばすAIは、ぼやけた文字を「それらしい別の文字」に描き替えてしまうことがよくあります。TaoMate-RefVSRは、本物の写真を最大4枚「お手本」として渡し、それを見ながら拡大することで、この弱点を抑えようとするものです。公開元の比較では、時計に刻まれた型番のような小さな文字が読める状態で残ったと報告されています。広告づくりにとっては、安い低解像度の下書き動画を何本も生成して演出を選び、採用した1本だけを商品写真つきで高精細に仕上げる、という流れが試せます。ラベル、ロゴ、生地の織り目など、広告主が最も気にする部分の再現性を検証する材料になります。ただし現状の公開物は商用利用できないため、本番の制作物ではなく、社内の技術検証や今後の制作フローを考える研究用として扱ってください。比較映像はAIで生成した5場面で、第三者の検証ではありません。",
+    "detail": "仕組みは2段階です。まず、動画を圧縮した内部データ（潜在表現）の状態で解像度を引き上げます。次に、動画生成モデルMiniMax H3に追加した専用のLoRA（技能を足す小さなファイル）が、参考写真を見ながら細部を2回の計算で描き足します。画家が下絵を大きく写し取った後、横に置いた実物写真を見て文字や模様を仕上げるイメージです。元の音声は保たれます。\n\n参考資料を使わずに画面内の情報だけで拡大する方式と違い、「正解の写真」を与えられる点が特徴です。指示文の中で、どの写真が何を示すかを番号で指定します。\n\n必要なのはLinuxとNVIDIA製GPUで、Windows対応は実験段階です。公開元の測定では、約5秒（121コマ）の動画を3倍に拡大するのにGPU1枚で約600秒かかり、GPUメモリは最大19.2GiB、PC本体のメモリは50GiB使いました。土台モデルの入手は約144GB、追加ファイルは約3.9GBです。長い動画ほどメモリが増え、自動で分割する機能はありません。インストールにはコマンド操作の知識が必要です。Hugging Face上には試用デモも用意されています。",
+    "license": {
+      "spdx": null,
+      "commercial": "research-only",
+      "note": "公開元は学術研究とデモ目的に限り、商用利用不可と明記。土台のMiniMax H3 Community Licenseには地域・用途の制限もある。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/TaoLiveAIGC/TaoMate-RefVSR/tree/comfyui"
+      },
+      {
+        "kind": "project",
+        "url": "https://taoliveaigc.github.io/TaoMate-RefVSR/"
+      },
+      {
+        "kind": "product",
+        "url": "https://huggingface.co/TaoLiveAIGC/TaoMate-RefVSR"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/taomate-refvsr.jpg",
+    "relatedWorks": [
+      {
+        "title": "Open-H3-Regenerate-2K-IC",
+        "description": "MiniMax H3の下書き動画を高解像度に作り直すモデル。本技術の比較対象。",
+        "url": "https://huggingface.co/Efficient-Large-Model/Open-H3-Regenerate-2K-IC"
+      },
+      {
+        "title": "SeedVR / SeedVR2",
+        "description": "ByteDance Seedが公開する動画の画質復元・高解像度化モデル。",
+        "url": "https://github.com/ByteDance-Seed/SeedVR"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "phystate",
     "title": "PhyState",
     "org": "Stability AI（Yuqun Wu, Mark Boss ら）",
