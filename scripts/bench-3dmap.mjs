@@ -361,6 +361,292 @@ async function swayFrames(browser, prefix) {
   await context.close();
 }
 
+// --burst=<prefix>: LOD切替の途中フレームを検査する。ONモーフ/ズームアウト/パネルを閉じる途中を
+// 画面配信で全コマ取り、0.1秒間隔の10コマを番号付きで並べる。プレースホルダ色の正方形と、
+// 描かれていないノード/ラベルの数を数値で出す。最後に遠近の往復で最長フレーム時間を測る。
+function startProbe() {
+  const samples = (window.__samples = []);
+  window.__probing = true;
+  window.__rm = new Set();
+  const tick = () => {
+    if (!window.__probing) return;
+    const map = window.__map();
+    if (map) {
+      const s = { nodes: 0, near: 0, cards: 0, placeholder: 0, labelWanted: 0, farLabels: 0, nearLabels: 0 };
+      for (const g of map.groups) {
+        if (!g.parent || !g.visible) continue;
+        const { image, label } = g.userData;
+        s.nodes++;
+        if (image.visible) {
+          s.near++;
+          const c = image.material.visible ? image.material.map?.image : null;
+          if (c) {
+            const [r, gr, b] = c.getContext("2d").getImageData(c.width / 2, c.height / 2, 1, 1).data;
+            if (r > 220 && gr < 80 && b > 220) {
+              s.nearPlaceholder = (s.nearPlaceholder ?? 0) + 1;
+              (window.__rm ??= new Set()).add(`${g.userData.thumbKey} near=${g.userData.near}`);
+            }
+          }
+        }
+        if (label.material.opacity > 0) {
+          s.labelWanted++;
+          if (label.visible) s.nearLabels++;
+        }
+      }
+      for (const o of map.scene.children) {
+        const geo = o.geometry;
+        if (!o.visible || !geo?.isInstancedBufferGeometry) continue;
+        if (o.material.transparent) s.farLabels += geo.instanceCount;
+        else {
+          s.cards += geo.instanceCount;
+          const uv = geo.getAttribute("iUv").array;
+          for (let i = 0; i < geo.instanceCount; i++) {
+            if (uv[i * 4] < 2 / 4096 && uv[i * 4 + 1] < 2 / 4096) s.placeholder++;
+          }
+        }
+      }
+      samples.push(s);
+    }
+    requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+}
+
+function stopProbe() {
+  window.__probing = false;
+  const s = window.__samples;
+  const max = (f) => Math.max(0, ...s.map(f));
+  return {
+    frames: s.length,
+    missingNodes: max((x) => x.nodes - x.near - x.cards),
+    missingFirst: s[0] ? s[0].nodes - s[0].near - s[0].cards : 0,
+    missingLast: s.at(-1) ? s.at(-1).nodes - s.at(-1).near - s.at(-1).cards : 0,
+    missingLabels: max((x) => x.labelWanted - x.nearLabels - x.farLabels),
+    placeholderInstancesMax: max((x) => x.placeholder),
+    nearPlaceholderMax: max((x) => x.nearPlaceholder ?? 0),
+    placeholderKeys: [...(window.__rm ?? [])].slice(0, 5),
+    nearFirst: s[0]?.near,
+    nearLast: s.at(-1)?.near,
+  };
+}
+
+// プレースホルダの地色は背景色と同じで画面から数えられないので、検査中だけ
+// 「RM」を描くcanvas全体をマゼンタにして、画面に出た画素数を数える
+function markPlaceholder() {
+  const fillText = CanvasRenderingContext2D.prototype.fillText;
+  CanvasRenderingContext2D.prototype.fillText = function (text, ...rest) {
+    if (text !== "RM") return fillText.call(this, text, ...rest);
+    this.fillStyle = "#ff00ff";
+    this.fillRect(-10, -10, 4000, 4000);
+  };
+}
+
+async function countPlaceholderPixels(b64) {
+  const img = await createImageBitmap(await (await fetch(`data:image/png;base64,${b64}`)).blob());
+  const c = new OffscreenCanvas(img.width, img.height);
+  const ctx = c.getContext("2d");
+  ctx.drawImage(img, 0, 0);
+  const { data, width, height } = ctx.getImageData(0, 0, img.width, img.height);
+  let n = 0;
+  for (let p = 0; p < data.length; p += 4) {
+    if (data[p] > 220 && data[p + 1] < 80 && data[p + 2] > 220) n++;
+  }
+  return n;
+}
+async function record(page, cdp, action, ms = 1400) {
+  const frames = [];
+  const onFrame = (f) => {
+    frames.push({ t: f.metadata.timestamp, data: f.data });
+    cdp.send("Page.screencastFrameAck", { sessionId: f.sessionId }).catch(() => {});
+  };
+  cdp.on("Page.screencastFrame", onFrame);
+  await cdp.send("Page.startScreencast", { format: "png" });
+  await page.evaluate(startProbe);
+  await action();
+  await page.waitForTimeout(ms);
+  const probe = await page.evaluate(stopProbe);
+  await cdp.send("Page.stopScreencast");
+  cdp.off("Page.screencastFrame", onFrame);
+  return { frames, probe };
+}
+
+async function sheet(browser, frames, file) {
+  const picked = Array.from({ length: 10 }, (_, i) => {
+    const t = frames[0].t + i * 0.1;
+    return frames.findLast((f) => f.t <= t) ?? frames[0];
+  });
+  const context = await browser.newContext({ viewport: { width: 2400, height: 600 } });
+  const page = await context.newPage();
+  await page.setContent(
+    `<body style="margin:0;display:grid;grid-template-columns:repeat(5,480px);background:#000">${picked
+      .map(
+        (f, i) =>
+          `<div style="position:relative;height:300px"><img width="480" height="300" src="data:image/png;base64,${f.data}"><b style="position:absolute;left:4px;bottom:4px;font:bold 22px sans-serif;background:#000;color:#ff0;padding:2px 8px">${i + 1} (${(i / 10).toFixed(1)}s)</b></div>`,
+      )
+      .join("")}</body>`,
+  );
+  await page.screenshot({ path: file });
+  await context.close();
+  console.log(`sheet: ${path.resolve(file)}`);
+}
+
+// カメラを durationMs かけて from倍 → to倍 の距離へ動かす
+function dolly({ factor, durationMs }) {
+  const { camera } = window.__map();
+  const from = camera.position.clone();
+  return new Promise((resolve) => {
+    const start = performance.now();
+    const tick = (now) => {
+      const t = Math.min(1, (now - start) / durationMs);
+      camera.position.copy(from).multiplyScalar(factor ** t);
+      if (t < 1) requestAnimationFrame(tick);
+      else resolve();
+    };
+    requestAnimationFrame(tick);
+  });
+}
+
+const STUB_PNG = Buffer.from(
+  "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPj/HwADhgGAWjR9awAAAABJRU5ErkJggg==",
+  "base64",
+);
+
+function countMissing() {
+  const map = window.__map();
+  let nodes = 0;
+  let near = 0;
+  let cards = 0;
+  for (const g of map.groups) {
+    if (!g.parent || !g.visible) continue;
+    nodes++;
+    if (g.userData.image.visible) near++;
+  }
+  for (const o of map.scene.children) {
+    if (o.visible && o.geometry?.isInstancedBufferGeometry && !o.material.transparent) cards += o.geometry.instanceCount;
+  }
+  return { nodes, near, cards, missing: nodes - near - cards };
+}
+
+// 長いフレーム（50ms超の連続した非idle区間）の中で、時間を使った関数
+function busyTop({ nodes, samples, timeDeltas }) {
+  const byId = new Map(nodes.map((n) => [n.id, n.callFrame]));
+  const total = new Map();
+  let segment = [];
+  let ms = 0;
+  const flush = () => {
+    if (ms > 50) for (const [k, v] of segment) total.set(k, (total.get(k) ?? 0) + v);
+    segment = [];
+    ms = 0;
+  };
+  samples.forEach((id, i) => {
+    const f = byId.get(id);
+    if (f.functionName === "(idle)") return flush();
+    const d = timeDeltas[i] / 1000;
+    ms += d;
+    segment.push([`${f.functionName || "(anon)"} ${f.url.split("/").pop()}:${f.lineNumber}:${f.columnNumber}`, d]);
+  });
+  flush();
+  return [...total].sort((a, b) => b[1] - a[1]).slice(0, 12).map(([k, v]) => `${Math.round(v)}ms ${k}`);
+}
+
+async function burst(browser, prefix) {
+  mkdirSync(path.dirname(prefix), { recursive: true });
+  const context = await browser.newContext({ viewport: VIEWPORT, deviceScaleFactor: 1 });
+  await context.route("**/*", allowLocal);
+  await context.addInitScript(initScript);
+  await context.addInitScript(sceneHook);
+  await context.addInitScript(markPlaceholder);
+  // 外部サムネは取得失敗させず代替画像を返す（失敗画像の「RM」と切替の不具合を混ぜない）
+  await context.route("**/*", (route) => {
+    const req = route.request();
+    if (req.url().startsWith(BASE) || !["image", "fetch"].includes(req.resourceType())) return allowLocal(route);
+    return route.fulfill({ contentType: "image/png", headers: { "access-control-allow-origin": "*" }, body: STUB_PNG });
+  });
+  const page = await context.newPage();
+  const errors = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  await page.goto(BASE, { waitUntil: "load" });
+  await page.waitForFunction(() => /[1-9]\d* items/.test(document.body.innerText), null, { timeout: 60_000 });
+  await page.waitForLoadState("networkidle", { timeout: 180_000 });
+  const cdp = await context.newCDPSession(page);
+
+  const report = async (name, rec) => {
+    const squares = [];
+    for (const f of rec.frames) squares.push(await page.evaluate(countPlaceholderPixels, f.data));
+    console.log(
+      `${name}:`,
+      JSON.stringify({ ...rec.probe, screenFrames: rec.frames.length, placeholderPixelsMax: Math.max(0, ...squares) }),
+    );
+    await sheet(browser, rec.frames, `${prefix}-${name}.png`);
+  };
+
+  // ONモーフ: onReady直後からカードが縮んでいく途中
+  await page.mouse.move(1, 1);
+  await page.click(TOGGLE);
+  await page.waitForFunction(() => window.__bench.readyAt > 0, null, { timeout: READY_TIMEOUT_MS, polling: 50 });
+  await report("on-morph", await record(page, cdp, async () => {}, 3000));
+  for (const wait of [0, 3000, 12_000]) {
+    await page.waitForTimeout(wait);
+    console.log(`after on-morph +${wait}ms:`, JSON.stringify(await page.evaluate(countMissing)));
+  }
+
+  // ズームアウト: 接近した状態から引いていく途中
+  await page.evaluate(approach);
+  await page.waitForTimeout(4000);
+  await report("zoom-out", await record(page, cdp, () => page.evaluate(dolly, { factor: 8, durationMs: 1000 })));
+
+  // パネルを閉じる: クリック接近 → Esc/閉じるで元のカメラへ戻る途中
+  await page.evaluate(dolly, { factor: 1, durationMs: 10 });
+  await page.waitForTimeout(3000);
+  await page.evaluate(approach);
+  await page.waitForTimeout(3000);
+  await page.evaluate(dolly, { factor: 4, durationMs: 500 });
+  await page.waitForTimeout(2000);
+  const close = page.getByRole("button", { name: /閉じる|close/i }).first();
+  // 揺れで当たり損ねることがあるので、開くまで数回クリックする
+  for (let i = 0; i < 8 && !(await close.count()); i++) {
+    const p = await page.evaluate(screenPosOfTarget);
+    await page.mouse.move(p.x - 1, p.y);
+    await page.mouse.move(p.x, p.y);
+    await page.waitForTimeout(500);
+    await page.mouse.down();
+    await page.mouse.up();
+    await page.waitForTimeout(3000);
+  }
+  console.log("panel close button:", await close.count());
+  // クリックがノードを外すことがある。パネルが開かなければ飛ばして残りの計測を続ける
+  if (await close.count()) await report("panel-close", await record(page, cdp, () => close.click()));
+
+  // 遠近の往復中の最長フレーム（計測フックなし）。プロファイラ起動の停止分はフレーム計測に含めない
+  await page.waitForTimeout(5000);
+  await cdp.send("Profiler.enable");
+  await cdp.send("Profiler.start");
+  await page.waitForTimeout(1000);
+  await page.evaluate(() => {
+    const frames = (window.__frames = []);
+    let last = performance.now();
+    const tick = (now) => {
+      frames.push(now - last);
+      last = now;
+      requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  });
+  for (let i = 0; i < 5; i++) {
+    await page.evaluate(dolly, { factor: 0.2, durationMs: 1200 });
+    await page.evaluate(dolly, { factor: 5, durationMs: 1200 });
+  }
+  const frames = await page.evaluate(() => window.__frames.slice(1).sort((a, b) => b - a));
+  console.log(
+    "round-trip frames:",
+    JSON.stringify({ count: frames.length, max: round(frames[0]), top5: frames.slice(0, 5).map((f) => round(f)), over50: frames.filter((f) => f > 50).length, p95: round(frames[Math.floor(frames.length * 0.05)]) }),
+  );
+  const { profile } = await cdp.send("Profiler.stop");
+  console.log("busy in long frames:", JSON.stringify(busyTop(profile), null, 1));
+  console.log("errors:", JSON.stringify(errors));
+  await context.close();
+}
+
 const server = await startServer();
 let browser;
 try {
@@ -372,7 +658,8 @@ try {
   if (args.shot) await screenshot(browser, args.shot);
   if (args.shots) await shots(browser, args.shots);
   if (args.sway) await swayFrames(browser, args.sway);
-  if (!args["shot-only"] && !args.shots && !args.sway) {
+  if (args.burst) await burst(browser, args.burst);
+  if (!args["shot-only"] && !args.shots && !args.sway && !args.burst) {
     const graph = benchBuildGraph();
     console.log("buildGraphData:", JSON.stringify(graph));
     const runs = [];

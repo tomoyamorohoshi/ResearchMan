@@ -188,8 +188,8 @@ function toSpriteTexture(canvas: HTMLCanvasElement): THREE.CanvasTexture {
 
 /**
  * 近距離表示用の画像テクスチャ。呼び出しごとに必ず新規に作る
- * （理由は上部の imageCache コメント参照）。画像が未キャッシュならプレースホルダを
- * 同期描画し、非同期ロード完了後に再描画する。
+ * （理由は上部の imageCache コメント参照）。画像が未キャッシュなら material を隠しておき、
+ * 非同期ロード完了後に再描画して出す。
  */
 function createImageTexture(spec: NodeSpec, material: THREE.SpriteMaterial): THREE.CanvasTexture {
   const canvas = document.createElement("canvas");
@@ -201,10 +201,14 @@ function createImageTexture(spec: NodeSpec, material: THREE.SpriteMaterial): THR
   drawCard(ctx, cached);
   const texture = toSpriteTexture(canvas);
 
+  // 読み込み中は画像を出さない（出し入れの途中でプレースホルダが一瞬見えるのを防ぐ）
+  material.visible = cached !== undefined;
   if (cached === undefined) {
     ensureLoadStarted(spec).then((img) => {
       // far に戻って解放済みなら何もしない
-      if (!img || material.map !== texture) return;
+      if (material.map !== texture) return;
+      material.visible = true; // 失敗確定ならプレースホルダを出す
+      if (!img) return;
       drawCard(ctx, img);
       texture.needsUpdate = true;
     });
