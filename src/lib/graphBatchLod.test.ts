@@ -6,10 +6,17 @@ import { createGraphBatch } from "./graphBatch";
 import { createNodeObject, getUserData, setNodeNear, warmThumbnailCache } from "./graphSprites";
 
 // ── DOM の代役 ─────────────────────────────
+// drawImage に時間がかかる状況（同期デコード）を作る
+let slowDrawMs = 0;
 const noopCtx = () =>
   new Proxy({} as Record<string, unknown>, {
     get: (target, prop: string) => {
       if (prop === "measureText") return (s: string) => ({ width: s.length * 20 });
+      if (prop === "drawImage")
+        return () => {
+          const until = performance.now() + slowDrawMs;
+          while (performance.now() < until);
+        };
       return prop in target ? target[prop] : () => {};
     },
   });
@@ -28,6 +35,7 @@ g.Image = class {
   private url = "";
   set src(v: string) {
     this.url = v;
+    if (v.includes("hang")) return;
     queueMicrotask(() => (v.includes("fail") ? this.onerror() : this.onload()));
   }
   get src() {
@@ -153,13 +161,13 @@ test("アトラスのセルが無い間は near のまま残し、プレース�
   s.batch.dispose();
 });
 
-test("一度も near になっていないノードも、セルができるまでプレースホルダを描かない", async () => {
+test("遠景はセルができるまで RM を描き、空白にしない", async () => {
   autoDecode = false;
   const nodes = await makeNodes(8);
   const s = setup();
   s.setNodes(nodes);
   s.frame(FAR);
-  assert.equal(cardInstances(s.scene).placeholder, 0);
+  assert.deepEqual(cardInstances(s.scene), { total: 8, placeholder: 8 });
   await finishDecodes();
   s.frame(FAR);
   assert.deepEqual(cardInstances(s.scene), { total: 8, placeholder: 0 });
@@ -284,12 +292,41 @@ test("遠景ラベルはクラスタ見出しと奥行き順に重なる", async
   s.batch.dispose();
 });
 
-test("画像の読み込み中はSpriteの画像を出さず、完了か失敗確定で出す", async () => {
-  const groups = ["/t/loading.webp", "/t/fail.webp"].map((url) =>
-    createNodeObject({ id: url, title: url, thumbSources: [url] })
-  );
-  for (const group of groups) setNodeNear(group, true);
-  for (const group of groups) assert.equal(getUserData(group).image.material.visible, false);
-  for (let i = 0; i < 4; i++) await tick();
-  for (const group of groups) assert.equal(getUserData(group).image.material.visible, true);
+test("読み込み中の遠景ノードは RM、失敗確定も RM のまま", async () => {
+  autoDecode = true;
+  const nodes = ["/t/hang-far.webp", "/t/fail-far.webp"].map((url) => ({
+    __threeObj: createNodeObject({ id: url, title: url, thumbSources: [url] }),
+    id: url,
+  }));
+  const s = setup();
+  s.setNodes(nodes);
+  for (let i = 0; i < 4; i++) {
+    s.frame(FAR);
+    assert.deepEqual(cardInstances(s.scene), { total: 2, placeholder: 2 });
+    await tick();
+  }
+  s.batch.dispose();
+});
+
+test("読み込み中の近距離Spriteは main と同じく RM を表示する", () => {
+  const group = createNodeObject({ id: "h", title: "h", thumbSources: ["/t/hang-near.webp"] });
+  setNodeNear(group, true);
+  assert.equal(getUserData(group).image.visible, true);
+  assert.equal(getUserData(group).image.material.visible, true);
+});
+
+test("読み込み済みでセルが無い大きいノードは、時間の上限を超えてもすぐSpriteにする", async () => {
+  autoDecode = false;
+  const nodes = await makeNodes(8);
+  const s = setup();
+  s.setNodes(nodes);
+  slowDrawMs = 6;
+  try {
+    s.frame(NEAR);
+  } finally {
+    slowDrawMs = 0;
+  }
+  assert.equal(nearCount(nodes), 8);
+  await finishDecodes();
+  s.batch.dispose();
 });
