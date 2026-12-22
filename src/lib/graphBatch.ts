@@ -33,15 +33,13 @@ import {
   getUserData,
   setNodeNear,
   setNodePinned,
-  clearTextureCache,
 } from "./graphSprites";
 
 const PAGE_SIZE = 4096;
 const CARD_CELL = 128;
 const LABEL_SCALE = 0.25; // ラベルcanvas(高さ96px)に対する縮小率
 const LABEL_ROW_H = 24;
-const UPLOAD_BUDGET_MS = 16; // 初回以降、1フレームでアトラス更新に使う時間
-const PROMOTE_BUDGET_MS = 4; // 1フレームでSprite用テクスチャを作る時間（ホバー/選択は除く）
+const UPLOAD_BUDGET_MS = 4; // 初回以降、1フレームでアトラス更新・Sprite用テクスチャのGPU転送に各々使う時間
 const DECODE_LIMIT = 256; // 同時にデコードするサムネの数
 
 // 読み込み済み<img>をそのまま描くと、描画時にメインスレッドで同期デコードされる（1枚約10ms）。
@@ -312,7 +310,9 @@ export function createGraphBatch(
   const bufferSize = new THREE.Vector2();
   let firstFrame = true;
   const budget = createTimeBudget(UPLOAD_BUDGET_MS);
-  const promoteBudget = createTimeBudget(PROMOTE_BUDGET_MS);
+  const gpuBudget = createTimeBudget(UPLOAD_BUDGET_MS);
+  // GPUへ送ったSprite用テクスチャの版。描き直されたら送り直す
+  let sent = new WeakMap<THREE.Texture, number>();
   const decoder = createDecodeQueue<HTMLImageElement, ImageBitmap>(DECODE_LIMIT, decodeForCell, (b) => b.close());
 
   // デコード済みの画像は、要求したノードの状態に関係なくアトラスへ登録する
@@ -323,6 +323,17 @@ export function createGraphBatch(
       const { key, value } = next;
       if (!cards.has(key)) budget.run(() => addCard(key, value));
       if ("close" in value) value.close();
+    }
+  }
+
+  // 寄った時に止まらないよう、遠景ノードのSprite用テクスチャを大きく映る順に少しずつGPUへ送る
+  function sendSpriteTextures(pending: { texture: THREE.Texture; size: number }[]) {
+    gpuBudget.reset();
+    pending.sort((a, b) => b.size - a.size);
+    for (const { texture } of pending) {
+      if (!gpuBudget.available()) break;
+      gpuBudget.run(() => renderer.initTexture(texture));
+      sent.set(texture, texture.version);
     }
   }
 
@@ -370,13 +381,13 @@ export function createGraphBatch(
 
     const viewportH = renderer.getDrawingBufferSize(bufferSize).y;
     budget.reset();
-    promoteBudget.reset();
     drainDecoded(); // カードのページはここまでに出そろう
 
     for (const p of cardPages) p.begin(nodes.length);
     const farLabels: FarLabel[][] = [];
     const cuts: number[] = [];
     const offscreen: [string, HTMLImageElement][] = [];
+    const unsent: { texture: THREE.Texture; size: number }[] = [];
 
     let processed = false;
     for (const node of nodes) {
@@ -421,17 +432,16 @@ export function createGraphBatch(
       let near = nextNear(data.near, size, inView, forced);
       // 画像を出せるノードはアトラスの用意ができるまでSpriteで描く（画像→RMに戻さない）
       if ((awaiting && inView) || (data.near && (awaiting || !text))) near = true;
-      if (near && !data.near) {
-        // セルが無いまま遠景にすると画像のあるノードがRMになるので、上限を待たない
-        if (forced || awaiting) setNodeNear(group, true);
-        else if (promoteBudget.available()) promoteBudget.run(() => setNodeNear(group, true));
-        else near = false;
-      } else {
-        setNodeNear(group, near);
-      }
+      setNodeNear(group, near);
       if (near) {
         if (forced) cuts.push(depth);
         continue;
+      }
+
+      // 読み込み中の画像は、描き直されるまで送らない
+      const imageReady = getCachedThumbnail(data.thumbKey) !== undefined;
+      for (const texture of [imageReady ? image.material.map : null, label.material.map]) {
+        if (texture && sent.get(texture) !== texture.version) unsent.push({ texture, size });
       }
 
       // 画像が未ロードの間は main と同じく RM（空白にしない）
@@ -461,6 +471,7 @@ export function createGraphBatch(
 
     for (const p of cardPages) p.end();
     drawFarLabels(farLabels, camera, cuts);
+    sendSpriteTextures(unsent);
     // ラベルは全件を最初の描画でまとめて作る（groupがまだ無いフレームは数えない）
     if (processed) firstFrame = false;
   }
@@ -482,6 +493,7 @@ export function createGraphBatch(
     removePages();
     cards.clear();
     labels.clear();
+    sent = new WeakMap();
     labelPacker = createShelfPacker(pageSize, LABEL_ROW_H);
     placeholder = addCard("", null);
     firstFrame = true;
@@ -502,7 +514,6 @@ export function createGraphBatch(
       links.dispose();
       decoder.dispose();
       removePages();
-      clearTextureCache();
     },
   };
 }

@@ -4,7 +4,6 @@
 import * as THREE from "three";
 import type { NodeSpec } from "./graphDomain";
 import { needsCrossOrigin } from "./imageCors";
-import { createRetainCache } from "./graphLod";
 
 // 画像カード寸法（canvas px）。テキスト帯は廃止し、画像のみの正方形にした
 export const CARD_W = 256;
@@ -191,7 +190,7 @@ function toSpriteTexture(canvas: HTMLCanvasElement): THREE.CanvasTexture {
  * （理由は上部の imageCache コメント参照）。画像が未キャッシュならプレースホルダを描いておき、
  * 非同期ロード完了後に再描画する。
  */
-function createImageTexture(spec: NodeSpec, material: THREE.SpriteMaterial): THREE.CanvasTexture {
+function createImageTexture(spec: NodeSpec): THREE.CanvasTexture {
   const canvas = document.createElement("canvas");
   canvas.width = CARD_W;
   canvas.height = IMG_H;
@@ -203,8 +202,7 @@ function createImageTexture(spec: NodeSpec, material: THREE.SpriteMaterial): THR
 
   if (cached === undefined) {
     ensureLoadStarted(spec).then((img) => {
-      // far に戻って解放済みなら何もしない
-      if (!img || material.map !== texture) return;
+      if (!img) return;
       drawCard(ctx, img);
       texture.needsUpdate = true;
     });
@@ -294,7 +292,7 @@ export function getUserData(group: THREE.Object3D): NodeUserData {
 /**
  * ノードオブジェクト生成。画像スプライト＋タイトルラベルスプライトをまとめたGroupを返す。
  * 呼び出しごとに必ず新規のGroup/Sprite/Materialを作る（imageCacheコメント参照）。
- * テクスチャは持たせず非表示で作り、画面上で大きくなった時に setNodeNear が生成する。
+ * テクスチャは生成時に作って保持し、非表示で作る（setNodeNear は表示の切替だけ）。
  * ラベルは画像の右肩に浮かべる基準位置を初期値として持つが、実際の画面上の見え方は
  * Graph3DView側のswayループが毎フレーム「カメラのright vector」で上書きする
  * （world固定オフセットだと視点によって画像の裏に回りこんでしまうため）。
@@ -303,12 +301,20 @@ export function createNodeObject(spec: NodeSpec): THREE.Group {
   const group = new THREE.Group();
   ensureLoadStarted(spec);
 
-  const image = new THREE.Sprite(new THREE.SpriteMaterial());
+  // 画像は不透明の物として描く。遠景ラベル（半透明）より先に深度が書かれ、奥の物に上書きされない
+  const image = new THREE.Sprite(
+    new THREE.SpriteMaterial({ map: createImageTexture(spec), transparent: false })
+  );
   image.scale.set(SPRITE_W, SPRITE_H, 1);
   image.visible = false;
 
   const label = new THREE.Sprite(
-    new THREE.SpriteMaterial({ transparent: true, depthWrite: false, opacity: LABEL_OPACITY })
+    new THREE.SpriteMaterial({
+      map: toSpriteTexture(drawLabelCanvas(spec.title)),
+      transparent: true,
+      depthWrite: false,
+      opacity: LABEL_OPACITY,
+    })
   );
   const labelWorldW = measureLabel(spec.title).worldW;
   label.scale.set(labelWorldW, LABEL_WORLD_H, 1);
@@ -334,38 +340,12 @@ export function createNodeObject(spec: NodeSpec): THREE.Group {
   return group;
 }
 
-function disposeTextures(group: THREE.Object3D): void {
-  const { image, label } = getUserData(group);
-  for (const material of [image.material, label.material]) {
-    material.map?.dispose();
-    material.map = null;
-    material.needsUpdate = true;
-  }
-}
-
-// far に戻ったノードのテクスチャは直近ぶんだけ残し、すぐ near に戻る時の作り直しを省く
-const RETAINED_FAR_NODES = 200;
-const farTextures = createRetainCache<THREE.Object3D>(RETAINED_FAR_NODES, disposeTextures);
-
-export function clearTextureCache(): void {
-  farTextures.clear();
-}
-
-/** near/far の切替。near でSprite用テクスチャを用意し、far では隠して解放を後回しにする。 */
+/** near/far の切替。表示を切り替えるだけ。 */
 export function setNodeNear(group: THREE.Object3D, near: boolean): void {
   const data = getUserData(group);
-  if (data.near === near) return;
   data.near = near;
-  const { image, label } = data;
-  if (!near) farTextures.keep(group);
-  else if (!farTextures.revive(group)) {
-    image.material.map = createImageTexture(data.spec, image.material);
-    label.material.map = toSpriteTexture(drawLabelCanvas(data.spec.title));
-    image.material.needsUpdate = true;
-    label.material.needsUpdate = true;
-  }
-  image.visible = near;
-  label.visible = near;
+  data.image.visible = near;
+  data.label.visible = near;
 }
 
 /** 選択中ノードは画面上の大きさに関わらず Sprite で描く。 */
@@ -390,6 +370,8 @@ export function setNodeHover(group: THREE.Group, on: boolean): void {
   const { image, label } = data;
   image.scale.set(on ? SPRITE_W * 1.15 : SPRITE_W, on ? SPRITE_H * 1.15 : SPRITE_H, 1);
   image.material.depthTest = !on;
+  // ホバー中は半透明パスに入れ、遠景ラベル等より後に描く
+  image.material.transparent = on;
   image.renderOrder = on ? 1 : 0;
   label.material.opacity = on ? 1 : LABEL_OPACITY;
 }

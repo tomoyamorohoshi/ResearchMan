@@ -206,28 +206,6 @@ export function createDecodeQueue<S, B>(
   };
 }
 
-/** 使わなくなったものを新しい順にlimit件まで残し、あふれた古いものから解放する。 */
-export function createRetainCache<T>(limit: number, release: (item: T) => void) {
-  const items = new Set<T>();
-  return {
-    keep(item: T) {
-      items.delete(item);
-      items.add(item);
-      for (const oldest of items) {
-        if (items.size <= limit) break;
-        items.delete(oldest);
-        release(oldest);
-      }
-    },
-    /** 残っていれば解放対象から外して true。 */
-    revive: (item: T) => items.delete(item),
-    clear() {
-      for (const item of items) release(item);
-      items.clear();
-    },
-  };
-}
-
 /**
  * 奥から手前の順に並んだ深度を、cuts（間に描かれる別の物の深度）をまたぐ位置で区切る。
  * 返り値は [開始, 終了) の組。

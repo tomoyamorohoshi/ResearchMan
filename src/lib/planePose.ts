@@ -15,16 +15,26 @@ export function defaultCameraDistance(nodeCount: number): number {
   return Math.cbrt(Math.max(nodeCount, 1)) * 170;
 }
 
+import type { Object3D } from "three";
+
 /**
  * 平面ポーズ中とモーフ中はライブラリに座標を上書きさせない。three-forcegraphは onEngineStop の直後に
  * ノード座標を力学レイアウトへ戻す。linkVisibility切替によるエンジン再開は次のタスクへ遅れて届くため、
  * モーフ開始後にも起こり、これが無いとグリッド寸法のカードが重なった1フレームが出る。
+ * ただし原点のままのもの（ポーズ中の絞り込み解除で増えた・rectが無く置かれなかったノード）はレイアウト位置に置く。
  */
 export function holdPosedPositions(
-  graph: { nodePositionUpdate: (fn: () => boolean) => unknown },
+  graph: {
+    nodePositionUpdate: (fn: (obj: Object3D, coords: { x: number; y: number; z: number }) => boolean) => unknown;
+  },
   phase: { current: string },
 ): void {
-  graph.nodePositionUpdate(() => phase.current !== "idle");
+  graph.nodePositionUpdate((obj, { x, y, z }) => {
+    if (phase.current === "idle") return false;
+    const p = obj.position;
+    if (p.x === 0 && p.y === 0 && p.z === 0) p.set(x, y, z);
+    return true;
+  });
 }
 
 /** 垂直画角(度)・距離から、その距離のz=0平面上でカメラに収まるワールド高さ。

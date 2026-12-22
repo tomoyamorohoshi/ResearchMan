@@ -95,6 +95,7 @@ function setup(options: Parameters<typeof createGraphBatch>[1] = {}) {
     capabilities: { maxTextureSize: 4096 },
     domElement,
     initTexture(texture: THREE.Texture) {
+      if (!(texture instanceof THREE.CanvasTexture)) return; // アトラスの確保は数えない
       inits.push(texture);
       busy(slowInitMs);
     },

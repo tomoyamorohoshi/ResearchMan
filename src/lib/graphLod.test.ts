@@ -15,7 +15,6 @@ import {
   createTimeBudget,
   createDecodeQueue,
   coverSize,
-  createRetainCache,
   depthSegments,
 } from "./graphLod";
 
@@ -190,20 +189,6 @@ test("デコードが終わった時点で枠が空き、結果は takeAny で�
   assert.deepEqual(queue.takeAny(), { key: "b", value: "b" });
   assert.deepEqual(queue.takeAny(), { key: "c", value: "c" });
   assert.equal(queue.takeAny(), undefined);
-});
-
-test("createRetainCache: 上限を超えた古いものから解放し、revive したものは解放しない", () => {
-  const released: string[] = [];
-  const cache = createRetainCache<string>(2, (v) => released.push(v));
-  cache.keep("a");
-  cache.keep("b");
-  assert.equal(cache.revive("a"), true);
-  assert.equal(cache.revive("a"), false);
-  cache.keep("c");
-  cache.keep("d");
-  assert.deepEqual(released, ["b"]);
-  cache.clear();
-  assert.deepEqual(released, ["b", "c", "d"]);
 });
 
 test("depthSegments: 奥から順の深度を、間に挟まる物の深度で区切る", () => {
