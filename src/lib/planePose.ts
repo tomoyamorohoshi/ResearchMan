@@ -16,14 +16,15 @@ export function defaultCameraDistance(nodeCount: number): number {
 }
 
 /**
- * 平面ポーズ中はライブラリに座標を上書きさせない。three-forcegraphは onEngineStop を呼んだ直後に
- * ノード座標を力学レイアウトへ戻すため、これが無いとグリッド寸法のカードが重なった1フレームが出る。
+ * 平面ポーズ中とモーフ中はライブラリに座標を上書きさせない。three-forcegraphは onEngineStop の直後に
+ * ノード座標を力学レイアウトへ戻す。linkVisibility切替によるエンジン再開は次のタスクへ遅れて届くため、
+ * モーフ開始後にも起こり、これが無いとグリッド寸法のカードが重なった1フレームが出る。
  */
 export function holdPosedPositions(
   graph: { nodePositionUpdate: (fn: () => boolean) => unknown },
   phase: { current: string },
 ): void {
-  graph.nodePositionUpdate(() => phase.current === "posed");
+  graph.nodePositionUpdate(() => phase.current !== "idle");
 }
 
 /** 垂直画角(度)・距離から、その距離のz=0平面上でカメラに収まるワールド高さ。
