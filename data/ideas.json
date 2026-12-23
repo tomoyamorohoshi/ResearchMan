@@ -35077,5 +35077,215 @@
         "desc": "画像を完成させる前に粗い下見で構図を比べ、選んだ1つだけを仕上げる拡張機能。"
       }
     ]
+  },
+  {
+    "id": "2026-12-23-1",
+    "date": "2026-12-23",
+    "title": "結婚式の祝儀袋で音を吸う",
+    "pattern": "文脈×技術",
+    "seed": "Shagun Ka Lifafaのご祝儀袋を口座開設フォームにした発想に、SonoFoldの折り紙構造を掛けたら、開くと特定の周波数を吸う祝儀袋になり、式場の騒がしさの中で新婦への祝福の声だけが静かに残るかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "ujjivan-small-finance-bank-shagun-ka-lifafa",
+        "title": "Shagun Ka Lifafa",
+        "desc": "インドの結婚式のご祝儀袋を、新婦が自分の銀行口座を開くフォームに作り替えた施策。"
+      },
+      {
+        "type": "tech",
+        "id": "sonofold",
+        "title": "SonoFold",
+        "desc": "狙った周波数の音を吸う折り紙構造を、曲面に合わせて作れる音響パネルの仕組み。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-2",
+    "date": "2026-12-23",
+    "title": "汗の裏ロゴを舌で操作する",
+    "pattern": "文脈×技術",
+    "seed": "GatoradeのThe Sweat Side Of Sponsorshipは汗を拭う一瞬だけ見えるロゴだった。MouthPad第2世代の舌操作を掛け、口の中の動きだけで表示が切り替わる、本人しか知らない裏スポンサーシップができるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "gatorade-the-sweat-side-of-sponsorship",
+        "title": "The Sweat Side Of Sponsorship",
+        "desc": "ユニフォーム内側のロゴを、汗を拭うためにシャツをめくる瞬間だけ見せた施策。"
+      },
+      {
+        "type": "tech",
+        "id": "mouthpad-vox",
+        "title": "MouthPad (第2世代) / VOX",
+        "desc": "舌で操作するマウスピース型デバイスと、皮膚に貼って使う音声入力デバイス。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-3",
+    "date": "2026-12-23",
+    "title": "冷水の声を身振りで増幅",
+    "pattern": "文脈×技術",
+    "seed": "Coors Lightの冷水に浸かった声優の震え声に、PASPAの音声連動ジェスチャー生成を掛けたら、声の震えに合わせて全身がガタガタ震える身振りが付き、「冷たさ」を映像でも聞かせられるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "coors-light-chill-enough",
+        "title": "Chill Enough",
+        "desc": "冷水に浸かった声優にラジオCMを読ませ、声の震えで冷たさを伝えた音声広告。"
+      },
+      {
+        "type": "tech",
+        "id": "paspa",
+        "title": "PASPA",
+        "desc": "話す声に合わせた身振りを、1分近くでも破綻させず生成するAI。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-4",
+    "date": "2026-12-23",
+    "title": "俗語を歌詞に合わせて光らせる",
+    "pattern": "技術×技術",
+    "seed": "basicpitch.cppで鼻歌を音符に変換し、Kervと並べてではなくKiteva風のモーショングラフィックス生成へ渡せば、口ずさんだ旋律がそのまま動く図形に変わる即興MVが作れるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "basicpitch-cpp",
+        "title": "basicpitch.cpp",
+        "desc": "歌や楽器の音をMIDIの音符データに変換する、軽量な変換ツール。"
+      },
+      {
+        "type": "tech",
+        "id": "kiteva",
+        "title": "Kiteva (motion-graphics-agent)",
+        "desc": "文章と参考素材から、モーショングラフィックス主体の短編映像を作るローカル動作のエージェント。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-5",
+    "date": "2026-12-23",
+    "title": "周波数で分けた癖を球面へ",
+    "pattern": "技術×技術",
+    "seed": "Learning Kinematic Frequency-Aware Disentanglementで人の動きの細かな癖だけを抜き出し、SpheRoPEの360°映像の中の人物へ移植したら、全方位どこを見ても同じ癖で動く不気味な群衆が作れるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "learning-kinematic-frequency-aware-disentanglement-for-motio",
+        "title": "Learning Kinematic Frequency-Aware Disentanglement for Motion Style Transfer and Editing",
+        "desc": "人の動きを大きな動きと細かな癖に分け、癖だけを別の動作へ移せる生成AI。"
+      },
+      {
+        "type": "tech",
+        "id": "spherope",
+        "title": "SpheRoPE",
+        "desc": "追加学習なしで、継ぎ目のない360°パノラマ画像・動画を生成できる手法。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-6",
+    "date": "2026-12-23",
+    "title": "LinkedIn写真を4D化する",
+    "pattern": "文脈×技術",
+    "seed": "#OpenToEqualPayはプロフィール写真を訴えの場に変えた。4DGSで同僚たちの動く立体映像を載せ、賃金格差の大きさ分だけ画面から人が欠けていく表現にしたら、数字より体感で伝わるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "opentoequalpay-2026",
+        "title": "#OpenToEqualPay",
+        "desc": "LinkedInの#OpenToWork枠を同一賃金の要求に読み替えた施策。"
+      },
+      {
+        "type": "tech",
+        "id": "4dgs",
+        "title": "4DGS",
+        "desc": "動く3Dガウシアンスプラット映像と空間音声を1ファイルにまとめる形式。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-7",
+    "date": "2026-12-23",
+    "title": "自動修正を口の動きで学習",
+    "pattern": "転用",
+    "seed": "Rev2Dは2Dキャラクターのリグ制作用だが、先住民族の言語の口形をリグ化して辞書にしたら、#Decoloniseautocorrectの文字だけでなく、発音の仕方まで次世代へ残せる教材になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "distell-decoloniseautocorrect",
+        "title": "#Decoloniseautocorrect",
+        "desc": "スマホの自動修正に南アフリカの先住民族の言語を覚えさせるファイルを配った施策。"
+      },
+      {
+        "type": "tech",
+        "id": "rev2d",
+        "title": "Rev2D",
+        "desc": "2Dキャラクターの動かす骨組みを、AIエージェントが読み書きできる形で作るOSSツール。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-8",
+    "date": "2026-12-23",
+    "title": "万博館を別アングルで再訪",
+    "pattern": "文脈×技術",
+    "seed": "Expo 2017 German Pavilionの来場記録映像に、CrossView-Warpを掛けて撮っていない視点から描き直したら、閉幕後も来場者が「あの日見られなかった角度」から展示を再訪できるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "expo2017-german-pavilion-if-2018",
+        "title": "Expo 2017 German Pavilion \"Energy on Track\"",
+        "desc": "アスタナ万博で半年に50万人超が訪れた、ドイツ館のエネルギー体験展示。"
+      },
+      {
+        "type": "tech",
+        "id": "crossview-warp",
+        "title": "CrossView-Warp",
+        "desc": "撮影済み動画を、撮っていない別カメラ位置から見た映像に描き直す技術。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-9",
+    "date": "2026-12-23",
+    "title": "昆布の窪みを音で設計",
+    "pattern": "技術×技術",
+    "seed": "SonoFoldの吸音折り紙の考え方と、Vorkの画面なし3D・VFXエンジンを組み合わせ、海中の岩の窪みを波や音の反響まで先読みして設計すれば、藻場再生の地形づくりを事前に試せるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "sonofold",
+        "title": "SonoFold",
+        "desc": "狙った周波数の音を吸う折り紙構造を、曲面に合わせて作れる音響パネルの仕組み。"
+      },
+      {
+        "type": "tech",
+        "id": "vork",
+        "title": "Vork",
+        "desc": "AIエージェントがコードでシーンを書き、描画結果を見て直す画面なしの3D・VFXエンジン。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-23-10",
+    "date": "2026-12-23",
+    "title": "盗まれる家具を撮り直す",
+    "pattern": "文脈×技術",
+    "seed": "Mandaue FoamのStealで触るたび増える家具を、Viggle Remakeで撮り直し、泥棒の人物や天候だけを地域ごとに差し替えれば、同じ強盗映画が各国の「盗みたい家具」の広告に化けるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "mandaue-foam-home-store-steal",
+        "title": "Steal",
+        "desc": "盗もうとした家具が触れるたび増える、強盗映画風のフィルム施策。"
+      },
+      {
+        "type": "tech",
+        "id": "viggle-remake",
+        "title": "Viggle Remake",
+        "desc": "撮影済みの映像の人物・背景・天候・照明だけを差し替えて撮り直せる動画編集モデル。"
+      }
+    ]
   }
 ]
