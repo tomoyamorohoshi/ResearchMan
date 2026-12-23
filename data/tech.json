@@ -1,5 +1,157 @@
 [
   {
+    "id": "aidaw",
+    "title": "AIDAW",
+    "org": "momuandteasteam（個人/小規模チーム）",
+    "type": "Tool",
+    "domains": [
+      "Audio/Music",
+      "AI/Agents"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "Claude CodeやCodexなどのAIエージェントに話しかけるだけで、作曲・マスタリング・ステム分離ができる、MCP操作前提のヘッドレスDAW（日本語README）。",
+    "point": "最大の特徴は、DAW（音楽制作ソフト）の「画面を触る」操作を人間ではなくAIに任せる設計です。ユーザーは「サビのコードを明るくして」「このミックスをマスタリングして」と普通の言葉で頼み、AIがMCPという共通の接続規格を通じてDAWエンジンを直接動かします。人間用には再生・試聴・書き出し専用の小さな画面（AIDAW DECK）が付き、開いているプロジェクトはAIと共有されます。広告・体験づくりでは、映像の尺や雰囲気に合わせたBGMの下書き作り、既存曲を4パート（ボーカル・ドラム・ベース・その他）に分けた再構成、納品前のマスタリング比較（A/B）などを、音楽の専門知識がない担当者でも自然言語で回せるのが魅力です。VST3プラグインにも対応するので、プロ用音源を混ぜた制作にも広げられます。まだ開発中で、Linuxは未検証、Releasesも未公開の段階です。",
+    "detail": "仕組み：中核はJUCE（音楽ソフト用のC++フレームワーク）で作られた「画面を持たないDAWエンジン」です。通常のDAWはマウス操作で音を並べますが、AIDAWはエンジンの機能をMCPのツールとして公開し、AIエージェントがトラック追加・MIDI編集・エフェクト適用・書き出しを命令として呼び出します。READMEによれば、編集の履歴（undo）もAI経由で復元できます。内蔵音源「AIDAW GM」、EQ・リミッター・リバーブ・ステレオイメージャー等の標準エフェクト、GoldenTipsを参考にしたEnhancer、Spleeterの4ステム分離（セットアップ時にDemucsも導入）を備えます。\n\n従来との違い：既存のAI作曲サービスは「曲を丸ごと出力」が中心で、結果を細かく直しにくいのが弱点でした。AIDAWは生成物ではなく『編集可能なプロジェクト（.aidaw.zip）』を作るため、AIとの対話で何度でも部分修正できます。また、DAWにAIチャットを足すのではなく、AIエージェント側が主役でDAWが道具になる点が逆の発想です。\n\n使うには：Windows 11またはmacOS、Codex／Claude Code／Antigravityのいずれかのコーディングエージェントが必要です。READMEの手順どおり、エージェントにリポジトリのcloneとAGENTS.mdに沿ったセットアップを依頼します。本体は無料ですが、エージェント側の利用料は別にかかります。AGPL-3.0のため、商用サービスに組み込む場合は条件の確認が必要です。",
+    "license": {
+      "spdx": "AGPL-3.0",
+      "commercial": "conditional",
+      "note": "本体はAGPL-3.0（ネットワーク経由で提供する場合はソース公開義務）。同梱の第三者コンポーネント（Spleeter/Demucs等）は別規約でDocs/User/OPEN_SOURCE.mdに記載。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/momuandteasteam/aidaw"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/aidaw.jpg",
+    "relatedWorks": [
+      {
+        "title": "Demucs",
+        "description": "音源を楽器別に分離するMeta発のOSSモデル。AIDAWのステム分離でも導入される。",
+        "url": "https://github.com/facebookresearch/demucs"
+      },
+      {
+        "title": "Spleeter",
+        "description": "Deezer製の4ステム分離モデル。AIDAWの既定モデル。",
+        "url": "https://github.com/deezer/spleeter"
+      },
+      {
+        "title": "JUCE",
+        "description": "AIDAWの土台となるオーディオアプリ/プラグイン開発フレームワーク。",
+        "url": "https://github.com/juce-framework/JUCE"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "ai-music-studio",
+    "title": "AI Music Studio",
+    "org": "pierrecinema（個人開発）",
+    "type": "Tool",
+    "domains": [
+      "Audio/Music",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "ACE-Step・MusicGen・Demucsを自分のPCで動かし、曲・ループ・ステムの生成から、ピアノロール付きDAWでの編集・マスタリングまで一つにまとめた無料のデスクトップアプリ。",
+    "point": "「AI作曲の生成ツール」と「曲を仕上げるDAW」を一本のアプリにまとめた点がすごいところです。歌詞とスタイル（例：ローファイ、オーケストラ風）を入力して曲を作り、1〜16小節のつなぎ目のないループやステム（パート別音源）も生成できます。できた素材はそのままピアノロール・ミキサー・オートメーション付きのスタジオ画面に並べられ、音声をMIDIに変換したり、MIDIメロディを内蔵の歌声で歌わせたり、LUFS（音量の業界基準値）を測ってマスタリングしたりまで一貫して行えます。アカウント登録や月額料金は不要で、データは基本的に手元のPCに留まります。広告・体験づくりでは、クライアント提出前のBGM案の大量出し、展示映像の仮音源、ループ素材を使ったインタラクティブ作品のサウンド試作を、外部サービスに素材を出さずに進められます。MCPサーバー機能があり、AIエージェントからアプリ操作も可能です。",
+    "detail": "仕組み：中身は複数の既存オープンモデルをまとめたアプリです。曲生成にはACE-Step、ループ等にMusicGen、ステム分離にDemucsを使い、初回起動のセットアップ画面がこれらのAIモデル（数GB）を自動で導入します。生成した音は同じアプリ内のDAW（VST3/VST2プラグイン対応）に送られ、人間が手で直したり、Claude・ChatGPT・Gemini・Ollamaなどのチャット機能に相談しながら編集したりできます。たとえるなら「AI作曲家」と「録音スタジオ」が同じ部屋に入ったような構成です。\n\n従来との違い：SunoなどのクラウドAI作曲は手軽ですが、出力を後から細かく編集しにくく、有料プランや利用規約の制約があります。本アプリは生成と編集の往復が1つのアプリ内で完結し、ローカル実行なので課金や素材の外部送信を避けられます。低リソースモード（VRAM 8GB／RAM 12GB）があり、CPUのみでも動きます。\n\n使うには：GitHub Releasesから Windows用インストーラー（AIMusicStudio-Setup-1.0.168.exe）、Apple Silicon Mac用dmg/pkg（テスト版）、Linux用AppImageを入手します。Windows版はコード署名未取得のためSmartScreen警告が出ます。商用利用はモデルごとに可否が違うため、ACE-Stepで作った曲を使うのが安全です。なお、IssuesにPowerShellコマンドを貼らせるスパムの報告があるので、コメント内のコマンドは実行しないでください。",
+    "license": {
+      "spdx": "GPL-3.0",
+      "commercial": "conditional",
+      "note": "アプリ本体はGPL-3.0。生成モデルごとに条件が異なり、ACE-Stepは商用可、MusicGenとLoopsは非商用のみ（READMEのWiki「Rights on Your Tracks」参照）。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/pierrecinema/ai-music-studio"
+      },
+      {
+        "kind": "product",
+        "url": "https://github.com/pierrecinema/ai-music-studio/releases/latest"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/ai-music-studio.jpg",
+    "relatedWorks": [
+      {
+        "title": "ACE-Step 1.5",
+        "description": "本アプリの曲生成に使われるオープンな音楽生成モデル。",
+        "url": "https://github.com/ace-step/ACE-Step-1.5"
+      },
+      {
+        "title": "Demucs",
+        "description": "本アプリのステム分離に使われる音源分離モデル。",
+        "url": "https://github.com/facebookresearch/demucs"
+      },
+      {
+        "title": "AudioCraft（MusicGen）",
+        "description": "Metaの音楽生成モデルMusicGenを含むライブラリ。",
+        "url": "https://github.com/facebookresearch/audiocraft"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "diffugue",
+    "title": "Diffugue",
+    "org": "Langchu Huang, Yang Xu（個人／研究グループ。所属はarXivページに記載なし）",
+    "type": "Research",
+    "domains": [
+      "Audio/Music",
+      "AI/Agents"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "楽譜の一部を伏せて復元する学習をした「離散拡散」型の言語モデル。楽譜の空白埋め、続き生成、パート追加ができる。",
+    "point": "多くの音楽生成AIは、頭から順に音を足していく方式です。Diffugueは、楽譜の途中にある空白を、前後の文脈を見ながら埋める方式です。穴あきの楽譜を、前後を読んで復元するクロスワードのような動きです。ヴィオラ声部を後から足す、曲の中間だけ作り直す、といった「部分的な作曲の手直し」が得意です。広告や体験づくりでは、既存BGMのメロディを残したまま対旋律や伴奏だけ差し替える、映像の尺に合わせて中間部だけ作り直す、といった使い方が考えられます。出力は音声ではなく楽譜（MusicXML）なので、DAWや楽譜ソフトに読み込んで音色を自由に選べます。重みは非商用ライセンスなので、商用案件では研究・試作段階の検討用と考えるのが安全です。",
+    "detail": "仕組み：楽譜をABC記譜法というテキスト形式に直し、複数パートを小節ごとに交互に並べた1本の文字列として扱います。学習では小節やパートをまとめて伏せ、元に戻す課題を約25億トークン分解かせています。生成時は「bar-hop decoding」という方法で、小節の構造に沿って複数箇所を並行して埋めます。これにより品質を保ったまま推論の待ち時間を大きく減らした、と論文は述べています。\n\n従来との違い：従来の自己回帰（頭から順に予測する）型は、前後に決まった音がある部分の穴埋めが苦手でした。Diffugueは前後の文脈と他のパートを同時に見られるため、声部の穴埋めで特に効果が出るとされています。凍結した本体の内部表現から音楽的な特徴を取り出せることも示されています。ただし、論文の主張は著者自身の評価で、第三者の検証は未確認です。\n\n使うには：GitHubからコードを取得し、Hugging Faceの重みを使います。Pythonの実行環境（uvで管理）が必要で、GPUの要否はREADMEから確認できていません。プロジェクトページにはデモ動画があります。費用はかかりませんが、重みは非商用限定です。プログラミングの経験がある人向けで、クリエイターがすぐ使えるアプリではありません。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "conditional",
+      "note": "コードはMIT。学習済み重み・設定・トークナイザはCC BY-NC 4.0で、商用利用は不可。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/naivecynics/Diffugue"
+      },
+      {
+        "kind": "project",
+        "url": "https://naivecynics.github.io/Diffugue/"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.06339"
+      },
+      {
+        "kind": "product",
+        "url": "https://huggingface.co/naivecynics/Diffugue"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/diffugue.jpg",
+    "relatedWorks": [
+      {
+        "title": "Anticipatory Music Transformer",
+        "description": "既存の楽曲に合わせて伴奏や続きを生成するMIDI生成モデル。",
+        "url": "https://github.com/jthickstun/anticipation"
+      },
+      {
+        "title": "MuseCoco (microsoft/muzic)",
+        "description": "テキストの指示から記号音楽（楽譜データ）を作るMicrosoftの研究。",
+        "url": "https://github.com/microsoft/muzic"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "open-vfx-studio",
     "title": "Open VFX Studio",
     "org": "OpenVFXStudio（オープンソースプロジェクト）",
