@@ -350,5 +350,98 @@
         "note": "official:needs_manual"
       }
     ]
+  },
+  {
+    "id": "under-the-libra-sun-2026",
+    "title": "Under the Libra Sun",
+    "link": "https://www.designboom.com/art/natalia-triantafylli-ceramic-3d-printing-miami-future-perfect-under-libra-sun/",
+    "date": "2026-12-23",
+    "attempts": 3,
+    "history": [
+      {
+        "date": "2026-12-09",
+        "tried": [],
+        "queries": [],
+        "note": "rescue-cap"
+      },
+      {
+        "date": "2026-12-17",
+        "tried": [
+          {
+            "error": "Claude CLI 終了コード 1: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOK"
+          }
+        ],
+        "queries": [],
+        "note": "official:needs_manual"
+      },
+      {
+        "date": "2026-12-18",
+        "tried": [
+          {
+            "stage": "standard",
+            "kind": "official_page",
+            "url": "https://www.thefutureperfect.com/exhibitions/under-the-libra-sun/",
+            "result": "policy:not-official"
+          },
+          {
+            "stage": "hard",
+            "kind": "official_page",
+            "url": "https://thefutureperfect.com/made-by/designer/natalia-triantafylli",
+            "result": "policy:not-official"
+          }
+        ],
+        "queries": [
+          "[standard] \"Under the Libra Sun\" Natalia Triantafylli The Future Perfect",
+          "[standard] The Future Perfect agency Natalia Triantafylli \"Libra Sun\" campaign",
+          "[standard] Natalia Triantafylli designer jewelry brand Athens",
+          "[standard] thefutureperfect agency work Triantafylli",
+          "[standard] thefutureperfect.com \"Under the Libra Sun\" Natalia Triantafylli",
+          "[standard] \"Under the Libra Sun\" Triantafylli ceramic The Future Perfect",
+          "[hard] \"Under the Libra Sun\" Natalia Triantafylli The Future Perfect",
+          "[hard] Natalia Triantafylli \"Libra Sun\" collection",
+          "[hard] thefutureperfect.com Natalia Triantafylli Under the Libra Sun Villa Paula Miami",
+          "[hard] Natalia Triantafylli designer thefutureperfect.com artist page works",
+          "[youtube] \"Under the Libra Sun\" Natalia Triantafylli The Future Perfect youtube",
+          "[youtube] Natalia Triantafylli \"Libra Sun\" film video (youtube.com限定)",
+          "[youtube] Natalia Triantafylli Under the Libra Sun exhibition The Future Perfect Singapore",
+          "[youtube] The Future Perfect youtube \"Natalia Triantafylli\" Villa Paula Miami (youtube.com限定)"
+        ],
+        "note": "official:needs_manual"
+      },
+      {
+        "date": "2026-12-23",
+        "tried": [
+          {
+            "stage": "standard",
+            "kind": "official_page",
+            "url": "https://www.thefutureperfect.com/exhibitions/under-the-libra-sun/",
+            "result": "policy:not-official"
+          },
+          {
+            "stage": "hard",
+            "kind": "official_page",
+            "url": "https://www.thefutureperfect.com/made-by/natalia-triantafylli/",
+            "result": "policy:not-official"
+          }
+        ],
+        "queries": [
+          "[standard] \"Under the Libra Sun\" Natalia Triantafylli The Future Perfect",
+          "[standard] The Future Perfect agency \"Under the Libra Sun\" campaign",
+          "[standard] thefutureperfect.com \"Under the Libra Sun\" Natalia Triantafylli Villa Paula exhibition",
+          "[hard] \"Under the Libra Sun\" Natalia Triantafylli The Future Perfect",
+          "[hard] Natalia Triantafylli \"Libra Sun\" The Future Perfect gallery",
+          "[hard] thefutureperfect.com Natalia Triantafylli Villa Paula Miami Art Week",
+          "[hard] Natalia Triantafylli official website ceramics studio",
+          "[hard] \"Triantafylli\" \"Under the Libra Sun\" press release Future Perfect Miami",
+          "[hard] thefutureperfect.com made-by Natalia Triantafylli",
+          "[youtube] \"Under the Libra Sun\" Natalia Triantafylli The Future Perfect youtube",
+          "[youtube] \"Under the Libra Sun\" Natalia Triantafylli video",
+          "[youtube] The Future Perfect Natalia Triantafylli \"Libra Sun\" exhibition",
+          "[youtube] Natalia Triantafylli \"Under the Libra Sun\" The Future Perfect youtube.com",
+          "[youtube] The Future Perfect Natalia Triantafylli Villa Paula film video"
+        ],
+        "note": "official:needs_manual"
+      }
+    ]
   }
 ]
