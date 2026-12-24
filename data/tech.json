@@ -1,5 +1,168 @@
 [
   {
+    "id": "cinetic",
+    "title": "Cinetic",
+    "org": "Leonxlnx（個人OSS）",
+    "type": "Tool",
+    "domains": [
+      "CreatorTools",
+      "AI/Agents"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "Claude CodeやCodexなどのコーディングAIに「企画書（ブリーフ）」を渡すと、台本・アニメーション・編集・書き出しまで通しで行い、最大60秒の1080p60の映像を作らせるスキル集。映像の元になる編集可能なコードも一緒に出力される。",
+    "point": "すごい点は、AIが映像を一発生成して終わりではなく、「映像を作るコード」まで残るところ。READMEの例では、コード中の色名を1語（Cobalt→Coral）変えるだけで配色が変わる。つまり映像生成AIのように毎回やり直して運任せにする必要がなく、修正が効く。広告・体験づくりでは、商品ローンチ映像、SNS用の短尺モーショングラフィックス、キネティックタイポ（文字が動く演出）のたたき台を、ブランドの色やフォントを指定して素早く量産する用途が考えられる。また、4秒のシームレスループ例も付属しており、サイネージやWeb背景用の素材づくりにも向く。クライアントへの初稿提示で、複数案を短時間で並べる場面に特に効きそうだ。映像素材そのものを撮影・生成するツールではなく、文字・図形・グラフィック中心の映像向きである点は押さえておきたい。",
+    "detail": "仕組み：Cinetic自体は動画生成AIではなく、コーディングAI向けの「作業マニュアル（スキル）」の束。ユーザーが映像の狙いを文章で渡すと、エージェントがマニュアルに沿って台本を書き、Pythonでシーンを描画し（スキア＝skia-pythonという描画ライブラリを使用）、FFmpegで音・字幕・クレジット付きの動画に仕上げる。各シーンのつなぎ目を示す「編集マップ」も付き、コマ単位で中身を点検できる。\n\n従来との違い：映像生成AIは出力がブラックボックスで、一部だけ直すのが難しい。Cineticは映像が「コード」として残るため、色・文字・タイミングを後から1か所ずつ直せる。リポジトリにはlaunch（60秒の映像の編集マップ）、jump（1語変えて配色を変える例）、loop（4秒ループ）の例があり、READMEにはv3.0.0のローンチ映像（1080p60・約60秒）が掲載されている。動画のMP4本体はREADMEのメディアURLで確認できる。\n\n使うには：Python 3.10以上、libx264対応のFFmpeg、numpy・scipy・skia-python・uharfbuzz・opencv-python-headlessなどのパッケージ、そしてClaude CodeかCodexなどのコーディングAI（契約が必要）が要る。導入は `npx skills add Leonxlnx/cinetic --skill cinetic-studio` の1行か、Claude Codeの `/plugin marketplace add Leonxlnx/cinetic`。Cinetic自体は無料のMITライセンスだが、AI側の利用料は別にかかる。コードを読んで直せる程度のスキルがあると使いこなしやすい。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "ok",
+      "note": "コード本体はMIT。READMEによると、ローンチ映像の素材とサウンドカタログの録音は別条件。商用で使う前に確認が必要。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/Leonxlnx/cinetic"
+      },
+      {
+        "kind": "video",
+        "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.mp4"
+      },
+      {
+        "kind": "post",
+        "url": "https://finance.biggo.com/news/d4825eb8-e131-4e66-b615-6c89f325b48b"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/cinetic.jpg",
+    "relatedWorks": [
+      {
+        "title": "OpenMotion",
+        "description": "参照動画をHTMLベースの編集可能なモーショングラフィックスに再構成してMP4に書き出す、エージェント型の動画スタジオ（Apache-2.0）。",
+        "url": "https://github.com/nexu-io/openmotion"
+      },
+      {
+        "title": "motion-skills (iart.ai)",
+        "description": "キネティックタイポやデータ可視化など、モーショングラフィックス制作をAIコーディングエージェントに教えるスキル56本を19パックにまとめたOSS。",
+        "url": "https://github.com/iart-ai/motion-skills"
+      },
+      {
+        "title": "HyperFrames (HeyGen)",
+        "description": "HTML/CSS/JSとアニメーションからMP4を決定論的に書き出すOSSフレームワーク（Apache-2.0）。",
+        "url": "https://github.com/heygen-com/hyperframes"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "motionscript",
+    "title": "Motionscript",
+    "org": "Motionscript (motionscript-dev)",
+    "type": "Tool",
+    "domains": [
+      "CreatorTools",
+      "AI/Agents",
+      "GenVideo"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "アニメーションを「キーフレーム」ではなく「命令」で組み立てるモーショングラフィックス用のエンジンとエディタ。人間もAIエージェントも同じ書式で扱える。",
+    "point": "従来のモーショングラフィックスは、時間軸に細かい打点（キーフレーム）を置いて動きをつくります。Motionscript では「この図形を、2秒かけてこの形に変える」「グラフの値を、1秒でここまで増やす」のように、何になるか・どれだけ時間をかけるかを書くだけです。その間のコマは、エンジンが自動で計算します。シーンはJSON（人にも機械にも読める文章形式）で表されるので、Claude Code のようなAIエージェントが生成・修正しやすい作りです。広告では、数字が伸びる解説映像、地図やグラフを使った商品説明、SNS用の短い説明動画を、素材を変えて量産する用途に向いています。同じ書式をテンプレート（ブロック）として保存し、ブランドごとに値だけ差し替える運用も想像できます。AfterEffects のような重いソフトを使わず、エンジニアとデザイナーが同じファイルで共同作業できる点も、制作フローの面白い変化です。",
+    "detail": "仕組みは、シーン（場面）を「ノード（図形・文字・画像・グラフ・3Dなどの部品）」と「コマンド（いつ・何を・どう変えるかの指示）」のリストとして持つ方式です。料理のレシピのように、手順を書けば仕上がりの途中経過は機械が補います。描画は Rust 製の WebGPU レンダラ（GPUを使う描画エンジン）を WebAssembly（ブラウザで高速に動く形式）にしたもので、ブラウザでもNode.jsからでも同じ映像が出せます。部品には図形・文字・LaTeX数式・コードの色付き表示・グラフ・地図・3Dビューなどがあります。\n\n従来のタイムライン型エディタは、動きの1点1点を人間が打つ必要があり、AIが直接触るのも困難でした。Remotion のような「コードで映像を書く」道具は柔軟ですが、書く側にプログラミングの素養が要ります。Motionscript はその中間で、コード不要のパネル操作のエディタと、TypeScript で拡張できるSDKの両方を持ち、AIエージェント向けのMCP連携もリポジトリのトピックに掲げています。\n\n使うには、まず公式サイトからデスクトップアプリ（無料、アカウント不要）を入手するのが最短です。開発者は `npx @motionscript/cli init my-video` で雛形を作れ、`npm install @motionscript/sdk @motionscript/browser` で自作アプリに組み込めます。ソースから動かす場合は Node.js（LTS）と pnpm が必要です。サイトは現在パブリックベータで、リポジトリのスターはまだ16と小さい点（実績が浅い点）には注意が必要です。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "conditional",
+      "note": "SDK（エンジン・コンポーネント群）は Apache-2.0 でオープンソース。エディタ本体はオープンソースではない。デスクトップ版は無料、クラウド保存・端末間同期・AIアシスタントは有料プラン。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/motionscript-dev/motionscript"
+      },
+      {
+        "kind": "project",
+        "url": "https://motionscript.dev"
+      },
+      {
+        "kind": "post",
+        "url": "https://wpnews.pro/news/show-hn-motionscript-open-source-motion-graphics-for-humans-and-ai-agents"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/motionscript.jpg",
+    "relatedWorks": [
+      {
+        "title": "Remotion",
+        "description": "Reactのコードで映像を作るフレームワーク。コード中心で柔軟だが、コードが書ける人向け。",
+        "url": "https://github.com/remotion-dev/remotion"
+      },
+      {
+        "title": "Manim",
+        "description": "数学解説動画をPythonコードで作るアニメーションエンジン。",
+        "url": "https://github.com/3b1b/manim"
+      },
+      {
+        "title": "Cinetic",
+        "description": "コーディングエージェントに指示して、コードからシネマティックな映像とモーションデザインを作るリポジトリ。",
+        "url": "https://github.com/Leonxlnx/cinetic"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "open-mograph",
+    "title": "Open Mograph",
+    "org": "Chrixtia（個人開発）",
+    "type": "Tool",
+    "domains": [
+      "CreatorTools",
+      "AI/Agents",
+      "GenVideo"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "AIコーディングエージェントに「モーション演出の考え方」を教える6つのスキルと、Remotion・Three.js・Canvas向けのエンジン／CLI をまとめたオープンソース。",
+    "point": "「かっこいいモーショングラフィックスを作って」とAIに頼むと、動きが単調で、演出の意図が薄い映像になりがちです。Open Mograph は、絵コンテ・動きの付け方・VFX・音・見直しといった映像制作の段取りを、AIエージェント向けの手順書（スキル）として6種類にまとめたものです。さらに、書き出し用のエンジン、コマンドライン、MCPサーバーも同梱しています。広告では、ソフトウェアやアプリの紹介映像、縦型ショート動画（Shorts・Reels・TikTok）、データを見せるグラフ映像、ブラウザ上で動く単体のアニメーションなどを、短い依頼文から叩き台まで出す用途が考えられます。付属のデモには、ピクセルアート、3Dの螺旋、ガラス風のプレーヤー、iOS風のメッセージ画面などがあり、出力は Remotion のコードなので、あとから人間が編集できます。企画段階で演出案を素早く複数出したいチームに向きます。",
+    "detail": "仕組みは二層です。1つ目は「スキル」という、AIエージェント（Claude Code など）が読む手順書で、映像制作の役割（演出・制作・レビューなど8つの担当役）ごとに判断基準を分けて持たせています。新人にマニュアルを渡して、一定の品質で動いてもらうイメージです。2つ目は実行用の部品で、エンジン、CLI、MCPサーバー、Canvasランタイム、Python版の代替実装などが packages に入っています。AfterEffects 用スクリプト（JSX）やクロマキー風の合成ツールも含まれ、リポジトリには npm test とCIもあります。\n\n従来は「AIにコードで映像を書かせる」と、AIが毎回ゼロから考えるため出来がばらつきました。このプロジェクトは、演出の型を先に与えることで品質を揃えようとする点が違います。同系統の Cinetic も話題ですが、こちらは6スキルの役割分担と、VFX習作（Lift・Iris・Sounding）や短編習作（Nightjar・Freshwater・Cadence）を同梱している点が特徴です。\n\n使うには、スキル導入は `npx skills add Chrixtia/open-mograph` の1行です。エンジンとCLIを使う場合は Node.js 22以上が必要で、リポジトリで `npm ci`、`npm run build`、`npm run sync` を実行します。費用は無料ですが、AIエージェント側（Claude Code など）の利用料は別途かかります。1人開発でスターは93、公開直後のため、安定性は自分で確かめる必要があります。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "ok",
+      "note": "MIT。商用利用可。素材やフォントなど同梱物の権利は個別に確認すること。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/Chrixtia/open-mograph"
+      },
+      {
+        "kind": "post",
+        "url": "https://nowfound.app/launch/open-mograph"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/open-mograph.jpg",
+    "relatedWorks": [
+      {
+        "title": "Cinetic",
+        "description": "コードからシネマティックな映像を作る、コーディングエージェント向けのモーションデザイン用リポジトリ。",
+        "url": "https://github.com/Leonxlnx/cinetic"
+      },
+      {
+        "title": "Remotion",
+        "description": "Reactで映像を作る土台。Open Mograph の出力先の1つ。",
+        "url": "https://github.com/remotion-dev/remotion"
+      },
+      {
+        "title": "OpenMotion",
+        "description": "参照動画を、編集可能なモーショングラフィックスに変換するオープンソースの映像スタジオ。",
+        "url": "https://github.com/nexu-io/openmotion"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "aidaw",
     "title": "AIDAW",
     "org": "momuandteasteam（個人/小規模チーム）",
