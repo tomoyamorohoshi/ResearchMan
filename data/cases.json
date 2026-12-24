@@ -1,5 +1,135 @@
 [
   {
+    "id": "media-ir-news-2026",
+    "title": "樹脂原料を使わないバイオマス100%の木質成形体",
+    "summary": "粉砕した木材を樹脂原料を使わず立体にプレス成形し、回収後の再成形もできるバイオマス100%の素材技術。",
+    "client": "ニッタ／産業技術総合研究所",
+    "agency": "",
+    "categories": [
+      "テクノロジー×アイデア"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "国内"
+    ],
+    "link": "https://www.media-ir.com/news/?p=189786",
+    "thumbnail": "/thumbnails/media-ir-news-2026.jpg",
+    "videoId": "",
+    "overview": "ニッタと産業技術総合研究所は2026年11月、樹脂原料を使わないバイオマス100%の木質成形体を共同開発したと発表した。木質などのバイオマス由来原料だけで構成し、粉砕した木材をプレス加工して立体形状にする。回収後の再成形が可能で生分解性も高く、キノコの菌床としての利用も可能だとしている。素材化技術は産総研と共同で特許を出願中。",
+    "background": "ニッタは革ベルトの製造に欠かせないタンニンを求めて北海道・十勝に進出し、100年以上にわたり森林経営を続けてきた。木を余さず素材や製品に変え、再び資源へ還す研究開発に取り組んでいる。今回は地域の森林資源を循環利用する技術の確立を目指し、産総研のマルチマテリアル研究部門と共同研究を行った。",
+    "execution": "樹脂との複合材料ではなく、木質などのバイオマス由来原料だけで形をつくる。独自の素材化技術により、粉砕した木材をプレス成形で立体形状に加工する。試作品は東京ビッグサイトの「BEYOND SDGs エコプロ2026」（2026年12月2〜4日）で展示すると発表し、用途開発や回収・再資源化の仕組みを共につくるパートナーの募集を掲げた。",
+    "evaluationImpact": "樹脂を加えずに木質原料を立体化し、使用後は再成形や菌床利用へ回せる点が特徴。製品を使い終えた後の循環まで見据えた素材提案で、森林資源を使うプロダクトづくりへの応用が考えられる。一方、強度や耐水性などの数値、具体的な製品用途は発表では示されておらず、用途開発はこれからの段階にある。",
+    "relatedWorks": [],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/3D",
+      "Form/Product",
+      "Theme/Sustainability"
+    ],
+    "gateCriterion": "C",
+    "sourceId": "",
+    "gateTier": "accept",
+    "discoveryLens": 3
+  },
+  {
+    "id": "jean-couvreur-tgv-2026",
+    "title": "Jean Couvreur TGV緊急脱出ハンマーの再生プロダクト",
+    "summary": "引退部品のTGV非常用ハンマーを、形と重さを活かして本立て・壁フック・燭台・卓上灯に読み替えた。",
+    "client": "Jean Couvreur",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://www.designboom.com/design/jean-couvreur-iconic-tgv-train-emergency-hammers-bookends-wall-hooks-candlesticks/",
+    "thumbnail": "/thumbnails/jean-couvreur-tgv-2026.jpg",
+    "videoId": "",
+    "overview": "仏国鉄の旅客部門SNCF Voyageursの依頼で、デザイナーのJean CouvreurがTGVの部品から新たなオブジェを作った「TGV Re-Use」。赤い緊急脱出ハンマーを本立て、壁フック、燭台、卓上ランプへと作り替えた。作品はTGV45周年の展覧会で公開され、慈善オークションにかけられた。",
+    "background": "2026年はTGVの45周年にあたる。元になった緊急脱出用の窓割りハンマーは、デザイナーのRoger Tallonが1991年にTGV向けに設計した、車内でおなじみの赤い道具だ。SNCF VoyageursはCouvreurに、列車の予備部品や回収部品を使って新しいオブジェを生み出すことを依頼した。",
+    "execution": "ハンマーの象徴的な赤と形を残し、用途だけを置き換えた。重さは本を支える本立てに、丸みのある先端は壁フックに、持ち手は燭台に活かし、卓上ランプも制作した。同じプロジェクトでは、列車の窓ガラスを再利用したローテーブルも作られている。",
+    "evaluationImpact": "非常時にしか触れない道具を、日常で使う道具へ読み替えた点が明快。見慣れた形を残すことで、TGVの記憶が一目で伝わる。作品はパリの展覧会「45 ans du TGV」で展示後、オークションにかけられ、収益は休暇に出かけることが難しい人を支援する団体Vacances Ouvertesに寄付された。",
+    "relatedWorks": [
+      {
+        "title": "TGV Re-Use 車窓ガラスのローテーブル",
+        "description": "同じプロジェクトで、回収したTGVの窓を天板などに再利用して作られた低いテーブル。",
+        "url": "https://designboom.com/design/jean-couvreur-iconic-tgv-train-emergency-hammers-bookends-wall-hooks-candlesticks"
+      },
+      {
+        "title": "nendo & AREP による次世代TGVの車両デザイン",
+        "description": "川の自然な流れに着想を得た、フランスの次世代TGVのデザイン提案。",
+        "url": "https://www.designboom.com/technology/nendo-natural-flow-rivers-next-generation-tgv-train-design-03-14-2025/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Product",
+      "Theme/Sustainability",
+      "Theme/Mobility"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "designboom",
+    "gateTier": "accept",
+    "discoveryLens": 3
+  },
+  {
+    "id": "i-decree-you-sir-clash-royale-10-sir-2026",
+    "title": "I Decree You Sir（Clash Royale 10周年「Sir」称号授与）",
+    "summary": "10年間毎日ログインした5人をプレイ記録から特定し、課金や強さでは得られない「Sir」称号を叙勲した。",
+    "client": "Supercell（Clash Royale）",
+    "agency": "L&C",
+    "categories": [
+      "ブランドエクスペリエンス",
+      "データクリエイティブ",
+      "カルチャーインサイト"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://www.contentgrip.com/clash-royale-player-knighthood/",
+    "thumbnail": "https://i.ytimg.com/vi/vT6kfPwF7qM/hqdefault.jpg",
+    "videoId": "vT6kfPwF7qM",
+    "overview": "Supercellの「Clash Royale」が制作会社L&Cと展開した10周年の施策。2016年の世界配信以来、毎日ログインし続けた5人をプレイデータから特定し、ゲーム内の永久称号「Sir」を授与した。12月17日に公開され、公式映像では王の勅令という形式で5人を称えている。",
+    "background": "Clash Royaleは2016年に世界配信され、2026年に10周年を迎えた。受章者の選定基準は課金額や大会成績ではなく、ログインの継続である。同社のグローバルマーケティング担当VP、Gabriel Caramelo氏は、10年間毎日遊ぶことは驚くべき忠誠の証だと述べている。",
+    "execution": "ゲーム内の王が称号を授ける勅令という世界観で映像化した。受章者には王からの個別メッセージ、永久称号「Sir」、専用バッジ、ゲーム内の特別な権利、記念の盾を贈る。映像内のQRコードからはゲーム内報酬が得られ、毎日は遊べなかったプレイヤーも参加できる。",
+    "evaluationImpact": "ログイン履歴という運営データを、お金では買えない名誉に読み替えた点が核。上位ランカーや高額課金者ではなく「続けたこと」を称える仕組みは、長期会員を持つ他のサービスにも転用できる。継続率や売上への効果は公表されていない。",
+    "relatedWorks": [
+      {
+        "title": "Royale Interest",
+        "description": "Clash RoyaleとL&Cが2026年11月に始めた施策。離脱した元プレイヤーが残したゴールドを、価値が増える資産のように扱った。リンク先は12月のゲーム内リマインダー映像。",
+        "url": "https://www.youtube.com/watch?v=hgzoNhTVJdY"
+      },
+      {
+        "title": "To the Five Who've Played Since Day One: I Decree You Sir!",
+        "description": "本施策のClash Royale公式映像。",
+        "url": "https://www.youtube.com/watch?v=vT6kfPwF7qM"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/Game",
+      "Tech/Data",
+      "Form/Film",
+      "Theme/Entertainment"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
     "id": "decathlon-5kg-2026",
     "title": "Decathlon 5kg 鋳鉄ギフトカード",
     "summary": "Decathlonが、ギフトカードを5kgの鋳鉄製の重い実物にして、スポーツ用品店らしい「重さ」を贈り物の体験に変えた。",
@@ -93041,7 +93171,7 @@
       "欧州"
     ],
     "link": "https://www.s-f.family/en/work-cases/irmela-vs-nazis-toom",
-    "videoId": "EfljKxEWdTI",
+    "videoId": "LqWZSvd2cUA",
     "overview": "ドイツのホームセンターtoomとScholz & Friendsによる映像施策。長年ナチスのプロパガンダを消し続けてきた活動家イルメラ・メンザ＝シュラムを起用し、「自分でやる人に敬意を」というブランドの考え方を、民主主義を守る行動に重ねた。",
     "background": "toomは、ブランド軸の「Respekt（敬意）」を、分断が指摘されるドイツ社会でより文化的に意味のあるものにしたいと考えた。Selfstormingの事例ページによれば、社内の企画名は「toom vs. Hass」で、イルメラが1986年にルドルフ・ヘスを称えるステッカーを剥がした最初の行動に由来する。",
     "execution": "短い映像の中で、イルメラがスクレーパーやスプレー缶などtoomで買える道具を使い、ナチスの落書きやステッカーを消していく。卍の上に赤いハートを吹き付ける場面が繰り返し登場し、実際の商品が価格付きで映る。Selfstormingによれば、音楽やナレーションを入れず、削る音や擦る音をそのまま聞かせるドキュメンタリー調の作りで、監督はLeo Fuchs。",
@@ -93051,7 +93181,7 @@
       "Theme/SocialGood",
       "Theme/Retail"
     ],
-    "thumbnail": "https://i.ytimg.com/vi/EfljKxEWdTI/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/LqWZSvd2cUA/hqdefault.jpg"
   },
   {
     "year": "2025",
@@ -177101,7 +177231,7 @@
       "国内"
     ],
     "link": "https://www.moguravr.com/kizuna-ai-21/",
-    "videoId": "4byaJ9w47uU",
+    "videoId": "k0jby51jdww",
     "overview": "2018年に初のオリジナル曲を配信し、同年12月に東京・大阪で初の単独ライブを開催。AIを名乗るバーチャルYouTuberが、音楽アーティストとして活動を広げた例。",
     "background": "VTuberは動画配信の中で人気を得たが、音楽チャートで結果を出した例は少なかった。配信で集めた熱量を、楽曲の聴取やライブの動員に変えられるかが試された。初のライブはその最初の答えとなった。",
     "execution": "2018年7月15日に初のオリジナル曲「Hello,Morning」を配信し、ライブに先立って9週連続で新曲をリリースした。12月29日に東京のZepp Divercity Tokyoで初の単独ライブ「hello, world」を開き、プロデューサー陣のDJと共演した。",
@@ -177112,7 +177242,7 @@
       "Form/Event",
       "Form/SNS"
     ],
-    "thumbnail": "https://i.ytimg.com/vi/4byaJ9w47uU/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/k0jby51jdww/hqdefault.jpg"
   },
   {
     "year": "2011",
@@ -177497,7 +177627,7 @@
       "グローバル"
     ],
     "link": "https://shortyawards.com/18th/bad-bunny-una-mas-amazon-music-livestream",
-    "videoId": "MN1Qt2jYUsg",
+    "videoId": "6n5cyTh3Av4",
     "overview": "Amazon MusicとPrime Videoで配信されたBad Bunnyの「Una Más」を、映画風の予告だけで告知した。カウントダウンや反応動画はファンが自発的に投稿し、貸し切りの上映会まで広がった。",
     "background": "運営が会話を主導せず、ファンに「語る」役を任せる方針をとった。スペイン語を第一に据え、中南米から米国まで同時に届く設計にし、自発的な投稿を増やす狙いがあった。視聴会の広がりも想定した。",
     "execution": "運営側は映画のような予告編を出し、告知の主役はファンに任せた。ファンはリマインド、カウントダウン、準備の様子や反応の動画を投稿し、自宅での集まりや視聴会を開いた。バーやレストランも独自に上映会を開き、2025年9月20日、プエルトリコ・サンフアンでの公演ファイナルのAmazon Music、Prime Video、Twitchでの同時配信に向けて熱量が積み上がった。",
@@ -177508,7 +177638,7 @@
       "Form/Event",
       "Tech/Web"
     ],
-    "thumbnail": "https://i.ytimg.com/vi/MN1Qt2jYUsg/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/6n5cyTh3Av4/hqdefault.jpg"
   },
   {
     "year": "2025",
