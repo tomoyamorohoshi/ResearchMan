@@ -35287,5 +35287,203 @@
         "desc": "撮影済みの映像の人物・背景・天候・照明だけを差し替えて撮り直せる動画編集モデル。"
       }
     ]
+  },
+  {
+    "id": "2026-12-24-1",
+    "date": "2026-12-24",
+    "title": "触れる前に知らせる介護ロボ",
+    "pattern": "文脈×技術",
+    "seed": "気まずい買い物を笑いに変えたAwkboardsの課題にMirror Skinを掛け、介護ロボの肌に次に触れる体の部位を映す。入浴介助の恥ずかしさが、心の準備ができる合図に変わるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "life-pharmacy-awkboards",
+        "title": "Awkboards",
+        "desc": "気まずい薬局商品の注文を、配達ルート上の看板で笑いに変えて告知した施策。"
+      },
+      {
+        "type": "tech",
+        "id": "mirror-skin",
+        "title": "Mirror Skin",
+        "desc": "ロボットの皮膚に、これから触れる人の体の部位を映して事前に知らせる表示手法。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-24-2",
+    "date": "2026-12-24",
+    "title": "遠回りで完成する旅の曲",
+    "pattern": "文脈×技術",
+    "seed": "パソコン不要の楽器にできるMachinistaを寂れた町の商店に置き、Slowaysの旅人が寄るたび地元の音を1パッドずつ集める。遠回りした町の数だけ曲が育つドライブになるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "iag-sloways",
+        "title": "Sloways",
+        "desc": "キャンピングカーの旅行者を高速道路から外し、地方の町を通る道へ誘う施策。"
+      },
+      {
+        "type": "tech",
+        "id": "machinista",
+        "title": "Machinista",
+        "desc": "音楽用のパッド型機器を小型コンピュータにつなぎ、パソコンなしで使えるようにする道具。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-24-3",
+    "date": "2026-12-24",
+    "title": "クラクションが笛になる街角",
+    "pattern": "文脈×技術",
+    "seed": "蒸気で笛が鳴るChai Bansuriの発想にsmorphを掛け、渋滞のクラクションを強弱や音程はそのままに笛の音色へ変えて流す。いら立ちの音が、お茶を一服したくなる合奏になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "unilever-chai-bansuri-the-tea-flute",
+        "title": "Chai Bansuri - The Tea Flute",
+        "desc": "紅茶を淹れる蒸気で笛が鳴る、巨大なやかん型の展示をインドに置いた施策。"
+      },
+      {
+        "type": "tech",
+        "id": "smorph",
+        "title": "smorph (Playable Sound Morphing with Diffusion Models)",
+        "desc": "音の強弱や高低の動きを保ったまま、音色だけを別の音へ滑らかに変える技術。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-24-4",
+    "date": "2026-12-24",
+    "title": "閉店する銭湯の質感配布",
+    "pattern": "文脈×技術",
+    "seed": "Fulhamがスタジアムの壁文字を書体にしたように、閉店する銭湯のタイルや脱衣所の床をComfy Tatamiで質感データ化して配る。町の手触りが、ゲームや映像の中で使われ続けるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "fulham-f-c-ffc-original-2026",
+        "title": "Fulham F.C. ブランドリフレッシュ（スタジアムの壁の手描きレタリングから書体 FFC Original を制作）",
+        "desc": "サッカークラブが本拠地の壁の手描き文字をもとに、専用の書体を作った事例。"
+      },
+      {
+        "type": "tech",
+        "id": "comfy-tatami",
+        "title": "Comfy Tatami",
+        "desc": "表面を真上から撮った写真1枚で、3DCGの質感表現に使う画像5種を作るモデル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-24-5",
+    "date": "2026-12-24",
+    "title": "挟まったトラックの脱出劇",
+    "pattern": "文脈×技術",
+    "seed": "ビルの隙間にトラックが挟まったFurphyの前にゲームパッドを置き、ForgeWMで通行人に脱出運転をさせる。失敗するたび映像の中の街が大惨事になり、行列ができる広告になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "furphy-what-the-truck",
+        "title": "Furphy, What The Truck?!",
+        "desc": "ビルの隙間にトラックが挟まったような巨大展示で、新しいビールを話題にした施策。"
+      },
+      {
+        "type": "tech",
+        "id": "forgewm",
+        "title": "ForgeWM",
+        "desc": "ゲームパッドなどの操作に反応して、次の映像をAIがその場で作り続ける技術。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-24-6",
+    "date": "2026-12-24",
+    "title": "遺された演奏が座るピアノ",
+    "pattern": "技術×技術",
+    "seed": "MIDIだけからピアニストの体の動きを作るPianoidを、SONICで人型ロボットに移す。亡き家族の演奏データを入れると、弾く背中の揺れまでがピアノの前に帰ってくるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "pianoid",
+        "title": "Pianoid",
+        "desc": "ピアノの演奏データだけから、弾いている人の体の3Dの動きを作り出す研究。"
+      },
+      {
+        "type": "tech",
+        "id": "sonic",
+        "title": "SONIC（GR00T Whole-Body Control）",
+        "desc": "歩く、跳ぶ、物を渡すなど、人型ロボットの全身の動きをまとめて担うAIモデル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-24-7",
+    "date": "2026-12-24",
+    "title": "拍で着替わるダンス映像",
+    "pattern": "技術×技術",
+    "seed": "Omnizartが書き起こしたドラムの打点に合わせ、MaskVidExperimentsで踊り手だけを切り抜いて衣装や素材を差し替える。背景は微動だにせず、人だけが拍で変身するMVができそう。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "omnizart",
+        "title": "Omnizart",
+        "desc": "曲の音声から、メロディやドラム、コード、拍の位置まで自動で書き起こす道具。"
+      },
+      {
+        "type": "tech",
+        "id": "maskvidexperiments",
+        "title": "MaskVidExperiments",
+        "desc": "動画の中の動く被写体だけを切り抜いて加工し、揺れなく元の映像に戻す道具。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-24-8",
+    "date": "2026-12-24",
+    "title": "解体前の家に夕日を残す",
+    "pattern": "技術×技術",
+    "seed": "解体前の実家のレーザー測量データをPCD SplatterでAI学習なしに立体化し、StarLightGSで光を当て直す。「あの夏の夕方の台所」のように、記憶の時刻で家を再訪できるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "pcd-splatter",
+        "title": "PCD Splatter (Point Cloud Density Splatter)",
+        "desc": "レーザーで測った点の集まりを、AI学習なしで写実的な3D表現に変える追加機能。"
+      },
+      {
+        "type": "tech",
+        "id": "starlightgs",
+        "title": "StarLightGS",
+        "desc": "3Dスキャンした空間に、ゲーム制作ソフト上で後から光を当て直せる追加機能。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-24-9",
+    "date": "2026-12-24",
+    "title": "見えない不調を開いて見る",
+    "pattern": "転用",
+    "seed": "仮想解剖のDissectible Anatomyを医学教育ではなく家庭の会話に転用し、生理痛や腰痛の場所を家族が自分の指で切り開いて覗く。見えない不調が「気のせい」にされにくくなるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "dissectible-anatomy",
+        "title": "Dissectible Anatomy",
+        "desc": "実際の人体の断面データから作った3Dモデルを、画面上で自由に切れる仮想解剖。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-24-10",
+    "date": "2026-12-24",
+    "title": "ふわっとした指示の実演係",
+    "pattern": "転用",
+    "seed": "ロボットを言葉で動かすTextOpを会議の通訳に転用し、「もっと攻めた感じで」などの曖昧な指示をその場で体で演じさせる。演じ直させるうちに、全員の頭の中の違いが見えるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "textop",
+        "title": "TextOp",
+        "desc": "文章で指示すると人型ロボットがすぐに全身で動き、途中の指示変更にも応じる研究。"
+      }
+    ]
   }
 ]
