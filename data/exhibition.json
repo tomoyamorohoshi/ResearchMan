@@ -1,7 +1,91 @@
 {
   "version": 1,
-  "statusAsOf": "2026-12-23",
+  "statusAsOf": "2026-12-24",
   "items": [
+    {
+      "id": "2027-camk-umeda-tetsuya-still-open",
+      "slug": "2027-camk-umeda-tetsuya-still-open",
+      "title": "梅田哲也「入り口／Still Open」",
+      "artists": [
+        "梅田哲也"
+      ],
+      "venue": "熊本市現代美術館",
+      "venueType": "museum",
+      "prefecture": "熊本県",
+      "city": "熊本市",
+      "startDate": "2027-01-04",
+      "endDate": "2027-03-26",
+      "status": "upcoming",
+      "admission": "無料（ツアーパフォーマンスは有料・事前予約制）",
+      "tags": [
+        "installation"
+      ],
+      "score": 78,
+      "matchReason": "美術館の照明をLEDに更新する工事をきっかけに、館内の各所を会場にしたインスタレーションと、建物を巡るツアーパフォーマンスを行う。メインギャラリーは休場する。",
+      "sources": [
+        {
+          "name": "熊本市現代美術館",
+          "url": "https://www.camk.jp/exhibition/umedatetsuya",
+          "kind": "official"
+        },
+        {
+          "name": "アートアジェンダ",
+          "url": "https://www.artagenda.jp/exhibition/detail/13174",
+          "kind": "listing"
+        }
+      ],
+      "link": "https://www.camk.jp/exhibition/umedatetsuya",
+      "thumbnail": "/thumbnails/exhibition/2027-camk-umeda-tetsuya-still-open.jpg",
+      "addedAt": "2026-12-24T01:50:51.147Z",
+      "origin": "auto",
+      "highlight": false
+    },
+    {
+      "id": "2026-theca-media-oikos",
+      "slug": "2026-theca-media-oikos",
+      "title": "展覧会: メディアオイコス",
+      "artists": [
+        "上田良",
+        "オル太＋コ本や honkbooks",
+        "黑田菜月",
+        "小林椋",
+        "すずえり（鈴木英倫子）",
+        "時里充＋福留麻里",
+        "山田悠太朗",
+        "米澤柊",
+        "青柳菜摘"
+      ],
+      "venue": "theca（コ本や honkbooks内）",
+      "venueType": "alt_space",
+      "prefecture": "東京都",
+      "city": "新宿区",
+      "startDate": "2026-12-19",
+      "endDate": "2027-01-24",
+      "status": "ongoing",
+      "admission": "無料",
+      "tags": [
+        "media_art"
+      ],
+      "score": 60,
+      "matchReason": "メディア技術と生活を自分たちのものにする方法を問う、コ本や honkbooks10周年のグループ展。会場は書店内のスペースthecaで、12月28日〜1月5日などは休廊。",
+      "sources": [
+        {
+          "name": "展覧会: メディアオイコス",
+          "url": "https://honkbooks.com/media_oikos_exhibition",
+          "kind": "official"
+        },
+        {
+          "name": "美術手帖 展覧会",
+          "url": "https://bijutsutecho.com/exhibitions/19299",
+          "kind": "listing"
+        }
+      ],
+      "link": "https://honkbooks.com/media_oikos_exhibition",
+      "thumbnail": "/thumbnails/exhibition/2026-theca-media-oikos.jpg",
+      "addedAt": "2026-12-24T01:47:55.794Z",
+      "origin": "auto",
+      "highlight": false
+    },
     {
       "id": "2027-sapporo-citizens-gallery-siaf2027-planet-snow-starting",
       "slug": "2027-sapporo-citizens-gallery-siaf2027-planet-snow-starting",
@@ -1447,7 +1531,7 @@
       "city": "港区",
       "startDate": "2026-12-24",
       "endDate": "2027-01-17",
-      "status": "upcoming",
+      "status": "ongoing",
       "admission": "一般4,800円〜15,400円（公演により異なる）",
       "tags": [
         "media_art",
