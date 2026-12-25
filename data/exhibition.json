@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "statusAsOf": "2026-12-24",
+  "statusAsOf": "2026-12-25",
   "items": [
     {
       "id": "2027-camk-umeda-tetsuya-still-open",
@@ -1019,7 +1019,7 @@
       "city": "港区",
       "startDate": "2026-10-28",
       "endDate": "2026-12-24",
-      "status": "ongoing",
+      "status": "ended",
       "admission": "無料",
       "tags": [
         "media_art",
