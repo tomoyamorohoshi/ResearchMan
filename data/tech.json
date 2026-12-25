@@ -1,5 +1,159 @@
 [
   {
+    "id": "dmap",
+    "title": "DMap",
+    "org": "ETH Zurich / Google / Microsoft Spatial AI Lab",
+    "type": "Research",
+    "domains": [
+      "Spatial/3D"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "写真の束や動画から、カメラ位置・レンズ情報・全画素の奥行きを高速かつ高精度に求める3D復元ツール。ETH3Dで数百秒かかっていた処理を約4秒に縮める。",
+    "point": "写真や動画から3Dシーンを作るには、まず「どの写真がどこから撮られたか」というカメラ位置を正確に割り出す必要があります。DMapは、AIが出した大まかな推定を、全画素レベルの対応づけとGPUでの一括補正で磨き上げます。ETH3Dの実験では従来法の約329秒に対して3.9秒で、精度も上回ります。レンズの歪みやスマホ特有のローリングシャッターの歪みまで補正でき、普段使いの動画から質の高い復元ができます。広告や展示の現場では、店舗や会場、製品を歩きながら撮影するだけで、Gaussian Splattingや点群の元になる正確なカメラ情報を短時間で得られます。撮影から3D素材化までの待ち時間が減るので、ロケ先で撮った映像をその場でバーチャル空間やAR演出に使うといった試作がしやすくなります。出力はCOLMAP形式なので、既存のスプラット作成ツールにもそのままつなげられます。",
+    "detail": "仕組みは二段構えです。まずLoopMapやVGGT-Omegaなどの「一発で3Dを推定するAI」が荒い復元を出します。次にDMapが、そのAIの内部特徴を使って写真同士のすべての画素の対応を見つけ、カメラ位置・レンズ情報・奥行きをGPU上で一気に最適化します。点を一つずつ追うのではなく、画像を格子として丸ごと解くので数百万個の変数を並列に処理できます。たとえば、ジグソーパズルをピースごとに合わせるのでなく、盤面全体を一度に整えるイメージです。従来は精度重視の手法が数百〜数千秒かかり、速い手法は精度が劣っていました。DMapは両立し、TUM RGB-Dの軌跡誤差は平均2.2cm、ローリングシャッター補正で1.0cmと報告されています（著者発表値）。使うにはLinuxとNVIDIA GPU、Python 3.12以上、PyTorch 2.13以上が必要で、コマンド一行で写真フォルダや動画を処理できます。出力はCOLMAPモデル、点群PLY、深度マップです。Hugging FaceにデモSpaceもありますが、利用にはHFトークンが必要です。コード公開は2026年12月23日で、リポジトリにはsrc、benchmarks、demoが含まれています。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "conditional",
+      "note": "DMap本体のコードはApache-2.0。ただし組み合わせる3D基盤モデル（LoopMap・Pi4・VGGT-Omega）とその重み、マッチャー重みは別の非商用ライセンス。商用利用前にTHIRD_PARTY.mdの確認が必要。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/cvg/dmap"
+      },
+      {
+        "kind": "project",
+        "url": "https://dmap.observer/"
+      },
+      {
+        "kind": "paper",
+        "url": "https://huggingface.co/papers/2612.35478"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/dmap.jpg",
+    "relatedWorks": [
+      {
+        "title": "COLMAP",
+        "description": "定番のStructure-from-Motion。DMapの出力形式でもあり、精度の比較対象。",
+        "url": "https://github.com/colmap/colmap"
+      },
+      {
+        "title": "VGGT",
+        "description": "写真から一発でカメラと奥行きを推定する3D基盤モデル。DMapの初期推定の系統。",
+        "url": "https://github.com/facebookresearch/vggt"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "angelo",
+    "title": "Angelo",
+    "org": "Hyperbond Studio",
+    "type": "Tool",
+    "domains": [
+      "Spatial/3D",
+      "CreatorTools",
+      "AI/Agents"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "Blender 5.3.1をベースにしたAI対応の3D制作アプリ。Gaussian Splatの切り抜き・浮遊ノイズ除去・再ライティング・メッシュ変換までBlender内で完結する。",
+    "point": "Angeloは、Blenderをそのまま土台にして、AIエージェントが画面内の3Dシーンを直接操作できるようにした派生版です。注目点はGaussian Splatの扱いで、取り込んだ3D撮影データを箱・球・面で切り取り、空中に浮いたゴミ（フローター）を自動で消し、Blenderのライトで照らし直し、メッシュとの相互変換やSPZ形式の入出力まで行えます。通常は別々のツールで行う「スキャン→掃除→加工→レンダリング」を一つのアプリにまとめた形です。広告や展示の制作では、実在の店舗や商品を撮影したスプラットを、背景だけ切り出して差し替えたり、ライトを変えて夜の雰囲気にしたり、メッシュ化して物理演算の衝突判定に使ったりできます。Claude CodeなどのAIから「この部屋のスプラットを掃除してカメラを回して」と指示する使い方も想定されており、ヘッドレスでの自動処理にも対応します。",
+    "detail": "仕組みは、Blenderのソースを改造し、97のネイティブツールと267種類の型付きシーン操作をAIエージェントに公開している点にあります。AIは画面を目で見て探るのでなく、「オブジェクトを動かす」「スプラットを切り取る」といった決まった命令を呼ぶので、編集後に実際のシーンを読み戻して計画と一致するか確かめます。スプラット機能は、球面調和関数（色の角度依存）をWigner-D行列で正しく回転させる、PGSRという方式でBlenderのライトに反応させる、といった処理で支えられています。従来、スプラットの編集はSuperSplatなど専用ビューアで行い、3DソフトにはアドオンでBlenderへ橋渡しする程度でした。Angeloは3D制作ソフトの本体に取り込んだ点が違います。ベンダー自身の比較ではBlender MCPより2.4倍速いとされますが、試行は5回ずつで公式測定なので参考値です。使うにはWindowsまたはmacOS（Linuxはベータ）で、公式サイトからダウンロードします。個人利用は無料ですが、画像・3D・動画の生成機能（Media Studio）は自分のAPIキーか契約が必要です。GitHubにはまだリリース登録がなく、配布は公式サイトが中心です。",
+    "license": {
+      "spdx": "GPL-3.0-or-later",
+      "commercial": "ok",
+      "note": "ソースはGPL。個人利用は無料（フル機能＋セルフホストのヘッドレスサーバー）。クラウドProは月29ドル、Teamは1席月39ドル。名称とロゴはGPLの対象外。"
+    },
+    "links": [
+      {
+        "kind": "product",
+        "url": "https://angelo.studio"
+      },
+      {
+        "kind": "github",
+        "url": "https://github.com/call-me-sensei-app/angelo"
+      },
+      {
+        "kind": "post",
+        "url": "https://radiancefields.com/blender-fork-angelo-adds-gaussian-splat-editing-tools"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/angelo.jpg",
+    "relatedWorks": [
+      {
+        "title": "Blender",
+        "description": "Angeloの土台となる3D制作ソフト。純正のスプラット編集は持たない。",
+        "url": "https://www.blender.org"
+      },
+      {
+        "title": "SuperSplat",
+        "description": "PlayCanvasのブラウザ型Gaussian Splat編集ツール。切り抜きや掃除の定番。",
+        "url": "https://github.com/playcanvas/supersplat"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "zpressor",
+    "title": "ZPressor++",
+    "org": "ZIP Lab (Monash University) ほか",
+    "type": "Research",
+    "domains": [
+      "Spatial/3D"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "大量の写真から一瞬で3D空間を作る「フィードフォワード型」の手法で、入力枚数が増えても止まらないようにする圧縮モジュール。写真を撮ったカメラ位置の情報が無くても動き、最大120枚まで対応する。",
+    "point": "従来の「写真から即座に3Dシーンを作るAI」は、入力が数十枚を超えるとGPUメモリが足りなくなって動かなくなる弱点がありました。ZPressor++は、似た写真が多い部分を自動で見抜いて「代表の数枚」にまとめ、残りの情報をそこに溶かし込むことで、この壁を取り除きます。しかもカメラの位置や向きの情報が不要で、1つの学習済みモデルで枚数に合わせて自動調整されます。広告・体験づくりでは、商品や会場、ロケ地を何十枚も撮影して、その場で3Dビューや空間を回遊する映像に変換する、といった使い方が現実的になります。従来は時間をかけて最適化していた3Dキャプチャを、撮影直後にプレビューできるため、ロケハンや店舗・展示空間のデジタルツイン制作、AR体験用の背景づくりのテンポを大きく上げられそうです。",
+    "detail": "仕組みは「会議の議事録づくり」に近いものです。大量の写真（会議参加者の発言）をそのまま全員に配ると処理が破綻するので、まず写真同士の似ている度合いを多段階の解像度で調べ、その複雑さ（スペクトルエントロピー）から必要な「代表写真（アンカー）」の数を自動決定します。次に、視野のカバー範囲が広くなるようにアンカーを選び、各アンカーに似た写真の特徴を注意機構（Attention）で集めて融合します。画像から取り出した特徴だけを扱うので、カメラ姿勢が不要で、どんな問い合わせ視点にも使える（クエリ非依存）のが特長です。\n\n従来の圧縮手法（前作ZPressor）はカメラ姿勢が必要で、対応する3D手法も限られていましたが、今回は3D Gaussian Splatting系（DepthSplat・MVSplat・pixelSplat）と、潜在空間で新しい視点を作るタイプ（LagerNVS・LVSM・CLiFT）の6種類に1つのチェックポイントずつで対応します。報告では、DepthSplatに36枚を入れるとメモリ不足になる条件でも、23.59 PSNRで再構成できたとされています。\n\n使うにはPython環境とNVIDIA GPU、データセット（DL3DV-10K、RealEstate10K）の準備が必要で、学習済みチェックポイントはHugging Face（lhmd/ZPressor）から配布されています。リポジトリはMITライセンスで、インストール手順・評価コマンドも揃っています。研究コードなので、PyTorchが扱える技術者向けです。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "ok",
+      "note": "リポジトリはMIT。ただし組み合わせる各バックボーン（DepthSplat・MVSplat等）や学習データセットのライセンスは別途確認が必要。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/ziplab/ZPressor"
+      },
+      {
+        "kind": "project",
+        "url": "https://lhmd.top/zpressorpp/"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.38455"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/zpressor.jpg",
+    "relatedWorks": [
+      {
+        "title": "DepthSplat",
+        "description": "複数枚の写真から単一パスで3D Gaussianを推定するフィードフォワード手法。ZPressor++の対応バックボーンの一つ。",
+        "url": "https://github.com/cvg/depthsplat"
+      },
+      {
+        "title": "MVSplat",
+        "description": "マルチビュー画像から効率的に3D Gaussianを推定するフィードフォワード手法。",
+        "url": "https://github.com/donydchen/mvsplat"
+      },
+      {
+        "title": "pixelSplat",
+        "description": "2枚の写真から3D Gaussianを直接予測する先駆的なフィードフォワード手法。",
+        "url": "https://github.com/dcharatan/pixelsplat"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "cinetic",
     "title": "Cinetic",
     "org": "Leonxlnx（個人OSS）",
