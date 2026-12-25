@@ -35485,5 +35485,209 @@
         "desc": "文章で指示すると人型ロボットがすぐに全身で動き、途中の指示変更にも応じる研究。"
       }
     ]
+  },
+  {
+    "id": "2026-12-25-1",
+    "date": "2026-12-25",
+    "title": "視線を受ける側の一人称化",
+    "pattern": "文脈×技術",
+    "seed": "The Lookが描いた日常で向けられる偏見の「視線」を、Casual Exo2Egoで三人称の映像から一人称視点へ変換したら、見る側が当事者の目線で同じ場面を体験し直し、対話の入口になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "procter-gamble-corporate-the-look",
+        "title": "The Look",
+        "desc": "黒人男性が日常で受ける偏見の視線を、台詞なしで描いたP&Gの短編フィルム。"
+      },
+      {
+        "type": "tech",
+        "id": "casual-exo2ego",
+        "title": "Casual Exo2Ego",
+        "desc": "第三者視点で撮った1本の動画から、その人物の一人称視点の映像を生成する研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-25-2",
+    "date": "2026-12-25",
+    "title": "黒人監督の所作を増やす",
+    "pattern": "文脈×技術",
+    "seed": "黒人の指導者が少ないブラジル・サッカー界のBlack Coachesに、TopXを掛けたら、骨格ファイルだけで多様なキャラに監督の所作を演じさせ、子どもが「監督になる自分」を見慣れる映像を量産できるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "telefonica-black-coaches",
+        "title": "Black Coaches",
+        "desc": "黒人監督が少ないブラジルで、黒人指導者6人に養成と資格取得の機会を用意した施策。"
+      },
+      {
+        "type": "tech",
+        "id": "topx",
+        "title": "TopX",
+        "desc": "骨格ファイルを渡すだけで、未知のキャラにも文章から動きを生成できるモデル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-25-3",
+    "date": "2026-12-25",
+    "title": "虫目線で切り出す冷蔵庫",
+    "pattern": "文脈×技術",
+    "seed": "ラップが食べ物を守るCockroachの発想に、WorldSculptを掛け、雑然とした冷蔵庫の映像から食品を1つずつ3D化して並べたら、害虫目線で「ラップなしの無防備さ」を体感させる展示にできるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "live-long-life-co-ltd-cockroach",
+        "title": "Cockroach",
+        "desc": "ラップに守られた食べ物の視点から害虫を接写で描いた、ラップの印刷広告。"
+      },
+      {
+        "type": "tech",
+        "id": "worldsculpt",
+        "title": "WorldSculpt",
+        "desc": "物が詰まった雑然とした映像から、物体を1つずつ個別の3Dデータとして切り出す技術。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-25-4",
+    "date": "2026-12-25",
+    "title": "作風AI同士の公式ステージ",
+    "pattern": "文脈×技術",
+    "seed": "ファン創作を公式の舞台に載せるマジカルミライに、Iblisの「手持ち音源から自分の音楽スタイルを学習」機能を掛けたら、各ファンの作風AI同士が掛け合う新しいステージ枠が作れるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "hatsune-miku-magical-mirai",
+        "title": "初音ミク「マジカルミライ」ファン創作を軸にした毎年開催の大型イベント",
+        "desc": "楽曲公募など、ファンの創作を公式の舞台に載せ続ける初音ミクの毎年のイベント。"
+      },
+      {
+        "type": "tech",
+        "id": "iblis",
+        "title": "Iblis",
+        "desc": "文章から自分のPC上で曲を作り、手持ちの音源から自分の音楽スタイルも学習できるアプリ。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-25-5",
+    "date": "2026-12-25",
+    "title": "自分の声で届く送金",
+    "pattern": "文脈×技術",
+    "seed": "「国境のないお金」を掲げるWiseに、VoiceStudioの声クローンと多言語吹き替えを掛けたら、送金通知が送り主本人の声のまま受取人の母国語で届き、お金の国境と言葉の国境を同時に越えられるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "money-without-borders-15-2026",
+        "title": "Money Without Borders（15周年ブランドプラットフォーム）",
+        "desc": "Wiseが15年変えない「国境のないお金」の約束を、ブランドとして再提示した施策。"
+      },
+      {
+        "type": "tech",
+        "id": "voicestudio",
+        "title": "VoiceStudio",
+        "desc": "声のクローン作成や動画の多言語吹き替えを、無料でローカルで行えるオープンソースのツール。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-25-6",
+    "date": "2026-12-25",
+    "title": "手書き歌詞で売り場へ",
+    "pattern": "文脈×技術",
+    "seed": "農場から売り場までを走るLilydaleの物語に、Vocaloid-Style MV Pipelineを掛けたら、生産者のつぶやきを手書きリリックMVにして店頭の画面で流し、鶏肉選びの最後の一押しにできるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "lilydale-2026",
+        "title": "Lilydale 新ブランドキャンペーン",
+        "desc": "農家が農場から売り場までトラクターで走る物語で、鶏肉選びを後押しした新ブランド施策。"
+      },
+      {
+        "type": "tech",
+        "id": "vocaloid-style-mv-pipeline",
+        "title": "Vocaloid-Style MV Pipeline",
+        "desc": "曲と歌詞から、ボカロ風の手書きリリックMVを自動で作るClaude Code用の雛形。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-25-7",
+    "date": "2026-12-25",
+    "title": "誰もいない無音の名作CM",
+    "pattern": "技術×技術",
+    "seed": "ComfyUI-DBSでセリフだけを消した映像に、MiniMax H3 Person Remover LoRAで人物も消したら、効果音と音楽と背景だけが残る「誰もいないCM」ができ、演出の骨格を学ぶ素材になるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "comfyui-dbs",
+        "title": "ComfyUI-DBS",
+        "desc": "映画やCMの音声を音楽・効果音・セリフの3つに分けるComfyUI用ノード。"
+      },
+      {
+        "type": "tech",
+        "id": "minimax-h3-person-remover-lora",
+        "title": "MiniMax H3 Person Remover LoRA",
+        "desc": "動画内で指定した人物をAIで消し、背景を補って復元するMiniMax H3用の追加モデル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-25-8",
+    "date": "2026-12-25",
+    "title": "主題の回帰を振り付ける",
+    "pattern": "技術×技術",
+    "seed": "Aria-Structureが割り込んだ楽想を発展させ最初のテーマへ戻す構造を、CustomDanceに渡したら、曲の提示・展開・回帰がそのまま体の動きの起承転結になる、構造重視の振付が作れるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "aria-structure",
+        "title": "Aria-Structure",
+        "desc": "ピアノ演奏への割り込み楽想を発展させ、最初のテーマに戻して曲にまとめるMIDI生成システム。"
+      },
+      {
+        "type": "tech",
+        "id": "customdance",
+        "title": "CustomDance",
+        "desc": "音楽と文章から、AIが候補を出し人が選びながらダンスを仕上げる3D振付生成システム。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-25-9",
+    "date": "2026-12-25",
+    "title": "一枚絵の部屋を歩く",
+    "pattern": "技術×技術",
+    "seed": "Anima Reference Adapterで同じキャラの別構図の部屋イラストを描き、PixARMeshで1枚ずつ編集可能な3D空間にしたら、キャラの生活空間を歩いて見られるファン向け体験ができるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "anima-reference-adapter",
+        "title": "Anima Reference Adapter (ComfyUI-Anima-Ref-Adapter)",
+        "desc": "参照画像1枚から、キャラと画風を保ったままポーズや背景をプロンプトで変えられるアダプター。"
+      },
+      {
+        "type": "tech",
+        "id": "pixarmesh",
+        "title": "PixARMesh",
+        "desc": "1枚の室内写真から、部屋の配置と編集できる3Dメッシュをまとめて生成する手法。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-25-10",
+    "date": "2026-12-25",
+    "title": "職人の手元を弟子の目で",
+    "pattern": "転用",
+    "seed": "Roverは本来カメラの動きを変えて撮り直す研究だが、町工場の職人の手元映像を弟子の目線の位置から撮り直す継承用の道具に転用したら、手と道具の触れ合いが崩れない技能の教材になるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "rover",
+        "title": "Rover",
+        "desc": "撮影済みの映像を、手と物の触れ合いを崩さずに別のカメラの動きで撮り直すNVIDIAの研究。"
+      }
+    ]
   }
 ]
