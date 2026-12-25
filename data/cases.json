@@ -1,5 +1,214 @@
 [
   {
+    "id": "phase-transition-2026",
+    "title": "Phase Transition",
+    "summary": "LLMが交わす政治的な対話を鳴き声風の音と磁性流体の動きに変え、人に読めない機械の会話を彫刻にした",
+    "client": "Sarah Meyohas",
+    "agency": "",
+    "categories": [
+      "AIクリエイティブ",
+      "空間体験"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "北米"
+    ],
+    "link": "https://news.artnet.com/art-world/sarah-meyohas-phase-transition-ferrofluid-2838118",
+    "thumbnail": "/thumbnails/phase-transition-2026.jpg",
+    "videoId": "",
+    "overview": "Sarah Meyohasによる新作インスタレーション。黒いナメクジのような彫刻の内部に磁性流体のタンクがあり、磁場に反応して動く。LLMが生成した対話を動物の言語のような音に歪め、その交換が流体の動きと彫刻の音を決める。Marianne Boesky Galleryが、Art Basel Miami BeachのZero 10部門(12月4〜6日)で発表した。",
+    "background": "Meyohasは、AIの知性はチャットボットに限られず、群れの振る舞いのように集団からも立ち上がると主張している。着想源として、発生生物学者Michael Levinの生体電気の研究と、マッコウクジラのクリック音による符号(コーダ)を挙げている。なおZero 10は、AI・デジタル時代の作品を扱うArt Baselの部門である。",
+    "execution": "複数のLLMが「知性の政治的な組織化」をテーマに対話を生成する。その文字列をクジラの水中音のような動物的な音声へ歪めて変換する。この対話が、モーター駆動の磁石で動く磁性流体の動きと彫刻の音を同時に決める。各彫刻は電源コードで壁につながれ、メッシュの台に置かれる。",
+    "evaluationImpact": "人間には読めない機械同士の会話を、液体の動きと音という身体的な形に置き換えた点が評価できる。Zero 10の特集記事では注目作として取り上げられた。ただし受賞や販売、批評的評価の確認は取れていない。クジラは着想源であり、実際の鯨語の再現ではないとみられる。",
+    "relatedWorks": [],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/AI",
+      "Tech/Audio",
+      "Form/Installation",
+      "Theme/Art"
+    ],
+    "gateCriterion": "C",
+    "sourceId": "",
+    "gateTier": "accept",
+    "discoveryLens": 4
+  },
+  {
+    "id": "unequal-rain-lluvia-desigual-2026",
+    "title": "Unequal Rain（Lluvia desigual）",
+    "summary": "雨を弾くはずの広告パネルをあえて雨が入る構造にし、中の家の模型が浸水する様子で住宅の脆弱さによる被害の不平等を見せた。",
+    "client": "TECHO Ecuador",
+    "agency": "Paper",
+    "categories": [
+      "OOH革新",
+      "社会包摂"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "中南米"
+    ],
+    "link": "https://www.adsoftheworld.com/campaigns/unequal-rain",
+    "thumbnail": "https://i.ytimg.com/vi/5LIErXtylBY/hqdefault.jpg",
+    "videoId": "5LIErXtylBY",
+    "overview": "エクアドルの住宅支援NGO TECHOのため、広告代理店Paperが制作したOOH施策。バスシェルター型の屋外広告パネルを、雨が内部に入り込む構造にした。中に置いた農村部の家の模型は、雨が降ると浸水していく。パネル下部のQRコードから、脆弱な状況にある家族への緊急住宅支援の寄付ができる。Ads of the Worldには2026年12月16日付で掲載された。",
+    "background": "エニョ(El Niño)に関連する雨で、エクアドルでは多数の住宅が被害を受けた。Roastbriefは国家リスク管理庁の数字として、5万6千戸超の被害を伝えている。同じ雨でも、脆弱な住宅に暮らす家族ほど床の浸水や家財の喪失を被る。この不均等な被害を、数字ではなく目の前の現象として見せることが狙いだった。",
+    "execution": "通常は雨を避ける場所であるはずの広告パネルを、あえて雨が内部に入る構造にした。公共空間に屋外設置され、降雨がそのまま内部に注ぐ。パネル内の家の模型は水が溜まって浸水していく。通行人は、雨が家の中に入るとはどういうことかを足元で目にする。QRコードで寄付に直接つながる。制作協力はFilmeikersと記載されている。",
+    "evaluationImpact": "「雨を防ぐ媒体が雨に濡れる」という逆転で、同じ雨でも住宅の質で被害が変わる不平等を、説明なしに一目で伝える点が評価できる。天候そのものを演出素材に使い、寄付の導線も同じ場に置いた。受賞は公式ソースでは確認できていない。モックアップの規模や設置台数、寄付額などの成果数値も確認できなかった。",
+    "relatedWorks": [
+      {
+        "title": "Some Casitas Deserve All the Spotlight(Paper / TECHO)",
+        "description": "TECHOの家を、Bad Bunnyの有名な「カシータ」の位置に置き換えたPaper制作のプリント施策。Ads of the Worldに掲載されている。",
+        "url": "https://www.adsoftheworld.com/campaigns/some-casitas-deserve-all-the-spotlight"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/OOH",
+      "Form/Installation",
+      "Theme/SocialGood"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "creapills",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "laelo-2026",
+    "title": "LAELO（偽の美容ブランドによる偽血メイクのチュートリアル）",
+    "summary": "実在しない美容ブランドの偽血メイク講座の形で、銃撃時の死んだふりを見せ、購入ボタンを銃暴力対策の活動ページへ導いた。",
+    "client": "Change the Ref",
+    "agency": "The Infra-Ordinary（Skyler Dobin、無償制作）",
+    "categories": [
+      "カルチャーインサイト",
+      "社会包摂"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "北米"
+    ],
+    "link": "https://creapills.com/tutoriel-maquillage-faux-sang-fusillades-laelo-20261224",
+    "thumbnail": "https://i.ytimg.com/vi/5lLvv3P_Wec/hqdefault.jpg",
+    "videoId": "5lLvv3P_Wec",
+    "overview": "LAELOは、黒いボトルとピペットを持つ架空の美容ブランド。商品は、銃撃の際に死んだふりをするため顔や体に塗る偽の血液で、実在の製品ではありません。映像はインフルエンサー風のメイク紹介で始まり、学校のトイレで銃撃が起きる場面に切り替わります。サイトでは何も売っていません。購入手続きに進むと、Change the Refの活動ページに案内されます。",
+    "background": "米国の銃暴力対策団体Change the Refは、2018年のParkland高校銃撃で息子Joaquinさんを亡くしたManuelとPatricia Oliver夫妻が設立しました。事件のたびに、子どもたちが友人の血を浴びて死んだふりをして生き延びた証言が残っています。2022年のユバルデの小学校では、11歳の少女がそうして助かったと報じられています。企画はこうした証言を出発点にしています。記事によると、銃の保管や子どものアクセスに関する法律がある州は26州にとどまります。",
+    "execution": "映像監督はDrew Vaughan、クリエイティブ・ディレクターはSkyler Dobinです。Dobinが率いるコレクティブThe Infra-Ordinaryが企画を担当し、美容マーケティングの専門家Claudia Leónが協力しました。制作は無償と報じられています。美容広告の定型である商品紹介の語り口をそのまま使い、後半で状況を反転させます。公式サイトには、学校、ナイトクラブ、コンサートなどでの生存者の証言が集められています。",
+    "evaluationImpact": "『美容ブランドの広告』という誰もが見慣れた型に、子どもが生き延びるための現実を入れ込み、一文で伝わる強い違和感を作っています。『購入』という行動の終点を、安全保管などの法整備を求める活動ページにしている点が特徴です。メイクではなく法整備が解決策だと示す構造です。一方、再生数や効果などの数字、受賞は確認できていません。",
+    "relatedWorks": [
+      {
+        "title": "The Final Exam（Change the Ref / BBDO）",
+        "description": "Change the Refによる、学校銃撃の生存を体験させる取り組み。BBDOの実績ページに掲載。",
+        "url": "https://bbdo.com/work/the-final-exam/"
+      },
+      {
+        "title": "Change the Ref video game（MM+M）",
+        "description": "Change the Refが学校銃撃から生き延びる体験を模したビデオゲームを作った件の報道記事。",
+        "url": "https://www.mmm-online.com/home/channel/change-the-ref-video-game-school-shooting/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Film",
+      "Form/Website",
+      "Theme/SocialGood"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "creapills",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "the-gastrolabe-2026",
+    "title": "The Gastrolabe",
+    "summary": "二重の円卓が逆回転し、コースごとに同席者が入れ替わる51席の回転式ポップアップレストラン。",
+    "client": "Bompas & Parr",
+    "agency": "Bompas & Parr",
+    "categories": [
+      "空間体験",
+      "ブランドエクスペリエンス"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://www.dezeen.com/2026/12/03/gastrolabe-bompas-parr-rotating-restaurant/",
+    "thumbnail": "https://i.ytimg.com/vi/uA0IEYVtIVA/hqdefault.jpg",
+    "videoId": "uA0IEYVtIVA",
+    "overview": "Bompas & Parrが、ロンドンのSpace Houseの14階で開いたポップアップレストラン。51席の円卓は二重の輪でできていて、輪どうしが逆向きに回る。回転はコースの合間に計3回あり、そのたびに座る位置が変わる。名前は「gastronomy」と「astrolabe」を合わせた造語。Dezeenは開催を11月3〜8日と報じ、Londonistは3・6・7・8日と記載していて、日程は媒体で異なる。",
+    "background": "名前の由来は、天体の高度を測る古代の器具アストロラーベ。メニューは天文学、音楽、物理学、惑星科学、素材革新、ガストロノミーを題材にした。会場には宇宙をテーマにした彫刻展が併設され、月のような照明作品を中心に構成されていた。同スタジオは2022年にニューヨークのAIダイニング企画向けにも回転する卓を作っており、今回はその系譜にある、という指摘がデザイナーのプロジェクトページにある。",
+    "execution": "食卓は互いに逆向きに回る二重の輪でできている。コースの合間に輪が逆回転するので、客は新しい位置に移り、別の同席者と向き合う。Bompasはこれを、コースごとに客を運ぶ巨大な「mega furniture」と表現した。Dezeenの見出しは「carousel of conviviality（親睦の回転木馬）」。料理も宇宙をテーマにしていた。",
+    "evaluationImpact": "食卓の機構そのものを、同席者を入れ替える仕組みとして設計している点が評価できる。回転レストランはビューや演出の道具として使われるのが普通だが、ここでは会話の相手を変えることに使っている。開催は1週間だけだったが、スタジオは他の場所での再開も探っている。Wallpaper*は体験型の食卓を、ファインダイニングの次の潮流として取り上げている。受賞は公式ソースでは確認できなかった。",
+    "relatedWorks": [
+      {
+        "title": "Cupola Britannica",
+        "description": "2022年のニューヨークのAIダイニング体験向けに作られた回転卓。デザイナーのプロジェクトページによる。",
+        "url": "https://www.adamnathanielfurman.com/projects/cupola-britannica"
+      },
+      {
+        "title": "The View（Rockwell Group）",
+        "description": "ニューヨークの回転レストラン。Dezeenが2025年に取り上げた。",
+        "url": "https://www.dezeen.com/2025/02/17/rockwell-group-revolving-restaurant-the-view-new-york/amp/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/Device",
+      "Form/Event",
+      "Form/Installation",
+      "Theme/Food"
+    ],
+    "gateCriterion": "B",
+    "sourceId": "dezeen",
+    "gateTier": "accept",
+    "discoveryLens": 3
+  },
+  {
+    "id": "concrete-cores-and-charred-timber-become-a-screen-2026",
+    "title": "Concrete Cores and Charred Timber Become a Screen",
+    "summary": "改修で出た廃コンクリート削孔コアを砕かず並べ、炭化した再生木材と組んで前庭のスクリーンに変えた",
+    "client": "不明（Material District 掲載の建築プロジェクト）",
+    "agency": "",
+    "categories": [
+      "空間体験"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "アジア"
+    ],
+    "link": "https://materialdistrict.com/article/concrete-cores-and-charred-timber-become-a-screen/",
+    "thumbnail": "/thumbnails/concrete-cores-and-charred-timber-become-a-screen-2026.jpg",
+    "videoId": "",
+    "overview": "中国・重慶の山地にある Cloudhaus Hotel の前庭で、RooMoo Design Studio が改修で出た廃材のコンクリート円柱（削孔コア）と炭化した再生木材を組み合わせ、前庭と山道の間の仕切りスクリーンを作った。コアは砕かず、表面のリブ状の鉄筋や粗い質感を残して上向きに等間隔で並べている。Material District が2026年12月18日付で紹介した。",
+    "background": "建物は標高1,200mの金佛山（Jinfo Mountain）北斜面、南川区にある。もとは住宅リゾートの販売事務所で、クライアントは5階建てを24室のブティックB&Bに改修する計画。改修は進行中で、ホテルの開業はまだ報じられていない。記事によれば、持続可能性と地域調達の主張は、設計者のプレスキットに基づく意図として紹介されている。",
+    "execution": "改修で出たコンクリート円柱を破砕せず（kept whole instead of being crushed）、そのまま上向きに等間隔で並べた。表面が不揃いな木材は炭化させて黒くし、傷を目立たなくしている。白っぽいコアと黒い木の対比でスクリーンを構成する。同じ敷地では、元の現場のレンガで前庭と橋を補修し、山の砂利と地元の竹パネルや石板も使った。固定方法などの詳細な施工手順は記事に記載がない。",
+    "evaluationImpact": "廃棄物になるはずの削孔コアを、素材の見た目をそのまま生かして仕上げ材にした点が評価できる。「廃コアを砕かず並べて境界にする」と一文で説明でき、他の改修案件にも転用しやすい。一方、記事はプレスキットに基づく紹介にとどまり、竣工やホテルの開業は未確認で、受賞も確認できていない。",
+    "relatedWorks": [],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Installation",
+      "Theme/Sustainability",
+      "Theme/Art"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "materialdistrict",
+    "gateTier": "accept",
+    "discoveryLens": 3
+  },
+  {
     "id": "media-ir-news-2026",
     "title": "樹脂原料を使わないバイオマス100%の木質成形体",
     "summary": "粉砕した木材を樹脂原料を使わず立体にプレス成形し、回収後の再成形もできるバイオマス100%の素材技術。",
@@ -176670,7 +176879,7 @@
       "グローバル"
     ],
     "link": "https://www.musicbusinessworldwide.com/bruno-mars-pulls-record-12-8m-concurrent-users-to-roblox-concert/",
-    "videoId": "lY5V4hSLWY8",
+    "videoId": "qIofVKrDHkM",
     "overview": "2026年1月17日、Bruno Marsは若者に人気のRobloxゲーム「Steal a Brainrot」の中で初のアーティストとして出演し、ゲーム内ライブを開いた。",
     "background": "Robloxはゲームの中で大規模なイベントを開ける場になっている。ツアーのチケット発売を前に、ゲームの利用者という広い層へ一度に届く場所として選ばれた企画だった。",
     "execution": "プレイヤーはゲーム中にBruno Marsをテーマにした特性や、限定キャラクター「Brunito Marsito」を集められた。ゲーム内でライブが開かれ、SNS動画や生配信でも世界に流れた。",
@@ -176681,7 +176890,7 @@
       "Form/Event",
       "Form/SNS"
     ],
-    "thumbnail": "https://i.ytimg.com/vi/lY5V4hSLWY8/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/qIofVKrDHkM/hqdefault.jpg"
   },
   {
     "year": "2024",
@@ -177397,7 +177606,7 @@
       "グローバル"
     ],
     "link": "https://newsroom.spotify.com/2025-08-15/spotify-and-taylor-swift-connect-fans-worldwide-with-a-global-billboard-campaign-and-exclusive-playlist",
-    "videoId": "ko70cExuzZM",
+    "videoId": "XuqPOQQz-vc",
     "overview": "新作の告知前に、文字なしでSpotifyコードだけを載せたオレンジとミントの看板を世界で同時に掲出。読み取るとテイラー本人のプレイリストが開き、写真や動画がSNSで広がった。",
     "background": "新作の発表日を、ニュースではなくファンの発見で始めたかった。音楽アプリのコード機能を街に出し、世界のファンが同じ瞬間に同じ画面へたどり着ける仕掛けにした。発表前から話題を作る狙いもあった。",
     "execution": "2025年8月12日0時12分にニューヨークのタイムズスクエアを皮切りに、10都市12か所で同じ看板が現れた。ファンはSpotifyアプリのカメラでコードを読み取り、公式プロフィールのプレイリストを解放した。翌13日にアルバムの表紙が公開され、色が看板と一致していた。発売直前にはニューヨークで9月30日〜10月2日に隠し要素を探す体験イベントも開かれた。",
@@ -177408,7 +177617,7 @@
       "Form/OOH",
       "Form/App"
     ],
-    "thumbnail": "https://i.ytimg.com/vi/ko70cExuzZM/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/XuqPOQQz-vc/hqdefault.jpg"
   },
   {
     "year": "2024",
@@ -177495,7 +177704,7 @@
       "グローバル"
     ],
     "link": "https://loudwire.com/sleep-token-fan-reaction-mysterious-new-puzzle-site-2025/",
-    "videoId": "JJpFTUP6fIo",
+    "videoId": "HW1PNFJE_Ik",
     "overview": "素顔を出さないバンドが、初のTikTok投稿で謎解きサイトを示した。ファンは文字を並べて次の段階に進み、メール登録後に「Arcadia House」か「Veridian House」のどちらかへ振り分けられた。",
     "background": "素性を明かさず、物語と象徴で熱量を保つバンドの作法を、新作でも続けた。ファンが推理と解読を重ねる場として、サイトとSNSを使い、発売前から参加できる遊びを用意した。",
     "execution": "2025年2月、サイトshowmehowtodanceforever.comが見つかった。画面に散らばった文字をクリックして言葉を作ると次に進み、メールアドレスを入れると2つの陣営のどちらかに分かれた。ファンはコードに隠された座標やヒントを解読して共有した。アルバム発表の前後もSpotify連動の画像パズルなど、断片を集めて曲目を解く仕掛けが続いた。",
@@ -177506,7 +177715,7 @@
       "Form/Website",
       "Form/SNS"
     ],
-    "thumbnail": "https://i.ytimg.com/vi/JJpFTUP6fIo/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/HW1PNFJE_Ik/hqdefault.jpg"
   },
   {
     "year": "2025",
