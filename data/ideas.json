@@ -35689,5 +35689,209 @@
         "desc": "撮影済みの映像を、手と物の触れ合いを崩さずに別のカメラの動きで撮り直すNVIDIAの研究。"
       }
     ]
+  },
+  {
+    "id": "2026-12-26-1",
+    "date": "2026-12-26",
+    "title": "削除の瞬間に鳴る家族の声",
+    "pattern": "文脈×技術",
+    "seed": "Wendy'sの「Don't Delete Menu」が突いた削除直前の長押しに、tsovで鼻歌から作った曲を重ねたら、消される寸前のアプリが口ずさんだ歌で引き止められるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "wendy-s-don-t-delete-menu",
+        "title": "Don't Delete Menu",
+        "desc": "アプリを消そうと長押しした時に出るメニューに限定特典を仕込み、削除を防ごうとした施策。"
+      },
+      {
+        "type": "tech",
+        "id": "tsov",
+        "title": "tsov (the shape of voice)",
+        "desc": "鼻歌を録音すると楽譜データに起こし、AIとの会話で編曲まで進められる音楽制作ソフト。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-2",
+    "date": "2026-12-26",
+    "title": "迷子の数珠が覚えた歩き方",
+    "pattern": "文脈×技術",
+    "seed": "Vi Guardian Beadsの再会支援にExpressive Motionを掛け、家族の歩き方をロボットに写して雑踏を歩かせたら、番号を読めない子も「お母さんの歩き方」を目印に近づけるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "vi-vodafone-idea-vi-guardian-beads",
+        "title": "Vi Guardian Beads",
+        "desc": "巨大な宗教行事で電話番号を刻んだ数珠を配り、迷子と家族の再会を助けた施策。"
+      },
+      {
+        "type": "tech",
+        "id": "expressive-motion",
+        "title": "Expressive Motion (Learning Expressive Humanoid Locomotion from Monocular Runway Videos for Robot Fashion Shows)",
+        "desc": "ランウェイ映像1本から人の歩き方の個性を人型ロボットに写し取る研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-3",
+    "date": "2026-12-26",
+    "title": "指だけが語る取材の苦労",
+    "pattern": "文脈×技術",
+    "seed": "THE TRUTH IS WORTH ITが描いた粘り強い取材を、RoMo Handsの手の動き生成で「電話をかけ続け、メモを消し、ドアを叩く手」だけの映像にしたら、顔を出せない記者の苦労も伝わるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "the-new-york-times-the-truth-is-worth-it",
+        "title": "THE TRUTH IS WORTH IT",
+        "desc": "記者が事実にたどり着くまでの苦労を映像で追体験させ、報道の価値を訴えた広告。"
+      },
+      {
+        "type": "tech",
+        "id": "romo-hands",
+        "title": "RoMo Hands",
+        "desc": "公開動画から復元した両手の動きに説明文を付けた、手の動きを生成するAI向けのデータ集。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-4",
+    "date": "2026-12-26",
+    "title": "土が弾くピアニストの体",
+    "pattern": "技術×技術",
+    "seed": "Basic Pitchで田んぼの水音やカエルの声をMIDIに採譜し、Pianoidに演奏させたら、「今年の田んぼ」が身をよじって弾くピアニストとして現れるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "basic-pitch",
+        "title": "Basic Pitch",
+        "desc": "音楽ファイルを自動で聞き取り、演奏データ（MIDI）に変換するAI。"
+      },
+      {
+        "type": "tech",
+        "id": "pianoid",
+        "title": "Pianoid",
+        "desc": "ピアノの演奏データだけから、ピアニストの体の3D動きを作り出す研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-5",
+    "date": "2026-12-26",
+    "title": "粘土が代読する訴状",
+    "pattern": "文脈×技術",
+    "seed": "訴状をそのまま広告にしたNotmilkの手口にlemo-animiを掛け、企業に届いた苦情文を一字も直さず粘土人形に演じさせたら、攻撃の言葉がそのまま愛される短編になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "notmilk-we-didn-t-write-this-campaign",
+        "title": "We Didn't Write This Campaign",
+        "desc": "乳業団体から訴えられた訴状の文言を、そのまま自社の広告に使った施策。"
+      },
+      {
+        "type": "tech",
+        "id": "lemo-animi",
+        "title": "lemo-animi",
+        "desc": "一文を渡すと、AIが物語を作り人形のコマ撮り風短編を組み立てる道具。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-6",
+    "date": "2026-12-26",
+    "title": "虹色番号で踊る無言の群舞",
+    "pattern": "文脈×技術",
+    "seed": "旗を色番号に置き換えたPantoneのColors Of Loveにならい、禁じられた抗議の踊りをCharAIの短いテキストにして配れば、紙切れ1枚で各地の画面に群舞が蘇るかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "pantone-colors-of-love",
+        "title": "Colors Of Love",
+        "desc": "虹色の旗が禁じられる大会で、各色を色番号に置き換えて掲げられるようにした施策。"
+      },
+      {
+        "type": "tech",
+        "id": "charai",
+        "title": "CharAI",
+        "desc": "台本のような短い文字ファイルで、2Dキャラクターを歩かせたり話させたりする仕組み。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-7",
+    "date": "2026-12-26",
+    "title": "覚えていない選手の別の靴",
+    "pattern": "引き算・忘却の体験化",
+    "seed": "Almaの「覚えていない」会見を逆手に、RotoAIで家族写真の映像から本人が思い出せない人だけを毎日1人ずつ切り抜いて消していけば、忘れていく側の視界を家族が味わえるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "alma-i-don-t-remember",
+        "title": "I Don't Remember",
+        "desc": "選手が取材に「覚えていない」と答え続け、後で認知症啓発と明かした施策。"
+      },
+      {
+        "type": "tech",
+        "id": "rotoai",
+        "title": "RotoAI",
+        "desc": "言葉で指示するだけで、動画から人や物を切り抜けるソフト。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-8",
+    "date": "2026-12-26",
+    "title": "服の継ぎ目を測る採寸道具",
+    "pattern": "転用",
+    "seed": "本来は映像を高画質化するComfyUI TTP ToolsetのSmart Tileを、壁画や古着の「どこが顔でどこが背景か」の判定に転用したら、修復で手を掛ける順番を示す地図になるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "comfyui-ttp-toolset-smart-tile-2-0",
+        "title": "ComfyUI TTP Toolset – Smart Tile 2.0",
+        "desc": "画像の顔や背景をAIが見分け、必要な場所だけ細かく区切って高画質化する拡張機能。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-9",
+    "date": "2026-12-26",
+    "title": "物理がずれる村の予告編",
+    "pattern": "虚構の実在化",
+    "seed": "村全体をホテルにしたSanta María Pueblo Hotelで、LingBot-Videoに「物理的に正しい村の伝説」を作らせ、住民がその通りに実演したら、嘘の名物が本物の観光体験になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "senatur-santa-maria-pueblo-hotel-bea",
+        "title": "Santa María Pueblo Hotel",
+        "desc": "村全体を一つのホテルに見立て、住民と暮らす観光体験を作った施策。"
+      },
+      {
+        "type": "tech",
+        "id": "lingbot-video",
+        "title": "LingBot-Video",
+        "desc": "見た目の美しさより物理的な正しさを重視して作られた、大規模な動画生成AI。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-10",
+    "date": "2026-12-26",
+    "title": "父の役を引き継ぐ所作",
+    "pattern": "技術×技術",
+    "seed": "FlashMotionで声の調子から身振りを作り、UMRで体格の違うロボットに移したら、ネクタイの結び方を語る親の声だけで、子の背丈に合わせた手本の動きを残せるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "flashmotion",
+        "title": "FlashMotion",
+        "desc": "文章や音声、音楽から、人の3Dの動きを少ない計算で素早く作る研究。"
+      },
+      {
+        "type": "tech",
+        "id": "umr",
+        "title": "UMR (Unified Motion Retargeting)",
+        "desc": "人の動きを、体格や関節の数が違う人型ロボットへ自動で移せる技術。"
+      }
+    ]
   }
 ]
