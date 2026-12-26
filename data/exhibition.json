@@ -1,7 +1,51 @@
 {
   "version": 1,
-  "statusAsOf": "2026-12-25",
+  "statusAsOf": "2026-12-26",
   "items": [
+    {
+      "id": "2027-moto-eigakan-noema-noesis-membrane",
+      "slug": "2027-moto-eigakan-noema-noesis-membrane",
+      "title": "NOEMA / NOESIS: Membrane",
+      "artists": [
+        "Noema Lab",
+        "武田萌花",
+        "加藤大生",
+        "木津裕人",
+        "大屋太亮"
+      ],
+      "venue": "元映画館",
+      "venueType": "other",
+      "prefecture": "東京都",
+      "city": "荒川区",
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-24",
+      "status": "upcoming",
+      "admission": "無料",
+      "tags": [
+        "media_art",
+        "installation",
+        "video_art"
+      ],
+      "score": 65,
+      "matchReason": "現代美術、神経科学、アストロバイオロジー、人類学のメンバーによるNoema Labが、かつて銀幕のあった元映画館で、世界と自己を隔てる「膜」を扱う展示を行う。",
+      "sources": [
+        {
+          "name": "NOEMA / NOESIS: Membrane",
+          "url": "https://www.mokatakeda.com/membrane/",
+          "kind": "official"
+        },
+        {
+          "name": "武田萌花 公式サイト",
+          "url": "https://www.mokatakeda.com/noema-noesis-membrane/",
+          "kind": "news"
+        }
+      ],
+      "link": "https://www.mokatakeda.com/membrane/",
+      "thumbnail": "/thumbnails/exhibition/2027-moto-eigakan-noema-noesis-membrane.jpg",
+      "addedAt": "2026-12-26T01:40:43.349Z",
+      "origin": "auto",
+      "highlight": false
+    },
     {
       "id": "2027-camk-umeda-tetsuya-still-open",
       "slug": "2027-camk-umeda-tetsuya-still-open",
@@ -484,7 +528,7 @@
       "city": "渋谷区",
       "startDate": "2026-12-11",
       "endDate": "2026-12-25",
-      "status": "ongoing",
+      "status": "ended",
       "admission": "無料",
       "tags": [
         "media_art",
