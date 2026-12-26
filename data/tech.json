@@ -1,5 +1,146 @@
 [
   {
+    "id": "sparkdiffusion-sparkstreamer",
+    "title": "SparkDiffusion / SparkStreamer",
+    "org": "Alibaba Research",
+    "type": "Research",
+    "domains": [
+      "GenVideo",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "動画生成AI（Wan 2.1/2.2）を数十〜200倍超に高速化する、Alibabaの学習・推論コード一式。33B規模のMiniMax-H3向けストリーミング生成版（SparkStreamer）も含む。",
+    "point": "動画生成AIは、長い動画ほど計算が重く、1本作るのに何十ステップもの計算を繰り返す必要がありました。SparkDiffusionは、その計算を『重要な部分だけ見る（スパースアテンション）』と『少ないステップで仕上げる（蒸留）』で大幅に削る手法です。著者らは、Wan2.1の14B・720p生成でRTX 5090 1枚の場合に従来比で最大265倍の高速化を報告しています（著者自身の数値）。広告・体験づくりでは、クライアント打ち合わせの場で数秒〜数十秒で映像案を出し直す、来場者の入力にその場で反応する映像インスタレーション、1日に何十カットも試すプリヴィズ（事前映像確認）のような使い方が見込めます。またSparkStreamerは、音つきの動画を短い区間ごとに続けて生成する設計で、リアルタイム寄りの生成映像演出にも応用できそうです。",
+    "detail": "仕組みは3つの部品の組み合わせです。①RoLa：映像の全ての場所を毎回見比べるのではなく、重要な場所だけ見るよう注意の範囲を絞る（最大97%を省く）。②CrossDistill：本来50ステップ程度かかる生成を3〜4ステップで終えるよう、先生モデルの出力を生徒モデルに学ばせる。③FP8量子化と専用の計算カーネル：数値の精度を落として速く動かす。論文は『絞りすぎると途中の誤差指標は良くなるのに最終画質が悪化する』という落とし穴（high-sparsity trap）を指摘し、その回避手順も提案しています。\n\n従来の高速化は、画質を落とさずに2〜10倍程度の改善が中心でした。この研究は、1枚の民生GPU（RTX 5090）上で3ステップ・CFGなしの推論を実現する点が特徴です。READMEにはWan 2.1 1.3B/14B、Wan 2.2、33BのMiniMax-H3向けの学習済みチェックポイント一覧があります。ただし速度は著者の報告値で、ベースラインの条件も詳細不明なため、自分の環境での実測が必要です。\n\n使うにはLinux、CUDA対応GPU、Python 3.10以上、Triton、flash-attnが必要です。Wan側のVAEやT5などの素材は別途ダウンロードします。SparkStreamerは32GB級GPUが目安で、MiniMax-H3本体を別途入手して変換する必要があります。コマンドライン操作とPython環境構築ができる技術者向けで、費用はGPU代のみです。重みはHugging Faceに公開されている旨がREADMEにあります。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "conditional",
+      "note": "コードはApache-2.0。SparkStreamerのアダプターとMiniMax-H3本体はMiniMax H3 Community Licenseで利用制限あり。重みやデータセットは別ライセンスの場合があるため要確認。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/AlibabaResearch/SparkDiffusion"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2609.23153"
+      },
+      {
+        "kind": "project",
+        "url": "https://sparkdiffusion.github.io"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/sparkdiffusion-sparkstreamer.jpg",
+    "relatedWorks": [
+      {
+        "title": "TurboDiffusion",
+        "description": "Tsinghua大によるSageAttention・SLA・rCM蒸留を組み合わせた動画拡散の100〜200倍高速化フレームワーク。",
+        "url": "https://github.com/thu-ml/TurboDiffusion"
+      },
+      {
+        "title": "SparkDiffusion 論文 (arXiv:2609.23153)",
+        "description": "『high-sparsity trap』の分析と3段階の学習手順を述べた本手法の論文。",
+        "url": "https://arxiv.org/abs/2609.23153"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "comfyui-merita",
+    "title": "ComfyUI-MeRiTA",
+    "org": "Burgstall Labs",
+    "type": "Tool",
+    "domains": [
+      "GenVideo",
+      "Motion/Body",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "キャラクターの4面図1枚とモーション動画1本から、テクスチャ付き・骨入りのアニメーション3Dキャラクター（GLB）を作るComfyUIノード群。",
+    "point": "キャラクターのデザイン画（正面・横・背面）と、踊っている人の動画を入れるだけで、その動きをする3Dキャラクターのファイルが出てきます。READMEによると約70万ポリゴン、4096pxのテクスチャ、指まである221関節の骨格を持つ本格的な3Dデータです。これまでは、モデリング、UV展開、リギング（骨入れ）、モーション適用をそれぞれ別の専門ソフトと工程でこなす必要がありました。広告では、既存のマスコットや架空のキャラクターを短納期で踊らせる、イベント会場のARやゲーム風演出用に動くキャラクターを用意する、といった使い方が見込めます。足が床から浮かない補正や、体型に合わせた腕の調整も入っており、そのままBlenderやUnityに持ち込める点が実用的です。",
+    "detail": "仕組みは4つの既存AI（Pixal3D、Hi3D、UltraTex、SAM 3D Body）を13個のノードでつなぐパイプラインです。前半の「Generate」は、4面図から3Dの形を作り、色を貼ります。後半の「Animate」は、動画の人物の動きを推定し、キャラクター自身の骨の長さに合わせて移し替え、足が床に付く瞬間を検出して滑りを抑えます。READMEは、細身の骨格に無理やり合わせると体が縮む問題などを避ける工夫を挙げています。\n\n従来の3Dキャラクター制作は工程ごとに別ツールが必要でしたが、これは1つのワークフローに集約しています。ただしバージョン0.1で、顔の表情アニメーションと布のシミュレーションはなく、ジャンプは近似です。READMEには作者の200回超のテスト実績と数値がありますが、第三者検証ではありません。リポジトリには例のワークフローとテストも含まれています。\n\n動かすには条件が重めです。動作確認はLinux・RTX 5090（32GB）のみで、Generateにはピークで約27GBのVRAMと約50GBのメモリ、OpenGL対応のデスクトップ環境が必要です。5秒の動画で、Generateに約4分、Animateに5〜11分かかるとREADMEにあります。上流モデルは自分でダウンロードして配置します。ComfyUIとPython環境の知識がある制作者向けです。",
+    "license": {
+      "spdx": "AGPL-3.0-or-later",
+      "commercial": "conditional",
+      "note": "コードはAGPL-3.0以降。著者から別途の商用ライセンスも提供。ただし依存するFLUX.2 Klein（非商用）、Hi3D（表記義務）等の上流モデルのライセンスが別に効くため、商用利用前に要確認。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/Burgstall-labs/ComfyUI-MeRiTA"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/comfyui-merita.jpg",
+    "relatedWorks": [
+      {
+        "title": "SAM 3D Body",
+        "description": "Metaによる、1枚の画像から全身の3D人体メッシュを復元する研究・コード。",
+        "url": "https://github.com/facebookresearch/sam-3d-body"
+      },
+      {
+        "title": "TRELLIS.2",
+        "description": "Microsoftによる、画像からPBR材質つき3Dを生成する40億パラメータのモデル。",
+        "url": "https://github.com/microsoft/TRELLIS.2"
+      },
+      {
+        "title": "MHR (Momentum Human Rig)",
+        "description": "Metaによる、体形・ポーズ・表情を制御できるパラメトリック3D人体モデル。",
+        "url": "https://github.com/facebookresearch/MHR"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "comfyui-mfm",
+    "title": "ComfyUI-MFM (Mesh Face Motion)",
+    "org": "alisson-anjos",
+    "type": "Tool",
+    "domains": [
+      "GenVideo",
+      "Motion/Body",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "動画から顔の3Dメッシュを追跡して取り出し、表情の転写・顔の入れ替え・動画生成のガイドに使えるComfyUIノード群。",
+    "point": "動画の中の人の顔を、3Dの網目（メッシュ）として毎フレーム追いかけて取り出すツールです。そのメッシュを、黒背景に描画して動画生成AIへの『動きのお手本』にしたり、1枚の静止画に顔の動きを移したり、顔の形だけ入れ替えたりできます。複数人の同時追跡や、全身の3D人体との合成にも対応します。READMEには、RTX 5090で361フレームの動画を約34秒で処理し、描画は約4秒という数値があります（著者の報告）。広告では、モデルの表情演技を別のキャラクターやイラストに移す、撮影済みの演技を差し替えずに顔だけ別人にする、といった表現の下ごしらえに使えそうです。",
+    "detail": "仕組みは、まず顔のランドマーク（目・口などの特徴点）を検出し、次にGoogleの顔モデルGNM v4の形と表情のパラメータを、動画全体に当てはまるようGPUで最適化します。結果の3Dメッシュは、自前のPyTorch製ラスタライザで描画し、動画生成AIやControlNet系のガイド画像として使えます。複数人のときはSAM 3.1で人物ごとのマスクを作り、人が入れ替わらないようにします。顔写真をメッシュのUV（展開図）に貼る処理や、手動の顔エディタも備えます。\n\n従来のフェイスキャプチャは専用の機材やソフトが必要で、結果もComfyUIの外にありました。これは動画から3D顔メッシュを取り、生成AIのワークフロー内で受け渡せます。11本のサンプルワークフローが入っています。一方、READMEはVLMによる自動修正機能を『未テスト（実験的）』としており、デモ画像・動画はページ上では確認できませんでした。\n\n使うにはComfyUI、PyTorch、requirements.txtのPythonパッケージが必要で、モデルの重みは初回に自動ダウンロードされるもののほか、SAM 3.1（約1.7GB）などを手動で入れる場合があります。GPUは5090級で計測されていますが、費用はGPU代のみです。ComfyUIのノードをつなげる程度の経験があれば試せます。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "conditional",
+      "note": "コードはApache-2.0。顔モデルGNM v4はGoogleの利用規約、SAM 3D Bodyの重みも別ライセンス。READMEが商用利用前の確認を促している。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/alisson-anjos/ComfyUI-MFM"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/comfyui-mfm.jpg",
+    "relatedWorks": [
+      {
+        "title": "SAM 3D Body",
+        "description": "Metaによる、1枚の画像から全身の3D人体メッシュを復元する研究・コード。",
+        "url": "https://github.com/facebookresearch/sam-3d-body"
+      },
+      {
+        "title": "MHR (Momentum Human Rig)",
+        "description": "Metaによる、体形・ポーズ・表情を制御できるパラメトリック3D人体モデル。",
+        "url": "https://github.com/facebookresearch/MHR"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "dmap",
     "title": "DMap",
     "org": "ETH Zurich / Google / Microsoft Spatial AI Lab",
