@@ -35893,5 +35893,221 @@
         "desc": "人の動きを、体格や関節の数が違う人型ロボットへ自動で移せる技術。"
       }
     ]
+  },
+  {
+    "id": "2026-12-27-1",
+    "date": "2026-12-27",
+    "title": "難民キャンプを手話で歩く",
+    "pattern": "文脈×技術",
+    "seed": "FLUGTが縮尺模型と音声で伝えた難民の移動体験に、Sign Language Mocap Archiveの手話モーションを掛け、音声ガイドを使えない人にも「身体で語る証言者」が森を案内する博物館にできるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "flugt-refugee-museum-denmark-2022",
+        "title": "FLUGT — Refugee Museum of Denmark",
+        "desc": "鉄とコンクリートで難民キャンプの模型を作り、森を音声で巡るデンマークの難民博物館。"
+      },
+      {
+        "type": "tech",
+        "id": "sign-language-mocap-archive",
+        "title": "Sign Language Mocap Archive",
+        "desc": "アメリカ手話の約2,100語を動きのデータとして集め、3Dソフトで使える形にしたもの。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-2",
+    "date": "2026-12-27",
+    "title": "投票記録を音の指紋に",
+    "pattern": "文脈×技術",
+    "seed": "600K Networkが市民の力で守った投票記録の改ざん不能性を、DOPPLERGEISTの「録音から場所と時刻を割り出す」発想で音の証跡に拡張し、開票現場の環境音そのものを検証可能な証拠にできるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "comando-600k-network",
+        "title": "600K Network",
+        "desc": "60万人超のボランティアが投票記録を暗号化して守ったベネズエラの市民ネットワーク。"
+      },
+      {
+        "type": "tech",
+        "id": "dopplergeist",
+        "title": "DOPPLERGEIST",
+        "desc": "録音に混ざった飛行機の音を手がかりに、過去の飛行記録と照らして録音場所を推定するツール。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-3",
+    "date": "2026-12-27",
+    "title": "不在の記者が弾く署名",
+    "pattern": "文脈×技術",
+    "seed": "New York Timesが見せた「Byの向こうの記者」を、JIT-MPEで取材中の記者のタイピング音や机の打音を20ms刻みで音階化し、記事を開くと書き手の手の気配が即興で鳴る体験にできるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "new-york-times-the-truth-takes-a-journalist",
+        "title": "The Truth Takes A Journalist",
+        "desc": "記事の署名の向こうにいる記者本人を見せた、ニューヨーク・タイムズのブランド施策。"
+      },
+      {
+        "type": "tech",
+        "id": "jit-mpe",
+        "title": "JIT-MPE (Just-in-Time Multi-Pitch Estimation)",
+        "desc": "演奏中の音を20ミリ秒ごとに判定し、いま鳴っている音を即座に推定する軽量AI。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-4",
+    "date": "2026-12-27",
+    "title": "ロボ格闘に念力の操縦席",
+    "pattern": "文脈×技術",
+    "seed": "REK TOKYOのVR操縦の殴り合いに、Telekinetic Driveの顔の微細な動きによる操縦を持ち込めば、手足でなく「表情の圧」だけで戦う無言の格闘競技が成り立つかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "rek-tokyo-2026-2026",
+        "title": "REK TOKYO 2026",
+        "desc": "VRで操縦するヒューマノイドが秋葉原で殴り合う、日本初上陸のロボット格闘技イベント。"
+      },
+      {
+        "type": "tech",
+        "id": "telekinetic-drive",
+        "title": "Telekinetic Drive",
+        "desc": "顔のごくわずかな動きをカメラで読み取り、触れずにロボットを操作する東大発の仕組み。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-5",
+    "date": "2026-12-27",
+    "title": "指先に返るビートの砂",
+    "pattern": "技術×技術",
+    "seed": "ThrumのトラックパッドHapticsに、MT3で分解した各楽器パートを割り当てれば、ドラムは硬いクリック、ギターはざらつきと、楽器ごとの手触りで曲を指先で聴き分ける鑑賞が作れるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "thrum",
+        "title": "Thrum",
+        "desc": "Macのトラックパッドの振動を細かく操り、クリック感やざらつきを指先に返す無料アプリ。"
+      },
+      {
+        "type": "tech",
+        "id": "mt3",
+        "title": "MT3 (Multi-Task Multitrack Music Transcription)",
+        "desc": "1つの音源から、ドラムやギターなど複数の楽器を別々の楽譜データに書き起こすAI。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-6",
+    "date": "2026-12-27",
+    "title": "歩く二足ロボの圧縮舞踏",
+    "pattern": "技術×技術",
+    "seed": "CurveCodecで骨格の違うアニメを1/10に圧縮し、Microduckのような小型二足ロボへMotionBricks経由で流し込めば、数百台の小さなロボが軽い通信で一斉に群舞する舞台が作れるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "curvecodec",
+        "title": "CurveCodec (AnimationCodec)",
+        "desc": "どんな骨格の動きのデータでも、再学習なしで10分の1以下に小さくできる圧縮技術。"
+      },
+      {
+        "type": "tech",
+        "id": "microduck",
+        "title": "Microduck",
+        "desc": "体重800gの小さな二足歩行ロボットで、歩行や起き上がりを強化学習で身につけている。"
+      },
+      {
+        "type": "tech",
+        "id": "motionbricks",
+        "title": "MotionBricks",
+        "desc": "ゲームのキャラと実在の二足ロボットを同じAIでリアルタイムに動かすNVIDIAの仕組み。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-7",
+    "date": "2026-12-27",
+    "title": "球面の中で聴く未来の曲",
+    "pattern": "技術×技術",
+    "seed": "SpheRoPEで生成した継ぎ目のない360°映像の中を歩くと、Music Circuitのジャンル部品を押す位置が視線方向に連動し、向いた方角でポップからメタルへ同じ歌詞が変わる空間ができるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "spherope",
+        "title": "SpheRoPE",
+        "desc": "追加学習なしで、継ぎ目のない360度のパノラマ画像や動画を作れるようにする手法。"
+      },
+      {
+        "type": "tech",
+        "id": "music-circuit",
+        "title": "Music Circuit",
+        "desc": "歌うAIの中でジャンルを決める部品を見つけ、直接操作して曲調を切り替える研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-8",
+    "date": "2026-12-27",
+    "title": "解剖台で見せる日焼け跡",
+    "pattern": "転用",
+    "seed": "医学教育向けのDissectible Anatomyを、Exposed Risksのような啓発に転用し、来場者の肌写真を断層に見立てて紫外線ダメージが皮膚の何層まで届くかを切り開いて見せる展示にできるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "dissectible-anatomy",
+        "title": "Dissectible Anatomy",
+        "desc": "人体の輪切りデータから作った3Dモデルを、リアルタイムに切って裂ける仮想解剖。"
+      },
+      {
+        "type": "case",
+        "id": "exposed-risks-uv-2022",
+        "title": "Exposed Risks（UV反応ポスター）",
+        "desc": "太陽光で色が変わる紙を使い、日焼け止めの跡だけが白く浮かぶメラノーマ啓発ポスター。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-9",
+    "date": "2026-12-27",
+    "title": "深夜の騒ぎを手話で再演",
+    "pattern": "文脈×技術",
+    "seed": "Burger Kingの深夜店舗の騒ぎ映像に、LatentDanceで1枚のキャラ画像へ客の動きを移し替え、実際の乱闘を可愛いマスコットの踊りに変えて自虐ネタをさらに一段軽くできるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "burger-king-late-night-stores",
+        "title": "Late Night Stores",
+        "desc": "深夜店舗で起きた騒ぎの映像を集め、デリバリーを勧めたブラジルの自虐フィルム。"
+      },
+      {
+        "type": "tech",
+        "id": "latentdance",
+        "title": "LatentDance",
+        "desc": "1枚のキャラ画像とお手本の動きから、見た目を保ったまま踊るアニメを作る研究モデル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-27-10",
+    "date": "2026-12-27",
+    "title": "飛行機の音で検証する葬儀",
+    "pattern": "転用",
+    "seed": "録音地点を飛行記録から割り出すDOPPLERGEISTを、KFC Australiaの架空葬儀の欠席口実の逆に使い、「その場にいた証拠」を音で偽装でなく本物らしく裏付けるアリバイ演出にできるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "dopplergeist",
+        "title": "DOPPLERGEIST",
+        "desc": "録音に混ざった飛行機の通過音から、過去の飛行記録と照合して場所を推定するツール。"
+      },
+      {
+        "type": "case",
+        "id": "kfc-australia-funeral-for-ann-alibi-2026",
+        "title": "KFC Australia: Funeral for Ann Alibi",
+        "desc": "GTA VI発売日に休むための口実として、架空人物の葬儀を提供したKFCの施策。"
+      }
+    ]
   }
 ]
