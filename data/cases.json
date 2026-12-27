@@ -25856,7 +25856,10 @@
       "Form/Event",
       "Tech/Audio",
       "Theme/Mobility"
-    ]
+    ],
+    "quarantined": true,
+    "quarantineReason": "link-dead(二重確認済): 到達不能（Jina救済も失敗）: https://www.continental.com/en/press/press-releases/20260421-sound-of-premium/",
+    "quarantineTs": "2026-12-27T09:42:20.852Z"
   },
   {
     "id": "google-presents-making-the-invisible-visible-2025",
@@ -128471,7 +128474,10 @@
       "Form/Installation",
       "Form/OOH"
     ],
-    "thumbnail": "/thumbnails/teta-teta-spain-cry-for-the-law.jpg"
+    "thumbnail": "/thumbnails/teta-teta-spain-cry-for-the-law.jpg",
+    "quarantined": true,
+    "quarantineReason": "link-dead(二重確認済): 到達不能（Jina救済も失敗）: https://ca.finance.yahoo.com/news/giant-baby-cry-until-breastfeeding-140500330.h",
+    "quarantineTs": "2026-12-27T09:42:20.852Z"
   },
   {
     "year": "2023",
@@ -144569,7 +144575,10 @@
       "Form/Product",
       "Tech/Device"
     ],
-    "thumbnail": "/thumbnails/johanniter-anti-look-the-life-saving-qr-design.jpg"
+    "thumbnail": "/thumbnails/johanniter-anti-look-the-life-saving-qr-design.jpg",
+    "quarantined": true,
+    "quarantineReason": "link-dead(二重確認済): 到達不能（Jina救済も失敗）: https://www.aerztezeitung.de/Panorama/QR-Code-gegen-Unfall-Gaffer-419274.html",
+    "quarantineTs": "2026-12-27T09:42:20.852Z"
   },
   {
     "year": "2022",
@@ -157199,7 +157208,10 @@
       "Form/OOH",
       "Theme/SocialGood"
     ],
-    "thumbnail": "/thumbnails/red-cross-vietnam.jpg"
+    "thumbnail": "/thumbnails/red-cross-vietnam.jpg",
+    "quarantined": true,
+    "quarantineReason": "link-dead(二重確認済): 404: https://arn.com/work/red-cross/",
+    "quarantineTs": "2026-12-27T09:42:20.852Z"
   },
   {
     "year": "2021",
@@ -177951,7 +177963,10 @@
       "Tech/Audio",
       "Form/Website"
     ],
-    "thumbnail": "https://i.ytimg.com/vi/15Fg3sTag4w/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/15Fg3sTag4w/hqdefault.jpg",
+    "quarantined": true,
+    "quarantineReason": "link-dead(二重確認済): 到達不能（Jina救済も失敗）: https://sg.news.yahoo.com/rock-bands-hidden-hacking-themed-173744551.html",
+    "quarantineTs": "2026-12-27T09:42:20.852Z"
   },
   {
     "year": "2025",
