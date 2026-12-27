@@ -1,5 +1,137 @@
 [
   {
+    "id": "dredged-silt-tested-as-raw-material-for-concrete-and-bricks",
+    "title": "Dredged Silt Tested as Raw Material for Concrete and Bricks（Blauwe Bagger BlueBox）",
+    "summary": "浚渫土を水底調査データと買い手仕様で照合し、コンテナ型ユニットで現地分離してセメント代替の焼成粘土やレンガ原料にする",
+    "client": "Blauwe Bagger（TBI・DC Bricks と共同）",
+    "agency": "",
+    "categories": [
+      "テクノロジー×アイデア",
+      "データクリエイティブ"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://materialdistrict.com/article/dredged-silt-tested-as-raw-material-for-concrete-and-bricks/",
+    "thumbnail": "/thumbnails/dredged-silt-tested-as-raw-material-for-concrete-and-bricks.jpg",
+    "videoId": "",
+    "overview": "オランダ・アムステルダム発のスタートアップBlauwe Baggerが、水路から浚渫した泥を砂と粘土の画分に分け、建設会社TBIとはコンクリート用、レンガメーカーDC Bricksとはレンガ用の原料として試験している。MaterialDistrictは2026年12月22日付で報じた。両協業とも試験段階で、浚渫土由来のコンクリートやレンガはまだ市販されていない。",
+    "background": "オランダでは毎年数千万立方メートルの泥が水路から浚渫され、その多くが貯蔵施設(デポ)に送られる。浚渫土は一件ごとに性状が異なる。一方、コンクリートやレンガの製造側は安定した品質を必要とする。同社は共同設立したCirculair Bagger Consortiumで、2030年までにオランダの浚渫土の90%を再利用する目標を掲げている。",
+    "execution": "同社のソフトウェアが買い手の仕様と水底調査の結果を照合し、その地点の泥が仕様を満たすか判定し、合致すれば処理レシピを出す。処理はコンテナ内蔵の移動式ユニットBlueBoxが現地で脱水・分離・洗浄して行い、加熱・粉砕・焼成で用途に合わせて調整する。画分は洗浄砂BlueSand、フィラーBlueFiller、ポゾラン性を持つ焼成粘土BlueCalcで、BlueCalcはセメントの一部を置き換える。2026年5月のHazerswoude-Rijndijkでの初回現地試験では10m³を処理し、体積を43.5%減らして粘土69.0%、砂15.1%、粗粒15.9%に分けた。",
+    "evaluationImpact": "泥を廃棄物として運ぶのでなく、データで用途に合う原料へ振り分ける手法は、他の土砂や副産物にも転用できる。現地処理で運搬量を減らし、焼成粘土でセメントの一部を代替してCO₂削減を狙う。アムステルダムのBuiteneilandでは、浚渫土を島内でレンガにする地域完結の流れを準備中。次はBlueBox v2で毎時25m³の処理を目指す。実用化と性能は未確認で、受賞も確認できていない。",
+    "relatedWorks": [
+      {
+        "title": "Dredged sediment concrete",
+        "description": "MaterialDistrictが紹介する、浚渫土を使ったコンクリート(記事中で先行事例として言及)",
+        "url": "https://materialdistrict.com/material/dredged-sediment-concrete/"
+      },
+      {
+        "title": "Circular Challenge: Blauwe Bagger",
+        "description": "Blue Cityのプログラムに参加した同社の紹介ページ",
+        "url": "https://bluecity.nl/en/zakelijke-programma-s/circular-challenge/startups/blauwe-bagger"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/Data",
+      "Form/Product",
+      "Theme/Sustainability"
+    ],
+    "gateCriterion": "C",
+    "sourceId": "materialdistrict",
+    "gateTier": "accept",
+    "discoveryLens": 3
+  },
+  {
+    "id": "la-lluvia-no-cae-igual-sobre-todos-2026",
+    "title": "La lluvia no cae igual sobre todos（浸水する屋外広告パネル）",
+    "summary": "雨を避けるはずの屋外広告パネルに雨水を入れ、中の家の模型を水没させて洪水被害の不平等を見せたOOH。",
+    "client": "TECHO Ecuador",
+    "agency": "Paper",
+    "categories": [
+      "OOH革新",
+      "社会包摂"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "中南米"
+    ],
+    "link": "https://www.reasonwhy.es/actualidad/mupi-inundaciones-impacto-lluvias-ecuador-hogares-vulnerables",
+    "thumbnail": "https://i.ytimg.com/vi/zO-M-oDtUjU/hqdefault.jpg",
+    "videoId": "zO-M-oDtUjU",
+    "overview": "エクアドルの住宅支援NGO TECHO Ecuadorが、制作会社Paperと手がけた屋外広告。ムピ（屋外広告パネル）が実際の雨を内部に取り込む仕掛けになっている。内部には、被災しやすい農村部の家に似た家の模型が置かれている。QRコードから寄付ができ、エクアドルでの住宅支援につながる。",
+    "background": "エクアドルではエルニーニョ現象に伴う大雨で、洪水のリスクが高まっている。ただし雨の被害はすべての地域や世帯に同じようには及ばず、脆弱な住宅に暮らす家族ほど深刻になる。TECHOはこの格差を数字ではなく体感できる形で示すため、屋外広告を使った。キャンペーンのスローガンは「La lluvia no cae igual sobre todos（雨はみんなに同じようには降らない）」。",
+    "execution": "通常は雨をしのぐ場所であるムピを、雨を内部に入れる装置に作り替えた。中に置いた家の模型に水がたまり、雨が降るほど浸水が進む。広告の枠の中で、家が水没していく様子を通行人が見られる。パネルにはQRコードがあり、そこから寄付ページへ進める。取材で確認できた範囲では、制作はPaper、クライアントはTECHO Ecuadorである。",
+    "evaluationImpact": "「雨を避けるための広告パネルが浸水する」という逆転が一文で言え、不平等というメッセージと形式が一致している。屋外広告の枠を使って、雨という日常の現象を被害の疑似体験に変えた点が評価できる。一方、設置場所・期間・寄付額などの成果数値は、確認できた範囲では見つからなかった。受賞も、公式ソースでは確認できていない。",
+    "relatedWorks": [],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/OOH",
+      "Form/Installation",
+      "Theme/SocialGood"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "creapills",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "oli-selecta-le-mus-e-imaginaire-d-oli-2026",
+    "title": "Oli × Selecta 駅のアート自販機（Le Musée imaginaire d'Oli 連動）",
+    "summary": "駅の軽食自販機を、軽食並みの価格でアーティスト作品を買える美術の接点に読み替えた企画",
+    "client": "Oli（Bigflo & Oli）/ Selecta",
+    "agency": "",
+    "categories": [
+      "メディア発明",
+      "カルチャーインサイト",
+      "OOH革新"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://lareclame.fr/oli-distributeur-art-344980",
+    "thumbnail": "/thumbnails/oli-selecta-le-mus-e-imaginaire-d-oli-2026.jpg",
+    "videoId": "",
+    "overview": "Bigflo & Oli のOliが、SNCF・Selecta と組み、フランスの主要5駅の自販機を、お菓子や軽食の代わりにアーティストの作品を売る「アート自販機」に替えた。リヨン・パルディユ駅の1台では15点の作品が4〜15ユーロで売られる。報道によれば作品は12人のアーティストによる限定制作で、収益は全額 Bibliothèques sans frontières に渡る。",
+    "background": "Oliは現代アートの収集・キュレーションでも知られ、自身の展覧会「Le Musée imaginaire d'Oli」を、2024年12月から2025年5月にトゥールーズの Les Abattoirs で開いた。パリの Grand Palais 版は2026年12月2日に開幕し、2027年2月21日まで続く。報道では、Oli自身が数年前に自販機で軽食を買った時にこの発想を得たという。",
+    "execution": "自販機は、パリ展に連動する形で主要5駅に置かれた。中身はチョコ菓子ではなく限定制作のアート作品で、価格は軽食と同程度の4〜15ユーロに抑えられている。美術館やギャラリーに足を運ばない通勤・通学客が、ふだんの買い物と同じ動作でアートを手に取れる設計になっている。5駅の全リストと設置期間は確認できなかった。",
+    "evaluationImpact": "自販機という既存の流通インフラを、新しい媒体を作らずに美術との接点へ転用した点が評価できる。軽食並みの価格が購入の敷居を下げ、収益を読書支援の団体へ寄付する仕組みで社会的な意味も添えている。報道では、他の駅にも置いてほしいという声がSNSで上がっている。一方、販売数などの成果は確認できなかった。",
+    "relatedWorks": [
+      {
+        "title": "Le Musée imaginaire d'Oli（Les Abattoirs, Toulouse）",
+        "description": "自販機企画の元になったOliの展覧会。トゥールーズの Les Abattoirs で開催された。",
+        "url": "https://www.lesabattoirs.org/en/Exhibitions/olis-imaginary-museum/"
+      },
+      {
+        "title": "Oli's Imaginary Museum（Grand Palais）",
+        "description": "2026年12月に開幕したパリ版。自販機はこの展覧会に連動している。",
+        "url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/347574-oli-s-imaginary-museum-the-artist-s-immersive-and-sensory-exhibition-at-the-grand-palais"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/OOH",
+      "Form/Product",
+      "Theme/Art",
+      "Theme/SocialGood"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "creapills",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
     "id": "toyota-road-safety-2026",
     "title": "Toyota Road Safety（タイ）：車を消して速度を体感させる安全運転フィルム（正式タイトル未確認）",
     "summary": "車を消して速度だけを残し、父娘が生身で道路を飛ぶ画で「普通の速度」の怖さを問うタイの安全運転映像。",

@@ -443,5 +443,107 @@
         "note": "official:needs_manual"
       }
     ]
+  },
+  {
+    "id": "oli-selecta-le-mus-e-imaginaire-d-oli-2026",
+    "title": "Oli × Selecta 駅のアート自販機（Le Musée imaginaire d'Oli 連動）",
+    "link": "https://lareclame.fr/oli-distributeur-art-344980",
+    "date": "2026-12-27",
+    "attempts": 3,
+    "history": [
+      {
+        "date": "2026-12-20",
+        "tried": [
+          {
+            "stage": "hard",
+            "kind": "official_page",
+            "url": "https://www.bibliosansfrontieres.org/2026/12/11/entre-deux-trains-une-oeuvre-dart-plutot-quune-barre-chocolatee/",
+            "result": "policy:not-official"
+          }
+        ],
+        "queries": [
+          "[standard] Bigflo & Oli \"Musée Imaginaire d'Oli\" distributeur gare musée",
+          "[standard] Oli Musée Imaginaire distributeurs automatiques gares campagne agence",
+          "[standard] SNCF Gares & Connexions Selecta Oli distributeurs d'art communiqué de presse Musée Imaginaire d'Oli",
+          "[standard] Oli distributeur d'art gares Bibliothèques Sans Frontières Selecta SNCF Voyageurs youtube",
+          "[standard] grandpalais.fr Le Musée Imaginaire d'Oli distributeurs gares",
+          "[standard] bibliothequessansfrontieres.org Oli distributeurs gares Musée Imaginaire",
+          "[standard] Grand Palais \"Musée Imaginaire d'Oli\" exposition page officielle grandpalais.fr",
+          "[standard] SNCF Voyageurs Oli \"distributeurs d'art\" gares Selecta communiqué",
+          "[hard] Oli Musée Imaginaire d'Oli distributeur automatique gare musée",
+          "[hard] Bigflo & Oli \"Musée Imaginaire\" Oli distributeurs gare campagne agence",
+          "[hard] SNCF Voyageurs Selecta Oli distributeurs d'art gares communiqué de presse Bibliothèques Sans Frontières",
+          "[hard] grandpalais.fr Le Musée Imaginaire d'Oli distributeurs gares Selecta",
+          "[hard] Oli \"distributeurs d'art\" gares Selecta SNCF Voyageurs Montparnasse Part-Dieu Matabiau Fafi JR Castelbajac",
+          "[hard] garesetconnexions.sncf Oli distributeur d'art Musée Imaginaire",
+          "[hard] Selecta France Oli distributeur art gare partenariat actualité",
+          "[hard] Unless Agency Oli Musée Imaginaire d'Oli",
+          "[hard] La Familia Oli \"Musée imaginaire\" distributeurs d'art gares",
+          "[hard] bibliosansfrontieres.org Oli distributeurs d'art gares",
+          "[youtube] Bigflo & Oli Musée Imaginaire d'Oli gare distributeur automatique œuvre d'art YouTube",
+          "[youtube] Oli \"Musée Imaginaire\" distributeurs gare SNCF vidéo youtube"
+        ],
+        "note": "official:needs_manual"
+      },
+      {
+        "date": "2026-12-21",
+        "tried": [
+          {
+            "stage": "hard",
+            "kind": "official_page",
+            "url": "https://www.bibliosansfrontieres.org/2026/12/11/entre-deux-trains-une-oeuvre-dart-plutot-quune-barre-chocolatee/",
+            "result": "policy:not-official"
+          }
+        ],
+        "queries": [
+          "[standard] Bigflo & Oli Bibliothèques Sans Frontières distributeur automatique gare livres",
+          "[standard] Oli Bibliothèques Sans Frontières distributeur art gare SNCF Gares & Connexions",
+          "[standard] \"Musée Imaginaire d'Oli\" distributeurs d'art gares agence communiqué de presse",
+          "[standard] Oli distributeurs d'art gares Selecta SNCF Voyageurs Bibliothèques Sans Frontières communiqué",
+          "[standard] youtube Oli distributeur d'art gares Musée Imaginaire Grand Palais vidéo",
+          "[standard] grandpalais.fr Oli distributeurs d'art gares actualité",
+          "[hard] Bigflo & Oli Bibliothèques Sans Frontières distributeur automatique gare livres",
+          "[hard] Oli Bibliothèques Sans Frontières distributeur art gare campagne",
+          "[hard] \"Musée Imaginaire\" Oli distributeurs gares Jérôme Sans agence campagne BSF",
+          "[hard] Oli Bigflo & Oli \"distributeurs d'art\" gares Bibliothèques Sans Frontières communiqué",
+          "[hard] grandpalais.fr \"Musée imaginaire d'Oli\" exposition Galerie 7",
+          "[youtube] Bigflo & Oli Bibliothèques Sans Frontières distributeur gare œuvre d'art YouTube",
+          "[youtube] Oli Bibliothèques Sans Frontières distributeur art gare vidéo (youtube.com限定)",
+          "[youtube] \"Oli\" distributeurs d'art gares SNCF Selecta \"Musée Imaginaire d'Oli\" youtube",
+          "[youtube] Oli \"Bibliothèques Sans Frontières\" distributeur d'art gare Montparnasse vidéo youtube.com",
+          "[youtube] Oli art vending machine train stations Bigflo & Oli Selecta SNCF video",
+          "[youtube] \"Musée Imaginaire d'Oli\" Grand Palais youtube (youtube.com限定)",
+          "[youtube] Oli distributeurs d'art gares youtube (youtube.com限定)"
+        ],
+        "note": "official:needs_manual"
+      },
+      {
+        "date": "2026-12-27",
+        "tried": [],
+        "queries": [
+          "[standard] Bigflo & Oli Selecta distributeurs gare Musée imaginaire d'Oli",
+          "[standard] Selecta Oli \"Musée imaginaire\" distributeur art gare communiqué",
+          "[standard] Selecta France Oli distributeurs d'art gares SNCF Voyageurs Bibliothèques Sans Frontières",
+          "[standard] Oli Selecta art vending machine train station Grand Palais youtube",
+          "[standard] grandpalais.fr Oli Le Musée imaginaire distributeurs gares",
+          "[standard] Selecta Oli distributeur d'art communiqué de presse",
+          "[standard] \"Oli\" \"Selecta\" distributeurs gares vidéo officielle Musée imaginaire d'Oli youtube",
+          "[hard] Bigflo & Oli Selecta distributeur automatique gare \"Musée imaginaire d'Oli\"",
+          "[hard] Selecta Oli Bigflo & Oli distributeurs œuvres d'art gares SNCF campagne agence",
+          "[hard] Selecta Oli distributeur d'art gares communiqué de presse Bibliothèques Sans Frontières Grand Palais",
+          "[hard] Oli distributeur d'art Selecta SNCF Gares & Connexions actualités garesetconnexions.sncf Musée imaginaire",
+          "[hard] Oli Bigflo art vending machine train stations Selecta Imaginary Museum Grand Palais official",
+          "[hard] grandpalais.fr Le Musée imaginaire d'Oli distributeurs d'art gares",
+          "[hard] Bibliothèques Sans Frontières Oli distributeur d'art",
+          "[hard] Selecta France \"Oli\" distributeur art édition limitée JR Fafi Castelbajac porte-clés étiquettes de bagage",
+          "[hard] Oli \"distributeur d'art\" youtube Selecta SNCF Bigflo",
+          "[hard] Selecta France actualités distributeur Oli Musée imaginaire Grand Palais gares partenariat selecta.com/fr",
+          "[youtube] Bigflo & Oli Selecta distributeur art gare \"Musée imaginaire\" youtube",
+          "[youtube] Oli Selecta Le Musée imaginaire d'Oli distributeur automatique gare",
+          "[youtube] youtube Oli distributeur d'art gares SNCF Selecta Bibliothèques Sans Frontières vidéo (youtube.com/youtu.be 限定)"
+        ],
+        "note": "official:needs_manual"
+      }
+    ]
   }
 ]
