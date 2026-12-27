@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "statusAsOf": "2026-12-26",
+  "statusAsOf": "2026-12-27",
   "items": [
     {
       "id": "2027-moto-eigakan-noema-noesis-membrane",
@@ -775,7 +775,7 @@
       "city": "港区",
       "startDate": "2026-12-05",
       "endDate": "2026-12-26",
-      "status": "ongoing",
+      "status": "ended",
       "admission": "UNKNOWN",
       "tags": [
         "sound",
