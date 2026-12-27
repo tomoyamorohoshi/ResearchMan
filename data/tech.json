@@ -1,5 +1,149 @@
 [
   {
+    "id": "oscilla",
+    "title": "Oscilla",
+    "org": "Oscilla contributors(Oscilla-Sound)",
+    "type": "Tool",
+    "domains": [
+      "Audio/Music",
+      "AI/Agents"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "AI コーディングエージェントが JSON の楽譜を書くと、サンプル音源を使わずにコードだけで WAV を書き出す「音楽生成 MCP サーバー」。ニューラルネットは使わず、自前のシンセで描画する。",
+    "point": "Claude Code などのエージェントが「楽譜(JSON)」を書き、Oscilla がそれを音に変えるという分担が新しい。AI 音楽生成のように毎回違う音が出る方式ではなく、同じ楽譜からは必ず同じ WAV が出る(決定論的)ので、修正と再現がしやすい。8bit ファミコン風、16bit レトロシンセ、物理モデルの生楽器の 3 つの音色系統と、和楽器・韓国楽器を含む 44 種の楽器を内蔵する。広告・体験づくりでは、ゲーム風 CM のループ BGM、展示やウェブ体験の効果音(SFX 8 種のプリセット)、デモ用の仮 BGM を、素材ライセンスを気にせず量産できる。MIDI 書き出しもあるので、Ableton などへ持ち込んで仕上げる使い方もできる。レンダリング結果にピーク音量やクリップ警告が付くため、エージェントが聴かなくても自分で出来を点検できる。",
+    "detail": "仕組みは「楽譜を書く人」と「演奏する機械」の分業。エージェントは音階・強弱・スラー・テンポ変化などを JSON で書き、Oscilla が TypeScript で実装したソフトウェアシンセ(音を数式で作る装置)で 44.1kHz/16bit のステレオ WAV を計算して書き出す。録音済みサンプルは使わず、依存パッケージも MCP SDK と zod だけで、オフラインで動く。\n\n従来の AI 音楽生成(Suno 系や拡散モデル)は、指示から確率的に音を作るため細部の指定や再現が難しい。Oscilla は逆に、音の中身を JSON で細かく指定でき、同じ入力なら同じ結果になる。そのかわり「曲らしさ」は書き手(エージェント)の作曲力次第で、ボーカルや実写録音のようなリアルな質感は得意ではない。ゲーム用ループや SFX、チップチューン調の用途に向く。\n\n使うには Node.js が必要で、GitHub から clone して npm install && npm run build を行い、Claude Code なら claude mcp add oscilla -- node …/dist/mcp.js で登録する。CLI だけでも render、MIDI 書き出し、スコア検査、SFX 生成ができる。費用はかからず、GPU も不要。ブラウザ上のデモページで 3 つの音色系統を即試聴できるので、導入前に音を確かめられる。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "ok",
+      "note": "Apache License 2.0。出力した WAV は商用利用しやすい。ただしリリースは未発行で、GitHub は 2026-12-20 作成の新しいリポジトリ(★5)。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/Oscilla-Sound/Oscilla"
+      },
+      {
+        "kind": "project",
+        "url": "https://oscilla-sound.github.io/Oscilla/"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/oscilla.jpg",
+    "relatedWorks": [
+      {
+        "title": "Model Context Protocol",
+        "description": "Oscilla が採用する、AI エージェントと外部ツールをつなぐ共通規格",
+        "url": "https://modelcontextprotocol.io"
+      },
+      {
+        "title": "FluidSynth",
+        "description": "サンプル音源(SoundFont)でMIDIを音に変える定番のオープンソース・ソフトシンセ",
+        "url": "https://www.fluidsynth.org"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "low-noise-synthetic-jets-for-hci",
+    "title": "Low-Noise Synthetic Jets for HCI(HCI への応用に向けた低騒音合成ジェット)",
+    "org": "筑波大学 Digital Nature Group(落合陽一ほか)",
+    "type": "Prototype",
+    "domains": [
+      "HCI/MediaArt",
+      "Motion/Body"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "空気の渦を飛ばして触覚・香り・動く展示に使う「合成ジェット」の騒音を大幅に下げた研究。2,100 通りの設計を測り、静かで実用的な3つの設定を見つけた。",
+    "point": "空気の「ぽっ」という渦を離れた場所に飛ばし、肌に触れる感覚や香りを届ける装置は、体験展示で人気だが、駆動音が大きくて静かな空間では使いにくかった。この研究は穴の直径・駆動周波数・振幅を 2,100 通り試し、距離 150mm で風速 3.09m/s(34.6dBA)、5.47m/s(44.4dBA)、7.53m/s(55.0dBA)の3つの設計点を提示した。34.6dBA は図書館の静けさに近い。16 人の被験者実験で3つとも風を感じ取れ、55.0dBA の設定は従来品(62.0dBA)より静かと評価された。広告・体験づくりでは、静かな展示ブースで風や香りを演出するインスタレーション、触れない触覚体験、蝶やチャイムが風で動く紙工作的な仕掛けなどに応用できそうだ。",
+    "detail": "合成ジェットは、小さな穴のあいた箱の中で膜を振動させ、穴から空気の渦輪(煙の輪のようなもの)を押し出して飛ばす装置。渦輪は崩れにくく、数十cm先の肌や紙片にピンポイントで届く。論文では穴の大きさ・振動数・振れ幅を網羅的に変えて、風速と騒音(dBA)を測り、PIV という空気の流れの可視化手法で渦の形も確認している。結果から、静かさ重視・バランス・強さ重視の3つの設計点を選んだ。\n\n従来は「強い風を出す」ことが主目的で騒音は二の次だったが、この研究は HCI 用途で聞こえる音の大きさを設計の第一条件にした点が違う。プロジェクトページには、紙片の動き、渦の可視化、測定セットアップ、蝶とチャイムと香りを使った応用デモの GIF が載っている。ただし専用の動画リンクはなく、コードやデータの公開も確認できなかったため、Prototype として扱う。\n\n再現するには、スピーカー等の駆動源、穴あきの筐体、信号発生と増幅の電子回路、風速計と騒音計が必要で、ハードウェアの試作スキルがいる。論文は IEEE Access に掲載(DOI 10.1109/ACCESS.2026.3757147)。実際に使いたい場合は、同研究室のページに記載の窓口(Kojima 氏)へ連絡するのが現実的。",
+    "license": {
+      "spdx": null,
+      "commercial": "none",
+      "note": "ハードウェア設計の査読付き論文(IEEE Access 2026)で、コードやデータの公開は確認できない。利用は共同研究・問い合わせベース。"
+    },
+    "links": [
+      {
+        "kind": "project",
+        "url": "https://digitalnature.slis.tsukuba.ac.jp/2026/12/design-and-evaluation-of-noise-reduced-synthetic-jets-for-hci-applications/"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/low-noise-synthetic-jets-for-hci.jpg",
+    "relatedWorks": [
+      {
+        "title": "HaptStarter",
+        "description": "同研究室の、聴覚障害のあるランナー向けスタート合図の触覚技術(BBC が報道)",
+        "url": "https://digitalnature.slis.tsukuba.ac.jp/2026/02/bbc/"
+      },
+      {
+        "title": "Digital Nature Group",
+        "description": "落合陽一研(筑波大)の研究プロジェクト一覧",
+        "url": "https://digitalnature.slis.tsukuba.ac.jp/category/project/"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "rea-audio",
+    "title": "rea-audio",
+    "org": "bugthesystem（個人開発）",
+    "type": "Tool",
+    "domains": [
+      "Audio/Music",
+      "AI/Agents",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "手元の曲をテンポ・キー・コード・構成・ドラムなどの「測定値」に分解し、その骨格の上で新しい曲を作り直せるオープンソースのツール。AIエージェント（Claude Code等）から呼び出して使える。",
+    "point": "曲を「耳で聴いた印象」ではなく「数字の設計図」に直せるのが一番の特徴です。たとえば参考曲を渡すと、テンポ、キー、コード進行、サビや間奏の位置、ドラムの入り方などを手元のPCだけで測り、AIが読める AUDIO.md というメモにまとめます。しかも測定値だけから曲を再現して、元の曲にどれだけ近いかを0〜100点で採点するので、読み取りが正しいかを自分で確かめられます。そこからテンポやキーを変えたリミックス、他の曲のドラムを載せ替えた版、同じ骨格で雰囲気だけ違う新バージョンも作れます。広告では「この参考曲のノリで、尺と構成はそのまま、キーだけ変えた音楽を15秒・30秒・60秒で出したい」といった場面で、版違いの量産やMIDI・ステムのDAW書き出しに役立ちそうです。参考曲を丸ごと真似るのではなく、構造だけを借りて作る使い方が想定されています。",
+    "detail": "仕組みは、まずFFmpegで音を読み込み、音量やステレオの広がり、周波数の分布を計算し、続けてオンセット（音の出だし）、テンポ、コードの時間変化、キー、小節、セクションを順に推定します。結果は「測定」「推定」「分離後に測定」といったラベル付きで AUDIO.md と report.md に出力されます。人間やエージェントが聴いて直した内容は review / apply-review で取り込めます。生成は vary・playlist・blend といったコマンドで、内蔵のシンセがすべてコードで音を作ります。ElevenLabs等の外部エンジンへ作曲プランを渡す generate もありますが、--send を付けるまで送信も課金もされません。\n\n従来の曲分析ツールはテンポやコードを表示して終わりが多く、そこから新曲づくりまで一続きで扱えるものは少ない点が違いです。作者は30曲のテストで、テンポの86.7%が誤差0.5%以内、キーの83.3%が完全一致、コード進行の93.6%が正解と報告しています。ただしテスト曲は同ツール自身が合成したもので、ボーカル入りの実録音では精度が下がる可能性があると明記されています。\n\n使うにはFFmpegとPython 3.10以上が必要で、費用はかかりません。「Install https://github.com/bugthesystem/rea-audio」とエージェントに頼むか、git clone後に bash scripts/install_skill.sh を実行します。Claude Code / Codex のプラグインとしても入れられます。ステム分離や歌詞抽出は任意の追加パッケージ（[stems]など）で、外部エンジン利用時だけAPIキーが要ります。公式サイトにはSoundCloudの作例3曲と、小節単位で聴ける測定付きプレーヤーがあります。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "ok",
+      "note": "内蔵シンセで作った音はコードで生成するため、サンプル由来の権利問題は出ない。ElevenLabsなど外部の音楽エンジンで作った音は、そのエンジンの規約に従う。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/bugthesystem/rea-audio"
+      },
+      {
+        "kind": "project",
+        "url": "https://bugthesystem.github.io/rea-audio/"
+      },
+      {
+        "kind": "post",
+        "url": "https://soundcloud.com/bugthesystem/sets/late-signal"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/rea-audio.jpg",
+    "relatedWorks": [
+      {
+        "title": "Basic Pitch",
+        "description": "Spotify製の音声→MIDI変換。音の採譜に特化した軽量モデル。",
+        "url": "https://github.com/spotify/basic-pitch"
+      },
+      {
+        "title": "Demucs",
+        "description": "Meta製の音源分離（ドラム・ベース・ボーカル等）。ステム分離の定番。",
+        "url": "https://github.com/facebookresearch/demucs"
+      },
+      {
+        "title": "Essentia",
+        "description": "音楽分析の老舗OSSライブラリ（テンポ・キー・特徴量の抽出）。",
+        "url": "https://essentia.upf.edu/"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "sparkdiffusion-sparkstreamer",
     "title": "SparkDiffusion / SparkStreamer",
     "org": "Alibaba Research",
