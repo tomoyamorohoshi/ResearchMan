@@ -1,5 +1,131 @@
 [
   {
+    "id": "walls-of-change-2026",
+    "title": "Walls of Change",
+    "summary": "約14mの家の壁画の色を通行人が部屋ごとに選び、白壁好きの街に色を試させた屋外施策。",
+    "client": "Alcro",
+    "agency": "NORD",
+    "categories": [
+      "ブランドエクスペリエンス",
+      "OOH革新"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://lbbonline.com/news/paint-brand-alcro-challenges-sweden-s-love-of-white-walls-with-a-14-meter-mural",
+    "thumbnail": "https://i.ytimg.com/vi/w8d85j6fhS8/hqdefault.jpg",
+    "videoId": "w8d85j6fhS8",
+    "overview": "スウェーデンの塗料ブランドAlcroがNORD Stockholmと実施した屋外施策「Walls of Change」。ストックホルムのGrev Turegatan 24の建物の壁に、高さ約14mの4部屋の家を描き、通行人が各空間の色を選んだ。白やニュートラルな色で始まった壁画は、人々の選択を反映しながら次第に姿を変えた。イラストはFredrik Tjernströmが担当した。",
+    "background": "ストックホルムでは淡い色の室内が好まれ、「Stockholmsvitt（ストックホルム・ホワイト）」という呼び名もある。塗料の広告は完成した部屋を見せるのが一般的だが、本施策は人々に別の色使いを試してもらうことを狙った。Alcro Studioの担当者は、思いつかなかった配色に出会い、自宅で色を使うことに前向きになってほしいという趣旨を語っている。",
+    "execution": "壁、天井、木部がニュートラルな色の家のイラストを建物の壁面に用意し、通行人が空間ごとの色を選ぶ参加型にした。天井に対比色を使う、木部に色を付けるといった選択も反映された。Marie Olsson Nylanderが手がけた12色の新コレクション「Signature Collection」とも連動し、仕上がりは参加者の選択に委ねられた。",
+    "evaluationImpact": "完成した室内を見せる塗料広告の型を変え、色選びそのものを街頭で体験できるようにした点が特徴。壁画というアナログな媒体に参加性を持たせ、塗って色を試すという商品の使い方を表現に直結させている。制作側も最終的な配色を事前に決めず、通行人の選択で壁が変化する過程を見せた。",
+    "relatedWorks": [],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/OOH",
+      "Form/Installation",
+      "Theme/Art"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "lbbonline",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "unnecessary-automation-2026",
+    "title": "3Dプリントした筒で声を鳴らす自作蓄音機",
+    "summary": "声の波形に合わせてノズルを揺らし、3Dプリントした筒の凹凸に録音して自作機で再生する実験。",
+    "client": "Unnecessary Automation",
+    "agency": "",
+    "categories": [
+      "テクノロジー×アイデア",
+      "コンテンツ革新"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://fabscene.com/new/make/3d-printed-sound-phonograph-cylinder-diy-player/",
+    "thumbnail": "https://i.ytimg.com/vi/5O_xlzWCqns/hqdefault.jpg",
+    "videoId": "5O_xlzWCqns",
+    "overview": "YouTubeチャンネル「Unnecessary Automation」が2026年12月20日に製作動画を公開した個人の実験。音声をプリンタ用のG-codeに変換し、3Dプリントする筒の表面に波形の凹凸として刻む。筒を回して針でなぞり、針の動きを磁石とコイルで電気信号に変えてPCへ送って再生する。試したのは、作者が童謡「メリーさんのひつじ」の歌詞を読み上げた声。再生機もほぼ3Dプリント製で、モーターで駆動する。",
+    "background": "円筒に音を刻む方式は、エジソンらの時代の蓄音機で使われた蝋管レコードの系譜にある。米議会図書館によれば、エジソンも「メリーさんのひつじ」を録音している。作者はこの円筒式の記録を家庭用のFDM方式3Dプリンタで作れるかを試し、「音は3Dプリントできるのか」という問いを出発点に、印刷物そのものを録音媒体にした。",
+    "execution": "筒は一本の線を螺旋状に積み上げるベースモードで印刷し、印刷中にノズルを音声波形に合わせて内外へ微かに動かす。樹脂が細かな動きに追従しにくく高音が弱いため、印刷時に高音を強調して補った。軸のぶれを抑え、粘着ゴムで針の余分な振動を減らして改良。線の間隔を詰め、回転数を570rpmから300rpmに下げることで、収録時間を約25秒から最大約70秒に延ばした。",
+    "evaluationImpact": "溝を後から削るのではなく、造形の工程そのもので音を書き込む点が新しく、音を出力できる立体物に置き換える手法として他の制作にも応用の余地がある。作者自身は「音を記録する最良の方法ではない」としつつ、3Dプリント物としては良い出来だと評価している。再生機の設計データと音声変換プログラムはPatreonの有料支援者に共有され、技術系メディアのHackadayやFabSceneが紹介した。",
+    "relatedWorks": [
+      {
+        "title": "I 3D Printed My Voice!（Unnecessary Automation）",
+        "description": "本事例の製作過程と再生の様子を公開した動画。",
+        "url": "https://www.youtube.com/watch?v=5O_xlzWCqns"
+      },
+      {
+        "title": "3D Printing The FDM Version Of Wax Audio Cylinders（Hackaday）",
+        "description": "本事例を蝋管レコードのFDM版として紹介し、針とピックアップの工夫を解説した記事。",
+        "url": "https://hackaday.com/2026/12/21/3d-printing-the-fdm-version-of-wax-audio-cylinders"
+      },
+      {
+        "title": "Gakken Cup Phonograph Kit",
+        "description": "プラスチックカップに針で音を刻んで再生する、円筒式録音の工作キット。",
+        "url": "https://makezine.com/article/maker-news/building-the-gakken-cup-p/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/3D",
+      "Tech/Audio",
+      "Tech/Device",
+      "Form/Product"
+    ],
+    "gateCriterion": "C",
+    "sourceId": "",
+    "gateTier": "accept",
+    "discoveryLens": 4
+  },
+  {
+    "id": "peugeot-e-208-gti-if-you-know-you-know-2026",
+    "title": "Peugeot E-208 GTi「If You Know, You Know」（隠しレースネタを当てるコンテスト）",
+    "summary": "街の日常風景にモータースポーツの小ネタを忍ばせ、分かる人だけに通じる合図でEV版GTiを告知した。",
+    "client": "Peugeot",
+    "agency": "",
+    "categories": [
+      "カルチャーインサイト",
+      "コンテンツ革新"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州",
+      "グローバル"
+    ],
+    "link": "https://musebyclios.com/advertising/race-to-identify-the-visual-puns-hyping-peugeots-e-208-gti/",
+    "thumbnail": "https://i.ytimg.com/vi/bGaV1xyI7SI/hqdefault.jpg",
+    "videoId": "bGaV1xyI7SI",
+    "overview": "PeugeotがEVの新型E-208 GTiで展開した「If You Know, You Know」。BETC Paris／BETC Fullsixが手がけた。ドライバーが街を走ると、しぐさや色、状況、街角の細部にモータースポーツを思わせる要素が次々と現れる。映像は60秒・30秒・20秒で、テレビとデジタルに加え、プレスと屋外広告でも展開する。",
+    "background": "PeugeotのGTiには40年以上にわたるファンがおり、本作はその間で通じ合う一体感を題材にしている。E-208 GTiはGTiの名を冠する初の完全電気自動車で、Muse by Cliosは5年ぶりのGTi復活と伝える。代理店のCCOステファン・ジベラスは、GTiの3文字の意味を知る人に向けることを狙いとして語っている。",
+    "execution": "監督はTorben Kjelstrup、制作はSoldats。バルセロナで3日間撮影した。歩道、カフェ、市場、バルコニーなどにレースを想起させる要素を配置し、ドライバーは気づいて微笑むだけで、周囲も大げさに演じない。説明を抑え、観る側が気づく余地を残した。SNSではBETC Fullsixが各媒体向けに展開する。",
+    "evaluationImpact": "車の性能を前面で語る代わりに、ファンが共有する知識そのものを表現の核にし、街をレース好きの遊び場に変えて見せた点が特徴。分かる人だけが反応できる仕掛けは、長い歴史を持つブランドの復活告知に応用できる。Muse by Cliosは、視覚的な言葉遊びを余計な要素なしで際立たせた演出を紹介している。",
+    "relatedWorks": [],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Film",
+      "Theme/Mobility",
+      "Theme/Sports"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "muse-by-clio",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
     "id": "dredged-silt-tested-as-raw-material-for-concrete-and-bricks",
     "title": "Dredged Silt Tested as Raw Material for Concrete and Bricks（Blauwe Bagger BlueBox）",
     "summary": "浚渫土を水底調査データと買い手仕様で照合し、コンテナ型ユニットで現地分離してセメント代替の焼成粘土やレンガ原料にする",
