@@ -1,7 +1,84 @@
 {
   "version": 1,
-  "statusAsOf": "2026-12-27",
+  "statusAsOf": "2026-12-28",
   "items": [
+    {
+      "id": "2027-gyre-gallery-kobayashi-nanao-hole",
+      "slug": "2027-gyre-gallery-kobayashi-nanao-hole",
+      "title": "小林七生 HOLE: Mechanism of Creation 穴 -創造の構造-",
+      "artists": [
+        "小林七生"
+      ],
+      "venue": "GYRE GALLERY",
+      "venueType": "gallery",
+      "prefecture": "東京都",
+      "city": "渋谷区",
+      "startDate": "2027-01-16",
+      "endDate": "2027-03-28",
+      "status": "upcoming",
+      "admission": "UNKNOWN",
+      "tags": [
+        "installation",
+        "sculpture"
+      ],
+      "score": 60,
+      "matchReason": "穴・糸・水による通過と循環を展示空間全体で体験させる彫刻・インスタレーションの個展で、会場はウォッチ対象のGYRE GALLERY。2027年2月12日には小林七生と池上高志のトークが予定されている。",
+      "sources": [
+        {
+          "name": "小林七生 HOLE: Mechanism of Creation 穴 -創造の構造-",
+          "url": "https://gyre-omotesando.com/artandgallery/kobayashi-nanao-hole/",
+          "kind": "official"
+        },
+        {
+          "name": "GYRE ART",
+          "url": "https://gyre-omotesando.com/art/",
+          "kind": "listing"
+        }
+      ],
+      "link": "https://gyre-omotesando.com/artandgallery/kobayashi-nanao-hole/",
+      "thumbnail": "/thumbnails/exhibition/2027-gyre-gallery-kobayashi-nanao-hole.jpg",
+      "addedAt": "2026-12-28T01:46:04.319Z",
+      "origin": "auto",
+      "highlight": false
+    },
+    {
+      "id": "2027-tottori-moa-ochiai-yoichi-null-manyoshu",
+      "slug": "2027-tottori-moa-ochiai-yoichi-null-manyoshu",
+      "title": "落合陽一　ﾇﾙ葉集是何物耶：ぬるぬると とぎすりみがく いなばすな いやしけ吉事 万代の祈り",
+      "artists": [
+        "落合陽一"
+      ],
+      "venue": "鳥取県立美術館",
+      "venueType": "museum",
+      "prefecture": "鳥取県",
+      "city": "倉吉市",
+      "startDate": "2027-04-29",
+      "endDate": "2027-06-20",
+      "status": "upcoming",
+      "admission": "一般1,500円（予定）",
+      "tags": [
+        "media_art"
+      ],
+      "score": 70,
+      "matchReason": "メディアアーティスト落合陽一が、鳥取でのリサーチをもとに詩歌・宗教・テクノロジーを横断するデジタル作品を発表する美術館個展。",
+      "sources": [
+        {
+          "name": "鳥取県立美術館",
+          "url": "https://tottori-moa.jp/exhibition/view/ochiaiyouichi/",
+          "kind": "official"
+        },
+        {
+          "name": "Tokyo Art Beat",
+          "url": "https://www.tokyoartbeat.com/articles/-/featured-exhibitions-in-2027-japan-news-202612",
+          "kind": "news"
+        }
+      ],
+      "link": "https://tottori-moa.jp/exhibition/view/ochiaiyouichi/",
+      "thumbnail": "/thumbnails/exhibition/2027-tottori-moa-ochiai-yoichi-null-manyoshu.jpg",
+      "addedAt": "2026-12-28T01:43:15.627Z",
+      "origin": "auto",
+      "highlight": false
+    },
     {
       "id": "2027-moto-eigakan-noema-noesis-membrane",
       "slug": "2027-moto-eigakan-noema-noesis-membrane",
@@ -901,7 +978,7 @@
       "city": "津市",
       "startDate": "2026-09-01",
       "endDate": "2026-12-27",
-      "status": "ongoing",
+      "status": "ended",
       "admission": "一般310円",
       "tags": [
         "video_art",
@@ -1485,7 +1562,7 @@
       "city": "渋谷区",
       "startDate": "2026-12-04",
       "endDate": "2026-12-27",
-      "status": "ongoing",
+      "status": "ended",
       "admission": "UNKNOWN",
       "tags": [
         "media_art",
