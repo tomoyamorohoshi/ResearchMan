@@ -1,5 +1,166 @@
 [
   {
+    "id": "gnm-body-gnm-head-prediction",
+    "title": "GNM Body（プレビュー）／GNM Head Prediction",
+    "org": "Google",
+    "type": "Research",
+    "domains": [
+      "Motion/Body",
+      "Spatial/3D",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "体・顔・手を数値で自由に変えられる「デジタル人体のひな形」をGoogleが公開。写真や動画から頭部の3Dと表情データを作るツールも同時に出た。",
+    "point": "体型、顔立ち、表情、ポーズを数値のつまみで別々に調整できる3D人体モデルです。体・顔・指に加えて、眼球、歯、舌まで1体にまとまっています。骨の長さと肉付きを分けて指定できるので、「脚だけ長い人」「同じ骨格で体格違い」といった作り分けがしやすいのが強みです。先に公開された頭部版の予測ツールを使うと、普通の写真や単眼カメラの動画から顔の3D形状と表情を推定し、XR機器で使われる68種類の表情パラメータ（OpenXR）に変換できます。商用利用できるライセンスなので、来場者の表情で動くキャラクター展示、体型の違いを反映するバーチャル試着の土台、大勢の多様な人物を自動生成する群衆映像などに応用できそうです。これまで定番だった研究用の人体モデルは商用利用に別途手続きが必要なものもあり、広告案件で使いやすい選択肢が増えた意味は大きいです。",
+    "detail": "仕組みは「粘土の人形に、たくさんのつまみが付いている」とイメージすると分かりやすいです。約3万7千の頂点でできた基本の体を、体型などの個人差352項目、表情383項目、関節の動き195項目の数値で変形させます。腕や脚をひねった時に肉が雑巾のように絞れて潰れないよう、補助の関節も入っています。\n\n従来の体全体のモデルと比べると、骨格と軟らかい組織を分離している点と、頭部版と表情データを共通で使える点が特徴です。予測ツール側は、顔の上の729個の目印を見つけ、3D形状を推定して微調整し、表情パラメータに変換する4段階の処理です。\n\n使うにはPython 3.12以上の環境とプログラミングの知識が必要で、モデルは初回実行時に自動でダウンロードされます。無料です。注意点として、体のモデルはプレビュー版で、深く曲げた関節が不自然になることがあります。髪、服、肌の色や質感は含まれません。学習データは北米と欧州の成人が中心です。また、写真から推定できるのは現時点では頭部だけで、全身の動きを撮るツールではありません。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "ok",
+      "note": "コードと公開モデルの重みはApache 2.0で、商用利用も可能。依存するソフトは各自のライセンスに従う。個人の特定を目的とした利用は想定されていない。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/google/GNM"
+      },
+      {
+        "kind": "project",
+        "url": "https://google.github.io/GNM/"
+      },
+      {
+        "kind": "project",
+        "url": "https://google.github.io/GNM/body/index.html"
+      },
+      {
+        "kind": "product",
+        "url": "https://huggingface.co/google/gnm-v4"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/gnm-body-gnm-head-prediction.jpg",
+    "relatedWorks": [
+      {
+        "title": "SMPL-X",
+        "description": "体・手・顔をまとめて扱う研究分野の定番人体モデル（研究用ライセンス）",
+        "url": "https://smpl-x.is.tue.mpg.de/"
+      },
+      {
+        "title": "MHR (Momentum Human Rig)",
+        "description": "Metaが公開した、体型・ポーズ・表情を操作できるApache 2.0の人体モデル",
+        "url": "https://github.com/facebookresearch/MHR"
+      },
+      {
+        "title": "Anny",
+        "description": "乳児から高齢者までの体型を扱える、NAVERの人体メッシュモデル",
+        "url": "https://github.com/naver/anny"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "baku",
+    "title": "Baku",
+    "org": "anomalyco",
+    "type": "Tool",
+    "domains": [
+      "AI/Agents",
+      "CreatorTools",
+      "Spatial/3D"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "AIエージェントが直接操作することを前提にした「画面のないBlender」。編集、巻き戻し、プレビュー書き出しをAI任せにできる。",
+    "point": "3D制作ソフトBlenderを、人がマウスで触る画面なしで、AIが命令文を送って動かせるようにしたツールです。AIには何でもできるPythonではなく、できることを絞った専用の言語（Psychoscript）で書かせます。そのため勝手にパソコン内のファイルを触る心配が小さく、失敗してもその直前の状態にぴったり戻せます。Blenderは起動したまま待機するので、毎回立ち上げ直す待ち時間もありません。「編集する、複製を保存する、プレビュー画像を作る、記録を残す」を1回の指示でまとめて実行できます。広告制作なら、商品の色違いや配置違いの3D画像を大量に作る、絵コンテ段階のカメラ案をAIに何通りも出させる、来場者の言葉に合わせて3Dの場面を組み替える体験の裏側に使う、といった使い方が考えられます。",
+    "detail": "仕組みは「Blenderを裏方の職人として常駐させ、AIが注文票を渡す」イメージです。AIは、コマンド（ba）かMCP（AIと外部ツールをつなぐ共通の差し込み口）を通して注文します。3Dファイルごとに専用のBlenderが1つ動き、時間のかかる本番の描画は別の描画担当に分けて実行します。使っていない別のパソコンに描画を手伝わせる機能もあります。\n\n従来のAI×Blender連携は、人が開いているBlenderに追加プログラムを入れ、AIが書いたPythonをそのまま実行する形が一般的でした。Bakuは画面なしで動くことと、実行できる範囲の制限、正確な巻き戻しを最初から組み込んでいる点が違います。\n\nLinux、Apple製チップのMac、Windows（64bit）に対応し、公式の1行コマンドで導入できます。無料で、GPUがなくても編集と描画ができます。必要なのはターミナル操作と、指示を出すAIエージェント（その利用料は別）です。公開から日が浅く、12月中旬だけで何度も版が更新されているため、仕様が変わる可能性があります。",
+    "license": {
+      "spdx": "GPL-3.0-or-later",
+      "commercial": "conditional",
+      "note": "無料で業務にも使えるが、改変したものや組み込んだものを配布する場合はGPLの条件（ソース公開など）が適用される。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/anomalyco/baku"
+      },
+      {
+        "kind": "product",
+        "url": "https://github.com/anomalyco/baku/releases"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/baku.jpg",
+    "relatedWorks": [
+      {
+        "title": "MCP for Blender (blender-mcp)",
+        "description": "起動中のBlenderをAIから操作する、定番のコミュニティ製連携ツール",
+        "url": "https://github.com/ahujasid/blender-mcp"
+      },
+      {
+        "title": "Psychoscript",
+        "description": "Bakuが採用する、外部へのアクセスを制限して安全に実行するJavaScript系の実行環境",
+        "url": "https://github.com/anomalyco/psychoscript"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "jit-world",
+    "title": "JiT-World (Just-in-Time Worlds)",
+    "org": "Tencent ARC",
+    "type": "Research",
+    "domains": [
+      "AI/Agents",
+      "GenVideo"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "歩いて進むほど、AIエージェントが先の街や人物を組み立て、映像AIがそれを描く「必要になった時に作られる仮想世界」。",
+    "point": "利用者が進もうとする先を、AIが直前に作り足していく仕組みです。プログラムを書くAIが、建物や人物の位置と大きさを「3Dの箱」として置き、登場人物が歩く、物を運ぶ、話すといった行動もプログラムにします。映像AIは、その箱を手がかりに実写のような映像を描きます。画面の外にいる人物も裏で行動を続けるので、戻ってくると状況が変わっています。映像AIだけでは苦手な「さっきと同じ場所に戻ると別物になる」という問題に正面から取り組んでいます。体験づくりでは、来場者の行き先や選択で街が育つインタラクティブ映像、ブランドの世界を歩き回れる展示、撮影前に人の動きとカメラを試す簡易プレビジュアライゼーション（事前の映像化）などに使えそうです。",
+    "detail": "舞台にたとえると、AIの演出家が段ボール箱で立ち位置を決め、台本を管理する係が誰がどこにいるかを覚え、映像AIという美術班が箱を本物らしく塗る分担です。カメラから見える箱を平面の枠に変換し、説明文、最初の1枚の画像、過去の映像と合わせて、17コマずつ映像を生成します。\n\n細かい3Dモデルを作らず箱だけで指示するのが従来との違いです。96個の物がある場面で、AIが書く量は簡易な立体モデルなら11,214トークン（文章量の単位）なのに対し、箱なら981で済むと報告されています。学習にも3Dデータは使わず、約10万本の一般的な動画で訓練しています。\n\n使うにはLinuxとNVIDIAのGPU（1枚または4枚構成）、土台となる映像モデルMiniMax-H3と追加の重み、DeepSeekのAPIキー（有料）が必要です。最初の1枚を画像生成で作る場合はOpenRouterのキーも使います。速度の報告は、GPU4枚で17コマに約1.3秒です。エンジニア向けの研究公開で、手軽に試せるアプリではありません。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "conditional",
+      "note": "コードはApache 2.0。動画生成の土台となるMiniMax-H3などの重みは別ライセンス（MiniMax H3 Community License）で、地域によって申請が必要な場合がある。商用利用の前に条文の確認が必要。"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/TencentARC/JiT-World"
+      },
+      {
+        "kind": "project",
+        "url": "https://volcverse.github.io/JiT-World/"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.22951"
+      },
+      {
+        "kind": "product",
+        "url": "https://huggingface.co/TencentARC/JiT-World"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/jit-world.jpg",
+    "relatedWorks": [
+      {
+        "title": "HY-WorldPlay",
+        "description": "キー操作で歩き回れる映像を生成する、Tencentのインタラクティブ世界モデル",
+        "url": "https://github.com/Tencent-Hunyuan/HY-WorldPlay"
+      },
+      {
+        "title": "LingBot-World",
+        "description": "動画生成を土台にした、操作できる世界シミュレーターのOSS",
+        "url": "https://github.com/Robbyant/lingbot-world"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "oscilla",
     "title": "Oscilla",
     "org": "Oscilla contributors(Oscilla-Sound)",
