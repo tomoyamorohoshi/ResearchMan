@@ -1,5 +1,123 @@
 [
   {
+    "id": "the-adhd-simulator-2026",
+    "title": "The ADHD Simulator",
+    "summary": "コーヒーを淹れる日常動作に気が散る刺激や侵入思考を割り込ませ、ADHDの内側を操作で体験させる記者製作のインタラクティブ。",
+    "client": "The Straits Times",
+    "agency": "The Straits Times（ADHD当事者の記者チーム。当事者20人の協力）",
+    "categories": [
+      "社会包摂",
+      "コンテンツ革新"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "アジア"
+    ],
+    "link": "https://flowingdata.com/2026/12/21/adhd-simulator-demonstrates-what-it-feels-like/",
+    "thumbnail": "/thumbnails/the-adhd-simulator-2026.jpg",
+    "videoId": "",
+    "overview": "シンガポールの新聞The Straits Timesが公開したインタラクティブ作品。「コーヒーを淹れる」という日常作業を進めようとすると、気を散らす刺激や侵入思考が次々に割り込み、作業が思うように進まない。ADHDがどんな感覚かを、説明文ではなく操作そのものの体験として伝える。",
+    "background": "Kotakuによれば、制作したのはADHDの診断を受けた記者たちである。記者は、ADHDの頭の中で起きていることを友人や家族に言葉で説明するのは難しいと感じていた。そこで文章ではなくインタラクティブという形式を選んだ。制作にはシンガポールの当事者20人が協力した。",
+    "execution": "題材は誰にとっても身近なコーヒーを淹れる朝の手順である。進行の途中で気が散る刺激や侵入思考が割り込み、プレイヤーは手順をスムーズに進められない。診断ツールではなく、日常の中で注意が奪われる感覚を体験させる作りである。当事者20人の協力で、内容の実感との一致を高めている。",
+    "evaluationImpact": "ADHD当事者がKotakuで、コーヒーの手順は自分の朝の様子を正確に切り取っていると述べた。多くの利用者が家族や身近な人に共有する意向を示したと同記事は伝える。FlowingDataの筆者も、このシミュレーターでADHDへの理解が深まったと記している。言葉で伝えにくい内的体験を操作に置き換える手法は、他の領域にも転用しやすい。なお受賞は確認できなかった。",
+    "relatedWorks": [
+      {
+        "title": "ADHD Simulator（Kotakuの紹介記事）",
+        "description": "記者と当事者20人による制作経緯と、利用者の反応を伝える記事",
+        "url": "https://kotaku.com/viral-sim-shows-what-its-really-like-living-with-adhd-2001009973"
+      },
+      {
+        "title": "ADHD Simulator Allows Players to Experience What Living With ADHD Can Feel Like",
+        "description": "同作を紹介するPlayer Oneの記事",
+        "url": "https://www.player.one/adhd-simulator-allows-players-experience-what-living-adhd-can-feel-like-164883"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Website",
+      "Theme/Health",
+      "Theme/SocialGood"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "flowingdata",
+    "gateTier": "accept",
+    "discoveryLens": 2
+  },
+  {
+    "id": "out-of-reach-2026",
+    "title": "Out of Reach（スマホのフラッシュを電球にするデスクランプ）",
+    "summary": "スマホを磁気充電台に置くと、背面のフラッシュがそのままデスクランプの光源になるコンセプト。",
+    "client": "",
+    "agency": "",
+    "categories": [
+      "テクノロジー×アイデア"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://creapills.com/lampe-bureau-smartphone-flash-out-of-reach-20261215",
+    "thumbnail": "/thumbnails/out-of-reach-2026.jpg",
+    "videoId": "",
+    "overview": "「Out of Reach（OOR）」は、スマートフォンをランプヘッドとして使うデスクランプのコンセプトです。スタンドに電球は入っていません。スマホを立てて置くと充電され、背面のフラッシュライトが机を照らします。Yanko Design が2026年12月11日に紹介しました。製品化は確認できず、コンセプト段階とみられます。",
+    "background": "一般的なデスクランプは、スマホ用の充電機能を後から足したものが多くあります。OORはこの関係を逆にしました。手元のスマホが持つ光源とバッテリーを使い、ランプ側からは電球を取り除いています。クライアントと制作者は、今回の検索では確認できませんでした。",
+    "execution": "スタンド上部の青い円盤に、磁気式の充電パッド（Stack MagFit）が入っています。パッドはスマホ背面の中央に当たり、カメラとフラッシュは覆いません。スマホの画面を上に向けて置くと、充電しながらフラッシュで机を照らせます。電源コードはスタンドの下から出ます。フラッシュの点灯はユーザーが自分でオンにする必要があります。",
+    "evaluationImpact": "スマホの充電中の置き場所を、そのまま光源に変えたところが新しい点です。一方で課題もあります。iPhoneは温度が上がると、充電を遅くしたり止めたり、フラッシュを無効にしたりすることがあります。Yanko Designは、OORが必ず過熱するとは限らないと論じています。実際に使い続けられるかは未確認です。受賞や量産の情報は確認できていません。",
+    "relatedWorks": [],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/Device",
+      "Form/Product"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "creapills",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "my-art-dot-2026",
+    "title": "MY ART DOT",
+    "summary": "カメラ映像から推定した脈拍のゆらぎで選んだ絵の光の粒を変化させ、その人だけの光のアートカードにする参加型体験。",
+    "client": "東京建物 / HERALBONY",
+    "agency": "Dentsu Lab Tokyo / STARRYWORKS",
+    "categories": [
+      "テクノロジー×アイデア",
+      "空間体験"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "国内"
+    ],
+    "link": "https://dentsulab.tokyo/works/my-art-dot/",
+    "thumbnail": "/thumbnails/my-art-dot-2026.jpg",
+    "videoId": "",
+    "overview": "東京建物とHERALBONYが2026年11月5〜8日に開いた回遊型アートイベント「TOKYO ART DOTS」内の参加型コンテンツ。体験者は絵を選び、「豊かさ」をめぐる問いに向き合う中で身体のわずかな反応からその人だけの「ドット」が生成される。完成したドットはカードとして持ち帰れ、会場のスクリーンでは集まったドットが大きな一つの光になる。参加は無料・予約不要。",
+    "background": "TOKYO ART DOTSは東京建物とHERALBONYの共催で、東京駅前のトフロム八重洲タワーを主会場に八重洲・日本橋・京橋・銀座を巡る形で開かれた。主会場には明治・大正、昭和、平成、令和の4つの時代をテーマにしたアートブースが並び、MY ART DOTは令和のブースに置かれた。公式サイトは、自分の個性を発見するための仕掛けとして位置づけている。",
+    "execution": "体験者は作品を選び、問いに向き合う。ユーザー提供資料によると、カメラ映像から顔の微細な色変化で脈波を推定する方式(rPPG)で脈拍と間隔のゆらぎを捉え、選んだ絵の配色に重ねて粒子の大きさ・動き・光を変えるという。結果は個人用の光のアートカードになり、会場の大型ディスプレイでは全員分が一つの光に合流する。制作はDentsu Lab TokyoとSTARRYWORKSとされる(クレジットは本検索では未確認)。",
+    "evaluationImpact": "生体の揺らぎという本人にしか出せない値を、選んだ絵の色と結びつけて視覚化し、個性を一枚の光にする点が評価できる。個々のドットが会場の大画面で一つの光になる構成は、個人の違いと一体感を同時に見せる。技術の詳細や数値的な成果は今回の検索では確認できず、受賞も確認できていない。",
+    "relatedWorks": [],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/Data",
+      "Form/Installation",
+      "Form/Event",
+      "Theme/Art"
+    ],
+    "gateCriterion": "C",
+    "sourceId": "dentsulabtokyo",
+    "gateTier": "accept",
+    "discoveryLens": 4
+  },
+  {
     "id": "walls-of-change-2026",
     "title": "Walls of Change",
     "summary": "約14mの家の壁画の色を通行人が部屋ごとに選び、白壁好きの街に色を試させた屋外施策。",

@@ -545,5 +545,98 @@
         "note": "official:needs_manual"
       }
     ]
+  },
+  {
+    "id": "out-of-reach-2026",
+    "title": "Out of Reach（スマホのフラッシュを電球にするデスクランプ）",
+    "link": "https://creapills.com/lampe-bureau-smartphone-flash-out-of-reach-20261215",
+    "date": "2026-12-29",
+    "attempts": 3,
+    "history": [
+      {
+        "date": "2026-12-16",
+        "tried": [],
+        "queries": [],
+        "note": "rescue-cap"
+      },
+      {
+        "date": "2026-12-26",
+        "tried": [
+          {
+            "stage": "standard",
+            "kind": "official_page",
+            "url": "https://www.designburger.com/dailyobjects-reimagine/",
+            "result": "policy:not-official"
+          }
+        ],
+        "queries": [
+          "[standard] \"Out of Reach\" desk lamp phone flash lightbulb 2026",
+          "[standard] lamp uses smartphone flashlight as bulb \"Out of Reach\" campaign screen time agency",
+          "[standard] Liam de la Bedoyere boredeye \"Out of Reach\" lamp",
+          "[standard] \"Out of Reach\" OR \"OOR\" Liam de la Bedoyere behance desk lamp DailyObjects Stack Reimagine",
+          "[standard] DailyObjects Reimagine competition 2026 winners \"Out of Reach\" Design Burger",
+          "[standard] Bored Eye OR DailyObjects OR \"Design Burger\" YouTube \"Out of Reach\" OOR lamp video",
+          "[hard] \"Out of Reach\" lamp smartphone flashlight bulb desk lamp design 2026",
+          "[hard] \"Out of Reach\" lamp phone torch becomes light bulb campaign agency digital detox 2026",
+          "[hard] Bored Eye Liam de la Bedoyere \"Out of Reach\" OOR lamp boredeye.design",
+          "[hard] boredeye \"OOR\" \"Out of Reach\" desk light concept Liam de la Bedoyere Behance OR YouTube",
+          "[hard] Bored Eye Design YouTube OOR Out of Reach phone lamp video Bedoyere",
+          "[youtube] \"Out of Reach\" lamp phone flashlight bulb campaign 2026 desk lamp smartphone",
+          "[youtube] \"Out of Reach\" lamp screen time campaign YouTube 2026 phone as lightbulb",
+          "[youtube] Bored Eye Liam de la Bedoyere \"Out of Reach\" lamp YouTube",
+          "[youtube] \"Bored Eye\" design studio YouTube channel Liam de la Bedoyere video \"OOR\" lamp",
+          "[youtube] Bored Eye YouTube \"Out of Reach\" charging lamp I made a lamp for your phone"
+        ],
+        "note": "official:needs_manual"
+      },
+      {
+        "date": "2026-12-28",
+        "tried": [
+          {
+            "stage": "hard",
+            "kind": "official_page",
+            "url": "https://www.designburger.com/dailyobjects-reimagine/",
+            "result": "policy:not-official"
+          }
+        ],
+        "queries": [
+          "[standard] \"Out of Reach\" desk lamp smartphone flash bulb 2026",
+          "[standard] \"Out of Reach\" lamp phone flashlight campaign agency screen time 2026 press release",
+          "[standard] Liam de la Bedoyere \"Out of Reach\" OOR lamp Bored Eye Design",
+          "[standard] boredeye.design \"Out of Reach\" lamp DailyObjects Stack",
+          "[standard] \"Out of Reach\" OOR lamp Liam de la Bedoyere video Bored Eye youtube",
+          "[hard] \"Out of Reach\" lamp smartphone flashlight bulb desk lamp campaign 2026",
+          "[hard] \"Out of Reach\" lamp phone flash becomes light bulb digital detox design agency",
+          "[hard] スマホのフラッシュライト 電球 デスクランプ 「Out of Reach」 スマホ依存",
+          "[hard] Bored Eye Liam de la Bedoyere \"Out of Reach\" OOR lamp",
+          "[hard] boredeye \"Out of Reach\" desk lamp phone Stack MagFit concept Bored Eye work page",
+          "[hard] DailyObjects Reimagine competition Stack \"Out of Reach\" OOR winner Liam",
+          "[hard] \"Out of Reach\" OOR lamp Bored Eye youtube",
+          "[youtube] \"Out of Reach\" lamp smartphone flashlight desk lamp campaign 2026",
+          "[youtube] \"Out of Reach\" lamp turns phone flashlight into light bulb put your phone away youtube",
+          "[youtube] Liam de la Bedoyere \"Out of Reach\" lamp YouTube",
+          "[youtube] Bored Eye design studio YouTube channel \"Out of Reach\" OOR desk lamp",
+          "[youtube] https://www.youtube.com/results?search_query=%22out+of+reach%22+lamp+bored+eye",
+          "[youtube] \"bored eye\" OR \"boredeye\" youtube lamp design Liam channel phone lamp video 2026"
+        ],
+        "note": "official:needs_manual"
+      },
+      {
+        "date": "2026-12-29",
+        "tried": [],
+        "queries": [
+          "[standard] \"Out of Reach\" desk lamp phone flashlight bulb campaign 2026",
+          "[standard] \"Out of Reach\" lamp smartphone flash light bulb screen time awareness design agency",
+          "[standard] boredeye.design Out of Reach OOR lamp Liam de la Bedoyere",
+          "[hard] \"Out of Reach\" desk lamp phone flash bulb campaign",
+          "[hard] \"Out of Reach\" lamp smartphone flashlight bulb screen time children campaign 2026",
+          "[hard] boredeye.design \"Out of Reach\" lamp iPhone Liam de la Bedoyere",
+          "[youtube] \"Out of Reach\" desk lamp smartphone flashlight bulb campaign",
+          "[youtube] \"Out of Reach\" lamp phone flash youtube campaign 2026",
+          "[youtube] Liam de la Bedoyere \"Out of Reach\" OOR lamp youtube"
+        ],
+        "note": "official:needs_manual"
+      }
+    ]
   }
 ]
