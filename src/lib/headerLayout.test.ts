@@ -5,8 +5,8 @@ import fs from "node:fs";
 const read = (f: string) => fs.readFileSync(f, "utf8");
 const css = () => read("src/app/globals.css");
 
-test("1280〜1379px はロゴを 118px に縮め、タブの左端は変えない", () => {
-  const block = css().match(/@media \(min-width: 1280px\) and \(max-width: 1379\.98px\) \{([\s\S]*?)\n\}/)?.[1] ?? "";
+test("1280〜1439px はロゴを 118px に縮め、タブの左端は変えない", () => {
+  const block = css().match(/@media \(min-width: 1280px\) and \(max-width: 1439\.98px\) \{([\s\S]*?)\n\}/)?.[1] ?? "";
   assert.match(block, /--logo-h: 118px/);
   assert.match(block, /--logo-w: 233\.4px/);
   assert.doesNotMatch(block, /--tab-left/);

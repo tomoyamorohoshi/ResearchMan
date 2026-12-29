@@ -251,7 +251,7 @@ export default function GalleryClient({ cases, categories, years, regions, sourc
         {tabs.length > 0 && (
           <div>
             <div
-              className="max-w-[1600px] mx-auto px-4 flex items-stretch gap-[18px] md:gap-[22px] overflow-x-auto"
+              className="max-w-[1600px] mx-auto px-4 flex items-stretch gap-[18px] md:gap-[22px] overflow-x-auto overflow-y-hidden"
               role="tablist"
               aria-label="リサーチオーダー"
             >
@@ -453,7 +453,7 @@ function TabButton({
       role="tab"
       aria-selected={active}
       onClick={onClick}
-      className={`relative shrink-0 py-2.5 text-[10px] tracking-[0.15em] uppercase font-bold transition-colors border-b-2 -mb-px flex items-center gap-1.5 ${
+      className={`relative shrink-0 py-2.5 text-[10px] tracking-[0.15em] uppercase font-bold transition-colors border-b-2 flex items-center gap-1.5 ${
         active
           ? "text-gray-900 border-gray-900"
           : "text-gray-400 border-transparent hover:text-gray-700"

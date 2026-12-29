@@ -169,8 +169,8 @@ html[data-flip-dir="fade"]::view-transition-new(case-hero) { animation: flip-fad
   }
 }
 
-/* 1280〜1379px: ロゴが「Research」の右でタブ・賞の一覧に重なるので少し縮める */
-@media (min-width: 1280px) and (max-width: 1379.98px) {
+/* 1280〜1439px: ロゴが「Research」の右でタブ・賞の一覧に重なるので少し縮める */
+@media (min-width: 1280px) and (max-width: 1439.98px) {
   .site-header { --logo-h: 118px; --logo-w: 233.4px; }
 }
 /* 768〜839px: タブが 3D MAP に重ならない大きさにする */
