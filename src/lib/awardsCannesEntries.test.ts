@@ -34,15 +34,22 @@ test("既存の Cannes コレクション: slug 一覧と件数が変更前と�
 // fixture の slug を包含する」。awardEntries を適用した年（例: 2025）は、自由記述の award 由来の崩れた
 // コレクション（"2025-|）" 等）が意図どおり消えるため、fixture（変更前の出力）との包含は求めない。
 // slug の先頭 4 桁を年として判定する。
+// 元になった事例が全て awardEntries を持つようになったコレクションも、同じ理由で対象外にする。
 test("getAwardCollections('cannes') は awardEntries 未適用の年については fixture と同じ slug 集合を含む", () => {
   const appliedYears = new Set<string>();
   for (const c of realCases) {
     for (const e of c.awardEntries ?? []) if (e.org === "cannes") appliedYears.add(String(e.year));
   }
+  const withEntries = new Set(realCases.filter((c) => c.awardEntries?.length).map((c) => c.id));
+  const migrated = new Set(
+    getAwardCollectionsFrom(snapshot.map(mk), "cannes")
+      .filter((c) => c.cases.every((x) => withEntries.has(x.id)))
+      .map((c) => `${c.slug}|${c.category}`),
+  );
   const slugs = new Set(getAwardCollections("cannes").map((c) => `${c.slug}|${c.category}`));
   for (const k of Object.keys(expected)) {
     const year = k.slice(0, 4);
-    if (appliedYears.has(year)) continue;
+    if (appliedYears.has(year) || migrated.has(k)) continue;
     assert.ok(slugs.has(k), `${k} が消えている`);
   }
 });

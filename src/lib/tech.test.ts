@@ -4,11 +4,11 @@ import assert from "node:assert/strict";
 import { getTechById } from "./tech";
 
 test("非ASCII id を生の文字列で引ける", () => {
-  assert.equal(getTechById("80億分の1")?.id, "80億分の1");
+  assert.equal(getTechById("physarum-polycephalumによる東京鉄道網再現実験")?.id, "physarum-polycephalumによる東京鉄道網再現実験");
 });
 
 test("パーセントエンコードされた slug でも引ける", () => {
-  assert.equal(getTechById(encodeURIComponent("80億分の1"))?.id, "80億分の1");
+  assert.equal(getTechById(encodeURIComponent("physarum-polycephalumによる東京鉄道網再現実験"))?.id, "physarum-polycephalumによる東京鉄道網再現実験");
 });
 
 test("不正なエンコードや未知の id は undefined", () => {
