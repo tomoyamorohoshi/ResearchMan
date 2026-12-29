@@ -36307,5 +36307,203 @@
         "desc": "3Dスキャンした景色の中の物を、クリックで削除や差し替えできる道具。"
       }
     ]
+  },
+  {
+    "id": "2026-12-29-1",
+    "date": "2026-12-29",
+    "title": "芸術祭の月と塩を振動で聴く",
+    "pattern": "文脈×技術",
+    "seed": "瀬戸内の「月と塩をめぐる３つの作品」の塩の結晶や海面の微細な揺れを、Event Topology-based Visual Vibrometerで読み取り、来場者には聞こえない「塩の鳴る音」として会場に響かせたら、作品が時間とともに奏でる音楽になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "setouchi-2019-sm06",
+        "title": "月と塩をめぐる３つの作品",
+        "desc": "月と塩を主題にした3点構成の作品を、沙弥島でレオニート・チシコフが展開した芸術祭の出品作。"
+      },
+      {
+        "type": "tech",
+        "id": "event-topology-based-visual-vibrometer",
+        "title": "Event Topology-based Visual Vibrometer",
+        "desc": "高速のイベントカメラの映像から、物体の微細な振動を音として復元して取り出す計測技術。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-29-2",
+    "date": "2026-12-29",
+    "title": "病室の孤独をPSDキャラが見守る",
+    "pattern": "文脈×技術",
+    "seed": "Mamás en Acciónの「Solo en el Hospital」の付き添いのいない入院児に、PuppetLoomで呼吸・視線・口パクをする2Dキャラを寄り添わせ、病室のタブレットに「ずっとそばにいる子」を置いたら、寄付の動機が体感として伝わるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "solo-en-el-hospital-mam-s-en-acci-n-2026",
+        "title": "Solo en el Hospital（Mamás en Acción）",
+        "desc": "付き添いのいない入院児の孤独を『ホーム・アローン』風に描き、寄付を呼びかけた広告。"
+      },
+      {
+        "type": "tech",
+        "id": "puppetloom",
+        "title": "PuppetLoom",
+        "desc": "層分けしたキャラのPSDを自動で動かせる状態にし、画面上で呼吸や視線や口パクをさせるツール。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-29-3",
+    "date": "2026-12-29",
+    "title": "福祉施設の香りを折り紙パネルに",
+    "pattern": "文脈×技術",
+    "seed": "光明市の高齢者福祉施設「SOHADAM SOOP」の記憶を呼ぶ香りの庭に、SonoFoldの折り紙音響パネルを加え、香りごとに残響や吸音を変えたら、嗅覚と聴覚で「その場所の記憶」を設計できるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "sohadam-soop-garden-of-memory-if-2026",
+        "title": "SOHADAM SOOP, GARDEN OF MEMORY AND EXPERIENCE",
+        "desc": "専用に作った香りで記憶や感情を呼び起こす、高齢者福祉施設の感覚の庭。"
+      },
+      {
+        "type": "tech",
+        "id": "sonofold",
+        "title": "SonoFold",
+        "desc": "狙った周波数の音を吸ったり遮ったりする折り紙構造を、フェルトのレーザーカットで作れる音響パネル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-29-4",
+    "date": "2026-12-29",
+    "title": "字幕に感情の音色を持たせる",
+    "pattern": "文脈×技術",
+    "seed": "Caption with Intentionの感情を伝える動的字幕を、HS-TasNetの23msリアルタイム音源分離と結び、ボーカルやドラムなど楽器ごとに字幕の色や動きを変えたら、ろう者にも音楽ライブの重層感が届くかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "caption-with-intention-2025",
+        "title": "Caption with Intention",
+        "desc": "色・タイミング・動きで感情や話者を伝え、ろう者・難聴者の視聴体験を変えた動的字幕の仕組み。"
+      },
+      {
+        "type": "tech",
+        "id": "hs-tasnet",
+        "title": "HS-TasNet",
+        "desc": "ボーカルやドラムなどを約23ミリ秒の遅れでリアルタイムに分けて取り出す音源分離のAIモデル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-29-5",
+    "date": "2026-12-29",
+    "title": "配送の点を音のシンセに変換",
+    "pattern": "技術×技術",
+    "seed": "AutoSynthのつまみ設定生成と、TiXLの音楽に反応する映像を組み合わせ、「軽やかな走り」といった言葉からシンセ設定と映像を同時に生み、人が後から両方をいじれる共演ツールにできるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "autosynth",
+        "title": "AutoSynth",
+        "desc": "文章や参考音から、完成音でなくシンセサイザーのつまみ設定一式を作り、人が後で調整できるAI。"
+      },
+      {
+        "type": "tech",
+        "id": "tixl",
+        "title": "TiXL（旧称 Tooll3）",
+        "desc": "音楽やMIDIに反応して映像がその場で変わる、無料のリアルタイム・モーショングラフィックス制作ツール。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-29-6",
+    "date": "2026-12-29",
+    "title": "録音から踊るロボットを作る",
+    "pattern": "技術×技術",
+    "seed": "dettatoで録音から楽器別MIDIとドラムMIDIを取り出し、DIRECTの文章指示によるロボットの全身動作に流し込めば、曲のドラムは足踏み、旋律は腕の動きといった「採譜で振り付けるロボット」ができるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "dettato",
+        "title": "dettato",
+        "desc": "録音から楽器ごとのトラックとドラムを分けたMIDIを書き出す、小型のオープンソース採譜ツール。"
+      },
+      {
+        "type": "tech",
+        "id": "direct",
+        "title": "DIRECT (Direct Text-Driven Humanoid Control as Motion Diffusion)",
+        "desc": "文章の指示から人型ロボットの全身の動きを一段階で生成して動かす研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-29-7",
+    "date": "2026-12-29",
+    "title": "欠けた記憶を音楽で埋め直す",
+    "pattern": "転用",
+    "seed": "録音の欠落を同じ曲の別の場所で埋めるSimDPSを、本来の音楽修復ではなく、認知症の方の語りの途切れ部分を、本人の別の語りの断片で埋める「記憶の補修」に転用したら、家族への贈り物になるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "simdps",
+        "title": "SimDPS (Similarity-Guided Diffusion Posterior Sampling for Music Inpainting)",
+        "desc": "曲の数秒〜十数秒の欠けを、同じ曲の似た箇所を手がかりに拡散モデルで自然に埋め直す手法。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-29-8",
+    "date": "2026-12-29",
+    "title": "バグ探しを字幕とジェスチャで",
+    "pattern": "文脈×技術",
+    "seed": "Burger Kingの「Burger Glitch」のバグ探し文化を、PASPAの音声連動ジェスチャ生成に掛け、店頭の画面キャラが話しながら時々身振りを「バグらせる」演出にして、客がその不具合を見つけると割引になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "burger-king-burger-glitch",
+        "title": "Burger Glitch",
+        "desc": "アプリやSNSに仕込んだバグを探すと割引が得られる、バーガーキング・ブラジルの施策。"
+      },
+      {
+        "type": "tech",
+        "id": "paspa",
+        "title": "PASPA",
+        "desc": "音声に合わせた身振り手振りを、1分近い長さでも破綻させずに生成するモーション生成AI。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-29-9",
+    "date": "2026-12-29",
+    "title": "走行距離の点で音楽を描く",
+    "pattern": "自由",
+    "seed": "Enroute identityの走った距離と同じ数の点を、実在しない「走る人の足音の楽譜」として扱い、点の数だけ音符を並べるルールを作ったら、ブランドIDがそのまま街に流れる曲になる、虚構の楽譜の実在化ができるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "enroute-identity-outpace-yourself-2026",
+        "title": "Enroute identity（Outpace Yourself）",
+        "desc": "走行距離と同じ数の点を記号にし、配送進捗にも使うランニング小売のブランドID。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-29-10",
+    "date": "2026-12-29",
+    "title": "瓦解した部品に別の役を与える",
+    "pattern": "自由",
+    "seed": "Jean Couvreur TGVの引退部品を本立てなどに読み替えた発想を、人間の動きデータにも当てはめ、MotionBridgeで引退する職人の所作を取り出して「使われなくなった所作の再利用」としてキャラの動きに再就職させたら、技の保存になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "jean-couvreur-tgv-2026",
+        "title": "Jean Couvreur TGV緊急脱出ハンマーの再生プロダクト",
+        "desc": "引退したTGVの非常用ハンマーを、本立てや照明などに読み替えて再生した製品。"
+      },
+      {
+        "type": "tech",
+        "id": "motionbridge",
+        "title": "MotionBridge",
+        "desc": "手持ちの動画から人の動きを読み取り、3Dや2Dキャラの動きデータに変えるブラウザ上のツール。"
+      }
+    ]
   }
 ]
