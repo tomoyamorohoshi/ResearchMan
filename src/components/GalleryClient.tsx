@@ -8,6 +8,7 @@ import CaseCard from "./CaseCard";
 import CasePanel from "./CasePanel";
 import { useFavorites } from "@/hooks/useFavorites";
 import { useAdmin } from "@/hooks/useAdmin";
+import { useIsPhone } from "@/hooks/useIsPhone";
 import { useTrash } from "@/hooks/useTrash";
 import { useGraphViewTransition } from "@/hooks/useGraphViewTransition";
 import { caseGraphAdapter } from "@/lib/caseGraphAdapter";
@@ -236,15 +237,19 @@ export default function GalleryClient({ cases, categories, years, regions, sourc
   const trashCount = trashMounted ? trashed.size : 0;
   const activeFilterCount = [filters.category, filters.year, filters.region, filters.source, filters.tag].filter(Boolean).length;
 
+  // スマホは右の件数表示を隠し、件数を検索欄の案内文に入れる
+  const isPhone = useIsPhone();
+  const searchPlaceholder = !stillLoading && isPhone ? `Search ${sorted.length.toLocaleString("en-US")} cases` : "Search...";
+
   return (
     <>
       {/* ── コントロールバー ── */}
       <div ref={headerRef} className="border-b border-gray-300 bg-[#eeece7] sticky top-0 z-10">
         {/* リサーチオーダー別タブ */}
         {tabs.length > 0 && (
-          <div className="border-b border-gray-200">
+          <div>
             <div
-              className="max-w-[1600px] mx-auto px-4 flex items-stretch gap-1 overflow-x-auto"
+              className="max-w-[1600px] mx-auto px-4 flex items-stretch gap-[18px] md:gap-[22px] overflow-x-auto"
               role="tablist"
               aria-label="リサーチオーダー"
             >
@@ -262,14 +267,14 @@ export default function GalleryClient({ cases, categories, years, regions, sourc
             </div>
           </div>
         )}
-        <div className="max-w-[1600px] mx-auto px-4 py-3 flex items-center gap-3 flex-wrap">
+        <div className={`max-w-[1600px] mx-auto px-4 py-3 flex items-center gap-3 md:gap-x-[22px] flex-wrap ${isAdmin ? "" : "max-md:flex-nowrap"}`}>
           {/* 検索 */}
           <input
             type="text"
-            placeholder="Search..."
+            placeholder={searchPlaceholder}
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            className="flex-1 min-w-36 max-w-xs bg-transparent border-b border-gray-400 pb-0.5 text-xs text-gray-900 placeholder-gray-400 focus:outline-none focus:border-gray-900 tracking-wide"
+            className={`ctl-search flex-1 ${isAdmin ? "min-w-36" : "min-w-0"} bg-transparent border-b border-gray-400 pb-0.5 text-xs text-gray-900 placeholder-gray-400 focus:outline-none focus:border-gray-900 tracking-wide`}
           />
 
           {/* フィルタートグル */}
@@ -281,8 +286,6 @@ export default function GalleryClient({ cases, categories, years, regions, sourc
           >
             Filter{activeFilterCount > 0 ? ` (${activeFilterCount})` : ""}
           </button>
-
-          <span className="text-gray-300">|</span>
 
           {/* ソート */}
           {(["added", "year", "award"] as SortOrder[]).map((s) => (
@@ -296,8 +299,6 @@ export default function GalleryClient({ cases, categories, years, regions, sourc
               {s === "added" ? "New" : s === "year" ? "Year" : "Award"}
             </button>
           ))}
-
-          <span className="text-gray-300">|</span>
 
           {/* お気に入り・ごみ箱（管理者のみ） */}
           {isAdmin && (
@@ -345,7 +346,7 @@ export default function GalleryClient({ cases, categories, years, regions, sourc
             </>
           )}
 
-          <span className="ml-auto text-[10px] text-gray-400 tabular-nums tracking-wider">
+          <span className="max-md:hidden ml-auto text-[10px] text-gray-400 tabular-nums tracking-wider">
             {sorted.length} items
           </span>
         </div>
@@ -445,7 +446,7 @@ function TabButton({
       role="tab"
       aria-selected={active}
       onClick={onClick}
-      className={`relative shrink-0 px-3 py-2.5 text-[10px] tracking-[0.15em] uppercase font-bold transition-colors border-b-2 -mb-px flex items-center gap-1.5 ${
+      className={`relative shrink-0 py-2.5 text-[10px] tracking-[0.15em] uppercase font-bold transition-colors border-b-2 -mb-px flex items-center gap-1.5 ${
         active
           ? "text-gray-900 border-gray-900"
           : "text-gray-400 border-transparent hover:text-gray-700"

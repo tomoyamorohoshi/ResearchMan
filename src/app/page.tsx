@@ -1,26 +1,18 @@
 import GalleryClient from "@/components/GalleryClient";
-import TopTabs from "@/components/TopTabs";
+import SiteHeader from "@/components/SiteHeader";
 import { ViewModeProvider } from "@/components/ViewModeContext";
 import ViewModeToggle from "@/components/ViewModeToggle";
 import Link from "next/link";
-import RmLogo from "@/components/RmLogo";
 
 export default function Home() {
   return (
     <main className="min-h-screen">
       <ViewModeProvider>
-        {/* ヘッダー */}
-        <header className="border-b border-gray-300 px-4 py-4 max-w-[1600px] mx-auto flex items-end justify-between gap-4">
-          <div>
-            <h1 className="text-2xl font-black tracking-tight text-gray-900 leading-none">
-              <RmLogo />
-            </h1>
-            <p className="text-[10px] tracking-[0.25em] uppercase text-gray-400 mt-1">
-              Creative Case Archive
-            </p>
-          </div>
-          <div className="flex items-end gap-3">
-            <nav className="text-[9px] tracking-widest uppercase text-gray-400 text-right leading-relaxed hidden sm:flex flex-wrap justify-end gap-x-2 gap-y-0.5">
+        <SiteHeader
+          active="cases"
+          viewToggle={<ViewModeToggle />}
+          awards={
+            <nav aria-label="賞の一覧" className="flex flex-wrap items-baseline gap-x-[9px] text-[9px] tracking-widest uppercase leading-none text-gray-500">
               {[
                 { href: "/awards/cannes", label: "Cannes Lions" },
                 { href: "/awards/dad",    label: "D&AD"         },
@@ -30,7 +22,7 @@ export default function Home() {
                 { href: "/awards/ars",    label: "Ars Electronica" },
                 { href: "/awards/setouchi", label: "瀬戸内国際芸術祭" },
               ].map((item, i, arr) => (
-                <span key={item.href} className="flex items-center gap-x-2">
+                <span key={item.href} className="flex items-baseline gap-x-[9px]">
                   <Link
                     href={item.href}
                     className="hover:text-gray-900 transition-colors"
@@ -41,14 +33,8 @@ export default function Home() {
                 </span>
               ))}
             </nav>
-            <ViewModeToggle />
-          </div>
-        </header>
-
-        {/* Case Study / Technology 大分類タブ */}
-        <div className="border-b border-gray-300 bg-[#eeece7]">
-          <TopTabs active="cases" />
-        </div>
+          }
+        />
 
         <GalleryClient />
       </ViewModeProvider>

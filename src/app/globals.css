@@ -49,3 +49,145 @@ html[data-flip-dir="fade"]::view-transition-new(case-hero) { animation: flip-fad
 @media (prefers-reduced-motion: reduce) {
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation-duration: 0s !important; animation-delay: 0s !important; }
 }
+/* 大分類ページのヘッダー（SiteHeader / TopTabs）。
+   縦の基準線 = 人の足元・Man の下端・タブ文字の下端・3D MAP の下端。 */
+
+/* スマホ（767px以下）: ロゴ74px・高さ110px。タブは3段×2列。
+   375px 未満では --u を縮めて全体を比例で小さくする */
+.site-header {
+  --u: min(1px, calc(100vw / 375));
+  --logo-h: calc(74 * var(--u));
+  --logo-w: calc(146.4 * var(--u));
+  --col1: calc(16px + var(--logo-w) + 30 * var(--u));
+  --col2: calc(var(--col1) + 108 * var(--u));
+  position: relative;
+  max-width: 1600px;
+  margin: 0 auto;
+  height: calc(110 * var(--u));
+}
+.sh-logo {
+  position: absolute;
+  left: 16px;
+  top: calc(18 * var(--u));
+  width: var(--logo-w);
+  height: var(--logo-h);
+}
+/* 下端 = 文字のベースライン（y が下に出る字は枠の外に描く） */
+.sh-tabs svg {
+  height: 1em;
+  overflow: visible;
+}
+.sh-tabs a {
+  position: absolute;
+  left: var(--col1);
+  height: max(24px, calc(28 * var(--u)));
+  font-size: calc(20 * var(--u));
+  color: #6b7280;
+  transition: color 0.15s;
+}
+.sh-tabs a:nth-child(1), .sh-tabs a:nth-child(4) { top: calc(12 * var(--u)); }
+.sh-tabs a:nth-child(2), .sh-tabs a:nth-child(5) { top: calc(42 * var(--u)); }
+.sh-tabs a:nth-child(3) { top: calc(72 * var(--u)); }
+.sh-tabs a:nth-child(n + 4) { left: var(--col2); }
+.sh-tabs a:hover, .sh-tabs a[aria-current="page"] { color: #111111; }
+.sh-tabs a:focus-visible { outline: 2px solid #111111; outline-offset: 2px; }
+
+/* 3D MAP（10px の文字のベースラインは行の上端から約8.7px）。押せる高さを上下の余白で24pxにする */
+.sh-map {
+  position: absolute;
+  left: var(--col2);
+  top: calc(92 * var(--u) - 15.7px);
+  line-height: 1;
+}
+.sh-map > button { padding: 7px 0; letter-spacing: 0.12em; white-space: nowrap; }
+.sh-map > button[aria-checked="false"] > span { display: none; }
+/* オンの丸印は左にはみ出させ、文字の位置は動かさない */
+.sh-map > button[aria-checked="true"] { margin-left: -12px; }
+
+.sh-awards { display: none; }
+
+/* 640〜767px: スマホの形のまま、賞の一覧を下に1行足す */
+@media (min-width: 640px) {
+  .site-header:has(.sh-awards) { height: 132px; }
+  .sh-awards { display: block; position: absolute; left: 16px; right: 16px; top: 108px; }
+}
+
+/* 768px 以上: ロゴの右にタブを横一列 */
+@media (min-width: 768px) {
+  .site-header {
+    --logo-h: 124px;
+    --logo-w: 245.3px;
+    --tab-left: calc(16px + var(--logo-w) + 26px);
+    --tab-size: 20px;
+    --tab-gap: 20px;
+    height: calc(24px + var(--logo-h) + 26px);
+  }
+  .site-header:has(.sh-awards) { height: calc(24px + var(--logo-h) + 26px); }
+  .sh-logo { top: 24px; }
+  .sh-tabs {
+    position: absolute;
+    left: var(--tab-left);
+    bottom: -1px; /* 選択中の線はヘッダー下端の線に重ねる */
+    display: flex;
+    gap: var(--tab-gap);
+  }
+  .sh-tabs a, .sh-tabs a:nth-child(n) {
+    position: static;
+    height: calc(1em + 26px);
+    font-size: var(--tab-size);
+    color: #9ca3af;
+    border-bottom: 3px solid transparent;
+  }
+  .sh-tabs a:hover { color: #111111; }
+  .sh-tabs a[aria-current="page"] { color: #111111; border-bottom-color: #111111; }
+  .sh-map { left: auto; right: 16px; top: calc(24px + var(--logo-h) - 15.7px); }
+  .sh-map > button { letter-spacing: 0.2em; }
+  .sh-map > button[aria-checked="false"] > span { display: block; }
+  .sh-map > button[aria-checked="true"] { margin-left: 0; }
+  /* 下端が Research の下端（ロゴ上端から 300/466）。折り返す時は上へ伸びる */
+  .sh-awards {
+    top: auto;
+    left: var(--tab-left);
+    right: 16px;
+    bottom: calc(var(--logo-h) * 0.3562 + 21.8px);
+  }
+}
+
+/* 1024px 以上: タブの左端 = カード2列目の本文の左端（列の左 + 16px） */
+@media (min-width: 1024px) {
+  .site-header {
+    --tab-left: calc(25% + 16px);
+    --tab-size: 30px;
+    --tab-gap: 30px;
+  }
+}
+@media (min-width: 1280px) {
+  .site-header {
+    --logo-h: 134px;
+    --logo-w: 265.1px;
+    --tab-left: calc(20% + 16px);
+  }
+}
+
+/* 絞り込み欄の検索枠: PC はカード1列分（列幅−32px）。
+   右の余白10px + 間隔22px で、FILTER の左端がタブ（2列目の本文）と同じ位置になる */
+@media (min-width: 768px) {
+  .ctl-search { flex: none; width: calc((100% + 32px) / 3 - 32px); margin-right: 10px; }
+}
+@media (min-width: 1024px) {
+  .ctl-search { width: calc((100% + 32px) / 4 - 32px); }
+}
+@media (min-width: 1280px) {
+  .ctl-search { width: calc((100% + 32px) / 5 - 32px); }
+}
+
+/* 幅360px未満でも検索欄の placeholder（件数入り）が切れないように、絞り込み1行の間隔を詰める */
+@media (max-width: 359px) {
+  div:has(> .ctl-search) { column-gap: 6px; padding-inline: 12px; }
+  .ctl-search::placeholder { letter-spacing: 0; }
+}
+
+/* 768〜1023px: 賞の一覧が最後の1語だけ折り返さないように字間を詰める */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .sh-awards > nav { letter-spacing: 0.05em; }
+}

@@ -43,14 +43,14 @@ export default async function CasePage({
     <div data-flip-hero className="min-h-screen bg-[#eeece7]">
       <TrashedRedirect id={c.id} to="/" />
       {/* ヘッダー */}
-      <header className="border-b border-gray-300 px-4 py-4 flex items-center gap-6">
+      <header className="border-b border-gray-300 px-4 py-4 flex items-end gap-6">
         <Link href="/" data-flip-back className="text-xl font-black tracking-tight text-gray-900 leading-none">
           <RmLogo />
         </Link>
         <Link
           href="/"
           data-flip-back
-          className="text-[9px] tracking-[0.25em] uppercase text-gray-400 hover:text-gray-900 transition-colors"
+          className="leading-none text-[9px] tracking-[0.25em] uppercase text-gray-400 hover:text-gray-900 transition-colors"
         >
           ← Archive
         </Link>

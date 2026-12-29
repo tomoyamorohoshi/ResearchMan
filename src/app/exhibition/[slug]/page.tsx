@@ -41,13 +41,13 @@ export default async function ExhibitionPage({ params }: { params: Promise<{ slu
   return (
     <div className="min-h-screen bg-[#eeece7]">
       <TrashedRedirect id={e.id} to="/exhibition" />
-      <header className="border-b border-gray-300 px-4 py-4 flex items-center gap-6">
+      <header className="border-b border-gray-300 px-4 py-4 flex items-end gap-6">
         <Link href="/exhibition" className="text-xl font-black tracking-tight text-gray-900 leading-none">
           <RmLogo />
         </Link>
         <Link
           href="/exhibition"
-          className="text-[9px] tracking-[0.25em] uppercase text-gray-400 hover:text-gray-900 transition-colors"
+          className="leading-none text-[9px] tracking-[0.25em] uppercase text-gray-400 hover:text-gray-900 transition-colors"
         >
           ← Exhibition
         </Link>

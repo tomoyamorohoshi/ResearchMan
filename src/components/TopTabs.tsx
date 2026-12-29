@@ -1,34 +1,47 @@
 import Link from "next/link";
+import { TAB_OUTLINES, UNITS_PER_EM } from "./tabOutlines";
 
-// TOP直下の大分類タブ（Case Study / Technology / Exhibition / Visit / Ideas）。
-// ページ間リンクにすることで各TOPのデータは分離されたまま（ペイロード肥大防止）。
-export default function TopTabs({ active }: { active: "cases" | "tech" | "exhibition" | "visit" | "ideas" }) {
-  const tabs = [
-    { key: "cases", href: "/", label: "Case Study" },
-    { key: "tech", href: "/technology", label: "Technology" },
-    { key: "exhibition", href: "/exhibition", label: "Exhibition" },
-    { key: "visit", href: "/visit", label: "Visit" },
-    { key: "ideas", href: "/ideas", label: "Ideas" },
-  ] as const;
+// アーカイブ切替タブ（Case / Technology / Exhibition / Visit / Ideas）。位置と大きさは globals.css の .sh-tabs
+// 文字は題字と同じ書体を輪郭にしたもの（Webフォント配信不可のため。scripts/gen-header-assets.py で生成）
+const tabs = [
+  { key: "cases", href: "/", label: "Case Study" },
+  { key: "tech", href: "/technology", label: "Technology" },
+  { key: "exhibition", href: "/exhibition", label: "Exhibition" },
+  { key: "visit", href: "/visit", label: "Visit" },
+  { key: "ideas", href: "/ideas", label: "Ideas" },
+] as const;
+
+export type TabKey = (typeof tabs)[number]["key"];
+
+export default function TopTabs({ active }: { active: TabKey }) {
   return (
-    <nav
-      aria-label="アーカイブ切替"
-      className="max-w-[1600px] mx-auto px-4 -mb-px flex items-stretch gap-0.5 sm:gap-1 overflow-x-auto overflow-y-hidden"
-    >
-      {tabs.map((t) => (
-        <Link
-          key={t.key}
-          href={t.href}
-          aria-current={active === t.key ? "page" : undefined}
-          className={`shrink-0 px-2 sm:px-3 py-2.5 text-[11px] tracking-[0.1em] sm:tracking-[0.2em] uppercase font-black transition-colors border-b-2 ${
-            active === t.key
-              ? "text-gray-900 border-gray-900"
-              : "text-gray-400 border-transparent hover:text-gray-700"
-          }`}
-        >
-          {t.label}
-        </Link>
-      ))}
+    <nav className="sh-tabs" aria-label="アーカイブ切替">
+      {tabs.map((t) => {
+        const on = t.key === active;
+        // 太さは CSS で出し分ける（非選択はスマホ350・PC400、選択中は600）
+        const weights = on
+          ? ([["600", ""]] as const)
+          : ([["350", "md:hidden"], ["400", "hidden md:block"]] as const);
+        return (
+          <Link key={t.key} href={t.href} aria-current={on ? "page" : undefined} aria-label={t.label}>
+            {weights.map(([w, visibility]) => {
+              const { width, d } = TAB_OUTLINES[t.key][w];
+              return (
+                <svg
+                  key={w}
+                  aria-hidden="true"
+                  focusable="false"
+                  viewBox={`0 ${-UNITS_PER_EM} ${width} ${UNITS_PER_EM}`}
+                  className={visibility}
+                  style={{ width: `${width / UNITS_PER_EM}em` }}
+                >
+                  <path fill="currentColor" d={d} />
+                </svg>
+              );
+            })}
+          </Link>
+        );
+      })}
     </nav>
   );
 }

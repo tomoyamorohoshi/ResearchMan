@@ -2,8 +2,7 @@ import { exhibitionItems, visibleExhibitions, todayJst, EXHIBITION_TAGS } from "
 import ExhibitionGalleryClient from "@/components/ExhibitionGalleryClient";
 import ExhibitionIntakeBox from "@/components/ExhibitionIntakeBox";
 import AdminOnly from "@/components/AdminOnly";
-import TopTabs from "@/components/TopTabs";
-import RmLogo from "@/components/RmLogo";
+import SiteHeader from "@/components/SiteHeader";
 
 export const metadata = {
   title: "Exhibition | ResearchMan",
@@ -16,19 +15,7 @@ export default function ExhibitionPage() {
   const items = visibleExhibitions(exhibitionItems, initialToday);
   return (
     <main className="min-h-screen">
-      <header className="border-b border-gray-300 px-4 py-4 max-w-[1600px] mx-auto flex items-end justify-between gap-4">
-        <div>
-          <h1 className="text-2xl font-black tracking-tight text-gray-900 leading-none"><RmLogo /></h1>
-          <p className="text-[10px] tracking-[0.25em] uppercase text-gray-400 mt-1">Exhibition Archive</p>
-        </div>
-        <p className="text-[9px] tracking-widest uppercase text-gray-400 text-right leading-relaxed hidden sm:block">
-          Ongoing / Upcoming
-        </p>
-      </header>
-
-      <div className="border-b border-gray-300 bg-[#eeece7]">
-        <TopTabs active="exhibition" />
-      </div>
+      <SiteHeader active="exhibition" />
 
       <AdminOnly>
         <ExhibitionIntakeBox />

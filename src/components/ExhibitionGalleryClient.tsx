@@ -145,8 +145,6 @@ export default function ExhibitionGalleryClient({ items, initialToday, tagVocabu
           )}
           </div>
 
-          <span className="text-gray-300 hidden sm:inline">|</span>
-
   {isAdmin && (
             <>
             <button
