@@ -30,10 +30,13 @@ const ON_READY_TIMEOUT_MS = 1500;
 const THUMB_WAIT_MS = 600;
 // マウント後、サムネイル事前ウォームを開始するまでのアイドル待ち（requestIdleCallback無い環境向け）
 const WARM_IDLE_FALLBACK_MS = 2000;
-// Graph3DView.tsxの `h-[calc(100vh-180px)]` と合わせる既定値。ON方向のhold中、canvasをfixedで
-// 固定するtopの下限として使う（詳細はGalleryClientの既存コメント参照。呼び出し側のヘッダー
-// 構成が変わる場合のみheaderOffsetPxで上書きする）
-const DEFAULT_HEADER_OFFSET_PX = 180;
+// 3Dキャンバスの上端（px）= 大分類ヘッダーの下端（文書座標）+ 操作バーの高さ。
+// Graph3DViewの高さ（--graph-top）と、ON方向のhold中にfixedで置くtopの両方がこの値を使う
+function measureGraphTop(bar: HTMLElement | null): number {
+  const site = document.querySelector(".site-header");
+  const siteBottom = site ? site.getBoundingClientRect().bottom + window.scrollY : 0;
+  return Math.round(siteBottom + (bar?.offsetHeight ?? 0));
+}
 
 // "toGraph"/"toGrid" はトランジション中の一時状態。この間はグリッドとGraph3DViewが
 // 同時にマウントされる（「グリッド平面モーフ」方式）。mode(ViewModeContext)は
@@ -48,7 +51,6 @@ type Options<T> = {
   adapter: GraphDomainAdapter<T>;
   gridRef: RefObject<HTMLDivElement | null>;
   headerRef: RefObject<HTMLDivElement | null>;
-  headerOffsetPx?: number;
 };
 
 export function useGraphViewTransition<T>({
@@ -57,7 +59,6 @@ export function useGraphViewTransition<T>({
   adapter,
   gridRef,
   headerRef,
-  headerOffsetPx = DEFAULT_HEADER_OFFSET_PX,
 }: Options<T>) {
   const { mode, setBusy, enabled } = useViewMode();
   const [phase, setPhase] = useState<DisplayPhase>(mode === "graph" ? "graph" : "grid");
@@ -96,6 +97,23 @@ export function useGraphViewTransition<T>({
     onReadyWaiterRef.current?.();
     onReadyWaiterRef.current = null;
   };
+
+  // ヘッダーや操作バーの高さが変わるたびに（幅の変更・絞り込みパネルの開閉）測り直す
+  useLayoutEffect(() => {
+    const bar = headerRef.current;
+    if (!enabled || !bar) return;
+    const root = document.documentElement;
+    const update = () => root.style.setProperty("--graph-top", `${measureGraphTop(bar)}px`);
+    update();
+    const observer = new ResizeObserver(update);
+    observer.observe(bar);
+    const site = document.querySelector(".site-header");
+    if (site) observer.observe(site);
+    return () => {
+      observer.disconnect();
+      root.style.removeProperty("--graph-top");
+    };
+  }, [enabled, headerRef]);
 
   // enabled時のみ: マウント後のアイドル時間に全件サムネイルを事前ウォームする
   // （ON押下時の画素一致スワップの前提。/awards等Provider不在ページではenabled=falseのため
@@ -176,22 +194,13 @@ export function useGraphViewTransition<T>({
             THUMB_WAIT_MS,
           );
 
-          // Graph3DViewを、現在の見えている領域（スティッキーヘッダーの直下〜）にfixedで
-          // 固定してマウントする（canvasはhidden。実際のstyle適用は下のuseLayoutEffectが
-          // 担う。グリッドは共存＝同時マウント）。
-          // 注意: gridEl自体のrect.topは深くスクロールしているとビューポート外の大きな負値に
-          // なるため使えない（平面ポーズの座標原点がずれ、画面外のカードが中央に来てしまう
-          // バグを実機Playwrightで検出）。ヘッダーの下端（スティッキーなのでスクロール位置に
-          // 関わらず常に「現在見えている内容の開始位置」を表す）を使うことで、スクロール位置が
-          // 0でなくても、スワップ前後でスプライトの画面位置が動かないようにする。
-          // headerOffsetPx未満にはしない（下限）: スクロールでヘッダーが
-          // タイトル抜きの「スタック」高さまで縮んでいる場合、そのままだとcanvasの高さ
-          // (100vh-180px)がビューポート下端まで届かず、下端帯の可視カードがスワップで
-          // 覆われずグリッドアンマウント時に消えてしまう（レビューで指摘・実機確認）
-          pendingCanvasTopRef.current = Math.max(
-            headerRef.current?.getBoundingClientRect().bottom ?? 0,
-            headerOffsetPx,
-          );
+          // Graph3DViewを、操作バーの下（ヘッダーの下）にfixedで固定してマウントする
+          // （canvasはhidden。実際のstyle適用は下のuseLayoutEffectが担う。グリッドは
+          // 共存＝同時マウント）。gridEl自体のrect.topは深くスクロールしていると大きな負値に
+          // なるため使えない
+          // スクロール中でも、グラフ表示に切り替わった後（scrollY=0）の位置に置く。
+          // 差し替えの瞬間にスプライトが動かず、下端もビューポートに揃う
+          pendingCanvasTopRef.current = measureGraphTop(headerRef.current);
           setPhase("toGraph");
 
           const posed = await new Promise<boolean>((resolve) => {

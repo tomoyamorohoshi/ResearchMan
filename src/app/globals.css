@@ -169,6 +169,15 @@ html[data-flip-dir="fade"]::view-transition-new(case-hero) { animation: flip-fad
   }
 }
 
+/* 1280〜1379px: ロゴが「Research」の右でタブ・賞の一覧に重なるので少し縮める */
+@media (min-width: 1280px) and (max-width: 1379.98px) {
+  .site-header { --logo-h: 118px; --logo-w: 233.4px; }
+}
+/* 768〜839px: タブが 3D MAP に重ならない大きさにする */
+@media (min-width: 768px) and (max-width: 839.98px) {
+  .site-header { --tab-size: 18px; --tab-gap: 16px; }
+}
+
 /* 絞り込み欄の検索枠: PC はカード1列分（列幅−32px）。
    右の余白10px + 間隔22px で、FILTER の左端がタブ（2列目の本文）と同じ位置になる */
 @media (min-width: 768px) {
@@ -190,4 +199,11 @@ html[data-flip-dir="fade"]::view-transition-new(case-hero) { animation: flip-fad
 /* 768〜1023px: 賞の一覧が最後の1語だけ折り返さないように字間を詰める */
 @media (min-width: 768px) and (max-width: 1023px) {
   .sh-awards > nav { letter-spacing: 0.05em; }
+}
+
+/* 768〜839px: 字間を詰めるだけでは足りないので、語間も詰める。上の指定より後に置く */
+@media (min-width: 768px) and (max-width: 839.98px) {
+  .sh-awards > nav { letter-spacing: 0; }
+  .sh-awards > nav,
+  .sh-awards > nav > span { column-gap: 6px; }
 }

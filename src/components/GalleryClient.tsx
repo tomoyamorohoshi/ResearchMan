@@ -239,7 +239,9 @@ export default function GalleryClient({ cases, categories, years, regions, sourc
 
   // スマホは右の件数表示を隠し、件数を検索欄の案内文に入れる
   const isPhone = useIsPhone();
-  const searchPlaceholder = !stillLoading && isPhone ? `Search ${sorted.length.toLocaleString("en-US")} cases` : "Search...";
+  const searchPlaceholder = !stillLoading && !hasFetchError && isPhone ? `Search ${sorted.length.toLocaleString("en-US")} cases` : "Search...";
+  // 検索・絞り込み中は、スマホでも件数を絞り込み欄の下の余白に出す（欄の高さは変えない）
+  const isNarrowed = !stillLoading && !hasFetchError && !!(debouncedQuery || tab || activeFilterCount || showFavoritesOnly || showTrashOnly);
 
   return (
     <>
@@ -267,7 +269,7 @@ export default function GalleryClient({ cases, categories, years, regions, sourc
             </div>
           </div>
         )}
-        <div className={`max-w-[1600px] mx-auto px-4 py-3 flex items-center gap-3 md:gap-x-[22px] flex-wrap ${isAdmin ? "" : "max-md:flex-nowrap"}`}>
+        <div className={`relative max-w-[1600px] mx-auto px-4 py-3 flex items-center gap-3 md:gap-x-[22px] flex-wrap ${isAdmin ? "" : "max-md:flex-nowrap"}`}>
           {/* 検索 */}
           <input
             type="text"
@@ -349,6 +351,11 @@ export default function GalleryClient({ cases, categories, years, regions, sourc
           <span className="max-md:hidden ml-auto text-[10px] text-gray-400 tabular-nums tracking-wider">
             {sorted.length} items
           </span>
+          {isNarrowed && (
+            <span aria-live="polite" className="md:hidden absolute left-4 bottom-0 text-[10px] leading-3 text-gray-500 tabular-nums tracking-wider">
+              {sorted.length.toLocaleString("en-US")} cases
+            </span>
+          )}
         </div>
 
         {/* 展開フィルターパネル */}

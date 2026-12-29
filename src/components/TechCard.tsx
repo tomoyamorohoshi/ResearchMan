@@ -21,7 +21,7 @@ export default function TechCard({ t, isFavorite, onToggleFavorite }: Props) {
   const github = t.links.find((l) => l.kind === "github");
   return (
     <div
-      className="group relative flex flex-col bg-white"
+      className="group relative flex min-w-0 flex-col bg-white"
       data-tech-id={t.id} // 3Dノードグラフの遷移演出(viewTransition.ts)がグリッドカード→ノードの対応付けに使う
     >
       {/* ── 上段：画像エリア ── */}
@@ -38,7 +38,7 @@ export default function TechCard({ t, isFavorite, onToggleFavorite }: Props) {
       {/* ── 下段：テキストエリア ── */}
       <Link href={`/technology/${t.id}`} className="block flex-1 p-4 pb-3">
         {/* ロゴマーク + 型バッジ */}
-        <div className="flex items-start justify-between mb-3">
+        <div className="flex flex-wrap items-start justify-between mb-3">
           <span className="flex items-center gap-1.5">
             <span
               className="text-[11px] font-black tracking-[0.2em] uppercase text-gray-900 leading-none"
@@ -58,7 +58,7 @@ export default function TechCard({ t, isFavorite, onToggleFavorite }: Props) {
         </div>
 
         {/* タイトル */}
-        <h2 className="text-base font-black leading-tight text-gray-900 mb-2 tracking-tight">
+        <h2 className="text-base font-black leading-tight text-gray-900 mb-2 tracking-tight break-words">
           {t.title}
         </h2>
 

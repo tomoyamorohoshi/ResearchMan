@@ -88,6 +88,8 @@ export default function TechGalleryClient({ items, types, domains, years }: Prop
   // スマホは右の件数表示を隠し、件数を検索欄の案内文に入れる
   const isPhone = useIsPhone();
   const searchPlaceholder = isPhone ? `Search ${sorted.length.toLocaleString("en-US")} items` : "Search...";
+  // 検索・絞り込み中は、スマホでも件数を絞り込み欄の下の余白に出す（欄の高さは変えない）
+  const isNarrowed = !!(query || tab || activeFilterCount || showFavoritesOnly);
 
   return (
     <>
@@ -114,7 +116,7 @@ export default function TechGalleryClient({ items, types, domains, years }: Prop
             </div>
           </div>
         )}
-        <div className={`max-w-[1600px] mx-auto px-4 py-3 flex items-center gap-3 md:gap-x-[22px] flex-wrap ${isAdmin ? "" : "max-md:flex-nowrap"}`}>
+        <div className={`relative max-w-[1600px] mx-auto px-4 py-3 flex items-center gap-3 md:gap-x-[22px] flex-wrap ${isAdmin ? "" : "max-md:flex-nowrap"}`}>
           {/* 検索 */}
           <input
             type="text"
@@ -165,6 +167,11 @@ export default function TechGalleryClient({ items, types, domains, years }: Prop
           <span className="max-md:hidden ml-auto text-[10px] text-gray-400 tabular-nums tracking-wider">
             {sorted.length} items
           </span>
+          {isNarrowed && (
+            <span aria-live="polite" className="md:hidden absolute left-4 bottom-0 text-[10px] leading-3 text-gray-500 tabular-nums tracking-wider">
+              {sorted.length.toLocaleString("en-US")} items
+            </span>
+          )}
         </div>
 
         {/* 展開フィルターパネル */}

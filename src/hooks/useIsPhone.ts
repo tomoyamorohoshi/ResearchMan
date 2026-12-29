@@ -2,7 +2,7 @@
 
 import { useSyncExternalStore } from "react";
 
-const QUERY = "(max-width: 767px)";
+const QUERY = "not all and (min-width: 48rem)";
 
 function subscribe(onChange: () => void) {
   const mq = window.matchMedia(QUERY);
@@ -10,7 +10,7 @@ function subscribe(onChange: () => void) {
   return () => mq.removeEventListener("change", onChange);
 }
 
-// スマホ幅（767px以下）かどうか。サーバー描画と hydration の間は false
+// スマホ幅（Tailwind の max-md と同じ 48rem 未満）かどうか。サーバー描画と hydration の間は false
 export function useIsPhone(): boolean {
   return useSyncExternalStore(subscribe, () => window.matchMedia(QUERY).matches, () => false);
 }
