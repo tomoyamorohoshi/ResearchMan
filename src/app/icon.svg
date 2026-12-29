@@ -1,17 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <!-- 背景: 丸角の黒い正方形 -->
-  <rect width="100" height="100" rx="18" fill="#111111"/>
-  <!-- 虫眼鏡レンズ -->
-  <circle cx="42" cy="41" r="24" fill="none" stroke="#eeece7" stroke-width="8"/>
-  <!-- 虫眼鏡ハンドル -->
-  <line x1="60" y1="59" x2="82" y2="81" stroke="#eeece7" stroke-width="8" stroke-linecap="round"/>
-  <!-- R（ResearchManの頭文字 / レンズの中） -->
-  <text
-    x="42" y="53"
-    font-family="'Helvetica Neue',Helvetica,Arial,sans-serif"
-    font-weight="900"
-    font-size="26"
-    text-anchor="middle"
-    fill="#eeece7"
-  >R</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024"><rect id="bg" width="1024" height="1024" fill="#ffffff"/><g fill="none" stroke="#111111" stroke-width="62" stroke-linecap="round" stroke-linejoin="round"><path d="M182 848C205 797 242 740 253 694C260 659 259 601 253 599C250 597 248 612 241 614C222 618 141 576 114 540C87 507 70 449 77 408C83 365 115 315 152 288C189 260 249 245 295 250C342 253 400 279 430 313C459 345 481 400 478 443C475 486 447 538 413 568C379 597 319 618 273 616C225 615 136 592 134 563C128 516 390 373 466 338C502 321 534 304 549 314C564 323 555 387 561 387C568 387 567 291 592 257C618 222 672 193 715 185C761 176 822 187 861 209C898 232 935 279 945 320C954 359 942 416 920 450C895 486 842 518 799 527C753 537 692 529 653 507C615 486 575 441 564 400C553 361 560 276 584 269C629 255 883 513 905 622C921 697 858 765 834 836"/></g></svg>

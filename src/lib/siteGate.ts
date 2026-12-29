@@ -21,7 +21,7 @@ const EXEMPT_EXACT = new Set([
   "/favicon.ico",
   "/robots.txt",
   "/icon.svg",
-  "/apple-icon.svg",
+  "/apple-icon.png",
 ]);
 const EXEMPT_PREFIX = ["/_next/static/"];
 

@@ -7,6 +7,7 @@ import TrashedRedirect from "@/components/TrashedRedirect";
 import CaseAdminActions from "@/components/CaseAdminActions";
 import { tagLabel } from "@/lib/tags";
 import { pickThumbnailSrc } from "@/lib/thumbSm";
+import RmLogo from "@/components/RmLogo";
 
 export function generateStaticParams() {
   return cases.map((c) => ({ slug: c.id }));
@@ -44,7 +45,7 @@ export default async function CasePage({
       {/* ヘッダー */}
       <header className="border-b border-gray-300 px-4 py-4 flex items-center gap-6">
         <Link href="/" data-flip-back className="text-xl font-black tracking-tight text-gray-900 leading-none">
-          ResearchMan
+          <RmLogo />
         </Link>
         <Link
           href="/"

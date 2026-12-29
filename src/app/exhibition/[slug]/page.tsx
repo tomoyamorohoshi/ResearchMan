@@ -6,6 +6,7 @@ import TrashedRedirect from "@/components/TrashedRedirect";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
+import RmLogo from "@/components/RmLogo";
 
 // 終了済みも含めて全 items を静的生成する（一覧には出ないが URL では 200 で開け「終了」表示）
 export function generateStaticParams() {
@@ -42,7 +43,7 @@ export default async function ExhibitionPage({ params }: { params: Promise<{ slu
       <TrashedRedirect id={e.id} to="/exhibition" />
       <header className="border-b border-gray-300 px-4 py-4 flex items-center gap-6">
         <Link href="/exhibition" className="text-xl font-black tracking-tight text-gray-900 leading-none">
-          ResearchMan
+          <RmLogo />
         </Link>
         <Link
           href="/exhibition"

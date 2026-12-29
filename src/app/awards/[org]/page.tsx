@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { AWARD_ORGS, getAwardCollections, getOrgByKey, type OrgKey } from "@/lib/awards";
+import RmLogo from "@/components/RmLogo";
 
 export function generateStaticParams() {
   return AWARD_ORGS.map(o => ({ org: o.key }));
@@ -37,7 +38,7 @@ export default async function AwardOrgPage({
     <div className="min-h-screen bg-[#eeece7]">
       <header className="border-b border-gray-300 px-4 py-4 max-w-[1600px] mx-auto flex items-center gap-6">
         <Link href="/" className="text-xl font-black tracking-tight text-gray-900 leading-none">
-          ResearchMan
+          <RmLogo />
         </Link>
         <Link
           href="/"

@@ -2,6 +2,7 @@ import { techItems, getTechById, COMMERCIAL_BADGE, TYPE_BADGE, LINK_KIND_LABEL }
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
+import RmLogo from "@/components/RmLogo";
 
 export function generateStaticParams() {
   return techItems.map((t) => ({ slug: t.id }));
@@ -39,7 +40,7 @@ export default async function TechPage({
       {/* ヘッダー */}
       <header className="border-b border-gray-300 px-4 py-4 flex items-center gap-6">
         <Link href="/technology" className="text-xl font-black tracking-tight text-gray-900 leading-none">
-          ResearchMan
+          <RmLogo />
         </Link>
         <Link
           href="/technology"

@@ -1,6 +1,7 @@
 import { techItems } from "@/lib/tech";
 import IdeasPoster from "@/components/IdeasPoster";
 import TopTabs from "@/components/TopTabs";
+import RmLogo from "@/components/RmLogo";
 
 // アイデア→カテゴリ導出用のtech.json id→domains[0]対応表。
 // IdeasPosterはいいね/ゴミ箱機能(hooks)を持つためClient Componentになった。
@@ -24,7 +25,7 @@ export default function IdeasPage() {
       <header className="border-b border-gray-300 px-4 py-4 max-w-[1600px] mx-auto flex items-end justify-between gap-4">
         <div>
           <h1 className="text-2xl font-black tracking-tight text-gray-900 leading-none">
-            ResearchMan
+            <RmLogo />
           </h1>
           <p className="text-[10px] tracking-[0.25em] uppercase text-gray-400 mt-1">
             Idea Seeds Archive
