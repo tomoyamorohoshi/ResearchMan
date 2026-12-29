@@ -1,5 +1,159 @@
 [
   {
+    "id": "worldverse",
+    "title": "WorldVerse",
+    "org": "Yuxue Yang ほか研究チーム（プロジェクトページに CASIA・Tencent Hunyuan のロゴ掲載）",
+    "type": "Research",
+    "domains": [
+      "Spatial/3D",
+      "GenVideo"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "数枚の写真と「カメラをこう動かしたい」という指定から、同じ空間を何度見返してもつじつまが合う映像を作る世界生成モデル。コードと重みを公開。",
+    "point": "何がすごいかというと、「とびとびの視点を何枚も出す」「なめらかに歩き回る」「分かれ道を何本もたどる」という別々の作り方を、1つのモデルでまとめてこなせる点です。一度離れた場所に戻っても景色が変わりにくいよう工夫されています。少ない写真から作った粗い3Dデータを下描きとして渡し、穴や乱れを補って仕上げる使い方もできます。広告・体験づくりでは、商品撮影の数カットから回り込み映像を作る、ロケハン写真数枚から絵コンテ代わりのカメラワーク案を試す、時間が止まったように被写体の周りを回るバレットタイム風の演出を作る、撮影枚数が足りなかった3Dスキャンを見栄えよく補正して展示やWeb体験に使う、といった応用が考えられます。ただし写っていない部分はAIの想像なので、実物の正確な再現が必要な案件では確認が欠かせません。",
+    "detail": "仕組みは動画生成AI（Wan2.1の画像から動画を作る140億パラメータ版）が土台です。各視点を1枚ずつ個別に扱い、参照写真と作りたい視点のすべてが互いを見比べながら一度に生成します。また、場面の前後関係を「何コマ目か」ではなく「カメラがどこにいるか」の順位で覚えさせます（RankRoPE）。アルバムを撮影順ではなく地図上の位置で整理するようなもので、同じ場所を再訪したときの食い違いを抑えます。\n\n従来は、別々の視点を作るモデルはつなぎの動きがぎこちなく、なめらかな動画を作るモデルは移動途中のコマに計算を使ううえ、戻ってくると景色が変わりがちでした。WorldVerseは点群や3D Gaussian Splatting（小さな色の粒の集まりで空間を表す3D形式）を下描きに使える点も特徴です。長い探索向けに、4ステップで順次生成するWorldVerse-ARもあります。\n\n使うにはPython 3.10以上とPyTorch 2.8以上、NVIDIA GPUの環境構築の知識が必要です。公式の実行例は8枚のGPU構成で、1枚でもCPUへの退避を使って動かせます。必要なVRAMは明記されておらず、省メモリ版は今後の予定です。重みはHugging FaceとModelScopeから無料で入手できます。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "ok",
+      "note": "GitHubリポジトリとHugging Faceの重みはApache-2.0表記。土台のWan2.1や別途ダウンロードするLightVAEなど、同梱以外の部品の条件は個別に確認が必要"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/YuxueYang1204/WorldVerse"
+      },
+      {
+        "kind": "project",
+        "url": "https://world-verse.github.io"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.39578"
+      },
+      {
+        "kind": "product",
+        "url": "https://huggingface.co/Yuppie1204/WorldVerse"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/worldverse.jpg",
+    "relatedWorks": [
+      {
+        "title": "HY-World 2.0",
+        "description": "テキストや画像・動画から歩き回れる3D世界（メッシュや3DGS）を作るTencentの公開モデル",
+        "url": "https://github.com/Tencent-Hunyuan/HY-World-2.0"
+      },
+      {
+        "title": "Lyra",
+        "description": "動画生成AIを使って3D世界を作るNVIDIAの公開実装",
+        "url": "https://github.com/nv-tlabs/lyra"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "gaussfx-renderer",
+    "title": "GaussFX Renderer",
+    "org": "Seb Hirsch（cyberhirsch）",
+    "type": "Tool",
+    "domains": [
+      "Spatial/3D",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "実写から作った3Dスキャン（Gaussian Splatting）に、Unreal Engineの照明や影をあとから当てられる無料プラグイン。撮り直しや再学習は不要。",
+    "point": "何がすごいかというと、撮影した時の光が焼き付いたままだった3Dスキャンに、あとから照明を当て直せる点です。3DGS（実写を小さな色の粒の集まりとして再現する技術）はリアルな反面、昼に撮った場所を夜にするのが苦手でした。このプラグインは普通のスキャンデータのまま、Unreal Engineのライトや空の光を反映し、CGの物体の影を受けたり、光を周りに反射させたりできます。広告・体験づくりでは、実在の店舗や街角をスキャンして朝・夕・ネオンの夜に作り替える、スキャンした空間にCGの商品を置いて光をなじませる、LEDウォール撮影（大型画面を背景にした撮影）の背景づくり、ライブ映像で照明が音に合わせて変わる実写空間などが考えられます。炎や光の粒といった演出用の表現にも対応しています。",
+    "detail": "仕組みは、粒の集まりから画面の1点ごとに「表面の奥行き」と「面の向き」を推定し、Unreal Engineが通常のCGを照らすのと同じ処理に渡すというものです。霧のような粒の集まりに、仮の表面を貼ってから照明係に渡すイメージです。さらに画面に見えない簡易な形状データを裏で作り、スキャンした空間が周りのCGに光を反射したり、映り込んだりできるようにしています。\n\n従来の同種ツールには、照明用の情報（粒ごとの面の向き）を含めて学習し直したデータが必要なものがありました。こちらは手持ちの一般的なPLYファイルをそのまま使えます。一方で制約もあり、見る角度で変わる艶などの色情報は使われません。影や照明は粒の単位なので、細かな陰影を出すには細かい粒のデータが必要です。\n\n必要なのはWindows、Unreal Engine 5.8、DirectX 12対応のグラフィックボードです。データは全部ビデオメモリに載り、300万粒で約190MBが目安です。GitHubかFabから無料で入手でき、Unreal Engineの基本操作ができれば、プラグインを入れてPLYを読み込み、Relightを有効にするだけで試せます。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "ok",
+      "note": "GitHubのコードはMIT。Fabからのダウンロード版はFabの標準ライセンス。デモ用スキャンデータは各作者によるCC BY 4.0で、利用時は表記が必要"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/cyberhirsch/GaussFX-Renderer"
+      },
+      {
+        "kind": "product",
+        "url": "https://www.fab.com/listings/2a1397ec-c45e-4400-a91e-fc588f479ae1"
+      },
+      {
+        "kind": "post",
+        "url": "https://radiancefields.com/gaussfx-renderer-relights-gaussian-splats-in-unreal-5-8"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/gaussfx-renderer.jpg",
+    "relatedWorks": [
+      {
+        "title": "StarLightGS",
+        "description": "Unreal Engine内で3DGSの再照明を行う先行プラグインの紹介記事",
+        "url": "https://radiancefields.com/starlightgs-relights-gaussian-splats-inside-unreal-engine"
+      },
+      {
+        "title": "SuperSplat",
+        "description": "ブラウザで3DGSデータの不要部分を掃除・編集できる無料エディタ",
+        "url": "https://github.com/playcanvas/supersplat"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "mote-gs",
+    "title": "mote.gs（mote）",
+    "org": "3merillon",
+    "type": "Prototype",
+    "domains": [
+      "Spatial/3D",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "撮影もAI学習も使わず、数式から地球サイズの惑星を「色の粒」で描き出すブラウザエンジン。宇宙から地面の小石まで切れ目なく近づける。",
+    "point": "何がすごいかというと、実写を撮って作るのが普通だったGaussian Splatting（小さな色の粒の集まりで景色を描く技術）を、撮影なしの「自動生成の世界」に使っている点です。地球と同じ大きさの惑星を、6万km上空から直径数mmの砂利まで、ブラウザ上で連続して近づいて眺められます。影や空の光、24分で1日が巡る空気の表現もリアルタイムに動きます。広告・体験づくりでは、宇宙から目的地の地面まで一気に降りていくブランドサイトの導入演出、アプリを入れずにURLだけで参加できる架空の惑星の探索キャンペーン、点描画のような質感を生かした展示映像などが考えられます。ただし現時点の本体は地形が中心で、建物・木・水・キャラクターは未対応のため、そのまま本番に使うより表現の実験に向いています。",
+    "detail": "仕組みは、世界を「この場所は土か空気か」を答える数式（密度場）として定義し、見ている周辺だけをグラフィックボード上でその場で粒に変換するものです。地図を全部印刷して持ち歩くのではなく、歩く先の分だけその場で描き起こすイメージです。粒を奥から順に並べ替える重い処理を省き、画面の各点でいちばん手前の粒だけを残す方式を採っています。\n\n一般的な3DGSは撮影した写真から学習して作るため、撮った範囲しか見られません。moteは学習が不要で、29段階の細かさを切り替えながら惑星全体を描けます。開発者の測定では、RTX 3080、2560×1440の解像度で1コマ約5〜8ミリ秒と、十分になめらかに動きます。\n\n体験するだけなら、デスクトップ版のChromeかEdge（157以降）と、性能の高いグラフィックボードが必要です。目安のビデオメモリ使用量は1920×1080で約4.2GBで、スマートフォン、Safari、Firefoxは未対応です。自分で改造する場合はGitHubからコードを取得し、Node 24とTypeScript、WebGPUの知識を使います。MITライセンスで無料です。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "ok",
+      "note": "MITライセンス。拡大表示の処理はAMD FidelityFX Super Resolution 2を基にしている"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/3merillon/mote"
+      },
+      {
+        "kind": "project",
+        "url": "https://mote.gs/"
+      },
+      {
+        "kind": "post",
+        "url": "https://radiancefields.com/mote-gs-draws-whole-procedural-worlds-as-gaussian-splats"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/mote-gs.jpg",
+    "relatedWorks": [
+      {
+        "title": "procedural-splat-planets",
+        "description": "moteを土台に、コードで火星などの惑星を生成する派生プロジェクト",
+        "url": "https://github.com/holokat/procedural-splat-planets"
+      },
+      {
+        "title": "Spark",
+        "description": "Three.jsで3D Gaussian Splattingを表示するオープンソースの描画ライブラリ",
+        "url": "https://github.com/sparkjsdev/spark"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "gnm-body-gnm-head-prediction",
     "title": "GNM Body（プレビュー）／GNM Head Prediction",
     "org": "Google",
