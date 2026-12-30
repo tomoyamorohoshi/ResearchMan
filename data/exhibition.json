@@ -1,7 +1,171 @@
 {
   "version": 1,
-  "statusAsOf": "2026-12-28",
+  "statusAsOf": "2026-12-30",
   "items": [
+    {
+      "id": "2027-hokkaido-museum-siaf2027-planet-snow-museum",
+      "slug": "2027-hokkaido-museum-siaf2027-planet-snow-museum",
+      "title": "札幌国際芸術祭2027 北海道博物館会場「プラネット・スノーの博物館」",
+      "artists": [
+        "石黒浩／いのちの未来研究所",
+        "檜皮一彦",
+        "マユンキキ"
+      ],
+      "venue": "北海道博物館",
+      "venueType": "museum",
+      "prefecture": "北海道",
+      "city": "札幌市厚別区",
+      "startDate": "2027-01-16",
+      "endDate": "2027-02-21",
+      "status": "upcoming",
+      "admission": "有料（料金はSIAF公式チケットページ参照）",
+      "tags": [
+        "media_art",
+        "installation"
+      ],
+      "score": 72,
+      "matchReason": "石黒浩／いのちの未来研究所のアンドロイド《ヤマトロイド》や檜皮一彦の作品を通して、博物館の常設展示室を未来からモノを見つめ直す空間に変える企画。先端技術と学芸員の専門知を組み合わせている。",
+      "sources": [
+        {
+          "name": "札幌国際芸術祭2027 北海道博物館",
+          "url": "https://siaf.jp/2027/venue/hokkaido-museum/",
+          "kind": "official"
+        }
+      ],
+      "link": "https://siaf.jp/2027/venue/hokkaido-museum/",
+      "thumbnail": "/thumbnails/exhibition/2027-hokkaido-museum-siaf2027-planet-snow-museum.jpg",
+      "addedAt": "2026-12-30T01:57:28.434Z",
+      "origin": "auto",
+      "highlight": false
+    },
+    {
+      "id": "2027-moerenuma-park-window-without-window",
+      "slug": "2027-moerenuma-park-window-without-window",
+      "title": "展覧会「窓中無窓／Window Without Window」",
+      "artists": [
+        "藤幡正樹",
+        "長谷川愛",
+        "早川翔人",
+        "本間悠暉"
+      ],
+      "venue": "モエレ沼公園 ガラスのピラミッド（アトリウム、スペース1）",
+      "venueType": "other",
+      "prefecture": "北海道",
+      "city": "札幌市東区",
+      "startDate": "2027-01-16",
+      "endDate": "2027-02-21",
+      "status": "upcoming",
+      "admission": "無料",
+      "tags": [
+        "media_art",
+        "ai_media_art",
+        "installation",
+        "video_art"
+      ],
+      "score": 75,
+      "matchReason": "メディアアーティスト藤幡正樹の『Field-Works』シリーズ最新作や長谷川愛らの作品を展示する、藝術と技術の対話（DAT）の展覧会。プレスリリースでは、AIアルゴリズムを用いた独自の映像出力装置と情報技術の変遷を表す巨大年表の公開も告知されている。",
+      "sources": [
+        {
+          "name": "藝術と技術の対話（DAT）展覧会「窓中無窓／Window Without Window」",
+          "url": "https://www.dat.1kc.jp/exhibition",
+          "kind": "official"
+        },
+        {
+          "name": "PR TIMES（主催者プレスリリース）",
+          "url": "https://prtimes.com/main/html/rd/p/000000017.000031264.html",
+          "kind": "news"
+        }
+      ],
+      "link": "https://www.dat.1kc.jp/exhibition",
+      "thumbnail": "/thumbnails/exhibition/2027-moerenuma-park-window-without-window.jpg",
+      "addedAt": "2026-12-30T01:57:27.164Z",
+      "origin": "auto",
+      "highlight": false
+    },
+    {
+      "id": "2026-icc-beyond-embodiment",
+      "slug": "2026-icc-beyond-embodiment",
+      "title": "リサーチ・コンプレックス NTT R＆D @ICC「身体性BEYOND」",
+      "artists": [
+        "駒﨑掲",
+        "千明裕",
+        "草深宇翔",
+        "矢野裕季",
+        "秋田亮平",
+        "曽根光揮",
+        "浜田卓之"
+      ],
+      "venue": "NTTインターコミュニケーション・センター [ICC]",
+      "venueType": "media_art_center",
+      "prefecture": "東京都",
+      "city": "新宿区",
+      "startDate": "2026-12-05",
+      "endDate": "2027-03-28",
+      "status": "ongoing",
+      "admission": "無料",
+      "tags": [
+        "media_art",
+        "installation"
+      ],
+      "score": 72,
+      "matchReason": "身体性をテーマに、風を空間的に捉える《WIND FIELD Ver. 2》（東京藝術大学と共同制作）や《公衆触覚伝話》などをICCで展示する。NTTの研究所の取り組みを紹介するシリーズ。",
+      "sources": [
+        {
+          "name": "リサーチ・コンプレックス NTT R＆D @ICC「身体性BEYOND」",
+          "url": "https://www.ntticc.or.jp/ja/exhibitions/2026/beyond-embodiment-from-dec-05-2026/",
+          "kind": "official"
+        },
+        {
+          "name": "ICC 5Fロビー 無料展示エリア",
+          "url": "https://www.ntticc.or.jp/ja/exhibitions/2026/5th-floor-lobby-from-dec-05-2026/",
+          "kind": "listing"
+        }
+      ],
+      "link": "https://www.ntticc.or.jp/ja/exhibitions/2026/beyond-embodiment-from-dec-05-2026/",
+      "thumbnail": "/thumbnails/exhibition/2026-icc-beyond-embodiment.jpg",
+      "addedAt": "2026-12-30T01:54:06.535Z",
+      "origin": "auto",
+      "highlight": false
+    },
+    {
+      "id": "2027-spiral-cookie-cosmos",
+      "slug": "2027-spiral-cookie-cosmos",
+      "title": "クッキー宇宙 – 記録のかたまり、つながりの手触り –",
+      "artists": [
+        "大原崇嘉",
+        "柴田まお",
+        "横山麻衣"
+      ],
+      "venue": "スパイラルガーデン（スパイラル1F）",
+      "venueType": "corporate",
+      "prefecture": "東京都",
+      "city": "港区",
+      "startDate": "2027-01-07",
+      "endDate": "2027-01-31",
+      "status": "upcoming",
+      "admission": "無料",
+      "tags": [
+        "media_art",
+        "kinetic",
+        "installation",
+        "sculpture",
+        "video_art"
+      ],
+      "score": 88,
+      "matchReason": "吊るした石をカメラで撮り、石とディスプレイが異なる速度で揺れる大原崇嘉《スクリーンの肉 : Suspensions》（モーター・センサー使用）と、クロマキー映像を組み合わせた柴田まおの彫刻《Blue Lotus》を展示する。会場はスパイラル。",
+      "sources": [
+        {
+          "name": "クッキー宇宙 – 記録のかたまり、つながりの手触り –",
+          "url": "https://www.spiral.co.jp/topics/cookie-cosmos",
+          "kind": "official"
+        }
+      ],
+      "link": "https://www.spiral.co.jp/topics/cookie-cosmos",
+      "thumbnail": "/thumbnails/exhibition/2027-spiral-cookie-cosmos.jpg",
+      "addedAt": "2026-12-30T01:54:05.810Z",
+      "origin": "auto",
+      "highlight": true
+    },
     {
       "id": "2027-gyre-gallery-kobayashi-nanao-hole",
       "slug": "2027-gyre-gallery-kobayashi-nanao-hole",
