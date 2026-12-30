@@ -1,5 +1,90 @@
 [
   {
+    "id": "ne-laissez-pas-l-ia-me-filtrer-2026",
+    "title": "« Ne laissez pas l'IA me filtrer »（黄色いテントで広告代理店前に座り込む就活スタント）",
+    "summary": "AI履歴書選別で弾かれた美術監督が、黄色いテントを構えて直接アピールする就活の抗議スタント",
+    "client": "Alaa Abusadah（個人・クリエイティブディレクター）",
+    "agency": "",
+    "categories": [
+      "メディア発明",
+      "カルチャーインサイト"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "北米"
+    ],
+    "link": "https://creapills.com/tente-jaune-recrutement-ia-directeur-creation-20261217",
+    "thumbnail": "https://i.ytimg.com/vi/bFem4KzLVxc/hqdefault.jpg",
+    "videoId": "bFem4KzLVxc",
+    "overview": "バンクーバーのシニア・アートディレクターAlaa Abousadah氏が、AIによる応募者選別への抗議として鮮やかな黄色いテントを設置した。数か月応募しても返答がなかったことが発端とされる。個人による就職活動の路上アピールで、AIに弾かれた経験豊富な人材を人の目に見える形にした。",
+    "background": "採用の効率化のためAIによる履歴書の選別が広がり、経験豊富な候補者が人の目に触れないまま落とされうるという懸念がある。カナダ・オンタリオ州では2026年1月1日から、従業員25人以上の雇用主に対し、公開求人でAIによる選別・評価・選抜の有無の開示が義務付けられた。ただし開示されても、人が応募書類を読んだかどうかは分からない。",
+    "execution": "HCAMagの記事によれば、本人は黄色いテントを使ってAI選別への異議を示した。テントという目立つ物体を置くことで、デジタルの応募プロセスでは届かない相手に、歩道上で直接姿を見せる形をとった。なお、テントの文言、QRコード、応募先の代理店名は今回の検索では確認できていない。",
+    "evaluationImpact": "AI選別の見えない拒絶を、街頭の物理的な存在に置き換えた点が核である。採用現場でのAI利用の透明性という論点を、個人の就活という身近な切り口で可視化した。ただし受賞や大規模な反響は確認できておらず、媒体での取り上げも限られる。",
+    "relatedWorks": [],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Stunt",
+      "Form/OOH",
+      "Tech/AI",
+      "Theme/SocialGood"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "creapills",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "a-singing-fruit-fly-2026",
+    "title": "A Singing Fruit Fly",
+    "summary": "ショウジョウバエの脳コネクトームを80倍の3D成虫模型の11か所に割り当て、音と光で鳴らす楽器にした個人作品。",
+    "client": "StrelkoMania",
+    "agency": "",
+    "categories": [
+      "テクノロジー×アイデア",
+      "空間体験"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://hackaday.com/2026/12/22/a-singing-fruit-fly/",
+    "thumbnail": "https://i.ytimg.com/vi/PTrYfzuL5as/hqdefault.jpg",
+    "videoId": "PTrYfzuL5as",
+    "overview": "個人制作者のStrelkoManiaによる、ショウジョウバエの脳を題材にした電子楽器です。80倍サイズの3Dプリント成虫の体のうち、コネクトーム（神経配線図）に基づく11の領域に、それぞれ固有の音と光が割り当てられています。体は透明レジンで出力され、2基のサーボが翅を動かします。音は保存済みの音声ではなく、ESP32-S3上でリアルタイムに合成されます。",
+    "background": "ショウジョウバエの脳と中枢神経系の全体配線図が公開され、約10の8乗のシナプス結合を持つ全体像が研究者に共有されました。この科学データを、作り手が自分の楽器やオブジェに使える素材として扱ったのがこの作品です。模型にはバーミンガム大学のHidalgo Labによる成虫の3Dモデルが使われています。脳は感覚・思考・行動の3区分に整理され、視葉・中枢脳・腹側神経索に対応させています。",
+    "execution": "体の11か所を、それぞれ別の音と発光に結び付けました。マイコンはESP32-S3で、2つあるコアの片方が音の生成、もう片方がLED演出を担当します。分けた理由は、音を鳴らしたときに光がちらつくのを避けるためです。音はサイン波を重ねてその場で合成します。体は80対1の縮尺の透明レジン出力で、サーボ2基が翅を動かします。",
+    "evaluationImpact": "脳の配線図という科学データを、触れて聴ける楽器の構造に読み替えた点が核です。神経科学の公開データを造形・音・光に変換する手法は、他の可視化や展示にも転用できます。安価なマイコン1つで、合成音と光の演出を両立させる実装でもあります。受賞は確認できていません。Hackadayなどで取り上げられた個人プロジェクトです。",
+    "relatedWorks": [
+      {
+        "title": "Fruit fly connectome for ESP32-S3（slvDev）",
+        "description": "ショウジョウバエのコネクトームの一部（48,311ニューロン）をESP32-S3上で動かし、OLED上でクモから逃げる動作に使う別プロジェクト。",
+        "url": "https://huggingface.co/slvDev/esp32-ai-fly"
+      },
+      {
+        "title": "Rabbit-Sized Fruit Fly Instrument Plays Eleven Sounds From a Real Fly Brain Map",
+        "description": "同作品を取り上げたCircuit Digestの記事。",
+        "url": "https://circuitdigest.com/news/rabbit-sized-fruit-fly-instrument-plays-eleven-sounds-from-a-real-fly-brain-map"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/Audio",
+      "Tech/Device",
+      "Form/Installation",
+      "Theme/Art"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "",
+    "gateTier": "accept",
+    "discoveryLens": 4
+  },
+  {
     "id": "the-adhd-simulator-2026",
     "title": "The ADHD Simulator",
     "summary": "コーヒーを淹れる日常動作に気が散る刺激や侵入思考を割り込ませ、ADHDの内側を操作で体験させる記者製作のインタラクティブ。",
@@ -169470,7 +169555,7 @@
       "アジア"
     ],
     "link": "https://www.imore.com/apple-debuts-daughter-new-shot-iphone-short-film-celebrating-chinese-new-year",
-    "videoId": "dj6Lw7jnqBI",
+    "videoId": "JsvdcbxDyWM",
     "overview": "Appleが2020年1月に公開した春節向け短編「Daughter（女儿）」。『ドリーム（Hidden Figures）』のTheodore Melfiが監督し、中国の人気女優ジョウ・シュン（周迅）が主演。撮影監督はLawrence Sherで、全編をiPhone 11 Proで撮影した。",
     "background": "Appleは中国の春節に合わせて毎年「Shot on iPhone」の短編を公開しており、本作はその3作目にあたる（China Daily）。家族が集まる春節の感情に寄り添いながら、iPhoneのカメラ性能を映画品質の作品で示す狙いがある。",
     "execution": "実話に着想を得た物語で、生き方をめぐってすれ違う母と娘を中心に、三世代の女性が春節に再会する姿を描く。iPhone 11 Proの4Kトリプルカメラと映画的な手ぶれ補正を使い、車載・手持ち・ジンバル・ドリー・ドローンなどで撮影した。上海で発表され、メイキング映像も同時に公開された（iMore、9to5Mac）。",
@@ -169479,7 +169564,7 @@
       "Form/Film",
       "Tech/Device"
     ],
-    "thumbnail": "https://i.ytimg.com/vi/dj6Lw7jnqBI/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/JsvdcbxDyWM/hqdefault.jpg"
   },
   {
     "year": "2021",
