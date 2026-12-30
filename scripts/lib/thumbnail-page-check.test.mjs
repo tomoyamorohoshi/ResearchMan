@@ -5,7 +5,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { caseThumbnailSrcs, checkThumbnailSrcs, checkCaseThumbnails } from "./thumbnail-page-check.mjs";
+import { isPageThumbSrc, caseThumbnailSrcs, checkThumbnailSrcs, checkCaseThumbnails } from "./thumbnail-page-check.mjs";
 
 const SITE = "https://example.test";
 
@@ -73,4 +73,12 @@ test("checkCaseThumbnails: ファイルから読み、quarantinedは検査しな
   const fails = await checkCaseThumbnails(f, SITE, { checkUrl: async (u) => { seen.push(u); return { ok: true }; } });
   assert.deepEqual(fails, []);
   assert.deepEqual(seen, [`${SITE}/thumbnails/a.jpg`]);
+});
+
+test("isPageThumbSrc: 一覧の縮小版(/thumbnails-sm/)も検査対象に含める", () => {
+  assert.equal(isPageThumbSrc("/thumbnails/tech/a.jpg"), true);
+  assert.equal(isPageThumbSrc("/thumbnails-sm/tech/a.webp"), true);
+  assert.equal(isPageThumbSrc("/thumbnails-sm/exhibition/a.webp"), true);
+  assert.equal(isPageThumbSrc("/_next/image?url=x"), true);
+  assert.equal(isPageThumbSrc("/rm-logo.svg"), false);
 });

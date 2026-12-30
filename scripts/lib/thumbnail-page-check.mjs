@@ -88,7 +88,12 @@ export function checkImageUrl(url, { redirects = 4, timeoutMs = 15000 } = {}) {
   });
 }
 
-// pageUrl のHTMLを取得しimg srcを抽出（/thumbnails/ または /_next/image を含むもののみ、
+/** 一覧ページのサムネイルとみなす src か（元画像・縮小版・Next の最適化画像）。 */
+export function isPageThumbSrc(src) {
+  return /\/thumbnails(-sm)?\//.test(src) || src.includes("/_next/image");
+}
+
+// pageUrl のHTMLを取得しimg srcを抽出（/thumbnails/・/thumbnails-sm/ または /_next/image を含むもののみ、
 // 先頭40件程度）。先頭2件（新着優先。一覧が新着順ソート済みという前提）＋残りから
 // ランダムでsampleCount未満まで補い、各々の実URLを解決してHTTP検証する。
 // 失敗したものの配列を返す（空配列=全件OK）。
@@ -100,7 +105,7 @@ export async function checkThumbnailsOnPage(pageUrl, { sampleCount = 4 } = {}) {
   }
 
   const allSrcs = extractImgSrcs(page.body, 200)
-    .filter((s) => s.includes("/thumbnails/") || s.includes("/_next/image"))
+    .filter(isPageThumbSrc)
     .slice(0, 40);
   if (!allSrcs.length) {
     return [{ src: null, resolvedUrl: null, reason: `対象img srcが見つからない: ${pageUrl}` }];
