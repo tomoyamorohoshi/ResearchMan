@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import {
   FLIP_NAME,
   caseIdFromPath,
+  detailFromPath,
   detectDirection,
   decideMode,
   isPlainLeftClick,
@@ -129,4 +130,28 @@ test("routeWillChange: 同一パスならルート変更なし(待っても確�
   assert.equal(routeWillChange("/", "/"), false);
   assert.equal(routeWillChange("/", "/cases/a"), true);
   assert.equal(routeWillChange(null, "/"), true);
+});
+
+test("detailFromPath: Case / Technology / Exhibition の詳細URLから id と戻り先の一覧を引く", () => {
+  assert.deepEqual(detailFromPath("/cases/abc-1"), { id: "abc-1", list: "/" });
+  assert.deepEqual(detailFromPath("/technology/a%20b/"), { id: "a b", list: "/technology" });
+  assert.deepEqual(detailFromPath("/exhibition/2026-x"), { id: "2026-x", list: "/exhibition" });
+  assert.equal(detailFromPath("/technology"), null);
+  assert.equal(detailFromPath("/exhibition/a/b"), null);
+  assert.equal(detailFromPath("/awards/cannes"), null);
+});
+
+test("detectDirection: Technology / Exhibition も自分の一覧との行き来だけを裏返す", () => {
+  assert.deepEqual(detectDirection("/technology", "/technology/x"), { dir: "forward", id: "x" });
+  assert.deepEqual(detectDirection("/technology/x", "/technology"), { dir: "back", id: "x" });
+  assert.deepEqual(detectDirection("/exhibition/x", "/exhibition"), { dir: "back", id: "x" });
+  assert.equal(detectDirection("/", "/technology/x"), null);
+  assert.equal(detectDirection("/technology/x", "/exhibition"), null);
+});
+
+test("scroll record: 一覧ごとに別の位置として扱う", () => {
+  const raw = makeScrollRecord("/technology", "a", 320)!;
+  assert.equal(parseScrollRecord(raw, "a", "/technology"), 320);
+  assert.equal(parseScrollRecord(raw, "a"), null);
+  assert.equal(makeScrollRecord("/visit", "a", 320), null);
 });
