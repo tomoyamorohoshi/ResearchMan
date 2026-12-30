@@ -2,7 +2,7 @@
 // 実行: npx tsx --test src/lib/quoteSource.test.ts
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { quoteSource } from "./quoteSource";
+import { isMissingYoutubeThumb, quoteSource } from "./quoteSource";
 
 test("出典は、権利者名とリンク先のホスト名を並べる（www. は外す）", () => {
   assert.deepEqual(
@@ -26,4 +26,17 @@ test("リンクが URL でないときは、権利者名だけ（リンクなし
   assert.deepEqual(quoteSource({ thumbnail: "/thumbnails/a.jpg", link: "", owner: "IKEA" }), { label: "IKEA", href: null });
   assert.deepEqual(quoteSource({ thumbnail: "/thumbnails/a.jpg", link: "javascript:alert(1)", owner: "IKEA" }), { label: "IKEA", href: null });
   assert.equal(quoteSource({ thumbnail: "/thumbnails/a.jpg", link: undefined, owner: "" }), null);
+});
+
+test("権利者名の後ろの括弧書き（補足）は出さない", () => {
+  assert.equal(
+    quoteSource({ thumbnail: "/thumbnails/tech/a.jpg", link: "https://github.com/a", owner: "Yuxue Yang ほか（ロゴ掲載）" })?.label,
+    "Yuxue Yang ほか（github.com）",
+  );
+});
+
+test("幅120pxの代用画像なら、消えた動画とみなす", () => {
+  assert.equal(isMissingYoutubeThumb(120), true);
+  assert.equal(isMissingYoutubeThumb(480), false);
+  assert.equal(isMissingYoutubeThumb(0), false);
 });

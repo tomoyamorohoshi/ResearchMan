@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import QuoteCaption from "@/components/QuoteCaption";
+import { isMissingYoutubeThumb } from "@/lib/quoteSource";
 
 type Props = {
   videoId: string;
@@ -18,7 +19,7 @@ type Props = {
 export default function VideoPlayer({ videoId, title, placeholder, still, link, owner }: Props) {
   const [playing, setPlaying] = useState(false);
   const thumb = `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
-  // 削除・非公開の動画は、サムネイルが 404 になる
+  // 削除・非公開の動画は、サムネイルが 404（中身は灰色の代用画像）になる
   const [gone, setGone] = useState(false);
 
   if (gone) {
@@ -51,6 +52,9 @@ export default function VideoPlayer({ videoId, title, placeholder, still, link, 
           <Image
             src={thumb}
             onError={() => setGone(true)}
+            onLoad={(e) => {
+              if (isMissingYoutubeThumb(e.currentTarget.naturalWidth)) setGone(true);
+            }}
             alt={title}
             fill
             className="object-cover"
