@@ -2,6 +2,7 @@
 // 数値・語彙の意味は既存挙動を1件も変えない（P1は「挙動完全不変のリファクタ」）。
 import type { Case } from "./cases";
 import type { GraphDomainAdapter } from "./graphDomain";
+import { graphThumbSources } from "./thumbSm";
 import { tagLabel } from "./tags";
 
 // 軸別重み: 技術の共有を最重視（発想の逆引きという用途に合わせる）。
@@ -19,7 +20,7 @@ export const caseGraphAdapter: GraphDomainAdapter<Case> = {
   groupLabel: (key) => tagLabel(key).toUpperCase(),
   keyWeight: tagWeight,
   minClusterSize: 5,
-  thumbSources: (c) => [`/thumbnails-graph/${c.id}.jpg`, c.thumbnail],
+  thumbSources: (c) => graphThumbSources(`/thumbnails-graph/${c.id}.jpg`, c.thumbnail),
   cardIdAttr: "data-case-id",
   detailHrefPrefix: "/cases/",
 };

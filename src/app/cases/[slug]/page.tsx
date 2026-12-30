@@ -8,6 +8,7 @@ import CaseAdminActions from "@/components/CaseAdminActions";
 import { tagLabel } from "@/lib/tags";
 import { pickThumbnailSrc } from "@/lib/thumbSm";
 import RmLogo from "@/components/RmLogo";
+import QuoteCaption from "@/components/QuoteCaption";
 
 export function generateStaticParams() {
   return cases.map((c) => ({ slug: c.id }));
@@ -59,23 +60,26 @@ export default async function CasePage({
 
         {c.videoId ? (
           <>
-            <VideoPlayer videoId={c.videoId} title={c.title} placeholder={placeholder} />
+            <VideoPlayer videoId={c.videoId} title={c.title} placeholder={placeholder} still={c.thumbnail} link={c.link} owner={c.client} />
             <CaseAdminActions id={c.id} placement="below" />
           </>
         ) : (
           <div className="relative">
+            <figure className="mb-8">
             <div
-              className="relative aspect-video rounded-xl overflow-hidden mb-8 bg-gray-100 bg-cover bg-center"
+              className="relative aspect-video rounded-xl overflow-hidden mb-2 bg-gray-100 bg-contain bg-no-repeat bg-center"
               style={{ backgroundImage: `url("${placeholder}")` }}
             >
               <Image
                 src={c.thumbnail}
                 alt={c.title}
                 fill
-                className="object-cover"
+                className="object-contain"
                 priority
               />
             </div>
+            <QuoteCaption thumbnail={c.thumbnail} link={c.link} owner={c.client} />
+            </figure>
             <CaseAdminActions id={c.id} />
           </div>
         )}

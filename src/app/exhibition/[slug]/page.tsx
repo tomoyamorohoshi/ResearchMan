@@ -7,6 +7,7 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import RmLogo from "@/components/RmLogo";
+import QuoteCaption from "@/components/QuoteCaption";
 
 // 終了済みも含めて全 items を静的生成する（一覧には出ないが URL では 200 で開け「終了」表示）
 export function generateStaticParams() {
@@ -54,9 +55,12 @@ export default async function ExhibitionPage({ params }: { params: Promise<{ slu
         </Link>
       </header>
       <div className="max-w-3xl mx-auto px-4 py-10">
-        <div className="relative aspect-video rounded-xl overflow-hidden mb-8 bg-gray-100">
-          <Image src={e.thumbnail} alt={e.title} fill className="object-cover" priority />
+        <figure className="mb-8">
+        <div className="relative aspect-video rounded-xl overflow-hidden mb-2 bg-gray-100">
+          <Image src={e.thumbnail} alt={e.title} fill className="object-contain" priority />
         </div>
+        <QuoteCaption thumbnail={e.thumbnail} link={e.link} owner={e.venue} />
+        </figure>
 
         <div className="flex flex-wrap items-center gap-2 mb-4">
           <OwnerIntakeBadge e={e} size="md" />

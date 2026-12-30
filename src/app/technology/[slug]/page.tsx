@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import RmLogo from "@/components/RmLogo";
+import QuoteCaption from "@/components/QuoteCaption";
 
 export function generateStaticParams() {
   return techItems.map((t) => ({ slug: t.id }));
@@ -52,15 +53,18 @@ export default async function TechPage({
       </header>
       <div className="max-w-3xl mx-auto px-4 py-10">
         {/* サムネイル */}
-        <div className="relative aspect-video rounded-xl overflow-hidden mb-8 bg-gray-100">
+        <figure className="mb-8">
+        <div className="relative aspect-video rounded-xl overflow-hidden mb-2 bg-gray-100">
           <Image
             src={t.thumbnail}
             alt={t.title}
             fill
-            className="object-cover"
+            className="object-contain"
             priority
           />
         </div>
+        <QuoteCaption thumbnail={t.thumbnail} link={t.links[0]?.url} owner={t.org} />
+        </figure>
 
         {/* バッジ群 */}
         <div className="flex flex-wrap gap-2 mb-4">

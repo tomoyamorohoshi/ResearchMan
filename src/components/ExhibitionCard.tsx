@@ -1,7 +1,9 @@
 "use client";
 
 import Link from "next/link";
+import { useState } from "react";
 import Image from "next/image";
+import { pickThumbnailSrc } from "@/lib/thumbSm";
 import type { Exhibition } from "@/lib/exhibition";
 import ExhibitionBadge, { formatPeriod, OwnerIntakeBadge } from "./ExhibitionBadge";
 
@@ -31,6 +33,8 @@ export default function ExhibitionCard({
   isWantToGo = false,
   onToggleWantToGo,
 }: Props) {
+  // 一覧は縮小版を使い、読み込み失敗したサムネだけ元画像へ戻す
+  const [smFailedFor, setSmFailedFor] = useState<string | null>(null);
   // スマホ幅(sm未満)は左に正方形サムネ・右に本文の行リスト、sm以上は縦カード。
   // 行リストのアイコンは白背景上に置くので sm 未満だけ暗色にする
   const idleIcon = "text-gray-500 sm:text-white/80";
@@ -42,7 +46,8 @@ export default function ExhibitionCard({
         className="block relative overflow-hidden bg-gray-100 w-24 h-24 shrink-0 sm:w-auto sm:h-auto sm:aspect-square"
       >
         <Image
-          src={e.thumbnail}
+          src={pickThumbnailSrc(e.thumbnail, smFailedFor === e.thumbnail)}
+          onError={() => setSmFailedFor(e.thumbnail)}
           alt={e.title}
           fill
           className="object-cover group-hover:scale-105 transition-transform duration-500"

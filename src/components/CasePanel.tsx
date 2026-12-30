@@ -9,6 +9,7 @@ import Image from "next/image";
 import type { Case } from "@/lib/cases";
 import { getAwardLevel } from "@/lib/awardLevel";
 import { tagLabel } from "@/lib/tags";
+import QuoteCaption from "@/components/QuoteCaption";
 
 type Props = { c: Case; onClose: () => void };
 
@@ -56,8 +57,9 @@ export default function CasePanel({ c, onClose }: Props) {
       aria-label={c.title}
       className="absolute inset-0 w-full sm:static sm:w-[420px] sm:max-w-[45vw] sm:shrink-0 h-full border-l border-gray-300 bg-white overflow-y-auto"
     >
-      <div className="relative aspect-video">
-        <Image src={c.thumbnail} alt={c.title} fill className="object-cover" sizes="420px" />
+      <figure>
+      <div className="relative aspect-video bg-gray-100">
+        <Image src={c.thumbnail} alt={c.title} fill className="object-contain" sizes="420px" />
         <button
           ref={closeButtonRef}
           onClick={onClose}
@@ -69,6 +71,8 @@ export default function CasePanel({ c, onClose }: Props) {
           </svg>
         </button>
       </div>
+      <QuoteCaption thumbnail={c.thumbnail} link={c.link} owner={c.client} className="px-5 pt-3" />
+      </figure>
 
       <div className="p-5">
         {chips.length > 0 && (

@@ -2,17 +2,36 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import QuoteCaption from "@/components/QuoteCaption";
 
 type Props = {
   videoId: string;
   title: string;
   // 本画像の読込前に見せる下敷き画像（一覧で読込済みの縮小サムネ）
   placeholder?: string;
+  // 動画が YouTube から消えていたときに、代わりに引用として出す静止画と出典
+  still: string;
+  link?: string;
+  owner?: string;
 };
 
-export default function VideoPlayer({ videoId, title, placeholder }: Props) {
+export default function VideoPlayer({ videoId, title, placeholder, still, link, owner }: Props) {
   const [playing, setPlaying] = useState(false);
   const thumb = `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
+  // 削除・非公開の動画は、サムネイルが 404 になる
+  const [gone, setGone] = useState(false);
+
+  if (gone) {
+    return (
+      <figure className="mb-8">
+        <div className="relative aspect-video rounded-xl overflow-hidden mb-2 bg-gray-100">
+          {still !== thumb && <Image src={still} alt={title} fill className="object-contain" priority />}
+        </div>
+        <QuoteCaption thumbnail={still} link={link} owner={owner} />
+        <p className="mt-1 text-[11px] text-gray-500">動画は YouTube で公開が終わっています。</p>
+      </figure>
+    );
+  }
 
   return (
     <div
@@ -31,6 +50,7 @@ export default function VideoPlayer({ videoId, title, placeholder }: Props) {
         <>
           <Image
             src={thumb}
+            onError={() => setGone(true)}
             alt={title}
             fill
             className="object-cover"

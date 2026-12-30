@@ -1,7 +1,9 @@
 "use client";
 
 import Link from "next/link";
+import { useState } from "react";
 import Image from "next/image";
+import { pickThumbnailSrc } from "@/lib/thumbSm";
 import {
   type TechItem,
   COMMERCIAL_BADGE,
@@ -16,6 +18,8 @@ type Props = {
 };
 
 export default function TechCard({ t, isFavorite, onToggleFavorite }: Props) {
+  // 一覧は縮小版を使い、読み込み失敗したサムネだけ元画像へ戻す
+  const [smFailedFor, setSmFailedFor] = useState<string | null>(null);
   const typeBadge = TYPE_BADGE[t.type];
   const commercial = COMMERCIAL_BADGE[t.license.commercial];
   const github = t.links.find((l) => l.kind === "github");
@@ -27,7 +31,8 @@ export default function TechCard({ t, isFavorite, onToggleFavorite }: Props) {
       {/* ── 上段：画像エリア ── */}
       <Link href={`/technology/${t.id}`} className="block relative aspect-square overflow-hidden">
         <Image
-          src={t.thumbnail}
+          src={pickThumbnailSrc(t.thumbnail, smFailedFor === t.thumbnail)}
+          onError={() => setSmFailedFor(t.thumbnail)}
           alt={t.title}
           fill
           className="object-cover group-hover:scale-105 transition-transform duration-500"

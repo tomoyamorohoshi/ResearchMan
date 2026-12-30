@@ -7,6 +7,7 @@
 import { useEffect, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import QuoteCaption from "@/components/QuoteCaption";
 import { type TechItem, TYPE_BADGE, COMMERCIAL_BADGE, LINK_KIND_LABEL } from "@/lib/tech";
 
 type Props = { t: TechItem; onClose: () => void };
@@ -50,8 +51,9 @@ export default function TechPanel({ t, onClose }: Props) {
       aria-label={t.title}
       className="absolute inset-0 w-full sm:static sm:w-[420px] sm:max-w-[45vw] sm:shrink-0 h-full border-l border-gray-300 bg-white overflow-y-auto"
     >
-      <div className="relative aspect-video">
-        <Image src={t.thumbnail} alt={t.title} fill className="object-cover" sizes="420px" />
+      <figure>
+      <div className="relative aspect-video bg-gray-100">
+        <Image src={t.thumbnail} alt={t.title} fill className="object-contain" sizes="420px" />
         <button
           ref={closeButtonRef}
           onClick={onClose}
@@ -63,6 +65,8 @@ export default function TechPanel({ t, onClose }: Props) {
           </svg>
         </button>
       </div>
+      <QuoteCaption thumbnail={t.thumbnail} link={firstLink?.url} owner={t.org} className="px-5 pt-3" />
+      </figure>
 
       <div className="p-5">
         <div className="flex items-center gap-2 mb-4">
