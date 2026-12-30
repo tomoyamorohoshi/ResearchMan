@@ -36505,5 +36505,209 @@
         "desc": "手持ちの動画から人の動きを読み取り、3Dや2Dキャラの動きデータに変えるブラウザ上のツール。"
       }
     ]
+  },
+  {
+    "id": "2026-12-30-1",
+    "date": "2026-12-30",
+    "title": "手話通訳枠で動く演出担当AI",
+    "pattern": "文脈×技術",
+    "seed": "McDonald'sの「A Promo No Body's Heard Of」は手話通訳画面を告知枠に使った。Bernini風に、指示文だけで通訳映像の背景や演出を触らず編集できれば、聴覚障害の人向けに毎試合変わる限定クーポン演出が作れるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "mcdonald-s-a-promo-no-body-s-heard-of",
+        "title": "A Promo No Body's Heard Of",
+        "desc": "W杯中継の手話通訳画面を使い、聴覚障害のある人だけに無料コンボを知らせた施策。"
+      },
+      {
+        "type": "tech",
+        "id": "bernini",
+        "title": "Bernini",
+        "desc": "言葉の指示で画像も動画も、触らない部分を保ったまま生成・編集できる統合モデル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-30-2",
+    "date": "2026-12-30",
+    "title": "一人称で見る257年カレンダー",
+    "pattern": "文脈×技術",
+    "seed": "PNC Bankの「The 257 Year Calendar」は未来を卓上カレンダーにした。Casual Exo2Egoで、三人称の記録映像から当事者の一人称視点を作れば、融資判断者に「待たされる側の257年」を体感させられるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "pnc-bank-the-257-year-calendar",
+        "title": "The 257 Year Calendar",
+        "desc": "女性の経済的平等まで257年かかる予測を、特大カレンダーにして融資判断者へ見せた施策。"
+      },
+      {
+        "type": "tech",
+        "id": "casual-exo2ego",
+        "title": "Casual Exo2Ego",
+        "desc": "三人称で撮った1本の動画から、その人物の一人称視点の映像を生成する研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-30-3",
+    "date": "2026-12-30",
+    "title": "深夜店舗を歩ける世界にする",
+    "pattern": "文脈×技術",
+    "seed": "Burger Kingの「Late Night Stores」は深夜店舗の騒ぎを自虐ネタにした。HY-World 1.5 / WorldPlayで、その騒ぎの1枚絵を歩き回れる世界にし、「深夜の店に入ってみる」ゲームにしたらデリバリー訴求が強まるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "burger-king-late-night-stores",
+        "title": "Late Night Stores",
+        "desc": "深夜店舗で起きた騒ぎの映像を集め、デリバリーを勧めたブラジルの自虐的なフィルム。"
+      },
+      {
+        "type": "tech",
+        "id": "hy-world-1-5-worldplay",
+        "title": "HY-World 1.5 / WorldPlay",
+        "desc": "1枚の画像やテキストから、操作に反応して歩き回れる映像世界をリアルタイムで作る世界モデル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-30-4",
+    "date": "2026-12-30",
+    "title": "義手の動きをロボットへ移植",
+    "pattern": "文脈×技術",
+    "seed": "HACKberryの設計公開という発想に、robot_retargeterを掛け、使う人の手の動きのデータを公開して、体格の違うロボットにも同じ所作を移せる「動きのオープンソース」にできるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "hackberry-2015",
+        "title": "HACKberry（オープンソース筋電義手）",
+        "desc": "3Dプリンタで作れ、設計データを無償公開したオープンソース筋電義手。"
+      },
+      {
+        "type": "tech",
+        "id": "robot-retargeter",
+        "title": "robot_retargeter",
+        "desc": "人の動きのモーションキャプチャを、体格や関節数が違うロボットの動きに変換する無料ツール。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-30-5",
+    "date": "2026-12-30",
+    "title": "ミクの声を採譜しファンへ返す",
+    "pattern": "技術×技術",
+    "seed": "Omnizartでファンの鼻歌録音から旋律とコードを採譜し、Walzerの短いコードに変えてブラウザで鳴らせば、誰でも作曲者になれる即席の「公式曲の種」が作れるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "omnizart",
+        "title": "Omnizart",
+        "desc": "1曲の音声から旋律・ドラム・コード・ビートまでまとめて採譜できるオープンソースの道具。"
+      },
+      {
+        "type": "tech",
+        "id": "walzer",
+        "title": "Walzer",
+        "desc": "JavaScriptの短いコードで曲を書き、ブラウザなどで鳴らせるオーディオ版three.js。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-30-6",
+    "date": "2026-12-30",
+    "title": "漫画から踊る即興ライブ",
+    "pattern": "技術×技術",
+    "seed": "Manga2Animateで漫画を動画化し、その場面を見たOBSIDIAN Neuralの演奏者がAI生成ループで即興伴奏をつければ、コマ割りを楽譜にした一夜限りの上映ライブになるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "manga2animate",
+        "title": "Manga2Animate",
+        "desc": "漫画数ページと設定画から台本、絵コンテ、動画を作るマルチエージェント方式の枠組み。"
+      },
+      {
+        "type": "tech",
+        "id": "obsidian-neural",
+        "title": "OBSIDIAN Neural",
+        "desc": "AIがその場でループ音源を作る、ライブ演奏向けのオープンソース楽器。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-30-7",
+    "date": "2026-12-30",
+    "title": "魚も虫も踊る商店街",
+    "pattern": "技術×技術",
+    "seed": "UniMateで魚や昆虫など形の違う生き物を動かし、CurveCodecで軽く圧縮すれば、街頭の小さな画面でも何百匹が群れで踊る広告表現ができるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "unimate",
+        "title": "UniMate",
+        "desc": "テキスト指示だけで、骨格の違う生き物を1つのモデルでアニメーションさせる技術。"
+      },
+      {
+        "type": "tech",
+        "id": "curvecodec",
+        "title": "CurveCodec (AnimationCodec)",
+        "desc": "どんな骨格のアニメーションも再学習なしで1/10以下に圧縮できるコーデック。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-30-8",
+    "date": "2026-12-30",
+    "title": "ギター録音を失言の吹き替えに",
+    "pattern": "転用",
+    "seed": "python-audio-separatorは本来音楽のステム分離だが、街頭インタビューの雑踏から話者の声だけを分けて残せば、騒音の中の小さな本音だけを集める「声の発掘」企画に使えるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "python-audio-separator",
+        "title": "python-audio-separator (audio-separator)",
+        "desc": "数百種類の学習済みモデルで、音源をパートごとに分けられる開発者向けツール。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-30-9",
+    "date": "2026-12-30",
+    "title": "アマゾンの樹を世界地図で歩く",
+    "pattern": "文脈×技術",
+    "seed": "NaturaのAmazon Greenventoryが調べた樹種データをLEGOで階層化し、「森→樹→葉」と言葉で指し示せる3D空間にすれば、伐採しない価値を投資家が散策して理解できるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "natura-the-amazon-greenventory",
+        "title": "The Amazon Greenventory",
+        "desc": "ドローンとAIで森林の有用樹種を調べ、伐採せず利益を生む事業の根拠にした施策。"
+      },
+      {
+        "type": "tech",
+        "id": "lego",
+        "title": "LEGO",
+        "desc": "3D空間の写真群から部分と全体の階層を理解し、言葉で物や場所を指し示せる研究技術。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-30-10",
+    "date": "2026-12-30",
+    "title": "ミクの不在を実在させる試み",
+    "pattern": "虚構の実在化",
+    "seed": "初音ミクのマジカルミライがファン創作を舞台に載せる仕組みに、Live Avatarを掛け、1枚の絵と音声だけで何時間も話し続ける架空の観客キャラを客席に大量配置すれば、ファン文化が本当に会場を埋める体験になるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "hatsune-miku-magical-mirai",
+        "title": "初音ミク「マジカルミライ」ファン創作を軸にした毎年開催の大型イベント",
+        "desc": "楽曲公募や即売会などファンの創作を公式の舞台に載せる、毎年開催の大型イベント。"
+      },
+      {
+        "type": "tech",
+        "id": "live-avatar",
+        "title": "Live Avatar",
+        "desc": "1枚の顔写真と音声から、何時間も破綻せず話し続けるリアルタイム映像アバターを作るAI。"
+      }
+    ]
   }
 ]
