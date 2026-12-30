@@ -1,5 +1,139 @@
 [
   {
+    "id": "comfyui-code2video",
+    "title": "ComfyUI-Code2Video",
+    "org": "jtydhr88（個人開発者）",
+    "type": "Tool",
+    "domains": [
+      "CreatorTools",
+      "GenVideo",
+      "AI/Agents"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "文字・グラフ・字幕・3Dを重ねた映像を、画像生成ツールComfyUIの中で組み立てて書き出せる拡張機能。AIエージェントに文章で頼んで作らせることもできる。",
+    "point": "生成AIの映像は雰囲気づくりが得意な一方、商品名や価格、グラフの数字を正確に出すのは苦手です。このツールは文字や図形を「指定どおりに描く」層として持ち、AIが作った映像や音声、奥行き情報をその下や間に重ねられます。素材の生成からタイトル入れ、書き出しまでが1回の実行でつながるのがすごいところです。AIエージェントが接続して作る入口（MCP）もあり、作者のデモでは依頼文1つから8秒の香水瓶の商品カットが約4分、3分のナレーション解説が約22分でできています。広告では、商品カットを生成し、コピーや価格だけを差し替えた多数のバリエーションを量産する仕組みが作れそうです。店頭やイベントで、来場者のデータや投稿をその場でグラフや字幕入りの映像にする体験にも向きます。",
+    "detail": "仕組みは、動画編集ソフトの「レイヤー」をComfyUIのノード（処理の箱を線でつなぐ部品）にしたものです。文字、図形、画像、動画、グラフ、字幕、粒子、3Dシーンなどの層をCompositionという箱につなぎ、サイズや長さ、音声を決めて書き出します。音に合わせた動き、74種類の効果、独自の描画コードにも対応し、出力はMP4、透過WebM、ProRes、連番PNGです。\n\n一般的な映像生成AIは毎回結果が揺れ、文字も崩れがちです。こちらはコードで描くので同じ指定なら狙いどおりに出て、後から一部だけ直して再書き出しできます。コードで映像を作る道具はほかにもありますが、生成モデルと同じ画面でつながり、書き出したコマやマスク（切り抜き情報）を次のAIに渡せる点が特徴です。\n\n使うにはComfyUIが必要で、本体はGitHubから無料で入れます。標準の描画機能にはPython 3.11以上を使い、3D表現の一部にはChrome、より写実的な3D描画にはBlenderを任意で追加します。Windows、Linux、Macに対応します。公開直後のため、実績はまだ作者のデモが中心です。",
+    "license": {
+      "spdx": "GPL-3.0",
+      "commercial": "ok",
+      "note": "商用利用は可。改変して配布する場合はGPL-3.0でのコード公開が必要。同梱フォントや素材の条件はTHIRD_PARTY.mdとlicenses/を参照"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/jtydhr88/ComfyUI-Code2Video"
+      },
+      {
+        "kind": "post",
+        "url": "https://comfyui-wiki.com/en/news/2026-12-30-comfyui-code2video"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/comfyui-code2video.jpg",
+    "relatedWorks": [
+      {
+        "title": "Remotion",
+        "description": "Reactのコードで動画を作る定番の開発ツール",
+        "url": "https://github.com/remotion-dev/remotion"
+      },
+      {
+        "title": "HyperFrames",
+        "description": "HTMLを書くとMP4になる、AIエージェント向けにも使える映像ツール",
+        "url": "https://github.com/heygen-com/hyperframes"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "h3-vanish-anything",
+    "title": "H3 Vanish Anything",
+    "org": "subash（個人開発者）",
+    "type": "Tool",
+    "domains": [
+      "GenVideo",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "「赤い煙を消して」のように一文で指示するだけで、動画から人・動物・ロープ・雪などを消す追加学習データ（LoRA）。",
+    "point": "映像から不要な物を消す作業は、従来は消したい部分をコマごとに塗って指定する必要があり、煙や雪、水中の泡のように形が定まらないものは特に大変でした。これは塗り指定なしで、英語の一文に消したい物の名前を書くだけで処理できるのがすごいところです。公開されている例には、ジップラインのロープ、犬とリード、溶接の火花、紙吹雪、ほこりなどがあります。広告制作では、撮影で写り込んだスタッフや機材、安全用のワイヤー、通行人を消す下処理が速くなりそうです。アクション撮影を安全装備つきで行い後で消す企画や、同じ映像から雪あり・雪なしのような違いを作る使い方も考えられます。ただし消した部分の背景はAIが想像で描くもので、本物の背景ではありません。仕上げでは消した場所だけを元映像に合成するのが安全です。",
+    "detail": "仕組みは、映像生成モデルMiniMax H3のうち「参照映像をもとに作り直す」版（Ref2VA）に、小さな追加データ（LoRA＝特定の作業を覚えさせる差し込み部品）を足すものです。実写の映像と、そこに何かを足した映像の組を971組用意し、「足された物を取り除く」ことを学習させています。\n\n物を消すAIの多くは消す範囲を塗ったマスクが必要ですが、こちらは文章で指定します。文は「Remove the …」で始め、消したい物をすべて挙げます。効きの強さは1.6が目安で、濃い煙や雪は2.0まで上げます。上げすぎると頼んでいない物まで消えることがあります。\n\n使うにはComfyUIと付属のワークフロー、H3本体の各ファイルが必要で、Hugging Faceで利用条件に同意すると入手できます。作者の確認環境はVRAM（画像処理用メモリ）96GBのGPUで、それより小さいカードは未検証です。扱うのは672×384〜1024×576、39または73コマ程度の短いクリップで、看板などの小さな文字が変わる、長いクリップでは細い物が残る、といった制限があります。",
+    "license": {
+      "spdx": null,
+      "commercial": "conditional",
+      "note": "MiniMax H3 Community License。EU・英国・韓国・米国は対象外地域（日本は対象内）。年間売上2000万米ドル超の商用利用は事前許諾が必要。公開物にはAI生成と明示するよう求めている"
+    },
+    "links": [
+      {
+        "kind": "product",
+        "url": "https://huggingface.co/subash/H3-Vanish-Anything"
+      },
+      {
+        "kind": "post",
+        "url": "https://comfyui-wiki.com/en/news/2026-12-27-h3-vanish-anything"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/h3-vanish-anything.jpg",
+    "relatedWorks": [
+      {
+        "title": "VOID",
+        "description": "消した物が周囲に与えていた物理的な影響まで取り除くNetflixの映像修復モデル",
+        "url": "https://github.com/Netflix/void-model"
+      },
+      {
+        "title": "MiniMax-Remover",
+        "description": "少ない計算で動画の物体を消すオープンソース手法",
+        "url": "https://github.com/zibojia/MiniMax-Remover"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "comfyui-h3-hourglass",
+    "title": "ComfyUI-H3-Hourglass",
+    "org": "alisson-anjos（個人開発者）",
+    "type": "Tool",
+    "domains": [
+      "GenVideo",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "映像生成AI「MiniMax H3」の大きな画面サイズでの生成を、再学習なしで約1.7〜2倍速くするComfyUI用ノード。顔は細かいまま保つ工夫入り。",
+    "point": "高解像度の映像生成は待ち時間が長く、何案も試すのが難しいのが悩みです。このノードはAIの計算の途中だけ画面を粗いマス目にまとめ、最初と最後は細かいマス目で処理して時間を短縮します。似た作業をまとめて一度に済ませ、仕上げは丁寧にやるイメージです。しかもAI自身の内部情報から「ここは顔らしい」と判断し、小さな顔は細かいまま残します。作者のRTX 5090での計測では、2048×1152・124コマの生成部分が151秒から82秒に縮みました。追加の学習もファイルも要りません。広告制作では、絵コンテ代わりの映像を短時間で多数試す、撮影前の打ち合わせ中に案を差し替えて見せる、といった回転の速い進め方がしやすくなりそうです。一方で細部はやや甘くなるため、最終納品用は通常の生成と見比べて選ぶのが現実的です。",
+    "detail": "映像生成AIは画面をたくさんの小さなマス（トークン）に分けて計算し、マスが多いほど急激に時間がかかります。このノードは、50段ある処理のうち中ほどの段だけ、隣り合う2×2のマスを1つにまとめます。中ほどで決まった変化分を、取っておいた細かいマスに足し戻すので、各マスの個性は消えません。もう1つのノードは、小さいサイズで生成を始め、途中で一度だけ拡大して仕上げます。併用すると、同じ124コマの例で約75秒でした。\n\n完成映像を後から拡大するのではなく、生成の途中で計算量を減らす点が特徴です。ただし同じ乱数の種を使っても通常版と同一の映像にはならず、約30ピクセルのごく小さい顔、速い動き、小さな文字は弱くなります。作者が試したのは2048×1152だけです。\n\n使うにはComfyUI（作者の確認は0.49.0）とMiniMax H3の各モデルが必要です。GitHubから custom_nodes フォルダに入れて再起動すれば使え、ノードは無料です。縦横は64の倍数に指定します。上の時間は文章の読み取りや映像への変換を含まない、各1回の計測値です。",
+    "license": {
+      "spdx": "GPL-3.0",
+      "commercial": "conditional",
+      "note": "ノードのコードはGPL-3.0。生成に使うMiniMax H3本体は独自ライセンスで、地域除外や年間売上2000万米ドル超の事前許諾などの条件がある"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/alisson-anjos/ComfyUI-H3-Hourglass"
+      },
+      {
+        "kind": "post",
+        "url": "https://comfyui-wiki.com/en/news/2026-12-29-h3-hourglass"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/comfyui-h3-hourglass.jpg",
+    "relatedWorks": [
+      {
+        "title": "tomesd（Token Merging for Stable Diffusion）",
+        "description": "似たマスをまとめて画像生成を速くする、同じ発想の先行実装",
+        "url": "https://github.com/dbolya/tomesd"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "worldverse",
     "title": "WorldVerse",
     "org": "Yuxue Yang ほか研究チーム（プロジェクトページに CASIA・Tencent Hunyuan のロゴ掲載）",
