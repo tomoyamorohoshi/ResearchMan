@@ -42,6 +42,8 @@ body {
 @keyframes flip-in { 0%, 50% { transform: perspective(1400px) rotateY(-90deg); } 100% { transform: perspective(1400px) rotateY(0); } }
 /* 戻り先カードが無い等: 回転せず素早いクロスフェード */
 html[data-flip-dir="fade"]::view-transition-group(case-hero) { animation: none; }
+/* 裏返す間、詳細は position:fixed で流れから抜ける。フッターが画面の上端に写り込まないよう隠す */
+html[data-flip-dir] body > footer { visibility: hidden; }
 html[data-flip-dir="fade"]::view-transition-old(case-hero) { animation: flip-fade-out 150ms both; }
 html[data-flip-dir="fade"]::view-transition-new(case-hero) { animation: flip-fade-in 150ms both; }
 @keyframes flip-fade-out { to { opacity: 0; } }

@@ -22,21 +22,24 @@ export default function VideoPlayer({ videoId, title, placeholder, still, link, 
   // 削除・非公開の動画は、サムネイルが 404（中身は灰色の代用画像）になる
   const [gone, setGone] = useState(false);
 
+  const hasStill = !still.startsWith("https://i.ytimg.com/");
+
   if (gone) {
     return (
       <figure className="mb-8">
         <div className="relative aspect-video rounded-xl overflow-hidden mb-2 bg-gray-100">
-          {still !== thumb && <Image src={still} alt={title} fill className="object-contain" priority />}
+          {hasStill && <Image src={still} alt={title} fill className="object-contain" priority />}
         </div>
-        <QuoteCaption thumbnail={still} link={link} owner={owner} />
+        {hasStill && <QuoteCaption thumbnail={still} link={link} owner={owner} />}
         <p className="mt-1 text-[11px] text-gray-500">動画は YouTube で公開が終わっています。</p>
       </figure>
     );
   }
 
   return (
+    <figure className="mb-8">
     <div
-      className="relative aspect-video rounded-xl overflow-hidden mb-8 bg-black bg-cover bg-center"
+      className="relative aspect-video rounded-xl overflow-hidden mb-2 bg-black bg-cover bg-center"
       style={placeholder ? { backgroundImage: `url("${placeholder}")` } : undefined}
     >
       {playing ? (
@@ -79,5 +82,7 @@ export default function VideoPlayer({ videoId, title, placeholder, still, link, 
         </>
       )}
     </div>
+    <QuoteCaption thumbnail={thumb} link={link} owner={owner} />
+    </figure>
   );
 }

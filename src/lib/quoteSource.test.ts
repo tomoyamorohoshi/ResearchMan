@@ -40,3 +40,10 @@ test("幅120pxの代用画像なら、消えた動画とみなす", () => {
   assert.equal(isMissingYoutubeThumb(480), false);
   assert.equal(isMissingYoutubeThumb(0), false);
 });
+
+test("括弧の後ろにも名前が続くときは、削らずに全部出す", () => {
+  const of = (owner: string) => quoteSource({ thumbnail: "/thumbnails/a.jpg", link: "", owner })?.label;
+  assert.equal(of("Pepsi（ペプシ）× Shanghai Disney Resort"), "Pepsi（ペプシ）× Shanghai Disney Resort");
+  assert.equal(of("法政大学・DFKI（独）・東京大学"), "法政大学・DFKI（独）・東京大学");
+  assert.equal(of("（個人制作）"), "（個人制作）");
+});

@@ -28,7 +28,7 @@ export function quoteSource({
   link: string | undefined | null;
   owner: string | undefined | null;
 }): QuoteSource | null {
-  const name = (owner ?? "").replace(/（[^]*$/, "").trim();
+  const name = (owner ?? "").trim().replace(/^([^（][^]*?)（[^（）]*）$/, "$1").trim();
   const yt = YT_THUMB.exec(thumbnail);
   const url = httpUrl(link);
   const place = yt ? "YouTube" : url ? url.hostname.replace(/^www\./, "") : "";
