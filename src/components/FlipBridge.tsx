@@ -9,11 +9,11 @@ import { usePathname, useRouter } from "next/navigation";
 import {
   PopGate,
   assignName,
-  caseIdFromPath,
   clearName,
   clipToViewport,
   releaseClip,
   decideMode,
+  detailFromPath,
   detectDirection,
   isPlainLeftClick,
   makeScrollRecord,
@@ -46,9 +46,11 @@ const gate = new PopGate<unknown>();
 const supported = () => typeof document !== "undefined" && typeof document.startViewTransition === "function";
 const reduced = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const hero = () => document.querySelector<HTMLElement>("[data-flip-hero]");
-// 変形対象は一覧のカード全体（画像・文章・ハッシュタグを含む [data-case-id] ルート）
+// 変形対象は一覧のカード全体（画像・文章・ハッシュタグを含むルート）。1つの一覧に並ぶのは1種類だけ
+const CARD_ATTRS = ["data-case-id", "data-tech-id", "data-exhibition-id"];
+const CARD = CARD_ATTRS.map((a) => `[${a}]`).join();
 const cardOf = (id: string) =>
-  document.querySelector<HTMLElement>(`[data-case-id="${CSS.escape(id)}"]`) ?? null;
+  document.querySelector<HTMLElement>(CARD_ATTRS.map((a) => `[${a}="${CSS.escape(id)}"]`).join());
 
 // ルート確定（pathname更新）を待つ。時間内に確定したら true
 function waitPath(ms: number): Promise<boolean> {
@@ -83,7 +85,7 @@ function waitFor<T>(find: () => T | null, ms: number): Promise<T | null> {
 
 // 戻り先カード探し: 一覧(非同期ロード)が描画されるまで締切内で待ち、描画後は目標が無ければ即諦める（60件窓の外等）
 async function findBackCard(id: string, deadline: number): Promise<HTMLElement | null> {
-  const any = await waitFor(() => document.querySelector<HTMLElement>("[data-case-id]"), remaining(deadline, performance.now()));
+  const any = await waitFor(() => document.querySelector<HTMLElement>(CARD), remaining(deadline, performance.now()));
   return any ? waitFor(() => cardOf(id), Math.min(150, remaining(deadline, performance.now()))) : null;
 }
 
@@ -97,7 +99,7 @@ async function decodeWithin(el: HTMLElement, ms: number): Promise<void> {
 
 // 戻りが中止された時、遅れて一覧が確定した後に保存位置へスクロールを戻す（Nextの先頭スクロールの後勝ちにするため数回当てる）
 // ユーザーが操作（スクロール/タッチ/キー/クリック）したら即座に手を引く。タイマーも全て止める
-async function restoreScrollOnArrival(y: number | null) {
+async function restoreScrollOnArrival(y: number | null, list: string) {
   if (y === null) return;
   let stopped = false;
   const timers: ReturnType<typeof setTimeout>[] = [];
@@ -108,7 +110,7 @@ async function restoreScrollOnArrival(y: number | null) {
     events.forEach((n) => window.removeEventListener(n, stop, true));
   };
   events.forEach((n) => window.addEventListener(n, stop, { capture: true, passive: true }));
-  const el = await waitFor(() => (!stopped && window.location.pathname === "/" ? document.querySelector<HTMLElement>("[data-case-id]") : null), 15000);
+  const el = await waitFor(() => (!stopped && window.location.pathname === list ? document.querySelector<HTMLElement>(CARD) : null), 15000);
   if (stopped || !el) {
     stop();
     return;
@@ -116,7 +118,7 @@ async function restoreScrollOnArrival(y: number | null) {
   for (const ms of [0, 60, 200, 500]) {
     timers.push(
       setTimeout(() => {
-        if (!stopped && window.location.pathname === "/") window.scrollTo({ top: y, behavior: "instant" });
+        if (!stopped && window.location.pathname === list) window.scrollTo({ top: y, behavior: "instant" });
       }, ms),
     );
   }
@@ -130,9 +132,9 @@ function saveScroll(id: string, viaPop: boolean) {
     if (rec) sessionStorage.setItem(SCROLL_KEY, rec);
   } catch {}
 }
-function savedScroll(id: string): number | null {
+function savedScroll(id: string, list: string): number | null {
   try {
-    return parseScrollRecord(sessionStorage.getItem(SCROLL_KEY), id);
+    return parseScrollRecord(sessionStorage.getItem(SCROLL_KEY), id, list);
   } catch {
     return null;
   }
@@ -148,6 +150,7 @@ function run(dir: Direction, id: string, navigate: () => void, rescue?: () => vo
   const named: (HTMLElement | null)[] = [];
   const clipped: HTMLElement[] = [];
   let oldY = 0;
+  const list = (dir === "back" && currentPath && detailFromPath(currentPath)?.list) || "/"; // 戻り先の一覧（forward では使わない）
   const cleanup = () => {
     named.forEach(clearName);
     const hadClip = clipped.length > 0;
@@ -197,7 +200,7 @@ function run(dir: Direction, id: string, navigate: () => void, rescue?: () => vo
       navigate();
       if (!(await nav)) {
         // 確定しなかった: 旧ページのスナップショットを二重に見せないよう遷移ごと中止（遷移自体は素のNextが続行する）
-        if (dir === "back") restoreScrollOnArrival(savedScroll(id));
+        if (dir === "back") restoreScrollOnArrival(savedScroll(id, list), list);
         throw new Error("flip: route not settled");
       }
       // ルート確定後の待ち（対象要素・decode）は短い予算で打ち切る
@@ -207,10 +210,10 @@ function run(dir: Direction, id: string, navigate: () => void, rescue?: () => vo
         dir === "forward"
           ? await waitFor(hero, remaining(deadline, performance.now()))
           : await findBackCard(id, deadline);
-      if (needsArrivalRestore(dir, !!target)) restoreScrollOnArrival(savedScroll(id));
+      if (needsArrivalRestore(dir, !!target)) restoreScrollOnArrival(savedScroll(id, list), list);
       if (target) {
         if (dir === "back") {
-          const y = savedScroll(id);
+          const y = savedScroll(id, list);
           if (y !== null) window.scrollTo({ top: y, behavior: "instant" });
           const r = target.getBoundingClientRect();
           if (r.bottom < 0 || r.top > window.innerHeight) target.scrollIntoView({ block: "center", behavior: "instant" });
@@ -244,7 +247,7 @@ function onPointerPrefetch(e: PointerEvent) {
   if (!router) return;
   const a = (e.target as Element | null)?.closest?.("a");
   const href = a?.getAttribute("href") ?? "";
-  if (!a || !a.closest("[data-case-id]") || !/^\/cases\/[^/]+\/?$/.test(href) || prefetched.has(href)) return;
+  if (!a || !a.closest(CARD) || !detailFromPath(href) || prefetched.has(href)) return;
   prefetched.add(href);
   try {
     router.prefetch(href);
@@ -257,25 +260,25 @@ function onClick(e: MouseEvent) {
   if (!a || a.target === "_blank" || a.hasAttribute("download")) return;
   const r = router;
   if (a.hasAttribute("data-flip-back")) {
-    const id = caseIdFromPath(window.location.pathname);
-    if (!id) return;
+    const detail = detailFromPath(window.location.pathname);
+    if (!detail) return;
     // 一覧から来ていれば履歴を戻す（スクロール復元。モーション無効時も同じ挙動）
-    if (prevPath === "/") {
+    if (prevPath === detail.list) {
       e.preventDefault();
       history.back();
       return;
     }
     if (!supported() || reduced()) return;
     e.preventDefault();
-    run("back", id, () => r.push("/"));
+    run("back", detail.id, () => r.push(detail.list));
     return;
   }
   if (!supported() || reduced()) return;
-  const card = a.closest<HTMLElement>("[data-case-id]");
-  if (card && /^\/cases\/[^/]+\/?$/.test(a.getAttribute("href") ?? "")) {
-    const id = card.dataset.caseId!;
+  const href = a.getAttribute("href") ?? "";
+  const detail = detailFromPath(href);
+  if (detail && a.closest(CARD)) {
     e.preventDefault(); // captureで先取り＝Next Link側は defaultPrevented で何もしない
-    run("forward", id, () => r.push(`/cases/${encodeURIComponent(id)}`));
+    run("forward", detail.id, () => r.push(href));
   }
 }
 

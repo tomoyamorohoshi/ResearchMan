@@ -6,23 +6,32 @@ export const FLIP_NAME = "case-hero";
 export type Direction = "forward" | "back";
 export type Mode = "flip" | "fade" | "none";
 
-export function caseIdFromPath(pathname: string): string | null {
-  const m = /^\/cases\/([^/]+)\/?$/.exec(pathname);
+// 詳細URLの先頭 → 戻り先の一覧。カードの裏返しはこの組だけで起きる
+const LISTS: Record<string, string> = { cases: "/", technology: "/technology", exhibition: "/exhibition" };
+
+/** 詳細ページのURLなら、その id と一覧のパス。それ以外は null */
+export function detailFromPath(pathname: string): { id: string; list: string } | null {
+  const m = /^\/(cases|technology|exhibition)\/([^/]+)\/?$/.exec(pathname);
   if (!m) return null;
+  let id = m[2];
   try {
-    return decodeURIComponent(m[1]);
-  } catch {
-    return m[1];
-  }
+    id = decodeURIComponent(id);
+  } catch {}
+  return { id, list: LISTS[m[1]] };
+}
+
+export function caseIdFromPath(pathname: string): string | null {
+  const d = detailFromPath(pathname);
+  return d?.list === LISTS.cases ? d.id : null;
 }
 
 /** 一覧→詳細=forward / 詳細→一覧=back。それ以外はnull（通常遷移） */
 export function detectDirection(from: string | null, to: string): { dir: Direction; id: string } | null {
   if (!from) return null;
-  const toId = caseIdFromPath(to);
-  if (from === "/" && toId) return { dir: "forward", id: toId };
-  const fromId = caseIdFromPath(from);
-  if (fromId && to === "/") return { dir: "back", id: fromId };
+  const toDetail = detailFromPath(to);
+  if (toDetail && from === toDetail.list) return { dir: "forward", id: toDetail.id };
+  const fromDetail = detailFromPath(from);
+  if (fromDetail && to === fromDetail.list) return { dir: "back", id: fromDetail.id };
   return null;
 }
 
@@ -85,20 +94,18 @@ export class PopGate<S> {
   }
 }
 
-const SCROLL_PATH = "/";
-
-/** 一覧(/)から詳細へ進む時だけ保存対象。それ以外は null */
+/** 一覧（/・/technology・/exhibition）から詳細へ進む時だけ保存対象。それ以外は null */
 export function makeScrollRecord(pathname: string, id: string, y: number): string | null {
-  if (pathname !== SCROLL_PATH || !Number.isFinite(y)) return null;
-  return JSON.stringify({ id, y, path: SCROLL_PATH });
+  if (!Object.values(LISTS).includes(pathname) || !Number.isFinite(y)) return null;
+  return JSON.stringify({ id, y, path: pathname });
 }
 
-/** 保存レコードから y を取り出す。id・パスが合わなければ null */
-export function parseScrollRecord(raw: string | null, id: string): number | null {
+/** 保存レコードから y を取り出す。id・一覧のパスが合わなければ null */
+export function parseScrollRecord(raw: string | null, id: string, list = LISTS.cases): number | null {
   if (!raw) return null;
   try {
     const v = JSON.parse(raw);
-    return v && v.id === id && v.path === SCROLL_PATH && typeof v.y === "number" && Number.isFinite(v.y) ? v.y : null;
+    return v && v.id === id && v.path === list && typeof v.y === "number" && Number.isFinite(v.y) ? v.y : null;
   } catch {
     return null;
   }

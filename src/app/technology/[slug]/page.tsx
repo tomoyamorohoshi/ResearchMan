@@ -36,14 +36,15 @@ export default async function TechPage({
   const commercial = COMMERCIAL_BADGE[t.license.commercial];
 
   return (
-    <div className="min-h-screen bg-[#eeece7]">
+    <div data-flip-hero className="min-h-screen bg-[#eeece7]">
       {/* ヘッダー */}
       <header className="border-b border-gray-300 px-4 py-4 flex items-end gap-6">
-        <Link href="/technology" className="text-xl font-black tracking-tight text-gray-900 leading-none">
+        <Link href="/technology" data-flip-back className="text-xl font-black tracking-tight text-gray-900 leading-none">
           <RmLogo />
         </Link>
         <Link
           href="/technology"
+          data-flip-back
           className="leading-none text-[9px] tracking-[0.25em] uppercase text-gray-400 hover:text-gray-900 transition-colors"
         >
           ← Technology
