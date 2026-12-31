@@ -22,13 +22,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const c = getCaseById(slug);
   if (!c) return { title: "Not Found — ResearchMan" };
   const title = `${c.title} — ResearchMan`;
-  const og = `${ogTitle(c.title)} — ResearchMan`;
+  const og = ogTitle(c.title); // X が画像の左下に重ねるため短く。サイト名は siteName とロゴで出す
   const image = { url: `/og/cases/${c.id}`, width: 1200, height: 630, alt: `${ogTitle(c.title)}（引用）` };
   return {
     title,
     description: c.summary,
     robots: null, // 検索よけはヘッダー（X-Robots-Tag）で行う。HTML の meta は X のカード取得まで止めるため付けない
-    openGraph: { title: og, description: c.summary, images: [image], type: "article" },
+    openGraph: { siteName: "ResearchMan", title: og, description: c.summary, images: [image], type: "article" },
     twitter: { card: "summary_large_image", title: og, description: c.summary, images: [image] },
   };
 }
