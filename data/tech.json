@@ -1,5 +1,118 @@
 [
   {
+    "id": "deformer",
+    "title": "DeFormer（12ステム音源分離）",
+    "org": "Meta FAIR（facebookresearch。Or Tal / Yossi Adi）",
+    "type": "Research",
+    "domains": [
+      "Audio/Music",
+      "AI/Agents"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "完成した曲を、ドラムやボーカルだけでなくピアノ、アコースティックギター、弦、効果音など12種類の楽器グループに分けるAI。コードと学習済みモデルを公開。",
+    "point": "音源分離とは、混ぜ終わった曲から楽器ごとの音を取り出し直す技術で、いわば完成したスープから具材を選り分けるようなものです。これまで定番だったのは「ドラム・ベース・ボーカル・その他」の4分割で、ギターもピアノも弦も「その他」に一緒くたでした。DeFormerはこれを12分割まで細かくし、音楽制作の専門家80人による聞き比べでも、音質と他の楽器の混じりにくさの両方で比較対象を上回ったと報告しています。体験づくりでは、来場者がある楽器に近づくとその音だけが大きくなる音の展示、曲の楽器ごとに別々の光や映像を反応させる演出、特定の楽器を抜いて一緒に演奏できる体験などの試作に役立ちます。ただし非商用ライセンスなので、広告など仕事の納品物には使えず、企画検証や研究向けです。",
+    "detail": "仕組みは、曲を「どの高さの音がいつ鳴ったか」の図（スペクトログラム）に変換し、AIの中で12本の流れに分けてから、それぞれを音に戻すというものです。特徴は、分ける途中で12本の流れが互いに相談することです。「この音はピアノ担当が持つから、キーボード担当は手放す」という調整ができるため、似た音色どうしの取り違えが減ります。出番の少ない楽器も学べるよう、練習用の曲の作り方にも工夫があります。\n\n論文の内部テストでは、分離のきれいさを示す指標（cSDR、大きいほど良い）が12種の平均で6.59dB。同じ条件で学び直させた従来手法の最良より1.06dB高い値です。一方で、効果音と音程のある打楽器は苦手で、ほぼ無音になる例も多いと著者自身が認めています。\n\n使うにはNVIDIAのGPUと、コマンド操作で環境を作る知識が必要です。著者はH100という業務用GPUで評価しており、再生時間の約4.6倍の速さで処理できます。モデルは約4600万〜1億5600万パラメータの4種類で、コード・モデルとも無料です。",
+    "license": {
+      "spdx": "CC-BY-NC-4.0",
+      "commercial": "research-only",
+      "note": "コードもモデルも非商用限定。モデルのダウンロードにはHugging Faceで利用申請への同意が必要"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/facebookresearch/DeFormer"
+      },
+      {
+        "kind": "project",
+        "url": "https://facebookresearch.github.io/DeFormer/"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.27220"
+      },
+      {
+        "kind": "product",
+        "url": "https://huggingface.co/facebook/DeFormer"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/deformer.jpg",
+    "relatedWorks": [
+      {
+        "title": "Demucs",
+        "description": "4分割の音源分離の定番（Meta。現在は更新終了）",
+        "url": "https://github.com/facebookresearch/demucs"
+      },
+      {
+        "title": "SCNet",
+        "description": "DeFormerが土台にした音源分離モデルの公式実装",
+        "url": "https://github.com/starrytong/SCNet"
+      },
+      {
+        "title": "BS-RoFormer",
+        "description": "比較対象になった高性能な分離モデルの実装",
+        "url": "https://github.com/lucidrains/BS-RoFormer"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "granupen",
+    "title": "GranuPen（磁性導電性粒体ペンインタフェース）",
+    "org": "神戸市立工業高等専門学校（長谷川巧・高田崚介）",
+    "type": "Prototype",
+    "domains": [
+      "HCI/MediaArt"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "鉄の粒と鉄粉を入れた箱にペンを差し込むと、ペン先の立体位置が分かり、同時に手応えや振動が返ってくる入力装置。",
+    "point": "砂場に棒を差して動かすような感覚の中に、コンピュータが「硬さ」や「震え」を足せる装置です。すごいのは、同じ鉄の粒が2つの役を兼ねることです。電気を通すのでペン先の位置を測るセンサーになり、磁石に引き寄せられるので手応えを作る素材にもなります。カメラでは見えない粒の中の動きを捉えられ、ロボットアームやひもで手を引っ張る従来の力覚装置のような大がかりな機構も要りません。身につける磁石も不要で、ペンを持つだけです。体験づくりでは、地面を掘ると場所によって手応えが変わる発掘ゲーム、泥や砂の感触を切り替えて見せる展示、複数人で同じ砂場を触るインスタレーション、触れる地形模型などが考えられます。著者は手のひらサイズから部屋サイズまで広げる構想や、ロボット学習用にさまざまな地面を再現する用途も挙げています。",
+    "detail": "箱の大きさは12×12×6cmで、直径1mmの鉄球と鉄粉を7対3で混ぜて深さ約13mmまで入れます。底には真ちゅうのねじを4×4で並べた電極と、その下に3×3の電磁石があります。位置は、ペン先と各電極の間の電気の通りにくさを測り、近い電極ほど通りやすいことから計算します。手応えは電磁石を高速で入り切りして作り、電圧で硬さを、切り替えの速さで振動を変えます。\n\nこれまでの砂や磁性流体を使う装置は、表面の形をカメラで読むものや、表面だけに手応えを出すものが中心でした。GranuPenは素材の内側に入り込んで測り、感触を返します。水平方向の位置の誤差は、試した点で8mm以内です。\n\n再現にはArduino、インピーダンス（電気の通りにくさ）測定モジュール、電磁石と駆動回路などが必要で、電子工作の経験が求められます。材料は比較的安いと著者は述べていますが金額は未掲載です。約1時間使うと電磁石が熱を持つ課題があり、位置の計測と手応えを同時に動かした評価や利用者実験はこれからです。",
+    "license": {
+      "spdx": null,
+      "commercial": "none",
+      "note": "研究発表のみ。コード・設計データの公開は確認できず"
+    },
+    "links": [
+      {
+        "kind": "paper",
+        "url": "https://www.wiss.org/WISS2026Proceedings/data/paper/007.pdf"
+      },
+      {
+        "kind": "video",
+        "url": "https://www.wiss.org/WISS2026Proceedings/data/paper/007.mp4"
+      },
+      {
+        "kind": "project",
+        "url": "https://www.wiss.org/WISS2026Proceedings/data/paper/007.html"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/granupen.jpg",
+    "relatedWorks": [
+      {
+        "title": "磁性シリコーンで凹凸を提示するタッチインタフェース",
+        "description": "同じWISS 2026で発表された、磁力を使う触覚の研究",
+        "url": "https://www.wiss.org/WISS2026Proceedings/data/demo/3-B03.pdf"
+      },
+      {
+        "title": "空気圧で摩擦が変わるインタフェース",
+        "description": "素材の手触りを切り替える別方式の研究",
+        "url": "https://www.wiss.org/WISS2026Proceedings/data/demo/2-B34.pdf"
+      },
+      {
+        "title": "高田研究室（SAI）の発表一覧",
+        "description": "磁性導電性粒体を使った先行発表を含む業績ページ",
+        "url": "https://sai.ac/publication"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "comfyui-code2video",
     "title": "ComfyUI-Code2Video",
     "org": "jtydhr88（個人開発者）",
