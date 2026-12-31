@@ -36709,5 +36709,203 @@
         "desc": "1枚の顔写真と音声から、何時間も破綻せず話し続けるリアルタイム映像アバターを作るAI。"
       }
     ]
+  },
+  {
+    "id": "2026-12-31-1",
+    "date": "2026-12-31",
+    "title": "爆音が裏書きする報道",
+    "pattern": "文脈×技術",
+    "seed": "Folhaの「本当のニュースこそ価値がある」を音で示すかも。現場録音に飛行機の通過音があればDOPPLERGEISTで飛行記録と照合し、録音地点の手がかりを紙面の「透かし」として刷る。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "folha-de-s-paulo-newspaper-the-most-valuable-news",
+        "title": "The Most Valuable News",
+        "desc": "ブラジルの新聞が、本当のニュースの価値を示すため紙幣の偽造防止技術で特別版を印刷した施策。"
+      },
+      {
+        "type": "tech",
+        "id": "dopplergeist",
+        "title": "DOPPLERGEIST",
+        "desc": "録音に入った飛行機の通過音を過去の飛行記録と照らし合わせ、録音した場所を推定するツール。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-2",
+    "date": "2026-12-31",
+    "title": "禁書が人形劇になって旅する",
+    "pattern": "文脈×技術",
+    "seed": "Banned Book Clubの次の一手として、禁じられた絵本をCharAIの小さな台本ファイルに翻案。本を開けない地域でも、短い文字列を受け渡せば人形劇として立ち上がるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "digital-public-library-of-america-banned-book-club",
+        "title": "Banned Book Club",
+        "desc": "本が禁止された地域の読者に、その禁書の電子版を無料で貸し出すアメリカの仮想図書館。"
+      },
+      {
+        "type": "tech",
+        "id": "charai",
+        "title": "CharAI",
+        "desc": "AIが人物を小さなデータファイルとして描き、短い台本の文章で動かす2Dアニメの仕組み。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-3",
+    "date": "2026-12-31",
+    "title": "反射にだけ潜むルパン",
+    "pattern": "文脈×技術",
+    "seed": "Lupinの「探させる」仕掛けを、GRayで描く3Dの街へ。正面には誰もいないのに、ショーウィンドウや水たまりの反射にだけルパンが映り、視点を動かして居場所を推理させられるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "netflix-lupin-on-the-move",
+        "title": "Lupin On The Move",
+        "desc": "多数の街頭デジタルポスターのうち1面にだけ主人公が現れ、ファンに探させた施策。"
+      },
+      {
+        "type": "tech",
+        "id": "gray",
+        "title": "GRay",
+        "desc": "実写を立体化した映像を、反射や屈折、影まで光の道筋をたどって正確に描く新手法。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-4",
+    "date": "2026-12-31",
+    "title": "叩き直す前の道具の記憶",
+    "pattern": "文脈×技術",
+    "seed": "「舟底の記憶」で鉄を叩き直す前に、持ち主が古いはさみや工具を使う姿を撮影。AgentSTARで動く3Dに復元し、舟底の下で道具の最後の仕草が動き続ける展示にできそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "setouchi-2013-153",
+        "title": "舟底の記憶",
+        "desc": "使われなくなった鉄を叩き直し、船の底の形をつくった小沢敦志の宇野港の作品。"
+      },
+      {
+        "type": "tech",
+        "id": "agentstar",
+        "title": "AgentSTAR (Agentic Shape Tracking and Reconstruction)",
+        "desc": "AIが1本の動画を見て、はさみのような動く物を3Dで組み立て、動きまで再現する研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-5",
+    "date": "2026-12-31",
+    "title": "偽スタントの現実を予言",
+    "pattern": "文脈×技術",
+    "seed": "Liquid Deathの誇大広告いじりに、Masked Visual Actionsを投入。「飲めば飛べる」系の動きを物体に与え、AIが予測するその先の映像を流して、夢と現実を左右で見比べさせるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "ice-ice-baby-no-liquid-death-can-t-help-you-fly-2026",
+        "title": "Ice Ice Baby? No — Liquid Death Can't Help You Fly",
+        "desc": "明らかに偽物の落下スタント映像で、飲料の大げさな広告を自虐的に笑いにした事例。"
+      },
+      {
+        "type": "tech",
+        "id": "masked-visual-actions-for-unified-world-modeling",
+        "title": "Masked Visual Actions for Unified World Modeling (MVA)",
+        "desc": "ロボットの動きから未来の映像を予測し、物の動きから必要なロボット動作も作るAIモデル。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-6",
+    "date": "2026-12-31",
+    "title": "笑いの震えがソースに伝染",
+    "pattern": "文脈×技術",
+    "seed": "Ocean Sprayのぷるぷる揺れる食卓を参加型に。ComfyUI-MFMで家族の顔の動きを追跡してクランベリーソースに転写し、誰かが笑うとソースが同じ表情で震え出すかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "ocean-spray-power-your-holiday",
+        "title": "Ocean Spray - Power Your Holiday",
+        "desc": "退屈な祝日の食卓でクランベリーソースが揺れ出し、全員が一緒に揺れ始める広告。"
+      },
+      {
+        "type": "tech",
+        "id": "comfyui-mfm",
+        "title": "ComfyUI-MFM (Mesh Face Motion)",
+        "desc": "動画から顔の立体的な形と動きを追跡し、表情の転写や動画生成の手本に使う道具。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-7",
+    "date": "2026-12-31",
+    "title": "弾き手のいない幽霊合奏",
+    "pattern": "技術×技術",
+    "seed": "ガラス円筒の架空楽器JAS-I Khorloと、MIDIから体の動きを作るPianoidに同じ旋律を流すと、鍵盤のない場所で3Dの奏者がガラスの音を「弾く」幽霊の演奏会になるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "jas-i-khorlo",
+        "title": "JAS-I Khorlo",
+        "desc": "ガラスの筒の周りに張った弦を、回る輪がはじいて音を出す仕組みを再現した無料シンセ。"
+      },
+      {
+        "type": "tech",
+        "id": "pianoid",
+        "title": "Pianoid",
+        "desc": "ピアノの演奏データだけから、ピアニストの全身の関節の3Dの動きを作り出す研究。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-8",
+    "date": "2026-12-31",
+    "title": "曲が尽きない限り続く映画",
+    "pattern": "技術×技術",
+    "seed": "BackspnでDJが抜き差しするドラムや声を合図に、HR Endless Samplerの台本が次の展開を書き換える。ミックスが続く限り物語も終わらない、一晩限りの映画ができそう。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "backspn",
+        "title": "Backspn",
+        "desc": "曲をドラムや歌声などに分け、ビートに合わせた効果もかけられる無料のDJソフト。"
+      },
+      {
+        "type": "tech",
+        "id": "hr-endless-sampler",
+        "title": "HR Endless Sampler (ComfyUI-HR-Endless-Sampler)",
+        "desc": "AIに台本を書かせ続けることで、長いAI動画を人物や背景が崩れにくく作る道具。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-9",
+    "date": "2026-12-31",
+    "title": "家族で直す実家の立体地図",
+    "pattern": "転用",
+    "seed": "3D復元AIの修正用のClick3Rを思い出遊びに転用。昔と今の実家の写真で、離れて暮らす家族が「この柱の傷は同じ場所」とクリックするたび、二つの時代が立体でつながるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "click3r",
+        "title": "Click3R",
+        "desc": "写真から3Dを作るAIの間違いを、同じ場所を数回クリックして教えるだけで直す手法。"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-31-10",
+    "date": "2026-12-31",
+    "title": "叱られる側から自分を見る",
+    "pattern": "転用",
+    "seed": "Casual Exo2Egoを接し方の鏡に転用。上司と部下の面談練習を横から撮り、部下役の一人称映像に変換すれば、上司は自分の腕組みやため息がどう見えたかを体験できそう。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "casual-exo2ego",
+        "title": "Casual Exo2Ego",
+        "desc": "第三者目線で撮った動画から、映っている人が目で見ていた映像を作り出す研究。"
+      }
+    ]
   }
 ]
