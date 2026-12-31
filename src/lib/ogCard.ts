@@ -1,4 +1,4 @@
-// 事例ページの OGP 画像（/og/cases/<id>）で使う純関数。画像は「引用」枠＋出典＋RM の一言で単独でも引用と分かる形にする。
+// 事例ページの OGP 画像（/og/cases/<id>）で使う純関数。画像は引用元＋RM の一言で単独でも引用と分かる形にする。
 const YT = /^https:\/\/i\.ytimg\.com\/vi\/([\w-]{11})\//;
 
 /** OGP に出す題名。社内向けの注記は外に出さない。 */
@@ -30,5 +30,5 @@ export function fitBox(w: number, h: number, maxW: number, maxH: number) {
 /** 一言の文字サイズ。スマホの X では約3割の大きさになるので、できるだけ大きく保つ。 */
 export function summarySize(text: string): number {
   const n = [...text].length;
-  return n <= 48 ? 40 : n <= 66 ? 35 : n <= 90 ? 30 : 26;
+  return n <= 66 ? 33 : n <= 90 ? 29 : 25;
 }

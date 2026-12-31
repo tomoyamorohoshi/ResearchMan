@@ -1,4 +1,4 @@
-// 事例ページの OGP 画像。元画像をそのまま出さず、引用枠・出典・RM の一言を付けて1枚にする。
+// 事例ページの OGP 画像。元画像をそのまま出さず、引用元と RM の一言を付けて1枚にする。
 import { ImageResponse } from "next/og";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
@@ -19,7 +19,7 @@ async function loadImage(thumbnail: string, origin: string) {
       const meta = await sharp(input).metadata();
       if (!meta.width || !meta.height || meta.width <= 120) continue;
       const crop = letterboxCrop(url, meta.width, meta.height);
-      const box = fitBox(crop?.width ?? meta.width, crop?.height ?? meta.height, 684, 470);
+      const box = fitBox(crop?.width ?? meta.width, crop?.height ?? meta.height, 830, 467);
       const img = crop ? sharp(input).extract(crop) : sharp(input);
       const jpg = await img.resize(box.width, box.height).flatten({ background: "#ffffff" }).jpeg({ quality: 88 }).toBuffer();
       return { src: `data:image/jpeg;base64,${jpg.toString("base64")}`, ...box };
@@ -39,24 +39,22 @@ export async function GET(request: Request, { params }: { params: Promise<{ slug
 
   return new ImageResponse(
     (
-      <div style={{ width: "100%", height: "100%", display: "flex", background: "#ebebe3", color: "#111111", padding: 36, fontFamily: "NotoSansJP" }}>
+      <div style={{ width: "100%", height: "100%", display: "flex", background: "#ebebe3", color: "#111111", fontFamily: "NotoSansJP" }}>
+        {/* 写真は左上の角に寄せる。左下は X が題名を重ねる場所なので空けておく */}
         {image && (
-          <div style={{ width: 724, height: 558, display: "flex", flexDirection: "column", background: "#ffffff", border: "4px solid #111111", padding: "14px 16px 16px" }}>
-            <div style={{ display: "flex", alignItems: "center", height: 40 }}>
-              <div style={{ display: "flex", fontWeight: 700, fontSize: 26, marginRight: 18, flexShrink: 0 }}>引用</div>
-              {source && <div style={{ display: "block", fontSize: 21, lineClamp: 1, width: 600 }}>{`出典：${source.label}`}</div>}
-            </div>
-            <div style={{ display: "flex", flex: 1, alignItems: "center", justifyContent: "center" }}>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={image.src} width={image.width} height={image.height} alt="" />
-            </div>
+          <div style={{ width: Math.max(image.width, 440), display: "flex", flexDirection: "column" }}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={image.src} width={image.width} height={image.height} alt="" />
+            {source && (
+              <div style={{ display: "block", lineClamp: 1, fontSize: 17, lineHeight: 1.4, color: "#85857d", paddingTop: 8, paddingLeft: 14 }}>{`引用元：${source.label}`}</div>
+            )}
           </div>
         )}
-        <div style={{ display: "flex", flex: 1, flexDirection: "column", justifyContent: "space-between", paddingLeft: image ? 32 : 24 }}>
-          <div style={{ display: "block", fontWeight: 700, fontSize: image ? summarySize(c.summary) : 52, lineHeight: 1.42, lineClamp: image ? 9 : 5 }}>{c.summary}</div>
+        <div style={{ display: "flex", flex: 1, flexDirection: "column", justifyContent: "space-between", padding: image ? "30px 32px 32px 30px" : "56px 60px" }}>
+          <div style={{ display: "block", fontWeight: 700, fontSize: image ? summarySize(c.summary) : 52, lineHeight: 1.48, lineClamp: image ? 9 : 5 }}>{c.summary}</div>
           <div style={{ display: "flex", justifyContent: "flex-end" }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={`data:image/svg+xml;base64,${logo.toString("base64")}`} width={213} height={120} alt="" />
+            <img src={`data:image/svg+xml;base64,${logo.toString("base64")}`} width={195} height={110} alt="" />
           </div>
         </div>
       </div>
