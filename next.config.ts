@@ -7,6 +7,8 @@ const nextConfig: NextConfig = {
   env: {
     NEXT_PUBLIC_DATA_FROM_BLOB: isBlobDataEnabled(process.env.BLOB_STORE_ID) ? "1" : "",
   },
+  // OGP 画像のルートが実行時に読むフォントとロゴを、関数に同梱する
+  outputFileTracingIncludes: { "/og/cases/[slug]": ["./src/assets/og/*"] },
   async headers() {
     return [{ source: "/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] }];
   },

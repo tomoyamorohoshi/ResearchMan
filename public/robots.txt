@@ -1,2 +1,6 @@
+# X がリンクの画像カードを作るための読み取りだけ許可（検索よけは noindex と下の行で続ける）
+User-agent: Twitterbot
+Allow: /
+
 User-agent: *
 Disallow: /
