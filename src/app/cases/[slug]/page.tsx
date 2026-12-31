@@ -27,6 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title,
     description: c.summary,
+    robots: null, // 検索よけはヘッダー（X-Robots-Tag）で行う。HTML の meta は X のカード取得まで止めるため付けない
     openGraph: { title: og, description: c.summary, images: [image], type: "article" },
     twitter: { card: "summary_large_image", title: og, description: c.summary, images: [image] },
   };

@@ -10,7 +10,8 @@ const nextConfig: NextConfig = {
   // OGP 画像のルートが実行時に読むフォントとロゴを、関数に同梱する
   outputFileTracingIncludes: { "/og/cases/[slug]": ["./src/assets/og/*"] },
   async headers() {
-    return [{ source: "/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] }];
+    // X のカード取得（Twitterbot）は noindex/nofollow が付くと画像を取りに来ないため、X にだけ付けない
+    return [{ source: "/:path*", missing: [{ type: "header", key: "user-agent", value: ".*Twitterbot.*" }], headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] }];
   },
   images: {
     // 2026-07-08 画像402インシデント: Vercel Hobbyの画像変換クォータを使い切り、

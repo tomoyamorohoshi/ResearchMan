@@ -23,6 +23,7 @@ export async function proxy(request: NextRequest) {
   if (decision.action === "allow") res = NextResponse.next();
   else if (decision.action === "redirect") res = NextResponse.redirect(new URL(decision.to, request.url));
   else res = NextResponse.json({ error: decision.error }, { status: decision.status });
-  res.headers.set("X-Robots-Tag", "noindex, nofollow");
+  // X のカード取得にだけ検索よけを付けない（next.config.ts の headers と同じ条件）
+  if (!request.headers.get("user-agent")?.includes("Twitterbot")) res.headers.set("X-Robots-Tag", "noindex, nofollow");
   return res;
 }
