@@ -638,5 +638,108 @@
         "note": "official:needs_manual"
       }
     ]
+  },
+  {
+    "id": "christmas-gift-hut-2026",
+    "title": "Christmas Gift Hut",
+    "link": "https://www.designboom.com/art/ulf-mejergren-architects-uma-wrapped-christmas-presents-tapering-winter-shelter/",
+    "date": "2026-12-31",
+    "attempts": 3,
+    "history": [
+      {
+        "date": "2026-12-24",
+        "tried": [
+          {
+            "stage": "standard",
+            "kind": "official_page",
+            "url": "https://www.u-m-a.se/CHRISTMAS-GIFT-HUT",
+            "result": "policy:not-official"
+          },
+          {
+            "stage": "hard",
+            "kind": "official_page",
+            "url": "https://www.u-m-a.se/filter/Ritual-Huts/CHRISTMAS-GIFT-HUT",
+            "result": "policy:not-official"
+          }
+        ],
+        "queries": [
+          "[standard] Ulf Mejergren Architects wrapped Christmas presents stacked winter shelter 2026",
+          "[standard] Ulf Mejergren Architects UMA official site projects gift shelter julklappar",
+          "[hard] Ulf Mejergren Architects shelter stacked wrapped Christmas presents winter 2026",
+          "[hard] Ulf Mejergren Arkitekter julklappar paket hydda vinter skydd UMA",
+          "[hard] \"Christmas Gift Hut\" Ulf Mejergren press release OR v2com OR youtube",
+          "[youtube] Ulf Mejergren Architects Christmas gift hut YouTube video wrapped presents winter shelter",
+          "[youtube] Ulf Mejergren Architects YouTube channel UMA julklappskoja",
+          "[youtube] \"Ulf Mejergren\" \"Christmas Gift Hut\" video (youtube.com / vimeo.com / u-m-a.se に限定)",
+          "[youtube] \"Ulf Mejergren Architects\" OR \"UMA\" Ritual Huts julklappar hydda youtube (youtube.com に限定)"
+        ],
+        "note": "official:needs_manual"
+      },
+      {
+        "date": "2026-12-26",
+        "tried": [
+          {
+            "stage": "standard",
+            "kind": "official_page",
+            "url": "https://u-m-a.se/CHRISTMAS-GIFT-HUT",
+            "result": "policy:not-official"
+          },
+          {
+            "stage": "hard",
+            "kind": "official_page",
+            "url": "https://www.u-m-a.se/",
+            "result": "policy:not-official"
+          }
+        ],
+        "queries": [
+          "[standard] \"Christmas Gift Hut\" Ulf Mejergren Architects",
+          "[standard] Ulf Mejergren Architects official website ulfmejergren projects Christmas gift hut",
+          "[standard] u-m-a.se \"gift hut\" OR \"julklappskoja\" Ulf Mejergren 2026",
+          "[standard] \"CHRISTMAS GIFT HUT - UMA\" (allowed_domains: u-m-a.se)",
+          "[standard] Ulf Mejergren Architects \"Christmas Gift Hut\" YouTube video official channel (allowed_domains: youtube.com)",
+          "[hard] \"Christmas Gift Hut\" Ulf Mejergren Architects",
+          "[hard] Ulf Mejergren julklappshydda OR \"julhydda\" UMA arkitekter 2026",
+          "[hard] Ulf Mejergren Architects Christmas Gift Hut youtube OR press release OR newsroom 2026",
+          "[hard] UMA Ulf Mejergren julklappar koja hydda av inslagna paket pressmeddelande",
+          "[hard] \"Ritual Huts\" Ulf Mejergren (u-m-a.se, youtube.com)",
+          "[youtube] \"Christmas Gift Hut\" Ulf Mejergren Architects video YouTube",
+          "[youtube] Ulf Mejergren Architects YouTube channel julhydda julklapp hut UMA",
+          "[youtube] \"Ulf Mejergren\" youtube.com channel \"Julklappshydda\" OR \"julklappskoja\" OR \"Christmas present hut\"",
+          "[youtube] Ulf Mejergren Architects UMA video hut (youtube.com限定)",
+          "[youtube] \"Ulf Mejergren\" julklappar hydda video youtube kanal arkitekt"
+        ],
+        "note": "official:needs_manual"
+      },
+      {
+        "date": "2026-12-31",
+        "tried": [
+          {
+            "stage": "standard",
+            "kind": "official_page",
+            "url": "https://u-m-a.se/CHRISTMAS-GIFT-HUT",
+            "result": "policy:not-official"
+          },
+          {
+            "stage": "hard",
+            "kind": "official_page",
+            "url": "https://www.u-m-a.se/filter/Ritual-Huts",
+            "result": "policy:not-official"
+          }
+        ],
+        "queries": [
+          "[standard] \"Christmas Gift Hut\" Ulf Mejergren Architects",
+          "[hard] Ulf Mejergren Architects \"Christmas Gift Hut\"",
+          "[hard] Ulf Mejergren Architects julklapp hydda 2026 UMA julgåva",
+          "[hard] \"Julklappskoja\" OR \"Julklappshydda\" OR \"Julklappshus\" Ulf Mejergren",
+          "[hard] Ulf Mejergren \"Ritual Huts\" series Christmas Gift Hut",
+          "[hard] Ulf Mejergren Architects Christmas Gift Hut youtube video OR press release",
+          "[youtube] \"Christmas Gift Hut\" Ulf Mejergren Architects video YouTube",
+          "[youtube] Ulf Mejergren Architects UMA YouTube channel julklappskoja OR julklappshydda 2026",
+          "[youtube] \"Ulf Mejergren\" youtube video hut \"Christmas\" OR \"gift\" UMA julklappar koja (youtube.com限定)",
+          "[youtube] youtube.com \"ulfmejergrenarchitects\" OR \"Ulf Mejergren Architects\" official channel"
+        ],
+        "note": "official:needs_manual"
+      }
+    ]
   }
 ]

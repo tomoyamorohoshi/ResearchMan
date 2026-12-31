@@ -1,5 +1,238 @@
 [
   {
+    "id": "terracotta-pots-cool-a-doha-courtyard-through-evaporation-20",
+    "title": "Terracotta Pots Cool a Doha Courtyard Through Evaporation",
+    "summary": "水を入れた素焼き壺160個を鉄骨に吊り、日陰と気化冷却を同時に生む天蓋に変えたドーハの中庭パビリオン。",
+    "client": "Design Doha Biennial 2026（公共デザイン委託作品）",
+    "agency": "Haitam Daoudi / Óscar Cruz",
+    "categories": [
+      "空間体験",
+      "テクノロジー×アイデア"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "中東・アフリカ"
+    ],
+    "link": "https://materialdistrict.com/article/terracotta-pots-cool-a-doha-courtyard-through-evaporation/",
+    "thumbnail": "/thumbnails/terracotta-pots-cool-a-doha-courtyard-through-evaporation-20.jpg",
+    "videoId": "",
+    "overview": "Haitam DaoudiとÓscar Cruz（cruz.atelier）による「Cool-ing Pots」は、Design Doha Biennial 2026の公共デザイン委託作品。ドーハのFereej Al Asmakhの中庭で、大きさや高さの異なる素焼き壺160個を軽量鉄骨で支える。水を満たした壺が気化熱で冷え、同時に日差しを和らげる。会期は2026年11月5日から2027年1月31日まで。",
+    "background": "公共デザイン委託は、Ashghalの支援とJavier Peña Ibáñezのキュレーションによるプログラム。45の国籍から320件超の応募があり、5件の委託作品が発表された。本作は、多孔質の粘土に水を蓄えて蒸発で冷やす仕組みを使い、人が集まって休める局所的なオアシスをつくることを狙った。Metalocusは、伝統的なマシュラビーヤと水壺の組み合わせとの関連を紹介している。",
+    "execution": "壺は本作用の新造品ではなく、イランの複数の工房にあった余剰在庫を活用。細い鋼管とリング状の受け具からなるモジュール式の骨組みに載せた。空間は外周の「The Forest」、通路の「The Walkway」、現代版マジュリス（集いの間）となる「The Chamber」の3構成。壺の大きさと高さの違いで影の濃淡が生まれ、床には敷物を配して舗装面からの熱を抑える。",
+    "evaluationImpact": "素焼きの器という身近な道具を、冷却装置と日よけを兼ねる建築要素に読み替えた点が核。報告では、水を入れた壺の表面温度は周囲の中庭の表面より約15℃低い。これは表面温度の差であり、気温が15℃下がるという意味ではなく、参照した記事に測定条件の記載はない。余剰の壺を使う仮設構造で、敷地に恒久的な痕跡を残さない設計とされる。",
+    "relatedWorks": [
+      {
+        "title": "Salsabil",
+        "description": "同じDesign Doha Biennial 2026の公共デザイン委託作品。陶の球体とミストを用いたインスタレーション。",
+        "url": "https://designdoha.org.qa/en/biennial/2026-public-design-commissions/"
+      },
+      {
+        "title": "Sahel Alhiyariのテラコッタ列柱（Design Doha 2024）",
+        "description": "テラコッタを空間の構成要素にした、古典建築へのオマージュとなる溝彫りの列柱作品。",
+        "url": "https://www.designboom.com/design/sahel-alhiyari-terracotta-columns-design-doha-biennial-classical-antiquity-eleven-03-06-2024/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Installation",
+      "Form/Exhibition",
+      "Theme/Sustainability",
+      "Theme/Art"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "materialdistrict",
+    "gateTier": "accept",
+    "discoveryLens": 3
+  },
+  {
+    "id": "christmas-gift-hut-2026",
+    "title": "Christmas Gift Hut",
+    "summary": "包装したクリスマスプレゼントを建材に読み替え、積み上げるだけで座れて中にこもれる冬の小屋にした。",
+    "client": "Ulf Mejergren Architects (UMA)",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新",
+      "空間体験"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://www.designboom.com/art/ulf-mejergren-architects-uma-wrapped-christmas-presents-tapering-winter-shelter/",
+    "thumbnail": "/thumbnails/christmas-gift-hut-2026.jpg",
+    "videoId": "",
+    "overview": "Christmas Gift Hutは、建築事務所Ulf Mejergren Architects（UMA）がスウェーデン・ストックホルムで手がけた仮設の冬のシェルター。段ボール箱、柄入りの包装紙、リボンで中身を隠したクリスマスプレゼントを建築ユニットとして積み上げ、先細りの小屋を形づくった。贈り物は自転車ほどの大きさのものから小箱までさまざまで、内部には人がこもれる小さな空間がある。2026年12月にdesignboomで紹介された。",
+    "background": "クリスマスの贈り物は、ふつう一つひとつの中身に関心が向けられる。本作は包装された箱を「均一な建築ユニット」として扱い、個々の中身から、箱が集まってできる共有の空間へと視点を移すことを狙った。形や大きさの異なる日用の物も、包んで積むことで共通の見た目をまとい、まとまった新しい機能を持つ。構法は原始的なシェルターづくりの原理に基づいている。",
+    "execution": "別々の構造部材を組み立てるのではなく、物を積み重ねた量そのもので成り立たせた。大きな包みを土台にし、上へ行くほど小さな箱を重ねることで、壁と屋根が切れ目なくつながる先細りの形をつくる。内部はコンパクトな空間で、大きめの包みの一部は腰掛けを兼ねる。写真では子どもの隠れ家として使われ、内側から漏れる光がプレゼントの間の空間を浮かび上がらせている。",
+    "evaluationImpact": "「包装されたプレゼントを建材にする」と一文で言える明快な読み替えが核。中身ではなく包装と積層に役割を与え、見慣れた季節の光景を、入って座れる空間体験に変えた点が評価できる。身近な物を均一なユニットに見立てて積むという手法は、店頭装飾やイベントの空間づくりにも応用できると考えられる。公式な受賞は確認できていない。",
+    "relatedWorks": [
+      {
+        "title": "Hut from 4000 snowballs（UMA）",
+        "description": "UMAがストックホルムで雪玉を積んで制作した小屋。身近な素材の積層で空間をつくる関連作。",
+        "url": "https://www.designboom.com/architecture/ulf-mejergren-architects-hut-from-4000-snowballs-stockholm-03-28-2021/"
+      },
+      {
+        "title": "Gingerbread Hut（UMA）",
+        "description": "UMAがジンジャーブレッドクッキーで制作した食べられる小屋。クリスマスの素材を建材に読み替えた関連作。",
+        "url": "https://www.designboom.com/architecture/uma-hut-gingerbread-cookies-christmas-12-16-2021/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Installation",
+      "Theme/Art"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "designboom",
+    "gateTier": "accept",
+    "discoveryLens": 3
+  },
+  {
+    "id": "the-bell-a-muon-detecting-christmas-ornament-2026",
+    "title": "The Bell: A Muon Detecting Christmas Ornament",
+    "summary": "宇宙線の粒子ミューオンを捉えるたび真鍮の鈴が鳴る、見えない現象を音にした自作ツリー飾り。",
+    "client": "Sean Hodgins",
+    "agency": "",
+    "categories": [
+      "テクノロジー×アイデア"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell/",
+    "thumbnail": "https://i.ytimg.com/vi/GhGmhIRKtfk/hqdefault.jpg",
+    "videoId": "GhGmhIRKtfk",
+    "overview": "Sean Hodginsが自作したクリスマスオーナメント「The Bell」。2枚重ねの検出器がミューオンを捉えると、サーボモーターが小さな真鍮の鈴を鳴らし、LEDが青緑に光る。背景放射線とみなした反応は、赤いLEDと小さなクリック音で区別する。ESP32-S3を使い、計測データはWebダッシュボードでも確認できる。回路図などはGitHubで公開されている。",
+    "background": "Hackadayによると、Hodginsは「本物の星にできるだけ近いもの」でツリーを飾りたいと考えた。ミューオンは宇宙線に由来して地上に降り注ぐが、目には見えず、音もしない粒子である。本作は、Spencer Axaniらの卓上型ミューオン検出器プロジェクト「CosmicWatch」を土台に、観測の仕組みを季節の飾りへと仕立て直している。",
+    "execution": "アルミ箔と黒テープで遮光したプラスチックシンチレータ2個を15mm離して重ね、ほぼ同時に光った場合をミューオンと判定する。微弱な光はSiPMで読み取り、約100nsの信号を20μsに引き延ばしてマイコンに渡す。部品は独自基板と3Dプリント筐体に収め、18650リチウムイオン電池で駆動し、サーボで鈴を打つ。",
+    "evaluationImpact": "数値やグラフで示されがちな粒子の検出を、鈴が鳴るというクリスマスらしい出来事に置き換えた点が核。鳴る瞬間そのものが、宇宙から粒子が届いた合図になる。Hackadayのほか、Hackster.ioやCircuit Digestでも紹介された。回路データが公開されており、科学観測を暮らしの道具に変える手法として転用できる。",
+    "relatedWorks": [
+      {
+        "title": "CosmicWatch",
+        "description": "本作の土台となった、小型で自作できる卓上ミューオン検出器のプロジェクト。",
+        "url": "http://cosmicwatch.lns.mit.edu/"
+      },
+      {
+        "title": "Muon Oracle",
+        "description": "宇宙線ミューオンの到来を待って、Yes/Noの問いに答える卓上時計。",
+        "url": "https://hackaday.io/project/205541-muon-oracle"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/Device",
+      "Form/Product",
+      "Tech/Audio",
+      "Theme/Education"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "",
+    "gateTier": "accept",
+    "discoveryLens": 4
+  },
+  {
+    "id": "aura-sharing-your-music-with-the-world-silently-2026",
+    "title": "AURA（Sharing Your Music With The World Silently）",
+    "summary": "再生中の曲名を髪飾りの小型画面に映し、イヤホンの中の音楽を無音で周囲に見せる装身具。",
+    "client": "Brandy-li",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新",
+      "テクノロジー×アイデア"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://hackaday.com/2026/12/21/sharing-your-music-with-the-world-silently/",
+    "thumbnail": "https://i.ytimg.com/vi/OlMhWE90siQ/hqdefault.jpg",
+    "videoId": "OlMhWE90siQ",
+    "overview": "AURAはBrandy-li氏が手がけた、画面付きの3Dプリント製電子ヘアクリップ。1.47インチの画面に、iPhoneで再生中の曲名、アーティスト、アルバム、再生の進み具合を表示する。星座のアニメーションや5種類のバーチャルな鳥も備え、頭の動きやタッチに反応する。ファームウェアと筐体データは公開されている。",
+    "background": "音楽を周りと共有しようとスピーカーで鳴らせば、電車や空港では迷惑になる。Hackadayはこうした状況を引き合いに、本作をスマートフォンで聴いている曲を音を出さずに見せられる手段として紹介した。同誌は本作を、ハードウェアよりもアート表現とソフトウェアの側面が強いプロジェクトと位置づけている。",
+    "execution": "XIAO nRF52840 Plusとタッチ画面、6軸モーションセンサーを使い、外装は3Dプリントしてはめ込む。iPhoneとはBluetoothで直接ペアリングし、Apple Media Serviceで曲情報を受け取るため専用アプリは不要。Androidは専用の送信アプリが必要。うなずきや首振り、傾きで画面の鳥の動きや表情が変わる。",
+    "evaluationImpact": "イヤホンで閉じていた音楽の情報を、身につける画面で周囲に開いた点が特徴。通知や健康管理が中心になりがちな小型ウェアラブルを、自己表現の装身具として使っている。筐体は印刷でき、ソフトも公開されているため、見た目や表示内容を作り替えられる。HackadayやLockerGnomeが紹介した。",
+    "relatedWorks": [
+      {
+        "title": "electronic-hair-clip（公開リポジトリ）",
+        "description": "AURAのファームウェアと3Dプリント用データを公開するGitHubリポジトリ。",
+        "url": "https://github.com/lsw031105guge-bit/electronic-hair-clip"
+      },
+      {
+        "title": "Building an Interactive Smart Hair Clip With XIAO NRF52840",
+        "description": "XIAO nRF52840を使うインタラクティブな髪留めの製作手順を紹介するInstructablesの記事。",
+        "url": "https://www.instructables.com/Building-an-Interactive-Smart-Hair-Clip-With-XIAO-/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/Device",
+      "Form/Product",
+      "Theme/Music",
+      "Theme/Fashion",
+      "Tech/3D"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "",
+    "gateTier": "accept",
+    "discoveryLens": 4
+  },
+  {
+    "id": "apple-watch-quitting-is-comfortable-don-t-give-in-2026",
+    "title": "Apple Watch「Quitting is comfortable. Don't give in.」",
+    "summary": "運動を投げ出したくなる「楽さ」の誘惑を、空から降って人を眠りに落とす枕に置き換えたApple Watchの短編広告。",
+    "client": "Apple",
+    "agency": "",
+    "categories": [
+      "カルチャーインサイト",
+      "コンテンツ革新"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://9to5mac.com/2026/12/24/apple-watch-gets-new-fitness-focused-ad-quitting-is-comfortable-dont-give-in/",
+    "thumbnail": "https://i.ytimg.com/vi/kybYw02Ik8o/hqdefault.jpg",
+    "videoId": "kybYw02Ik8o",
+    "overview": "Appleが2026年12月24日に公開したApple Watch Series 12の短編広告「Keep your fitness goals going」。運動中の人々に空から枕が降り、当たった人は心地よい昼寝に落ちて中断してしまう。Apple Watchを着けた一人のランナーだけが枕をすべてかわして走り切り、「Quitting is comfortable. Don't give in.」の言葉で締める。",
+    "background": "年末年始は新年の抱負として運動を始める人が増える一方、途中でやめてしまう人も多い時期。Appleは前年2025年末にも「Quit Quitting with Apple Watch」として、装着者がベッドやリクライニングチェア、バーの椅子から走って逃げる短尺広告を公開し、「Don't Give In」と呼びかけていた。本作はその呼びかけを引き継ぐ形となる。",
+    "execution": "挫折の原因を意志の弱さとして説くのではなく、「楽さ」を枕という身近な物に置き換え、空から降る障害物として描いた。枕に当たると運動はその場で打ち切られ、眠りに落ちる。一方、Apple Watchを着けたランナーは枕を避けながら走り切る。誘惑に負ける、逃げ切るという関係を、体の動きだけで分かる構図にしている。",
+    "evaluationImpact": "目に見えない「やめたくなる気持ち」を、柔らかく心地よいほど手ごわい枕の雨として可視化した点が核。脅しや根性論に頼らず、ユーモアで継続を促している。海外メディアMacDailyNewsは、従来のフィットネス広告の定石から外れた挑発的なアプローチと評した。販売や利用への効果を示すデータは確認できていない。",
+    "relatedWorks": [
+      {
+        "title": "Quit Quitting with Apple Watch",
+        "description": "2025年末公開の短尺広告シリーズ。装着者がベッド、リクライニングチェア、バーの椅子から走って逃げ、「Don't Give In」で締める。",
+        "url": "https://www.macrumors.com/2025/12/29/apple-watch-motivation-ads/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Film",
+      "Theme/Health",
+      "Theme/Sports",
+      "Tech/Device"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
     "id": "ne-laissez-pas-l-ia-me-filtrer-2026",
     "title": "« Ne laissez pas l'IA me filtrer »（黄色いテントで広告代理店前に座り込む就活スタント）",
     "summary": "AI履歴書選別で弾かれた美術監督が、黄色いテントを構えて直接アピールする就活の抗議スタント",
