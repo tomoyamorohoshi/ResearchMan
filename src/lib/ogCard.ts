@@ -6,6 +6,22 @@ export function ogTitle(title: string): string {
   return title.replace(/（正式タイトル未確認）/g, "").trim();
 }
 
+/** X がカードの左下に重ねる題名。右下のロゴにかからないよう、長ければカッコの前まで、それでも長ければ切る。 */
+const TITLE_MAX = 54; // 半角換算。実際の表示（1/1 の投稿）で測ると約59でロゴに届く
+const widthOf = (s: string) => [...s].reduce((n, c) => n + (c.charCodeAt(0) > 0xff ? 2 : 1), 0);
+export function ogCardTitle(title: string): string {
+  const full = ogTitle(title);
+  if (widthOf(full) <= TITLE_MAX) return full;
+  const head = full.split("（")[0].trim() || full;
+  if (widthOf(head) <= TITLE_MAX) return head;
+  let out = "";
+  for (const c of head) {
+    if (widthOf(out + c) > TITLE_MAX - 2) break;
+    out += c;
+  }
+  return `${out.trim()}…`;
+}
+
 /** 読みにいく画像の候補（先に大きい版）。サイト内のパスは origin を付ける。 */
 export function ogImageSources(thumbnail: string, origin: string): string[] {
   const yt = YT.exec(thumbnail);

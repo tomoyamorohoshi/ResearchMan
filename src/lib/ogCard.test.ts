@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { fitBox, letterboxCrop, ogImageSources, ogTitle, summarySize } from "./ogCard";
+import { fitBox, letterboxCrop, ogCardTitle, ogImageSources, ogTitle, summarySize } from "./ogCard";
 
 test("題名から社内向けの注記を外す", () => {
   assert.equal(ogTitle("Toyota：安全運転フィルム（正式タイトル未確認）"), "Toyota：安全運転フィルム");
@@ -24,4 +24,10 @@ test("画像は比率を変えずに枠へ収める", () => {
 });
 test("一言は長いほど小さくする", () => {
   assert.ok(summarySize("あ".repeat(40)) > summarySize("あ".repeat(80)));
+});
+test("カードに重なる題名はロゴにかからない長さにする", () => {
+  assert.equal(ogCardTitle("Decathlon 5kg 鋳鉄ギフトカード"), "Decathlon 5kg 鋳鉄ギフトカード");
+  assert.equal(ogCardTitle("トミカ 新ブランドロゴ（カタカナ「ト」を90度回転させて「T」に見立てるロゴ）"), "トミカ 新ブランドロゴ");
+  assert.equal(ogCardTitle("Toyota Road Safety（タイ）：車を消して速度を体感させる安全運転フィルム"), "Toyota Road Safety");
+  assert.equal(ogCardTitle("あ".repeat(40)), "あ".repeat(26) + "…");
 });

@@ -9,7 +9,7 @@ import { tagLabel } from "@/lib/tags";
 import { pickThumbnailSrc } from "@/lib/thumbSm";
 import RmLogo from "@/components/RmLogo";
 import QuoteCaption from "@/components/QuoteCaption";
-import { ogTitle } from "@/lib/ogCard";
+import { ogCardTitle, ogTitle } from "@/lib/ogCard";
 
 export function generateStaticParams() {
   return cases.map((c) => ({ slug: c.id }));
@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const c = getCaseById(slug);
   if (!c) return { title: "Not Found — ResearchMan" };
   const title = `${c.title} — ResearchMan`;
-  const og = ogTitle(c.title); // X が画像の左下に重ねるため短く。サイト名は siteName とロゴで出す
+  const og = ogCardTitle(c.title); // X が画像の左下に重ねるため短く。サイト名は siteName とロゴで出す
   const image = { url: `/og/cases/${c.id}`, width: 1200, height: 630, alt: `${ogTitle(c.title)}（引用）` };
   return {
     title,
