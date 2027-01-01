@@ -1,5 +1,175 @@
 [
   {
+    "id": "yimu",
+    "title": "YiMu（YiMu v1）",
+    "org": "Huawei Research・香港科技大学・香港中文大学・香港城市大学",
+    "type": "Research",
+    "domains": [
+      "GenVideo",
+      "Motion/Body",
+      "AI/Agents"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "人物画像1枚と声の見本、文章の指示から、しゃべって動くアバター映像を作るモデル。生成の途中で指示を足して、セリフや仕草を変えられる。",
+    "point": "何がすごいかというと、AIアバターを「撮影中の役者のように演出できる」点です。人物の画像1枚と短い声の録音を渡し、「ここでうなずく」「カップに手を伸ばす」「このセリフを言う」と文章で指示すると、口の動きと声がそろった映像が出てきます。しかも映像は約0.7秒ずつの小さなかたまりで順に作られるため、途中で次の指示を差し込めます。小物の追加や色替えといった画面内の編集も言葉でできます。開発チームは、並列計算の環境で1344×768・毎秒24コマ、指示から最初の映像まで0.9秒と報告しています。広告・体験づくりでは、来場者の質問に身ぶりを交えて答えるブランドキャラクター、視聴者の投票で次の行動が変わるライブ配信、店頭の接客アバターの試作などが考えられます。台本を書き換えるだけで演技違いを何本も作る、といった使い方にも向きます。",
+    "detail": "仕組みを例えると、完成した映画をまとめて描くのではなく、紙芝居を1枚ずつ描き足しながら読み上げる方式です。土台は映像と音を同時に作るモデル「MiniMax-H3」で、直前までの映像と最新の指示を見ながら17コマずつ続きを生成します。1かたまりを4回の計算で仕上げるように軽くして、速さを出しています。\n\n従来の多くのアバター生成は、用意した音声に口を合わせるか、最初に全部の指示を決める必要がありました。YiMuは声と映像を一緒に作り、途中で演出を変えられるのが違いです。ただし論文には、一度変えた小物や見た目が元に戻ることがある、という弱点も書かれています。\n\n使うにはLinuxとNVIDIA製GPU、約140GBの空き容量が必要で、土台のモデルと2つの追加データをHugging Faceから入手します。公開されているコマンドで60秒の見本映像を作れます。リアルタイム配信には別の推論ソフトLightX2Vを使う案内があり、論文の速度は複数GPUの並列が前提です。コマンド操作に慣れた技術担当者向けです。",
+    "license": {
+      "spdx": null,
+      "commercial": "conditional",
+      "note": "推論コードはApache-2.0。モデルはMiniMax H3 Community Licenseで、年間売上2,000万ドルを超える商用は事前許諾が必要、商用製品には「MiniMax H3」の表示が必要。EU・英国・韓国・米国は許諾地域の対象外"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/YiMu-VidGen/YiMu"
+      },
+      {
+        "kind": "project",
+        "url": "https://yimu-vidgen.github.io/v1/"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.45409"
+      },
+      {
+        "kind": "product",
+        "url": "https://huggingface.co/YiMu-VidGen/YiMu-v1"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/yimu.jpg",
+    "relatedWorks": [
+      {
+        "title": "MiniMax H3",
+        "description": "YiMuの土台となる、映像と音声を同時に生成するモデル",
+        "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3"
+      },
+      {
+        "title": "LightX2V",
+        "description": "映像生成モデルを高速に動かすオープンソースの推論基盤。YiMuのリアルタイム配信の案内先",
+        "url": "https://github.com/ModelTC/LightX2V"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "dacapo",
+    "title": "DaCapo",
+    "org": "南京大学・Tencent・香港科技大学",
+    "type": "Research",
+    "domains": [
+      "GenVideo",
+      "Motion/Body",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "長い動画の中の人物を、参照画像のキャラクターに丸ごと差し替える技術。マスク（切り抜き指定）や骨格データの用意が要らない。",
+    "point": "何がすごいかというと、動画の中の「人だけ」を別の人やキャラクターに入れ替える作業を、切り抜きも骨格の指定もなしに、分単位の長さで行える点です。動き、口の動き、照明、背景、ほかの人物、音声は元の映像のまま残します。差し替えたい相手は「赤い服の人」のような短い文章で指定し、人物ごとに参照画像を1枚ずつ渡せば複数人の入れ替えもできます。これまでの多くの手法は5〜10秒が限度で、長くすると顔や色が少しずつ崩れがちでした。広告・体験づくりでは、1本撮った実演映像から出演者違いや地域向けの版を作る、ダンス動画の踊り手をブランドキャラクターにする、撮影前の配役イメージを関係者に見せる、といった使い方が考えられます。なお実在の人物を扱う場合は、本人の同意と生成物である旨の表示が前提です。",
+    "detail": "仕組みは、まず要所のコマで「差し替え後の顔と姿」の手本（アンカー）を作り、次に元の動画を見ながら手本に沿って少しずつ続きを描く二段構えです。長編アニメで、原画を先に決めてから間を埋めるやり方に似ています。手本を定期的に作り直し、少し乱れた過去の映像からも立て直せるように訓練することで、時間がたつほど崩れる問題を抑えています。\n\n従来は人物の範囲を塗るマスクや、動きを表す棒人間の骨格データを先に作る方法が一般的でした。DaCapoはその前準備をなくしています。開発チームはGPU「H100」8枚で768p・毎秒27.3コマを報告していますが、複数GPUで流しながら生成するプログラムは未公開です。\n\n公開されているのは1枚のGPUで動く版で、Linux、メモリ80GB級のGPU、約100GBの空き容量が必要です。動画生成ソフトComfyUI向けの試験的な部品もあり、24GBのRTX 4090で動作確認されています。土台のLTX-2.5は利用規約に同意して別途入手します。",
+    "license": {
+      "spdx": null,
+      "commercial": "research-only",
+      "note": "READMEは独自コードを「非商用・要クレジット」のApache-2.0と記載。重みはLTX系の派生でLTX-2.x Community Licenseにも従う。商用利用は開発者への確認が必要"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/Mahfaerac/DaCapo"
+      },
+      {
+        "kind": "project",
+        "url": "https://mahfaerac.github.io/DaCapo/"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.41409"
+      },
+      {
+        "kind": "product",
+        "url": "https://huggingface.co/mahfaerac/DaCapo"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/dacapo.jpg",
+    "relatedWorks": [
+      {
+        "title": "LTX-2",
+        "description": "DaCapoの土台となるLightricksの映像・音声生成モデル",
+        "url": "https://github.com/Lightricks/LTX-2"
+      },
+      {
+        "title": "Wan2.2（Wan-Animate）",
+        "description": "動画内の人物をキャラクターに置き換えるモードを持つ公開モデル",
+        "url": "https://github.com/Wan-Video/Wan2.2"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "sketchinbetween",
+    "title": "SketchInbetween",
+    "org": "香港科技大学・華南理工大学",
+    "type": "Research",
+    "domains": [
+      "Motion/Body",
+      "GenVideo",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "最初と最後の線画2枚を渡すと、その間の動き（中割り）を自動で描くAI。途中の絵を足して動きを指定することもできる。",
+    "point": "何がすごいかというと、アニメ制作で手間のかかる「中割り」、つまり大事な絵と絵の間を埋める作業を、線画のまま自動化しようとしている点です。まず2枚の絵のどこがどこへ動くかを点の通り道として予測し、その道に沿って線の細部を運ぶため、細い線や輪郭が途切れにくい工夫がされています。思った動きにならないときは、途中の絵を追加で描いて渡したり、文章で動きを補足したりできます。開発チームは合成した評価用データで、線のずれを示す指標が次点の手法より61%小さかったと報告しています。広告・体験づくりでは、手描き風の短いアニメーションの下書き、絵コンテを動かして尺やテンポを確かめる映像、来場者が2枚描くと動き出す参加型の展示などが考えられます。仕上げは人が直す前提の、下書き役として使うのが現実的です。",
+    "detail": "仕組みは、パラパラ漫画の1枚目と最後の1枚を見比べて「この手はここへ行く」という道筋を引き、その道筋を手がかりに間のページを描く流れです。道は直線に曲がり具合を足した形で表し、始点と終点は必ず一致します。計算するときは、動きでつながる場所を優先して見ることで、注目先の計算量を約半分に減らしています。\n\n写真向けのコマ補間は、線だけの絵だと手がかりが少なく、形が溶けやすい弱点があります。SketchInbetweenは点の動きを先に決める点が違います。一方で論文は、途中で新しい人物や物が現れる場面や、物どうしが密集した場面では形や位置が崩れると述べています。\n\n使うにはLinuxとNVIDIA製GPUが必要です。入力は832×480の線画2枚で、46コマの画像と毎秒12コマの確認用動画が出ます。ブラウザで操作できる画面（Gradio）も付属しますが、土台の動画モデルWan-Moveなどを自分でそろえる導入作業が必要です。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "research-only",
+      "note": "リポジトリはApache-2.0だが、実行に必要なSuperGlue（Magic Leap）の重みは非商用の研究目的に限られる"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/YinHan-Zhang/SketchIn-between"
+      },
+      {
+        "kind": "project",
+        "url": "https://yinhan-zhang.github.io/sketchinbetween"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.47616"
+      },
+      {
+        "kind": "product",
+        "url": "https://huggingface.co/SketchInbetween/SketchInbetween/tree/main"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/sketchinbetween.jpg",
+    "relatedWorks": [
+      {
+        "title": "ToonCrafter",
+        "description": "アニメ調の2枚の絵の間を生成する代表的な公開モデル",
+        "url": "https://github.com/ToonCrafter/ToonCrafter"
+      },
+      {
+        "title": "AnimeInbet",
+        "description": "線画を点と線のつながりとして扱う中割り研究",
+        "url": "https://github.com/lisiyao21/AnimeInbet"
+      },
+      {
+        "title": "Wan-Move",
+        "description": "点の動きを指定して映像を作る、本技術の土台モデル",
+        "url": "https://github.com/ali-vilab/Wan-Move"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "deformer",
     "title": "DeFormer（12ステム音源分離）",
     "org": "Meta FAIR（facebookresearch。Or Tal / Yossi Adi）",
