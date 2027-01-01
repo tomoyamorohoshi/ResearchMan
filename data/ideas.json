@@ -36907,5 +36907,203 @@
         "desc": "第三者目線で撮った動画から、映っている人が目で見ていた映像を作り出す研究。"
       }
     ]
+  },
+  {
+    "id": "2027-01-01-1",
+    "date": "2027-01-01",
+    "title": "吹いて産地がわかる容器",
+    "pattern": "文脈×技術",
+    "seed": "Zespriが土に還るシールなら、次はシール自体をなくせるかも。CipherFluteの笛を青果の再利用容器に仕込み、吹くと音の高さから産地や食べ頃の情報が読めるパッケージに。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "zespri-the-100-home-compostable-sticker",
+        "title": "The 100% Home Compostable Sticker",
+        "desc": "キウイに貼るシールを、家庭の生ごみ処理で完全に分解できる素材に変えた取り組み。"
+      },
+      {
+        "type": "tech",
+        "id": "cipherflute",
+        "title": "CipherFlute",
+        "desc": "3Dプリントした小さな笛の音の高さに情報を書き込み、吹いて読み出せるようにする技術。"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-2",
+    "date": "2027-01-01",
+    "title": "歩くと手話が動き出す壁",
+    "pattern": "文脈×技術",
+    "seed": "CROMAWALTZの重ねたスラットに、Sign Language Mocap Archiveの手の動きを仕込めるかも。通勤で歩くだけで壁の手が「ありがとう」と話す、電気を使わない手話の教室。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "cromawaltz-2026",
+        "title": "CROMAWALTZ",
+        "desc": "色付きの板を2層に重ね、人が歩くだけで模様や絵が浮かんで見える常設の彫刻。"
+      },
+      {
+        "type": "tech",
+        "id": "sign-language-mocap-archive",
+        "title": "Sign Language Mocap Archive",
+        "desc": "アメリカ手話の約2,100語の手や体の動きを、3D制作ソフトで使えるデータにした収録集。"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-3",
+    "date": "2027-01-01",
+    "title": "1パートずつ復活する名CM曲",
+    "pattern": "文脈×技術",
+    "seed": "Preserved Promosの「期限切れを復活させる」を音楽に。放送終了したCM曲をDeFormerで12パートに分解し、商品を買うたび楽器が1つ戻って、みんなで曲を蘇らせるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "preserved-promos-ziploc",
+        "title": "Preserved Promos",
+        "desc": "期限切れの食品クーポンを、Ziplocの購入を条件にもう一度使えるようにした施策。"
+      },
+      {
+        "type": "tech",
+        "id": "deformer",
+        "title": "DeFormer（12ステム音源分離）",
+        "desc": "完成した曲を、ドラムやピアノ、弦など12種類の楽器グループに分けるAI。"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-4",
+    "date": "2027-01-01",
+    "title": "歌遊びで気づく声の衰え",
+    "pattern": "文脈×技術",
+    "seed": "Quest For Dyslexiaの「遊びで兆候を拾う」を高齢の親へ。basicpitch.cppを入れたブラウザの歌合わせゲームで音程の揺れを記録し、声や耳の変化に家族が早く気づけるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "samsung-quest-for-dyslexia",
+        "title": "Quest For Dyslexia",
+        "desc": "ゲーム内の漢字の間違い探しを通じて、読み書き障害の兆候を見つける施策。"
+      },
+      {
+        "type": "tech",
+        "id": "basicpitch-cpp",
+        "title": "basicpitch.cpp",
+        "desc": "音声を楽譜のような演奏データ（MIDI）に変え、ブラウザでも速く動く軽量ツール。"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-5",
+    "date": "2027-01-01",
+    "title": "野焼きのない村の青空予告",
+    "pattern": "文脈×技術",
+    "seed": "Fertilizer 2.5で野焼きをやめた先の景色を、WallGS Proで先に見せられるかも。煙る村を3Dスキャンして澄んだ日差しに照らし直し、村の集会で「来年の空」を歩いてもらう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "thai-health-promotion-foundation-fertilizer-2-5",
+        "title": "Fertilizer 2.5",
+        "desc": "稲わらを7日で肥料に変える微生物で、大気汚染の原因になる野焼きを減らす取り組み。"
+      },
+      {
+        "type": "tech",
+        "id": "wallgs-pro",
+        "title": "WallGS Pro",
+        "desc": "3Dスキャンした映像の光の当たり方を、ゲーム制作ソフトの中で変えられる有償の追加機能。"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-6",
+    "date": "2027-01-01",
+    "title": "毎年の卒制が鳴らす校歌",
+    "pattern": "文脈×技術",
+    "seed": "OCADの卒業制作を差し込む窓に、音の窓も足せるかも。AIが作品ごとの色や形を楽譜にしてOscillaで鳴らし、年を重ねるほど長くなる「育つサウンドロゴ」にする。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "ocad-university-identity-2011",
+        "title": "OCAD University Identity",
+        "desc": "白黒の窓枠のデザインに、毎年の卒業作品を差し込んで育てていく大学のロゴ展開。"
+      },
+      {
+        "type": "tech",
+        "id": "oscilla",
+        "title": "Oscilla",
+        "desc": "AIが書いた楽譜データから、録音素材を使わずプログラムだけで音楽ファイルを作る仕組み。"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-7",
+    "date": "2027-01-01",
+    "title": "写真を外に出さない工作動物園",
+    "pattern": "技術×技術",
+    "seed": "子どもの粘土の怪獣をModlyで自宅PC内で3D化し、3AGameFactory-Motionで骨を入れて歩かせるかも。作品写真をクラウドに送らない、園や病室向けの動物園ができそう。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "modly",
+        "title": "Modly",
+        "desc": "写真をネットに送らず、自分のパソコンだけで立体の3Dデータに変えるアプリ。"
+      },
+      {
+        "type": "tech",
+        "id": "3agamefactory-motion",
+        "title": "3AGameFactory-Motion（Agentic Motion Framework）",
+        "desc": "色々な形の3Dモデルに、AIが骨組みを入れて文章の指示どおりに動かす仕組み。"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-8",
+    "date": "2027-01-01",
+    "title": "職人の手癖を継ぐロボット",
+    "pattern": "技術×技術",
+    "seed": "ViT-Hで普通の動画からロボットの動きを作り、動きの周波数分離技術で名人の「細かなクセ」だけを強調できるかも。引退する屋台の麺職人の湯切りを、店の芸として残す。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "vit-h",
+        "title": "ViT-H",
+        "desc": "普通のカメラで撮った人の動画から、人型ロボットが実行できる動きを直接作る技術。"
+      },
+      {
+        "type": "tech",
+        "id": "learning-kinematic-frequency-aware-disentanglement-for-motio",
+        "title": "Learning Kinematic Frequency-Aware Disentanglement for Motion Style Transfer and Editing",
+        "desc": "動きを大きな流れと細かなクセに分け、クセだけを別の動きに移せるAI。"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-9",
+    "date": "2027-01-01",
+    "title": "10年眠る約束の見張り番",
+    "pattern": "転用",
+    "seed": "大量のAIを動かす基盤AXの「待つ間は眠る」性質を、約束の保管に使えるかも。成人式の日や植えた木の10年後まで、一人に一体の担当が眠って待つ企業の長期キャンペーン。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "ax",
+        "title": "AX (Agent Executor)",
+        "desc": "大量のAIを同時に動かし、待機中は自動で休ませて費用を抑えるGoogleの公開基盤。"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-01-10",
+    "date": "2027-01-01",
+    "title": "同じ交差点の避難予行映画",
+    "pattern": "転用",
+    "seed": "映画づくり用のATASの「同じ世界を覚える」力を防災に転用できるかも。通学路の交差点を昼、夜、浸水後と何度も再訪する映像にして、親子で逃げ道を話し合う教材に。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "atas",
+        "title": "ATAS (Any Time, Any Space)",
+        "desc": "脚本から映画を作るとき、舞台を立体的に覚えて同じ場所を別の角度や場面で撮れる仕組み。"
+      }
+    ]
   }
 ]
