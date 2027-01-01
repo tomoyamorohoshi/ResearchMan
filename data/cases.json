@@ -1,5 +1,172 @@
 [
   {
+    "id": "run-your-scroll-2026",
+    "title": "Run Your Scroll（スクロールを走れ）",
+    "summary": "スマホの利用時間を指がスクロールした距離に換算し、その距離を自分の足で走るか歩くよう促すWebアプリ。",
+    "client": "ASICS",
+    "agency": "Melborp",
+    "categories": [
+      "カルチャーインサイト",
+      "データクリエイティブ"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "中南米"
+    ],
+    "link": "https://creapills.com/asics-run-your-scroll-kilometres-course-20261228",
+    "thumbnail": "https://i.ytimg.com/vi/1QOgorKrPKw/hqdefault.jpg",
+    "videoId": "1QOgorKrPKw",
+    "overview": "ASICSがコロンビアで公開したWebアプリ「Run Your Scroll」。週間スクリーンタイムの画面キャプチャを送るか利用時間を入力すると、指がスクロールした推定距離を1時間あたり174mで算出する。利用者には次の15分のスクロールをウォーキングやランニングに置き換えるよう呼びかける。制作はコロンビアのエージェンシーMelborp。",
+    "background": "スマホを眺めて過ごす時間は、体を動かさない時間になりがちである。ASICSは心の健康のために体を動かすことを掲げ、1日15分の運動を軸にした活動を世界で展開している。本施策はその流れに位置づけられ、コロンビアでは「体を動かして心を救う」という趣旨のメッセージを掲げ、画面への依存を減らすことを狙った。",
+    "execution": "利用者はスマホの週間利用時間レポートを読み込ませるか、時間を手入力する。アプリは指の移動距離を走る・歩く距離として示し、次の15分を運動に充てる挑戦を提示する。実際に走るか歩いて記録を提出すると、コロンビアのASICSで使える15%割引を得られる。距離は利用時間から割り出した推定値で、実測ではない。",
+    "evaluationImpact": "画面時間という抽象的な数字を、走れば何kmという身体感覚の単位に変えた点が核。利用者がすでに持つスクリーンタイムの記録を素材にし、自覚から運動、購買特典までを一つの流れにつないだ。利用時間を別の身体的な尺度に置き換える手法は、健康や依存対策などの他の企画にも応用できる。複数の海外業界メディアが取り上げた。",
+    "relatedWorks": [],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/Web",
+      "Tech/Data",
+      "Form/App",
+      "Theme/Sports",
+      "Theme/Health"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "creapills",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "la-estrella-que-nos-faltaba-2026",
+    "title": "La estrella que nos faltaba（足りなかった星）",
+    "summary": "ツリー頂上の星をスペイン代表の優勝星に読み替え、2度目の世界一を「2つ星」の飾りにした。",
+    "client": "Skechers Football Lab",
+    "agency": "McCann",
+    "categories": [
+      "カルチャーインサイト",
+      "ブランドエクスペリエンス"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://www.marketingdirecto.com/creacion/campanas-de-marketing/skechers-football-lab-lleva-dos-estrellas-futbol-espanol-arbol-navidad",
+    "thumbnail": "https://i.ytimg.com/vi/xGKBXPXHMnY/hqdefault.jpg",
+    "videoId": "xGKBXPXHMnY",
+    "overview": "Skechers Football LabがMcCannと展開した2026年末のクリスマス施策。スペイン男子代表の2度目のW杯優勝を受け、ツリーの頂上に飾る星を2つ一体のオーナメントにした。金色フィラメントで出力する3Dプリント版と、家庭用プリンターで印刷できる紙版を用意し、映像とあわせて公開。実物は選ばれたメディアやクリエイターに送られた。",
+    "background": "2026年のW杯でスペイン男子代表が2度目の優勝を果たし、代表の星は2つになった。その年のクリスマスに合わせ、Skechers Football Labはこの快挙を祝うとともに、若い世代の選手に光を当てることを狙った。同Labは若手サッカー選手の育成と潜在能力の発揮を支えるプロジェクトで、ブランドの育成年代サッカーへの取り組みの一部である。",
+    "execution": "飾りは2つの星を一体化した形状で、ツリーの先端に差し込めるらせん状の土台を備える。金色フィラメントで出力する3Dプリント用に加え、3Dプリンターがない家庭向けに紙版も用意し、作り方を一般に公開した。実物はメディアやクリエイターに届け、SNSでの紹介を促した。この1年のスペインサッカーを振り返り、子どもたちに向けたメッセージを伝える映像も制作した。",
+    "evaluationImpact": "クリスマスツリーの「頂上の星」と、サッカーの優勝回数を示す「ユニフォームの星」を重ねた読み替えが核。季節の恒例行事に代表の快挙を持ち込み、ファンが自宅で作って飾れる形にした点に特徴がある。育成支援を掲げるLabの活動を、祝祭の話題と結び付けて伝える設計にもなっている。",
+    "relatedWorks": [],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Product",
+      "Theme/Sports",
+      "Tech/3D",
+      "Form/Print"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "",
+    "gateTier": "accept",
+    "discoveryLens": 1
+  },
+  {
+    "id": "kettle-s-yard-70th-anniversary-identity-2026",
+    "title": "Kettle's Yard 70th anniversary identity",
+    "summary": "美術館Kettle's Yardの館内に点在する「円」を、点で組む「70」と小石の渦を踏まえた動きに展開した70周年ID。",
+    "client": "Kettle's Yard",
+    "agency": "DNCO",
+    "categories": [
+      "ブランドエクスペリエンス"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "欧州"
+    ],
+    "link": "https://www.creativeboom.com/news/come-in-and-sit-down-dnco-delivers-a-welcoming-identity-for-kettles-yard-at-70/",
+    "thumbnail": "/thumbnails/kettle-s-yard-70th-anniversary-identity-2026.jpg",
+    "videoId": "",
+    "overview": "ケンブリッジ大学の美術館Kettle's Yardが迎える70周年に向け、DNCOが制作した1年限定の記念サブブランド。館内の愛蔵品などに繰り返し現れる円を軸に、点で構成した表情豊かな「70」を中核に据えた。「70」は媒体に応じて大きさや見せ方を変え、時に画面の端で大胆に裁ち落とされて抽象的な構図になる。ポスター、下げ札、窓のビニール装飾、入口サインなどに展開される。",
+    "background": "Kettle's Yardは1957年にジム・イードが「開かれた家」として公開し、1966年に大学へ寄贈された場所。節目を祝いつつ、温かく招き入れる家の空気を硬くせず、収蔵品を知らない人にも視覚的に伝わるIDが求められた。DNCOは館のチームや地域活動のメンバーと、館内の探索、アーカイブ調査、コラージュ制作を行うワークショップを実施。手書き文字や収蔵品のコラージュ案も検討し、円を選んだ。",
+    "execution": "ジム・イードが丸い小石を渦状に並べた「Spiral of Stones」が、ロゴの現れ方を方向づけた。ゆっくりとした出現と控えめな回転で、館の静けさを保ちながら祝祭感を加える。「70」は印刷物では空押しや型抜きに、デジタルでは内容を縁取り見せる動きになる。色は2027年の3つの展覧会（クリストファー・ウッド、モナ・ハトゥム、ミロ）に由来する明暗の組み合わせで、年間を通じて変化を出せる。",
+    "evaluationImpact": "館の持ち味である円を抽出し、静止画、型抜き印刷、動きまで一つの原理でつないだ点が特徴。収蔵品の知識を前提にせず成立しながら、知る人には小石の渦とのつながりが読める二層の設計になっている。建物固有の形と並べ方を周年IDの造形と動きの両方に使う手法は、他の文化施設にも応用できる。館の広報担当ヘレン・デイヴィスは、70周年を祝うのにぴったりの仕事だと評価している。",
+    "relatedWorks": [
+      {
+        "title": "Spiral of Stones（Kettle's Yard）",
+        "description": "ジム・イードが1958年に丸い小石76個を渦状に並べた館内の展示。記念ロゴの動きの参照元。",
+        "url": "https://www.kettlesyard.cam.ac.uk/explore-the-house-and-collection/a-handful-of-objects/spiral-of-stones/"
+      },
+      {
+        "title": "DNCO's 70th Anniversary Graphic Design for Kettle's Yard（Abduzeedo）",
+        "description": "同IDのポスター、下げ札、窓装飾、モーションを紹介する記事。",
+        "url": "https://abduzeedo.com/dncos-70th-anniversary-graphic-design-kettles-yard"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Print",
+      "Form/OOH",
+      "Theme/Art"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "creativeboom",
+    "gateTier": "accept",
+    "discoveryLens": 2
+  },
+  {
+    "id": "camera-lens-changes-shape-to-adjust-focus-2026",
+    "title": "Camera Lens Changes Shape To Adjust Focus（変形してピントを合わせる自作シリコーンレンズ）",
+    "summary": "虹彩絞り風の3Dプリント機構で透明シリコーンレンズを引っ張り、形を変えてピントを合わせる自作レンズ。",
+    "client": "snappiness",
+    "agency": "",
+    "categories": [
+      "テクノロジー×アイデア"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/",
+    "thumbnail": "https://i.ytimg.com/vi/C0heNYbhG3s/hqdefault.jpg",
+    "videoId": "C0heNYbhG3s",
+    "overview": "自作派のSnappinessが、形を変えてピントを合わせるシリコーン製カメラレンズを製作した。レンズ周囲のタブを、カメラの虹彩絞りをもとにした3Dプリント機構が引っ張り、曲率を変える。全体はカメラ用レンズアダプターに取り付ける。像はかすみがかるものの被写体は十分に判別でき、合焦機構もうまく働くと紹介されている。",
+    "background": "一般的なカメラレンズは硬いガラス要素を動かしてピントを合わせる。一方、人の目は角膜の奥にある水晶体を毛様体筋の働きで平たくするなど、形を変えて焦点を調節する。本作はこの目の仕組みを手本にした。形状変化で焦点を変える原理には電気制御の液体レンズもあるが、本作は機械的に引っ張る方式を採っている。",
+    "execution": "アクリルをCNC加工して型を作り、磨き上げた。透明シリコーンは脱泡し、気泡が入らないようゆっくり注型。素材はSmooth-On提供のシリコーンゴムで、安価な配合は曇りが強く使えなかった。8本の指状部品がレールに沿って動き、操作部の回転をレンズを引く動きに変える。製作には数か月を要し、材料費は約200ドルとされる。",
+    "evaluationImpact": "硬いレンズを前後に動かす代わりに、レンズの形そのものを機械的に変えて合焦できることを、個人の工作で実証した点が評価できる。光の回折や型の不完全さによるぼやけは残り、画質面には課題がある。作者はより透明なシリコーン、小型の筐体、可変絞りの追加などを盛り込んだ次の版を検討しているという。",
+    "relatedWorks": [
+      {
+        "title": "2-in-1 Panoramic Camera（デュアルカメラ用レンズアダプター）",
+        "description": "Snappinessによる過去のカメラ工作。1つのレンズに2つのセンサーを組み合わせるアダプター。",
+        "url": "https://hackaday.com/2025/07/31/double-the-sensors-double-the-fun-with-2-in-1-panoramic-camera/"
+      },
+      {
+        "title": "Print Your Own Adjustable Lenses",
+        "description": "液体を満たした可変レンズ。焦点距離を変える関連アプローチとしてHackadayの記事で紹介されている。",
+        "url": "https://hackaday.com/2013/03/06/print-your-own-adjustable-lenses/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/Device",
+      "Tech/3D",
+      "Form/Product"
+    ],
+    "gateCriterion": "C",
+    "sourceId": "",
+    "gateTier": "accept",
+    "discoveryLens": 4
+  },
+  {
     "id": "terracotta-pots-cool-a-doha-courtyard-through-evaporation-20",
     "title": "Terracotta Pots Cool a Doha Courtyard Through Evaporation",
     "summary": "水を入れた素焼き壺160個を鉄骨に吊り、日陰と気化冷却を同時に生む天蓋に変えたドーハの中庭パビリオン。",
@@ -160024,7 +160191,7 @@
       "北米"
     ],
     "link": "https://www.macrumors.com/2020/07/13/apple-work-from-home-video/",
-    "videoId": "6_pru8U2RmM",
+    "videoId": "lwVuKCjyTyM",
     "overview": "Appleが2020年7月13日に公開した短編フィルム。2019年の「Apple at Work」作品（The Underdogs）と同じ俳優陣が再登場し、在宅勤務という新しい日常の中で重要なプロジェクトを仕上げる姿を描く。監督はSmugglerのMark Molloy。",
     "background": "2020年春のパンデミックで多くの職場が急に在宅勤務へ移った。Appleは前作のチームを再び起用し、リモートワークのあるあるを笑いに変えながら、ビジネスでのApple製品の使い方を見せた。",
     "execution": "子ども、犬、毛のない猫に邪魔されながら、メンバーがグループFaceTimeで連絡を取り合い、iPhoneでの書類スキャンとPDF注釈、Siriとリマインダー、Apple Pencil、iPad Proの計測アプリ、Apple Watchの睡眠記録などを使って作業を進める（MacRumors）。全編が約7分のコメディとして構成された。",
@@ -160033,7 +160200,7 @@
       "Form/Film",
       "Tech/Device"
     ],
-    "thumbnail": "https://i.ytimg.com/vi/6_pru8U2RmM/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/lwVuKCjyTyM/hqdefault.jpg"
   },
   {
     "year": "2021",
