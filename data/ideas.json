@@ -37105,5 +37105,209 @@
         "desc": "脚本から映画を作るとき、舞台を立体的に覚えて同じ場所を別の角度や場面で撮れる仕組み。"
       }
     ]
+  },
+  {
+    "id": "2027-01-02-1",
+    "date": "2027-01-02",
+    "title": "乳牛が出す欠勤届",
+    "pattern": "文脈×技術",
+    "seed": "Paid Sick Leave for Cowsで労働者になった乳牛に、ReLiftで普通の動画から歩き方の乱れを追わせ、本人の代わりに「欠勤届」が出る仕組みにできるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "too-good-paid-sick-leave-for-cows",
+        "title": "Paid Sick Leave for Cows",
+        "desc": "乳牛を労働者として登録して有給の病気休暇を与え、牛乳への薬の混入を防いだケニアの施策。"
+      },
+      {
+        "type": "tech",
+        "id": "relift",
+        "title": "ReLift (Dense 3D Tracking as Lifted Trajectory Repair)",
+        "desc": "普通の動画1本から、映っている全ての点が立体空間でどう動いたかを追いかけるAI。"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-02-2",
+    "date": "2027-01-02",
+    "title": "洗濯機を楽曲として売る",
+    "pattern": "文脈×技術",
+    "seed": "Samsung The Art Of Hackの「芸術なら税率が下がる」発想を音へ。洗濯機の運転音をMT3で楽器別の譜面に起こし、家電を「演奏される作品」として売れるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "samsung-the-art-of-hack",
+        "title": "Samsung The Art Of Hack",
+        "desc": "芸術作品は税率が低い点に着目し、テレビを芸術として買えるようにしたスペインの施策。"
+      },
+      {
+        "type": "tech",
+        "id": "mt3",
+        "title": "MT3 (Multi-Task Multitrack Music Transcription)",
+        "desc": "1本の音源から複数の楽器パートを聞き分け、それぞれ演奏データに書き起こすAI。"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-02-3",
+    "date": "2027-01-02",
+    "title": "告白だけが消える上映会",
+    "pattern": "文脈×技術",
+    "seed": "Erase Valentine's Dayの船内で、ComfyUI-DBSを使い恋愛映画のセリフだけを消して上映。甘い音楽と足音だけが残り、乗客が勝手に愚痴を吹き替える会にできそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "mondelez-erase-valentine-s-day",
+        "title": "Erase Valentine's Day",
+        "desc": "バレンタインを嫌う人を船に乗せ、日付変更線を越えて2月14日を飛ばす様子を生配信した施策。"
+      },
+      {
+        "type": "tech",
+        "id": "comfyui-dbs",
+        "title": "ComfyUI-DBS",
+        "desc": "映像の音を音楽・効果音・セリフの3つに分けられる画像生成ツール向けの拡張部品。"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-02-4",
+    "date": "2027-01-02",
+    "title": "開封動画から服が抜け出す",
+    "pattern": "文脈×技術",
+    "seed": "Dans La Rueの宛先変更を目に見える形に。インフルエンサーの過去の開封動画からWeVisOne-VLで服だけを切り抜き、画面から消えた服が支援先に届く映像にできるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "dans-la-rue-adress-change",
+        "title": "Adress Change",
+        "desc": "インフルエンサー宛ての無料の服の送り先を、ホームレスの若者の支援団体に変えてもらった施策。"
+      },
+      {
+        "type": "tech",
+        "id": "wevisone-vl",
+        "title": "WeVisOne-VL",
+        "desc": "画像と言葉を指定すると、その対象の位置を示し、きれいに切り抜いてくれるAI。"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-02-5",
+    "date": "2027-01-02",
+    "title": "ファンが振り付けるロボット",
+    "pattern": "文脈×技術",
+    "seed": "Avicii X Youの「音を送る」共作を体の動きに。世界中のファンが一言ずつ書いた振りをDIRECTで人型ロボに踊らせ、1体の体を全員で振り付けるMVが作れそう。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "avicii-x-you",
+        "title": "Avicii「Avicii X You」世界のファンと作った初のクラウドソーシング楽曲",
+        "desc": "世界中のファンが送った音をアヴィーチーが選び、1つの曲に仕上げた共作企画。"
+      },
+      {
+        "type": "tech",
+        "id": "direct",
+        "title": "DIRECT (Direct Text-Driven Humanoid Control as Motion Diffusion)",
+        "desc": "「踊って」などの文章から、人型ロボットの全身の動きを作って動かす研究。"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-02-6",
+    "date": "2027-01-02",
+    "title": "看板を見ていた場所の地図",
+    "pattern": "文脈×技術",
+    "seed": "Home Of The Billboardsで集めた看板写真を、VGGT-Ωで「撮った人の立ち位置」に変換。誰もいない街に、かつて看板を見上げた視線だけが浮かぶ地図にできるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "burger-king-home-of-the-billboards",
+        "title": "Home Of The Billboards",
+        "desc": "外出制限で見られなくなった屋外看板の写真を、ビデオ会議の背景として配った施策。"
+      },
+      {
+        "type": "tech",
+        "id": "vggt",
+        "title": "VGGT-Ω (VGGT-Omega)",
+        "desc": "複数の写真や動画から、撮影したカメラの位置や角度、奥行きを数秒で推定するAI。"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-02-7",
+    "date": "2027-01-02",
+    "title": "落書きが重力に挑む運動会",
+    "pattern": "技術×技術",
+    "seed": "子どもの落書きをAniGenで骨格つきの3Dにし、GPCで物理法則のある世界を走らせる。頭が大きい子は転ぶなど、描き方がそのまま運動神経になる運動会ができそう。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "anigen",
+        "title": "AniGen",
+        "desc": "1枚の絵や画像から、骨格を持ち動かせる立体キャラクターを自動で作る技術。"
+      },
+      {
+        "type": "tech",
+        "id": "gpc",
+        "title": "GPC (Generative Pretraining for Transferable Motor Control)",
+        "desc": "大量の人の動きを学び、仮想空間のキャラの次の動きを予測して体を動かすAI。"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-02-8",
+    "date": "2027-01-02",
+    "title": "台所の指づかいが曲になる",
+    "pattern": "技術×技術",
+    "seed": "CYANPUPPETSで料理する人の指先まで取り込み、AIDAWのエージェントに渡して作曲させる。同じレシピでも祖母と孫で違う曲になる「味の聴き比べ」ができるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "cyanpuppets-1b-parameter-ai-motion-capture",
+        "title": "CYANPUPPETS 1B-parameter AI Motion Capture",
+        "desc": "ウェブカメラ2台などで、体や顔、指の動きをその場で読み取る技術。"
+      },
+      {
+        "type": "tech",
+        "id": "aidaw",
+        "title": "AIDAW",
+        "desc": "AIに話しかけるだけで、作曲や音の仕上げ、楽器ごとの分離ができる音楽制作ソフト。"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-02-9",
+    "date": "2027-01-02",
+    "title": "掃除で出たゴミの展覧会",
+    "pattern": "転用",
+    "seed": "Gaussian Splat Cleanup HDAが捨てる浮遊物やノイズだけを集めて展示。きれいな3Dから追い出された通行人の切れ端や反射が漂う、「記録の残りかす」の美術館になるかも。",
+    "refs": [
+      {
+        "type": "tech",
+        "id": "gaussian-splat-cleanup-hda",
+        "title": "Gaussian Splat Cleanup HDA",
+        "desc": "写真から作る立体データの重複やノイズ、浮遊物を自動で掃除する無料ツール。"
+      }
+    ]
+  },
+  {
+    "id": "2027-01-02-10",
+    "date": "2027-01-02",
+    "title": "島の音で育てる作曲家",
+    "pattern": "文脈×技術",
+    "seed": "音の風景(瀬戸内編)の次の展開として、島の波や戸の音だけをIblisに学ばせ、島から一歩も出たことのない作曲家を育てる。会期が終わるたび作風が変わるかも。",
+    "refs": [
+      {
+        "type": "case",
+        "id": "setouchi-2010-047",
+        "title": "音の風景(瀬戸内編)",
+        "desc": "瀬戸内の男木島に展開された、松本秋則による音のインスタレーション作品。"
+      },
+      {
+        "type": "tech",
+        "id": "iblis",
+        "title": "Iblis",
+        "desc": "文章から曲を作り、手持ちの音源から自分だけの作風も学ばせられるAI音楽アプリ。"
+      }
+    ]
   }
 ]
