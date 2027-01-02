@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   // 各ページの相対og:image（/thumbnails/...）を絶対URLへ解決するための基点
-  metadataBase: new URL("https://research-man.vercel.app"),
+  metadataBase: new URL("https://research-man.com"),
   title: "ResearchMan — Creative Case Archive",
   description: "Cannes Lions / D&AD / Clio / ACC — 世界と国内のクリエイティブ事例アーカイブ",
   // 公開サイト（閲覧のみ）。検索エンジンには載せない（noindex維持）
