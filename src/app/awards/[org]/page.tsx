@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { AWARD_ORGS, getAwardCollections, getOrgByKey, type OrgKey } from "@/lib/awards";
+import { AWARD_ORGS, getOrgByKey, type OrgKey } from "@/lib/awards";
+import { getAwardCollections } from "@/lib/awardCollections";
 import RmLogo from "@/components/RmLogo";
 
 export function generateStaticParams() {

@@ -1,4 +1,6 @@
-import { cases, Case } from './cases';
+// client component からも読むため、cases の値は import しない（全事例データがブラウザ向け JS に入る）。
+// 実データから作る getAwardCollections / getCollectionBySlug は awardCollections.ts（server 専用）に置く
+import type { Case } from './cases';
 import { getAwardLevel, type AwardLevel } from './awardLevel';
 // Cannes 部門名の正規化表は audit-cannes / reconcile と共有（scripts/lib/cannes-categories.mjs）
 import { sameCannesCategory, normalizeCannesCategory, formatCannesAward } from '../../scripts/lib/cannes-categories.mjs';
@@ -223,11 +225,8 @@ export type AwardCollection = {
   cases: Case[];
 };
 
-export function getAwardCollections(orgKey: OrgKey): AwardCollection[] {
-  return getAwardCollectionsFrom(cases, orgKey);
-}
-
-// 事例配列を引数に取る版（テスト用に cases.json 以外の入力でも同じ規則で作れるようにしている）
+// 事例配列を引数に取る版（テスト用に cases.json 以外の入力でも同じ規則で作れるようにしている）。
+// cases.json 全体から作る版は awardCollections.ts の getAwardCollections
 export function getAwardCollectionsFrom(caseList: Case[], orgKey: OrgKey): AwardCollection[] {
   const map = new Map<string, { year: string; category: string; cases: Case[] }>();
   // 1) 従来どおり award 文字列から作る（Cannes は awardEntries に含まれる年の記載だけ対象外）
@@ -274,10 +273,6 @@ export function getAwardCollectionsFrom(caseList: Case[], orgKey: OrgKey): Award
       if (b.year !== a.year) return b.year.localeCompare(a.year);
       return a.category.localeCompare(b.category);
     });
-}
-
-export function getCollectionBySlug(orgKey: OrgKey, slug: string): AwardCollection | undefined {
-  return getAwardCollections(orgKey).find(c => c.slug === slug);
 }
 
 export function getOrgByKey(key: string) {

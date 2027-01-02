@@ -3,7 +3,8 @@
 // parseCollectionでのorg名/レベル語除去・既存org(cannes/acc)の回帰無しを検証する。
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { AWARD_ORGS, getAwardCollections } from "./awards";
+import { AWARD_ORGS } from "./awards";
+import { getAwardCollections } from "./awardCollections";
 
 test("AWARD_ORGSに'ars'(Ars Electronica)が追加されている", () => {
   const ars = AWARD_ORGS.find((o) => o.key === "ars");

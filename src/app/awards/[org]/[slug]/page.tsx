@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { AWARD_ORGS, getAwardCollections, getCollectionBySlug, getOrgByKey, type OrgKey } from "@/lib/awards";
+import { AWARD_ORGS, getOrgByKey, type OrgKey } from "@/lib/awards";
+import { getAwardCollections, getCollectionBySlug } from "@/lib/awardCollections";
 import GalleryClient from "@/components/GalleryClient";
 import RmLogo from "@/components/RmLogo";
 

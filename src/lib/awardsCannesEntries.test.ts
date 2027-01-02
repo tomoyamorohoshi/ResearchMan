@@ -10,11 +10,11 @@ import path from "node:path";
 import { cases as realCases, type Case } from "./cases";
 import {
   getAwardCollectionsFrom,
-  getAwardCollections,
   getAwardLevelForCollection,
   compareByAwardForCollection,
   getCaseAwardRefs,
 } from "./awards";
+import { getAwardCollections } from "./awardCollections";
 
 const dir = path.join(__dirname, "__fixtures__");
 const snapshot = JSON.parse(fs.readFileSync(path.join(dir, "cannes-cases-snapshot.json"), "utf8")) as Array<{ id: string; award: string; year: string }>;
