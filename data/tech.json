@@ -1,5 +1,163 @@
 [
   {
+    "id": "worldbind",
+    "title": "WorldBind",
+    "org": "華中科技大学 / Tencent ARC Lab",
+    "type": "Research",
+    "domains": [
+      "Spatial/3D",
+      "GenVideo"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "カメラを動かして探索できる生成映像で、一度見た場所に戻っても景色や細かい模様が崩れにくいようにする「記憶の仕組み」を備えた世界モデル。コードと重みを公開。",
+    "point": "何がすごいかというと、AIが作る「歩き回れる映像」の弱点である物忘れに正面から取り組んでいる点です。従来の生成映像は、振り返って戻ると看板の文字や壁の模様、家具の形が別物になりがちでした。WorldBindは、場所の形を「小さな円板の集まり」として立体的に覚え、見た目の細部は信頼できる過去の場面（キーフレーム）から引っ張ってきます。いわば間取り図と記念写真を両方持って撮影するようなもので、同じ場所を何度も往復しても劣化しにくくなります。広告・体験づくりでは、商品の世界観を再現した架空の街や店舗をカメラで巡るコンセプト映像、イベントで来場者が視点を操作して行き来できる展示、本格的な3DCGを組む前のロケーション検討やカメラワークの試作などが考えられます。行って戻る演出を破綻少なく作れるかを試せるのが魅力です。",
+    "detail": "仕組みは、文章・画像・カメラの通り道を与えると、少しずつ区切って映像を作り足していくものです。作った映像から奥行きを推定し、表面を小さな円板（サーフェル）として記録します。次の区間を作る時は、過去の良い場面をその立体情報に沿って今の視点へ貼り直し、下絵としてAIに渡します。\n\n従来の立体記憶は、点同士の距離の近さで同じ場所かを判定するため、取り違えが起きがちでした。本手法は画面上の対応で表面を追い、複数の視点から見て矛盾がない時だけ形を更新します。また、信頼できる古い見た目を新しい映像で上書きしないようにしています。作者によると、カメラ操作型の世界モデルを比べるORBIAというランキングで、2026年12月時点の立体的な一貫性が1位（総合3位）です。\n\n使うにはLinuxと、BF16という計算形式に対応したNVIDIA製GPUが必要です（必要メモリ量と生成速度は公開情報に記載がありません）。品質重視のBase版（50ステップ）と、少ない計算回数で作るFast版があり、重みはHugging Faceから入手できます。導入にはコマンド操作とPython環境構築の知識が必要です。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "conditional",
+      "note": "コードと重みはApache-2.0。ただし同梱のDINO/VGGT由来の部分はFAIR非商用研究ライセンスのため、商用利用の前に確認が必要"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/TencentARC/WorldBind"
+      },
+      {
+        "kind": "project",
+        "url": "https://jarrentwu1031.github.io/WorldBind"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.47186"
+      },
+      {
+        "kind": "video",
+        "url": "https://www.youtube.com/watch?v=F3cvhYpTSOU"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/worldbind.jpg",
+    "relatedWorks": [
+      {
+        "title": "HY-World 2.0",
+        "description": "文章・画像・映像から編集可能な3D世界を生成・復元するTencent Hunyuanのモデル",
+        "url": "https://github.com/Tencent-Hunyuan/HY-World-2.0"
+      },
+      {
+        "title": "AlayaWorld",
+        "description": "キーボードでカメラを操作しながら長時間の映像を生成する公開世界モデル",
+        "url": "https://github.com/AlayaLab/AlayaWorld"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "syncstream",
+    "title": "SyncStream",
+    "org": "Edward Bartrum, Wonbong Jang, Iasonas Kokkinos, Jong Chul Ye（研究チーム）",
+    "type": "Research",
+    "domains": [
+      "GenVideo",
+      "Spatial/3D"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "同じ瞬間を2つの角度から撮ったような映像を、少しずつ流しながら同時に生成するモデル。手持ちの固定カメラ映像を別の角度から見た映像にすることもできる。",
+    "point": "何がすごいかというと、「2台のカメラで同時に撮った映像」をAIがまとめて作り、しかも出来た分から順に見られる点です。文章から2視点の映像を作る場合、最初の絵が約0.9秒で出始めます。固定カメラで撮った動画を渡して、別の角度から撮り直したような映像にすることも可能です。作者の計測では81コマの撮り直しが約8.8秒で、比較対象のReCamMasterの約231秒より大幅に速くなっています。広告・体験づくりでは、1回の撮影素材から別アングルのカットを足す、商品紹介で正面と斜めを並べて見せる、同じ出来事を2画面や2枚のモニターで違う角度から流すインスタレーションなどが考えられます。撮影前の絵コンテ代わりに、カメラ位置の違いを素早く見比べる使い方もできそうです。撮り直しの費用をかけずに角度の選択肢を増やせます。",
+    "detail": "仕組みは、映像を12コマずつのかたまりに分け、2つの視点を並行して、わずか4回の計算で仕上げていくものです。時間をかけて高品質に作る「先生役」のモデルから、少ない手順で作る「生徒役」を学習させています。\n\n従来の方法には、いったん奥行きや3D形状を推定してから別の角度を描くものがありました。本手法は3Dの復元を挟まず、カメラの位置情報を直接AIに読ませます。そのため速い一方で、正確な立体データは得られません。対応する角度は学習範囲が左右60度・上下30度までで、撮り直しの元動画は固定カメラで撮ったものが前提です。\n\n使うにはPythonとNVIDIA向けのCUDA環境が必要です。文章を読み取る部品だけで約11GBのGPUメモリを使うため、節約用のオプションも用意されています。速度の数値はB200という高価な業務用GPUでの計測で、毎秒約7.6組です。再生速度の毎秒16コマには届かないため、完全なリアルタイムではありません。重みはHugging Faceで無料公開されています。",
+    "license": {
+      "spdx": "Apache-2.0",
+      "commercial": "ok",
+      "note": "コードと重みはApache-2.0表記。付属のサンプル動画は非商用の研究利用に限られる"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/ebartrum/syncstream"
+      },
+      {
+        "kind": "project",
+        "url": "https://ebartrum.github.io/syncstream"
+      },
+      {
+        "kind": "paper",
+        "url": "https://arxiv.org/abs/2612.35477"
+      },
+      {
+        "kind": "product",
+        "url": "https://huggingface.co/ebartrum/SyncStream"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/syncstream.jpg",
+    "relatedWorks": [
+      {
+        "title": "ReCamMaster",
+        "description": "1本の動画を新しいカメラの動きで撮り直したように再生成する研究",
+        "url": "https://github.com/KwaiVGI/ReCamMaster"
+      },
+      {
+        "title": "SynCamMaster",
+        "description": "複数カメラで同期して撮ったような映像を生成する研究",
+        "url": "https://github.com/KlingAIResearch/SynCamMaster"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
+    "id": "splatreel-studio",
+    "title": "SplatReel Studio",
+    "org": "Joshua Trapani（個人開発）",
+    "type": "Tool",
+    "domains": [
+      "Spatial/3D",
+      "CreatorTools"
+    ],
+    "date": "2026-12",
+    "year": "2026",
+    "summary": "写真から作った3Dデータ（Gaussian Splat）が空間に現れていく演出動画を、ブラウザだけで作れる無料ツール。MP4で書き出せる。",
+    "point": "何がすごいかというと、3Dスキャンしたデータを「見せ場のある動画」にする作業が、ソフトを組み合わせなくてもブラウザで完結する点です。Gaussian Splatは、色の付いた半透明の粒を大量に重ねて、実物の場所や物を写真のように再現する3Dデータです。このツールに読み込ませると、撮影した道筋をカメラがたどるにつれて点が現れる演出、固定カメラが順番に面を足していく演出、実写の視点と点群を上下に並べる演出の3種類が作れます。広告・体験づくりでは、店舗や建築、展示物、ロケ地をスキャンして「空間が組み上がっていく」短い告知動画にする、制作の裏側を見せるSNS用の縦型素材を作る、といった使い方が考えられます。データは自分のパソコンから外に出ないため、公開前の案件素材でも扱いやすい設計です。",
+    "detail": "使い方は、Splatの .ply ファイルをブラウザに読み込むだけです。撮影時のカメラ位置情報（COLMAPという解析ソフトの出力）があればその道筋を再現でき、なくても周回するカメラの軌道を自動で作ります。色、カメラの目印、軌道、タイミング、画面の縦横比を調整し、音声を付けてMP4（H.264）で書き出せます。\n\n3Dの編集ソフトや映像ソフトでカメラと出現アニメーションを組む場合と違い、「点群が現れる見せ方」に絞っているので手順が少なくて済みます。一方、自由な編集はできません。\n\n必要なのはハードウェア支援を有効にしたパソコン版のChromeかEdgeで、性能の高い機種では最大3000万粒まで扱えるとされています。費用は無料で、公開サイトのほか、単独で動くHTML版も配布されています。サンプルデータがあるので手元に素材がなくても試せます。作者は本職の開発者ではなく、生成AIの助けを大きく借りて作ったと明記しているため、本番案件では事前の動作確認と控えの保存をおすすめします。",
+    "license": {
+      "spdx": "MIT",
+      "commercial": "ok",
+      "note": "ソースコードはMIT。付属のサンプルデータ（噴水のスキャン）は別の利用条件"
+    },
+    "links": [
+      {
+        "kind": "github",
+        "url": "https://github.com/Draftmode25/SplatReel-Studio"
+      },
+      {
+        "kind": "product",
+        "url": "https://splatreel.com/"
+      },
+      {
+        "kind": "post",
+        "url": "https://radiancefields.com/joshua-trapanis-splatreel-studio-turns-splats-into-videos"
+      }
+    ],
+    "thumbnail": "/thumbnails/tech/splatreel-studio.jpg",
+    "relatedWorks": [
+      {
+        "title": "SuperSplat",
+        "description": "ブラウザでGaussian Splatの確認・編集・公開ができる無料のオープンソースエディタ",
+        "url": "https://github.com/playcanvas/supersplat"
+      },
+      {
+        "title": "HY-World 2.0",
+        "description": "文章や画像からGaussian Splatを含む3D世界を生成するモデル",
+        "url": "https://github.com/Tencent-Hunyuan/HY-World-2.0"
+      }
+    ],
+    "sources": [
+      "Tech Radar"
+    ]
+  },
+  {
     "id": "yimu",
     "title": "YiMu（YiMu v1）",
     "org": "Huawei Research・香港科技大学・香港中文大学・香港城市大学",
