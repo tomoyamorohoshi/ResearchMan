@@ -741,5 +741,167 @@
         "note": "official:needs_manual"
       }
     ]
+  },
+  {
+    "id": "weight-of-memory_01-2026",
+    "title": "Weight of Memory_01",
+    "link": "https://www.dezeen.com/2026/12/08/dezeen-selects-12-designs-from-design-miami-2026/",
+    "date": "2027-01-02",
+    "attempts": 3,
+    "history": [
+      {
+        "date": "2026-12-16",
+        "tried": [],
+        "queries": [],
+        "note": "rescue-cap"
+      },
+      {
+        "date": "2026-12-28",
+        "tried": [
+          {
+            "stage": "standard",
+            "kind": "official_page",
+            "url": "https://charlesburnand.com/exhibitions/49/works/artworks-10195-kyeok-kim-weight-of-memory-01-2026/",
+            "result": "policy:not-official"
+          },
+          {
+            "stage": "hard",
+            "kind": "official_page",
+            "url": "https://charlesburnand.com/artworks/10195-kyeok-kim-weight-of-memory-01-2026/",
+            "result": "policy:not-official"
+          },
+          {
+            "stage": "hard",
+            "kind": "official_page",
+            "url": "https://charlesburnand.com/artworks/categories/21/10195-kyeok-kim-weight-of-memory_01-2026/",
+            "result": "policy:not-official"
+          },
+          {
+            "stage": "hard",
+            "kind": "press_release",
+            "url": "https://charlesburnand.com/usr/documents/exhibitions/press_release_url/49/press-release_charles-burnand-gallery_design-miami-2026.pdf",
+            "result": "policy:not-official"
+          }
+        ],
+        "queries": [
+          "[standard] Kyeok Kim \"Weight of Memory\" Charles Burnand Gallery 2026",
+          "[standard] Charles Burnand Gallery Kyeok Kim artist",
+          "[standard] Kyeok Kim \"Weight of Memory\" sculpture",
+          "[standard] 김계옥 OR 김격 Kyeok Kim artist website 작가 Weight of Memory",
+          "[standard] Charles Burnand Gallery Design Miami 2026 press release Kyeok Kim",
+          "[standard] Charles Burnand Gallery Kyeok Kim YouTube video 2026",
+          "[hard] Kyeok Kim \"Weight of Memory\" 2026 artist official website",
+          "[hard] 김계옥 작가 Weight of Memory 기억의 무게 금속 2026",
+          "[hard] Charles Burnand Gallery Kyeok Kim 2026 Collect OR PAD OR \"Design Miami\" press release \"Weight of Memory\"",
+          "[hard] designmiami.com Charles Burnand Gallery \"Unveiling: A Visible Voice\" Kyeok Kim booth G01",
+          "[hard] \"Charles Burnand Gallery\" \"Unveiling: A Visible Voice\" press release PR Newswire OR news OR youtube 2026",
+          "[hard] Design Miami 2026 official \"Kyeok Kim\" bench Charles Burnand designmiami.com shop piece",
+          "[youtube] Kyeok Kim \"Weight of Memory\" Charles Burnand Gallery YouTube",
+          "[youtube] 김계옥 OR 김격 Kyeok Kim \"Weight of Memory\" 작가 영상 유튜브",
+          "[youtube] Charles Burnand Gallery YouTube channel Design Miami 2026 Kyeok Kim",
+          "[youtube] \"Kyeok Kim\" ottchil metal artist video youtube",
+          "[youtube] 김계옥 금속공예 옻칠 작가 영상 youtube \"Weight of Memory\"",
+          "[youtube] \"Charles Burnand Gallery\" youtube channel video"
+        ],
+        "note": "official:needs_manual"
+      },
+      {
+        "date": "2027-01-01",
+        "tried": [
+          {
+            "stage": "standard",
+            "kind": "official_page",
+            "url": "https://charlesburnand.com/artworks/categories/21/10195-kyeok-kim-weight-of-memory_01-2026/",
+            "result": "policy:not-official"
+          },
+          {
+            "stage": "hard",
+            "kind": "official_page",
+            "url": "https://charlesburnand.com/exhibitions/49/works/artworks-10195-kyeok-kim-weight-of-memory-01-2026/",
+            "result": "policy:not-official"
+          },
+          {
+            "stage": "hard",
+            "kind": "press_release",
+            "url": "https://charlesburnand.com/usr/documents/exhibitions/press_release_url/49/press-release_charles-burnand-gallery_design-miami-2026.pdf",
+            "result": "policy:not-official"
+          }
+        ],
+        "queries": [
+          "[standard] Kyeok Kim \"Weight of Memory\" Charles Burnand Gallery",
+          "[standard] Kyeok Kim artist official website \"Weight of Memory\" metal sculpture",
+          "[standard] 김계옥 OR \"Kim Kyeok\" 옻칠 작가 두부 \"Weight of Memory\" 홈페이지",
+          "[standard] Charles Burnand Gallery Design Miami 2026 press release Kyeok Kim YouTube",
+          "[standard] \"Kyeok Kim\" artist CV website kyeokkim OR youtube Charles Burnand Gallery \"Kyeok Kim\" video",
+          "[hard] Kyeok Kim \"Weight of Memory\" 2026 artist",
+          "[hard] Charles Burnand Gallery Kyeok Kim Weight of Memory press release 2026 exhibition",
+          "[hard] 김계옥 작가 Weight of Memory 2026 전시 금속 섬유",
+          "[hard] designmiami.com Charles Burnand Gallery Kyeok Kim Weight of Memory bench ottchil",
+          "[hard] Kyeok Kim artist official website 김계옥 옻칠 구리선 교칠 작가 홈페이지",
+          "[youtube] Kyeok Kim \"Weight of Memory\" YouTube Charles Burnand Gallery",
+          "[youtube] 김계옥 작가 \"Weight of Memory\" 영상 YouTube",
+          "[youtube] Charles Burnand Gallery YouTube channel Design Miami 2026 Kyeok Kim video",
+          "[youtube] \"Unveiling: A Visible Voice\" Charles Burnand Gallery video",
+          "[youtube] Kyeok Kim artist ottchil lacquer copper wire video interview 김계옥 옻칠 금속공예 유튜브",
+          "[youtube] \"Kyeok Kim\" copper weaving video youtube"
+        ],
+        "note": "official:needs_manual"
+      },
+      {
+        "date": "2027-01-02",
+        "tried": [
+          {
+            "stage": "standard",
+            "kind": "official_page",
+            "url": "https://charlesburnand.com/exhibitions/49/works/artworks-10195-kyeok-kim-weight-of-memory-01-2026/",
+            "result": "policy:not-official"
+          },
+          {
+            "stage": "standard",
+            "kind": "press_release",
+            "url": "https://charlesburnand.com/usr/documents/exhibitions/press_release_url/49/press-release_charles-burnand-gallery_design-miami-2026.pdf",
+            "result": "policy:not-official"
+          },
+          {
+            "stage": "hard",
+            "kind": "official_page",
+            "url": "https://charlesburnand.com/artworks/10195-kyeok-kim-weight-of-memory-01-2026/",
+            "result": "policy:not-official"
+          },
+          {
+            "stage": "hard",
+            "kind": "official_page",
+            "url": "https://charlesburnand.com/artworks/categories/21/10195-kyeok-kim-weight-of-memory_01-2026/",
+            "result": "policy:not-official"
+          },
+          {
+            "stage": "hard",
+            "kind": "official_page",
+            "url": "https://charlesburnand.com/exhibitions/49-design-miami-2026-i-unveiling-a-visible-voice-unveiling-a-visible-voice/",
+            "result": "policy:not-official"
+          }
+        ],
+        "queries": [
+          "[standard] \"Weight of Memory\" Kyeok Kim Charles Burnand Gallery 2026",
+          "[standard] Kyeok Kim artist official website \"Weight of Memory\"",
+          "[standard] 김계옥 OR \"Kyeok Kim\" 작가 옻칠 website \"Kyeok Kim\" lacquer copper wire artist",
+          "[standard] Charles Burnand Gallery \"A Visible Voice\" Design Miami 2026 press release",
+          "[standard] Charles Burnand Gallery YouTube Kyeok Kim video 2026",
+          "[standard] kyeokkim.com Kyeok Kim jewellery sculpture portfolio \"Surface of Memory\" artist site",
+          "[hard] Kyeok Kim \"Weight of Memory\" 2026",
+          "[hard] 김계옥 작가 금속 \"Weight of Memory\" Kyeok Kim 전시",
+          "[hard] Kyeok Kim artist official website jewellery metal sculpture Charles Burnand Gallery Design Miami 2026",
+          "[hard] Design Miami 2026 official website Charles Burnand Gallery \"Kyeok Kim\" designmiami.com",
+          "[hard] 김계옥 금속공예 작가 홈페이지 옻칠 구리선 뜨개 교수",
+          "[hard] Charles Burnand Gallery Kyeok Kim Design Miami 2026 video youtube OR kyeokkim.com",
+          "[youtube] Kyeok Kim \"Weight of Memory\" Charles Burnand Gallery YouTube video 2026",
+          "[youtube] 김계옥 작가 \"Weight of Memory\" 기억의 무게 영상 Kyeok Kim",
+          "[youtube] Charles Burnand Gallery YouTube Design Miami 2026 \"Unveiling a Visible Voice\" Kyeok Kim film (youtube.com限定)",
+          "[youtube] Charles Burnand Gallery official YouTube channel Kyeok Kim ottchil tofu lacquer bench video",
+          "[youtube] 김계옥 옻칠 두부 교칠 작가 Kyeok Kim lacquer artist youtube 인터뷰 작품 영상"
+        ],
+        "note": "official:needs_manual"
+      }
+    ]
   }
 ]

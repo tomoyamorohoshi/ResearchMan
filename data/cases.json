@@ -1,5 +1,99 @@
 [
   {
+    "id": "weight-of-memory_01-2026",
+    "title": "Weight of Memory_01",
+    "summary": "豆腐と韓国の天然漆を銅線の骨組みに重ね、食の素材を彫刻的ベンチの表皮に読み替えた作品。",
+    "client": "Kyeok Kim（出展: Charles Burnand Gallery）",
+    "agency": "",
+    "categories": [
+      "コンテンツ革新"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "アジア",
+      "北米"
+    ],
+    "link": "https://www.dezeen.com/2026/12/08/dezeen-selects-12-designs-from-design-miami-2026/",
+    "thumbnail": "/thumbnails/weight-of-memory_01-2026.jpg",
+    "videoId": "",
+    "overview": "韓国の作家Kyeok Kimによる彫刻的ベンチ。鉄と手編みの銅線の骨組みに、豆腐と天然漆を混ぜた塗膜を施した一点物で、サイズは63×210×95cm、重さ30kg。Charles Burnand GalleryがDesign Miami 2026で出展し、Dezeenが選ぶ同フェアの12作品にも取り上げられた。",
+    "background": "下敷きは、つぶした豆腐を天然漆に混ぜる韓国の伝統技法gyocchil。大豆のたんぱく質が塗膜の定着を助けるとされる。作品名は「記憶の重み」を意味し、薄れていく記憶に物理的な形を与える試みとして、仕上げの表面に痕跡を残すアプローチが紹介されている。",
+    "execution": "鉄と銅線で、緩やかに湾曲した天面と丸みのある脚部をもつ隙間の多い骨格を構成。そこへ豆腐と天然漆の混合物をスポンジで繰り返し叩くように塗り重ねた。豆腐が乾くと細かく不規則な凹凸が生まれ、豆腐の形が分からなくなった後もスポンジの跡が質感として残る。",
+    "evaluationImpact": "身近な食材である豆腐を、漆の定着と質感づくりを担う工芸素材として見せた点が特徴。伝統的な塗りの技法を、銅線の骨組みをもつ現代の家具彫刻へ展開している。黒く丸みを帯びた量感の中に、制作の手の跡と素材の変化がそのまま表情として現れる。",
+    "relatedWorks": [
+      {
+        "title": "Revealed Memories 02（Kyeok Kim、2026）",
+        "description": "同じ作家による作品で、Charles BurnandのDesign Miami 2026出展ページに掲載されている。",
+        "url": "https://charlesburnand.com/exhibitions/49/works/artworks-10303-kyeok-kim-revealed-memories-02-2026/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Form/Product",
+      "Theme/Art",
+      "Theme/Food"
+    ],
+    "gateCriterion": "C",
+    "sourceId": "dezeen",
+    "gateTier": "accept",
+    "discoveryLens": 3
+  },
+  {
+    "id": "three-years-of-looking-up-visualized-3-2026",
+    "title": "Three Years Of Looking Up, Visualized（3年分の全天カメラ画像のキオグラム）",
+    "summary": "自作の全天カメラで約3年撮った空を、1列の画素の時系列図と恒星日で揃えた映像に変換。",
+    "client": "Norman（個人制作）",
+    "agency": "",
+    "categories": [
+      "データクリエイティブ"
+    ],
+    "award": "",
+    "year": "2026",
+    "regions": [
+      "グローバル"
+    ],
+    "link": "https://hackaday.com/2026/12/30/three-years-of-looking-up-visualized/",
+    "thumbnail": "https://i.ytimg.com/vi/0I7C8mhPLvQ/hqdefault.jpg",
+    "videoId": "0I7C8mhPLvQ",
+    "overview": "Norman Revere氏が、自作の全天カメラで3年近く自動撮影した空の写真を可視化した個人制作。各写真から1列の画素を抜き出し、時系列に積み重ねたキオグラムを複数作成した。恒星日の間隔でフレームを揃え、背景の星を止めたまま月や惑星の動きを見せる映像も制作し、YouTubeで公開している。",
+    "background": "全天カメラは空全体を継続して記録できる装置で、撮影を続けると大量の画像がたまる。キオグラムは各画像の一部の列を並べ、長い時間の変化を1枚で見渡す手法である。本作は個人が自作のカメラで3年近く撮り続けた記録を素材に、写真を1枚ずつ見ていては捉えにくい長期の空の変化を図と映像にした。",
+    "execution": "撮影は自作の全天カメラで自動化した。キオグラムでは各写真から1列の画素だけを抽出し、撮影順に積み重ねて図にしている。映像では、1恒星日（23時間56分4秒）の間隔でフレームを揃えた。これにより背景の恒星が固定され、その上を月や惑星が移動していく様子が見えるようになる。",
+    "evaluationImpact": "画素1列を抜き出すという単純な操作と、時刻の揃え方を変える工夫で、蓄積した写真を天体や空の変化を読み取れる表現に変えている。定点撮影した大量の画像を扱う他の可視化にも応用できる考え方である。Hackadayは2026年12月30日の記事で本作を取り上げ、キオグラムを高く評価した。",
+    "relatedWorks": [
+      {
+        "title": "I filmed the Sky for 3 Years to watch the Solar System move",
+        "description": "本作の制作者による映像。3年間の空の撮影から太陽系の天体の動きを見せる。",
+        "url": "https://www.youtube.com/watch?v=0I7C8mhPLvQ"
+      },
+      {
+        "title": "The Sky in 2021（Cees Bassa）",
+        "description": "オランダの全天カメラ画像から1年分の空を1枚にまとめたキオグラム。NASAのAPODで紹介された。",
+        "url": "https://apod.nasa.gov/rjn/apod/ap220321.html"
+      },
+      {
+        "title": "All Sky Camera Checks For Aurora",
+        "description": "Hackadayが2024年に紹介した自作全天カメラの事例。",
+        "url": "https://hackaday.com/2024/02/16/all-sky-camera-checks-for-aurora/"
+      }
+    ],
+    "sources": [
+      "Radar"
+    ],
+    "tags": [
+      "Tech/Data",
+      "Tech/Device",
+      "Form/Film",
+      "Theme/Art"
+    ],
+    "gateCriterion": "A",
+    "sourceId": "",
+    "gateTier": "accept",
+    "discoveryLens": 4
+  },
+  {
     "id": "run-your-scroll-2026",
     "title": "Run Your Scroll（スクロールを走れ）",
     "summary": "スマホの利用時間を指がスクロールした距離に換算し、その距離を自分の足で走るか歩くよう促すWebアプリ。",
@@ -176030,7 +176124,7 @@
       "Theme/Mobility",
       "Theme/SocialGood"
     ],
-    "thumbnail": "https://i.ytimg.com/vi/34PVFNl91ao/hqdefault.jpg"
+    "thumbnail": "/thumbnails/toyota-motor-corporation-start-your-impossible.jpg"
   },
   {
     "year": "2019",
@@ -176635,7 +176729,7 @@
       "グローバル"
     ],
     "link": "https://www.dandad.org/work/d-ad-awards-archive/3-dreams-of-black",
-    "videoId": "VUQSoHFMD8c",
+    "videoId": "Uy4em4pYHz0",
     "overview": "2011年、アルバム『Rome』の「Black」を使い、ブラウザの3D技術WebGLだけで動くインタラクティブ映画「3 Dreams of Black」がGoogle Chrome Experimentsで公開された。",
     "background": "ブラウザの3D技術WebGLの表現力を示す題材として、音楽を軸にした映像作品が作られた。コードと素材もサイトで公開された。アルバムは2011年5月発売で、Jack WhiteとNorah Jonesが参加した。",
     "execution": "視聴者は3つの夢の世界を、ブラウザ上で視点を動かしながら体験する。2Dの手描きアニメと3Dのインタラクティブ映像が組み合わされ、曲「Black」に合わせて展開する。制作にはオープンソース技術が使われ、コードと素材もサイトで共有された。歌はNorah Jonesが担当している。",
@@ -176646,7 +176740,7 @@
       "Tech/Web",
       "Form/Website"
     ],
-    "thumbnail": "https://i.ytimg.com/vi/VUQSoHFMD8c/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/Uy4em4pYHz0/hqdefault.jpg"
   },
   {
     "year": "2013",
@@ -177130,7 +177224,7 @@
       "グローバル"
     ],
     "link": "https://newsroom.tiktok.com/the-weeknd-experience-an-innovative-tiktok-live-stream-draws-over-2-million-unique-viewers?lang=en",
-    "videoId": "uViueiV8fME",
+    "videoId": "G27SKfpgCgI",
     "overview": "2020年8月7日、The WeekndがTikTok LIVEでXR空間のライブを行い、Doja Catがゲスト出演した。国際向けの再配信は8月10日まで続いた。",
     "background": "コロナ禍でライブが難しい中、短尺動画で曲が広がっていたThe Weekndが、TikTokの利用者向けにアバターで会える場を作った。",
     "execution": "視聴者はTikTokで幻想的なXR空間のライブを見ながらコメントを送り、要所では視覚テーマを投票で選んだ。演奏者は視聴者のコメントにも応えた。公演に合わせ、限定グッズも販売された。",
@@ -177141,7 +177235,7 @@
       "Form/SNS",
       "Form/Event"
     ],
-    "thumbnail": "https://i.ytimg.com/vi/uViueiV8fME/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/G27SKfpgCgI/hqdefault.jpg"
   },
   {
     "year": "2014",
