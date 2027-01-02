@@ -1,7 +1,45 @@
 {
   "version": 1,
-  "statusAsOf": "2026-12-30",
+  "statusAsOf": "2027-01-02",
   "items": [
+    {
+      "id": "2027-takuma-studio-sown-light",
+      "slug": "2027-takuma-studio-sown-light",
+      "title": "撒くひかり – Sown Light",
+      "artists": [
+        "詫間康二",
+        "清水宏一",
+        "DuckUnit（Pornpan Arayaveerasid / Rueangrith Suntisuk）"
+      ],
+      "venue": "詫間宝石彫刻（TAKUMA STUDIO）",
+      "venueType": "other",
+      "prefecture": "山梨県",
+      "city": "甲府市",
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-29",
+      "status": "upcoming",
+      "admission": "無料",
+      "tags": [
+        "installation",
+        "light",
+        "sound"
+      ],
+      "score": 63,
+      "matchReason": "天然水晶の内部に光を当て、立体音響を重ねる空間インスタレーション。水晶貴石細工の作家、サウンドデザイナー、バンコクを拠点とするDuckUnitが参加する。",
+      "sources": [
+        {
+          "name": "撒くひかり – Sown Light",
+          "url": "https://www.takumahouseki.jp/archives/1423",
+          "kind": "official"
+        }
+      ],
+      "link": "https://www.takumahouseki.jp/archives/1423",
+      "thumbnail": "/thumbnails/exhibition/2027-takuma-studio-sown-light.jpg",
+      "addedAt": "2027-01-02T01:39:26.106Z",
+      "origin": "auto",
+      "highlight": false,
+      "boostedBy": "userPick"
+    },
     {
       "id": "2027-hokkaido-museum-siaf2027-planet-snow-museum",
       "slug": "2027-hokkaido-museum-siaf2027-planet-snow-museum",
@@ -1264,7 +1302,7 @@
       "city": "渋谷区",
       "startDate": "2026-12-01",
       "endDate": "2026-12-31",
-      "status": "ongoing",
+      "status": "ended",
       "admission": "無料",
       "tags": [
         "installation",
